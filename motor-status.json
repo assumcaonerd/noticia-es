@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-28T19:18:11.849Z",
+  "atualizadoEm": "2026-11-28T20:18:24.832Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 65,
+  "novasPautas": 69,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -198,9 +198,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> 500 Internal Server Error",
-      "capa": true
+      "ok": true,
+      "encontrados": 5,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -314,7 +316,7 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 1,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
@@ -374,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-11-28T19:20:11.524Z",
+    "atualizadoEm": "2026-11-28T20:20:54.053Z",
     "novas": 5,
     "fontes": [
       {
@@ -435,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-11-28T19:20:12.775Z",
+    "atualizadoEm": "2026-11-28T20:20:55.702Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-11-28T19:20:13.576Z",
+    "atualizadoEm": "2026-11-28T20:20:56.687Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-11-28T19:20:24.154Z",
+    "atualizadoEm": "2026-11-28T20:21:07.260Z",
     "novas": 0,
     "fontes": [
       {
