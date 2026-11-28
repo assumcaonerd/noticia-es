@@ -1,54 +1,602 @@
 {
-  "geradoEm": "2026-11-28T22:48:54.378Z",
+  "geradoEm": "2026-11-28T23:49:16.435Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 1,
-    "semImagem": 0,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 1,
-    "foraCategorias": 43
+    "duplicadasSemanticas": 2,
+    "foraCategorias": 45
   },
-  "quantidadeCandidatas": 33,
+  "quantidadeCandidatas": 31,
   "tentativasRecentes": {
-    "390de6f8d9763a13": 1795906134378,
-    "2c5f6a091c3e8a9b": 1795906134378,
-    "90f99cbdb51d6e7c": 1795906134378,
-    "19748ad33d75d205": 1795906134378,
-    "36bd251e8b9814d3": 1795906134378,
-    "fbdf4407b85b05b8": 1795902924585,
-    "58113c6983a9733e": 1795902924585,
-    "1e9c874906922225": 1795906134378,
-    "eecc99d452c31308": 1795906134378,
-    "71e70e7cf7f4a68e": 1795906134378,
-    "ab029c5143ae6f6a": 1795906134378,
-    "b1908830412af7a6": 1795906134378,
-    "351cdbea287dd9ce": 1795906134378,
-    "dabe61a0bd9240dd": 1795906134378,
-    "4eaea094f82f954d": 1795906134378,
-    "cd55b2068f5c3f32": 1795906134378,
-    "a004fe9f4b1e0bd4": 1795906134378,
-    "30cacdc88fc2f926": 1795906134378,
-    "799db8f7db79ad11": 1795906134378,
-    "6aad984fa2f066fd": 1795906134378,
-    "bee039a4bd917b1a": 1795906134378,
-    "cd9a5dffd9d1edcd": 1795906134378,
-    "974110aecad50527": 1795906134378,
-    "68de4e426c2883e9": 1795906134378,
-    "5a99073120cce03c": 1795906134378,
-    "b0c47c4e74b52a0d": 1795906134378,
-    "7d5a21949f8e62a2": 1795906134378,
-    "4d29dfc1dba673d3": 1795906134378,
-    "df09d7c1d6fc28ee": 1795906134378,
-    "54ea1a0275322ac8": 1795906134378,
-    "3e3ad964d324e519": 1795906134378,
-    "d622465062b0c6fd": 1795906134378,
-    "e24df972bfca0055": 1795906134378,
-    "500063b711e0d757": 1795906134378,
-    "5420fc9597ca4b31": 1795906134378
+    "1e9c874906922225": 1795909756435,
+    "eecc99d452c31308": 1795909756435,
+    "ab029c5143ae6f6a": 1795909756435,
+    "b1908830412af7a6": 1795909756435,
+    "351cdbea287dd9ce": 1795909756435,
+    "4eaea094f82f954d": 1795909756435,
+    "cd55b2068f5c3f32": 1795909756435,
+    "a004fe9f4b1e0bd4": 1795909756435,
+    "799db8f7db79ad11": 1795909756435,
+    "bee039a4bd917b1a": 1795909756435,
+    "68de4e426c2883e9": 1795909756435,
+    "5a99073120cce03c": 1795909756435,
+    "b0c47c4e74b52a0d": 1795909756435,
+    "7d5a21949f8e62a2": 1795909756435,
+    "4d29dfc1dba673d3": 1795909756435,
+    "df09d7c1d6fc28ee": 1795909756435,
+    "3e3ad964d324e519": 1795909756435,
+    "d622465062b0c6fd": 1795909756435,
+    "e24df972bfca0055": 1795909756435,
+    "500063b711e0d757": 1795909756435,
+    "9bd7d49ea008daa3": 1795909756435,
+    "efe1c1d2a2b19f2a": 1795909756435,
+    "1cbdb90fdd2c9ae8": 1795909756435,
+    "c44349723349c5a5": 1795909756435,
+    "41e2c1c317516fd9": 1795909756435,
+    "a0ce201b7e50ece9": 1795909756435,
+    "8dc58d364ab6ce79": 1795909756435,
+    "0ad18e07b1cff63e": 1795909756435,
+    "cbe876931732a1b9": 1795909756435,
+    "ea3a1ee942e829c0": 1795909756435,
+    "947ddedc76d26d5a": 1795909756435
   },
   "candidatas": [
+    {
+      "id": "9bd7d49ea008daa3",
+      "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+      "dataFonte": "2026-11-28T22:58:51.000Z",
+      "resumoFonte": "PF prende Augusto Lima, ex-CEO do Banco Master O ex-banqueiro Augusto Lima, que voltou a ser preso neste sábado (28) pela Polícia Federal (PF) por descumprimento de medida cautelar que o proibia de \"gerir, dirigir ou administrar empresas\", é ligado a petistas da Bahia, como o ex-ministro Rui Costa e o ex-líder do governo no Senado, Jaques Wagner…",
+      "imagem": "https://s2-g1.glbimg.com/UsaPhmoYqbwKUDf2_GIW04mai1g=/1646x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg",
+      "descobertaEm": "2026-11-28T23:18:16.670Z"
+    },
+    {
+      "id": "efe1c1d2a2b19f2a",
+      "titulo": "Veja o momento em que o Palmeiras levanta o troféu da Libertadores 2026",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/veja-o-momento-em-que-o-palmeiras-levanta-o-trofeu-da-libertadores-2026",
+      "dataFonte": "2026-11-28T22:50:32.000Z",
+      "resumoFonte": "O Verdão venceu o Estudiantes, neste sábado (28/11), por 1 x 0 e conquistou o título da Copa Libertadores de 2026",
+      "imagem": "https://i.metroimg.com/J56ncNcCqJ0n8Aww7cbpyQW7OldqWYlaSq7mIhK9nwY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/palmeiras-levanta-taca-da-libertadores.jpg",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Veja o momento em que o Palmeiras levanta o troféu da Libertadores 2026",
+        "slug": "veja-o-momento-em-que-o-palmeiras-levanta-o-trofeu-da-libertadores-2026",
+        "categoria": "Esporte",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/veja-o-momento-em-que-o-palmeiras-levanta-o-trofeu-da-libertadores-2026.jpg",
+        "resumo": "O Verdão venceu o Estudiantes, neste sábado (28/11), por 1 x 0 e conquistou o título da Copa Libertadores de 2026",
+        "conteudo": "<p>É tetra! O Palmeiras venceu o Estudiantes , neste sábado (28/11), por 1 x 0, no Estádio Centenário , em Montevidéu, no Uruguai e conquistou o título da Libertadores .</p><h2>As informações principais do assunto</h2><p>Com o troféu, o Verdão se tornou tetracampeão da competição continental e igualou o Flamengo como maiores campeões no Brasil. Gustavo Gómez, capitão da equipe, foi o responsável por levantar a taça. Confira o momento.</p><p>🏆 Palmeiras ergue pela 4ª vez a TAÇA da Copa Libertadores!</p><p>— Planeta do Futebol 🌎 (@futebol_info) November 28, 2026</p><h2>Contexto e informações complementares</h2><p>Aos sete minutos, o Palmeiras abriu o placar após uma bela troca de passes. Marlon Freitas tocou para Artur, pela esquerda, e o lateral, que entrou no intervalo, cruzou para a área. Arias desviou de cabeça, Sosa se livrou da marcação e balançou as redes.</p><p>— out of context brasileirão (@oocbrsao) November 28, 2026</p><p>O título do Palmeiras também é histórico para o futebol brasileiro. Com a conquista palmeirense, as equipes brasileiras ultrapassam os times argentinos em mais títulos conquistados da competição . Agora, são 26 do Brasil, contra 25 dos argentinos.</p><p>Conquista do título: o Palmeiras venceu o Estudiantes por 1 x 0 em 28 de novembro de 2026 e tornou-se tetracampeão da Libertadores; Gol da partida: aos sete minutos, Sosa marcou após jogada iniciada por Marlon Freitas, Artur e Arias; Recorde brasileiro: com a vitória no Estádio Centenário, o Brasil ultrapassou a Argentina em número de títulos da competição, somando 26 conquistas contra 25 dos argentinos.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/veja-o-momento-em-que-o-palmeiras-levanta-o-trofeu-da-libertadores-2026",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "É tetra! O Palmeiras venceu o Estudiantes , neste sábado (28/11), por 1 x 0, no Estádio Centenário , em Montevidéu, no Uruguai e conquistou o título da Libertadores . Com o troféu, o Verdão se tornou tetracampeão da competição continental e igualou o Flamengo como maiores campeões no Brasil."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "🏆 Palmeiras ergue pela 4ª vez a TAÇA da Copa Libertadores!"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "— Planeta do Futebol 🌎 (@futebol_info) November 28, 2026"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Aos sete minutos, o Palmeiras abriu o placar após uma bela troca de passes. Marlon Freitas tocou para Artur, pela esquerda, e o lateral, que entrou no intervalo, cruzou para a área. Arias desviou de cabeça, Sosa se livrou da marcação e balançou as redes."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "— out of context brasileirão (@oocbrsao) November 28, 2026"
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/J56ncNcCqJ0n8Aww7cbpyQW7OldqWYlaSq7mIhK9nwY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/palmeiras-levanta-taca-da-libertadores.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/veja-o-momento-em-que-o-palmeiras-levanta-o-trofeu-da-libertadores-2026.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1cbdb90fdd2c9ae8",
+      "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+      "dataFonte": "2026-11-28T22:40:36.000Z",
+      "resumoFonte": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra nova fase da Compliance Zero. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/augusto-lima-848x477-1-1200x675.jpeg",
+      "descobertaEm": "2026-11-28T23:18:16.670Z"
+    },
+    {
+      "id": "1e9c874906922225",
+      "titulo": "Homicídio em Vitória: homem é executado a tiros",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homicidio-em-vitoria/",
+      "dataFonte": "2026-11-28T20:52:20.000Z",
+      "resumoFonte": "Homicídio em Vitória: homem de 32 anos é executado a tiros no bairro São José após ser levado à força por três homens, segundo moradores.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2018/05/giroflex-6171792097af87bdd44381ee5ea7dc69.jpg",
+      "descobertaEm": "2026-11-28T21:00:04.105Z"
+    },
+    {
+      "id": "eecc99d452c31308",
+      "titulo": "Trabuco na Fazenda: bendita seja a traição de Lula à esquerda",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda/",
+      "dataFonte": "2026-11-28T21:00:00.000Z",
+      "resumoFonte": "Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro. Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Lula-3-910x568.jpg.webp",
+      "descobertaEm": "2026-11-28T21:00:04.105Z",
+      "reportagem": {
+        "titulo": "Mario Sabino: 'Trabuco na Fazenda: bendita seja a traição de Lula à esquerda'",
+        "slug": "mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda",
+        "categoria": "Economia",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda.jpg",
+        "resumo": "O mercado financeiro obrigou o petista a reconhecer que a irresponsabilidade fiscal conduzia o país ao desastre",
+        "conteudo": "<p>É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país.</p><h2>Dados e contexto do setor</h2><p>Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro.</p><p>Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se avizinhava com a manutenção da lambança fiscal.</p><p>O chefão petista, porém, deve ganhar com o xeque-mate que o mercado lhe aplicou, se tudo correr como o desejável — ou seja, se Trabuco tiver mesmo autonomia para pôr as contas do governo em ordem.</p><h2>Impactos e informações adicionais</h2><p>Com um profissional no comando da Fazenda, a trajetória da dívida pública deve se estabilizar, a taxa de juros vai baixar, os cidadãos e as empresas poderão pagar as suas dívidas, a oferta de crédito aumentará, e o país voltará a crescer o suficiente para reacender a ilusão de que esta joça aqui tem jeito.</p><p>Economia recolocada nos trilhos depois de quatro anos de amadorismo, Lula verá a sua taxa de aprovação sair do negativo e terá mais chance de fazer o sucessor nas eleições de 2030.</p><p>Para ficar na imagem enxadrística, ao dobrar-se à obviedade de que uma catástrofe estava próxima, o chefão petista deu xeque-mate em quem votou nele para que o Brasil continuasse a chafurdar na irresponsabilidade.</p><p>A esquerda quer chamar de estelionato eleitoral? Que o faça. Logo, logo, a chiadeira desse pessoal deve acalmar, porque, se nada atrapalhar muito, Trabuco encontrará dinheiro para que boa parte das promessas eleitoreiras de Lula sejam cumpridas.</p><p>Gente burra merece mesmo ser enganada, traída, ainda mais quando é para nos resgatar do abismo. Graças a Deus, Lula praticou esse estelionato.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se avizinhava com a manutenção da lambança fiscal."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O chefão petista, porém, deve ganhar com o xeque-mate que o mercado lhe aplicou, se tudo correr como o desejável — ou seja, se Trabuco tiver mesmo autonomia para pôr as contas do governo em ordem."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Com um profissional no comando da Fazenda, a trajetória da dívida pública deve se estabilizar, a taxa de juros vai baixar, os cidadãos e as empresas poderão pagar as suas dívidas, a oferta de crédito aumentará, e o país voltará a crescer o suficiente para reacender a ilusão de que esta joça aqui tem jeito."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Lula-3-910x568.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "799db8f7db79ad11",
+      "titulo": "Avião aborta pouso nos EUA em tremor: ‘Arremeta, estamos tendo um terremoto’",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mundo/aviao-aborta-pouso-nos-eua-em-tremor-arremeta-estamos-tendo-um-terremoto/",
+      "dataFonte": "2026-11-28T20:56:00.000Z",
+      "resumoFonte": "Um voo da Delta Airlines decola do Aeroporto Internacional de Logan, em Boston 7 de novembro de 2025 REUTERS/Brian Snyder \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-09T213737Z_1_LYNXMPEM681EH_RTROPTP_4_USA-SHUTDOWN-AIR-TRAVEL.jpg?fit=1280%2C853&quality=70&strip=all\" />O vídeo mostra que o avião da Delta Air…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-09T213737Z_1_LYNXMPEM681EH_RTROPTP_4_USA-SHUTDOWN-AIR-TRAVEL.jpg",
+      "descobertaEm": "2026-11-28T22:18:15.977Z"
+    },
+    {
+      "id": "c44349723349c5a5",
+      "titulo": "Bolsonaro segue em melhora clínica, segundo novo boletim médico",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico",
+      "dataFonte": "2026-11-28T22:50:13.000Z",
+      "resumoFonte": "Jair Bolsonaro foi hospitalizado em 20 de novembro com obstrução intestinal e pneumonia broncoaspirativa. Ele cumpre prisão domiciliar",
+      "imagem": "https://i.metroimg.com/pNLG4tMQl9p4_f9IIRcFLd3UmlRCzLX_zLBYQy0oHQ8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2024/03/ex-presidente-Jair-Bolsonaro-presta-depoimento-a-Policia-Federal-5.jpg",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Bolsonaro segue em melhora clínica, segundo novo boletim médico",
+        "slug": "bolsonaro-segue-em-melhora-clinica-segundo-novo-boletim-medico",
+        "categoria": "Política Nacional",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-segue-em-melhora-clinica-segundo-novo-boletim-medico.jpg",
+        "resumo": "Jair Bolsonaro foi hospitalizado em 20 de novembro com obstrução intestinal e pneumonia broncoaspirativa. Ele cumpre prisão domiciliar",
+        "conteudo": "<p>O hospital DF Star divulgou, neste sábado (28/11), um novo boletim médico sobre o estado de saúde do ex-presidente Jair Messias Bolsonaro . Segundo o documento, Bolsonaro permanece internado e apresenta melhora clínica.</p><h2>O contexto do cenário político</h2><p>Apesar da evolução, ainda não há previsão de alta da Unidade de Terapia Intensiva (UTI).</p><p>“O hospital DF Star informa que o expresidente da República Jair Messias Bolsonaro encontra-se internado com o diagnóstico de suboclusão intestinal e broncopneumonia.</p><p>Segue em melhora clínica, com progressão da dieta para cremosa por via oral. Mantém programação de manutenção da antibioticoterapia, fisioterapia e medidas de suporte.</p><h2>Informações e repercussões do episódio</h2><p>No momento segue sem previsão de alta hospitalar”, afirmou o boletim.</p><p>A ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL) publicou, ainda neste sábado, uma declaração ao ex-presidente Jair Bolsonaro, em comemoração aos 19 anos de casamento.</p><p>Ela afirmou que o dia começou de forma especial, porque Bolsonaro acordou cantando : “Parabéns pra mim por ter você como esposa!”</p><p>Michelle ainda publicou a foto de uma folha em que Bolsonaro desenhou um coração e se declarou à esposa, sob a assinatura “Jonny Bravo”. Veja aqui.</p><p>A dieta do ex-presidente, que já havia passado a incluir alimentos pastosos, avançou para a consistência cremosa, conforme o novo boletim.</p><p>Bolsonaro também apresentou um quadro de pneumonia broncoaspirativa bilateral, diagnosticado após um episódio de vômito. Em razão da complicação, ele precisou ser transferido para a Unidade de Terapia Intensiva (UTI).</p><p>A evolução do quadro foi marcada pela resposta ao tratamento clínico. Nos boletins anteriores, a equipe médica informou melhora clínica e laboratorial, além do restabelecimento espontâneo do funcionamento intestinal e da boa aceitação da dieta líquida.</p><p>O tratamento inclui antibióticos e fisioterapia. Uma nova intervenção cirúrgica ainda não foi descartada.</p><p>Ex-presidente Jair Bolsonaro (PL) afirmou à coluna que pretende participar dos atos pelo impeachment de Lula</p><p>Ex-presidente Jair Bolsonaro foi condenado pelo STF e cumpre prisão domiciliar</p><p>Bolsonaro foi levado ao DF Star na sexta-feira (20/11), após sentir fortes dores e apresentar distensão abdominal . Exames apontaram um quadro de suboclusão intestinal, condição em que o trânsito pelo intestino fica parcialmente comprometido.</p><p>O problema foi associado a aderências e complicações abdominais relacionadas ao histórico de cirurgias do ex-presidente , que passou por diversos procedimentos desde o ataque a faca sofrido durante a campanha eleitoral de 2018.</p><p>No domingo (22/11), após um episódio de vômito, Bolsonaro apresentou calafrios e queda na saturação de oxigênio . Exames identificaram pneumonia broncoaspirativa bilateral, uma infecção que pode ocorrer quando conteúdo do estômago é aspirado para as vias respiratórias.</p><p>A complicação levou o ex-presidente a permanecer na UTI para monitoramento e tratamento .</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O hospital DF Star divulgou, neste sábado (28/11), um novo boletim médico sobre o estado de saúde do ex-presidente Jair Messias Bolsonaro . Segundo o documento, Bolsonaro permanece internado e apresenta melhora clínica. Apesar da evolução, ainda não há previsão de alta da Unidade de Terapia Intensiva (UTI)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“O hospital DF Star informa que o expresidente da República Jair Messias Bolsonaro encontra-se internado com o diagnóstico de suboclusão intestinal e broncopneumonia. Segue em melhora clínica, com progressão da dieta para cremosa por via oral. Mantém programação de manutenção da antibioticoterapia, fisioterapia e medidas de suporte."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL) publicou, ainda neste sábado, uma declaração ao ex-presidente Jair Bolsonaro, em comemoração aos 19 anos de casamento. Ela afirmou que o dia começou de forma especial, porque Bolsonaro acordou cantando : “Parabéns pra mim por ter você como esposa!”"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Michelle ainda publicou a foto de uma folha em que Bolsonaro desenhou um coração e se declarou à esposa, sob a assinatura “Jonny Bravo”. Veja aqui."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A dieta do ex-presidente, que já havia passado a incluir alimentos pastosos, avançou para a consistência cremosa, conforme o novo boletim. Bolsonaro também apresentou um quadro de pneumonia broncoaspirativa bilateral, diagnosticado após um episódio de vômito. Em razão da complicação, ele precisou ser transferido para a Unidade de Terapia Intensiva (UTI)."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/pNLG4tMQl9p4_f9IIRcFLd3UmlRCzLX_zLBYQy0oHQ8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2024/03/ex-presidente-Jair-Bolsonaro-presta-depoimento-a-Policia-Federal-5.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-segue-em-melhora-clinica-segundo-novo-boletim-medico.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "41e2c1c317516fd9",
+      "titulo": "Bolsonaro passa a receber dieta cremosa, mas segue sem previsão de alta",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/bolsonaro-passa-a-receber-dieta-cremosa-mas-segue-sem-previsao-de-alta/",
+      "dataFonte": "2026-11-28T22:43:33.000Z",
+      "resumoFonte": "Ex-presidente apresenta melhora clínica e mantém tratamento com antibióticos e fisioterapia; ele está internado desde o dia 20 no Hospital DF Star, em Brasília",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/fotografia-36.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Bolsonaro passa a receber dieta cremosa, mas segue sem previsão de alta",
+        "slug": "bolsonaro-passa-a-receber-dieta-cremosa-mas-segue-sem-previsao-de-alta",
+        "categoria": "Política Nacional",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-passa-a-receber-dieta-cremosa-mas-segue-sem-previsao-de-alta.jpg",
+        "resumo": "Ex-presidente apresenta melhora clínica e mantém tratamento com antibióticos e fisioterapia; ele está internado desde o dia 20 no Hospital DF Star, em Brasília",
+        "conteudo": "<p>O ex-presidente Jair Bolsonaro (PL) apresentou nova melhora clínica e passou a receber dieta cremosa por via oral, segundo boletim médico divulgado neste sábado (28) pelo Hospital DF Star, em Brasília.</p><h2>O contexto do cenário político</h2><p>Apesar da evolução no quadro de saúde, o capitão da reserva segue sem previsão de alta hospitalar.</p><p>Bolsonaro, diagnosticado com suboclusão intestinal e broncopneumonia, seguirá em tratamento com antibióticos, fisioterapia e medidas de suporte, de acordo com a equipe médica.</p><p>“Segue em melhora clínica, com progressão da dieta para cremosa por via oral”, informou o hospital.</p><h2>Informações e repercussões do episódio</h2><p>Boletim Médico – Jair Bolsonaro – 28 novembro 2026.pdf</p><p>A mudança na alimentação ocorre dois dias depois de o ex-presidente retomar a dieta líquida por via oral , após um período de jejum.</p><p>No boletim divulgado nesta sexta-feira (27), os médicos já haviam relatado a retomada espontânea do funcionamento intestinal e a boa aceitação da alimentação líquida.</p><p>O ex-presidente foi internado na sexta-feira (20), após apresentar dores e distensão abdominal. Diagnosticado inicialmente com um quadro de obstrução intestinal aguda, Bolsonaro também apresentou uma pneumonia broncoaspirativa bilateral, identificada no domingo (22).</p><p>A equipe médica optou pelo tratamento clínico, sem a realização de uma nova cirurgia para desobstrução intestinal.</p><p>Diferentemente dos boletins anteriores, o documento divulgado neste sábado não menciona se Bolsonaro permanece na Unidade de Terapia Intensiva (UTI).</p><p>Ex-presidente apresenta melhora clínica e mantém tratamento com antibióticos e fisioterapia; ele está internado desde o dia 20 no Hospital DF Star, em Brasília</p><p>Senado defende salário de Flávio Bolsonaro, mesmo ele nos EUA</p><p>Bolsonaro apresenta melhora intestinal, mas segue sem previsão de alta</p><p>Ex-presidente está internado desde sexta-feira (20) com diagnóstico de broncopneumonia e obstrução intestinal</p><p>Valdemar Costa Neto diz que terá reunião com Lula na próxima semana</p><p>Bolsonaro deu aval para reunião com Lula, diz Valdemar Costa Neto</p><p>PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília</p><p>Lula nega que convidaria Levy para Fazenda e afirma que Trabuco é de confiança</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/bolsonaro-passa-a-receber-dieta-cremosa-mas-segue-sem-previsao-de-alta/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente Jair Bolsonaro (PL) apresentou nova melhora clínica e passou a receber dieta cremosa por via oral, segundo boletim médico divulgado neste sábado (28) pelo Hospital DF Star, em Brasília. Apesar da evolução no quadro de saúde, o capitão da reserva segue sem previsão de alta hospitalar."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Bolsonaro, diagnosticado com suboclusão intestinal e broncopneumonia, seguirá em tratamento com antibióticos, fisioterapia e medidas de suporte, de acordo com a equipe médica."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Segue em melhora clínica, com progressão da dieta para cremosa por via oral”, informou o hospital."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Boletim Médico – Jair Bolsonaro – 28 novembro 2026.pdf"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A mudança na alimentação ocorre dois dias depois de o ex-presidente retomar a dieta líquida por via oral , após um período de jejum. No boletim divulgado nesta sexta-feira (27), os médicos já haviam relatado a retomada espontânea do funcionamento intestinal e a boa aceitação da alimentação líquida."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/fotografia-36.png?w=1000&h=600&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-passa-a-receber-dieta-cremosa-mas-segue-sem-previsao-de-alta.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a0ce201b7e50ece9",
+      "titulo": "Abel Ferreira se torna 2° técnico com mais Libertadores na história",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia",
+      "dataFonte": "2026-11-28T22:48:57.000Z",
+      "resumoFonte": "Comandante do Palmeiras é o primeiro treinador do futebol brasileiro com três títulos da Libertadores",
+      "imagem": "https://i.metroimg.com/pB39aGRuiTIP_3-kr6aH-qTRv_Qd_7xY4rQ3Nrk5pS4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/abel-ferreira-6-anos-palmeiras.jpg",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Abel Ferreira se torna 2° técnico com mais Libertadores na história",
+        "slug": "abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia",
+        "categoria": "Esporte",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia.jpg",
+        "resumo": "Comandante do Palmeiras é o primeiro treinador do futebol brasileiro com três títulos da Libertadores",
+        "conteudo": "<p>O Palmeiras se sagrou tetracampeão da Libertadores , neste sábado (28/11), e Abel Ferreira se tornou o segundo treinador da história com mais títulos da competição. O treinador português se igualou a Osvaldo Zubeldía, com três conquistas da taça continental.</p><h2>As informações principais do assunto</h2><p>O Verdão venceu o Estudiantes por 1 x 0 , com gol de autoria de Ramón Sosa . A grande decisão aconteceu no Estádio Centenário, em Monetvidéu.</p><p>Abel Ferreira comandou o Palmeiras em três das quatro conquistas de Libertadores. O português já havia levado a taça anteriormente em 2020 e 2021.</p><h2>Contexto e informações complementares</h2><p>O argentino Osvaldo Zubeldía foi o primeiro a vencer três títulos da competição como treinador . Ele esteve no comando do Estudiantes em 1968, 1969 e 1970.</p><p>Os dois estão atrás somente de Carlos Bianchi . O ex-treinador argentino foi quatro vezes campeão da Libertadores na beira do campo, uma com o Vélez Sarsfield, em 1994, e as outras com o Boca Juniors, em 2000, 2001 e 2003 .</p><p>Título do Palmeiras: o clube conquistou o tetracampeonato da Libertadores em 28 de novembro; Partida final: a equipe venceu o Estudiantes por 1 x 0, com gol de Ramón Sosa, no Estádio Centenário; Marca do treinador: Abel Ferreira igualou-se a Osvaldo Zubeldía com três títulos da competição, atrás apenas de Carlos Bianchi.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Palmeiras se sagrou tetracampeão da Libertadores , neste sábado (28/11), e Abel Ferreira se tornou o segundo treinador da história com mais títulos da competição. O treinador português se igualou a Osvaldo Zubeldía, com três conquistas da taça continental."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Verdão venceu o Estudiantes por 1 x 0 , com gol de autoria de Ramón Sosa . A grande decisão aconteceu no Estádio Centenário, em Monetvidéu."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Abel Ferreira comandou o Palmeiras em três das quatro conquistas de Libertadores. O português já havia levado a taça anteriormente em 2020 e 2021. O argentino Osvaldo Zubeldía foi o primeiro a vencer três títulos da competição como treinador . Ele esteve no comando do Estudiantes em 1968, 1969 e 1970."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Os dois estão atrás somente de Carlos Bianchi . O ex-treinador argentino foi quatro vezes campeão da Libertadores na beira do campo, uma com o Vélez Sarsfield, em 1994, e as outras com o Boca Juniors, em 2000, 2001 e 2003 ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Título do Palmeiras: o clube conquistou o tetracampeonato da Libertadores em 28 de novembro; Partida final: a equipe venceu o Estudiantes por 1 x 0, com gol de Ramón Sosa, no Estádio Centenário; Marca do treinador: Abel Ferreira igualou-se a Osvaldo Zubeldía com três títulos da competição, atrás apenas de Carlos Bianchi."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/pB39aGRuiTIP_3-kr6aH-qTRv_Qd_7xY4rQ3Nrk5pS4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/abel-ferreira-6-anos-palmeiras.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "8dc58d364ab6ce79",
+      "titulo": "Com título do Palmeiras, Brasil supera Argentina em taças da Libertadores",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/com-titulo-do-palmeiras-brasil-supera-argentina-em-tacas-da-libertadores/",
+      "dataFonte": "2026-11-28T22:38:30.000Z",
+      "resumoFonte": "Verdão bateu o Estudiantes neste sábado (28), em Montevidéu, conquista que coloca o país no topo com 26 títulos do torneio continental",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/GettyImages-2307283815-e1795905325278.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-11-28T23:18:16.670Z"
+    },
+    {
+      "id": "0ad18e07b1cff63e",
+      "titulo": "Palmeiras tem Sosa com herói, bate o Estudiantes e conquista o tetra da Libertadores",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/",
+      "dataFonte": "2026-11-28T22:35:11.000Z",
+      "resumoFonte": "Soccer Football – Copa Libertadores – Final – Palmeiras v Estudiantes La Plata – Estadio Centenario, Montevideo, Uruguay – November 28, 2026 Palmeiras fans in the stands REUTERS/Andres Cuenca \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/palmeiras.png?fit=929%2C627&quality=70&strip=all\" />O troféu nas mãos do Palmeiras…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/palmeiras.png",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Palmeiras tem Sosa com herói, bate o Estudiantes e conquista o tetra da Libertadores",
+        "slug": "palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores",
+        "categoria": "Esporte",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores.jpg",
+        "resumo": "O troféu nas mãos do Palmeiras serviu para o desempate continental que colocou o Brasil no topo da América. Agora, são 26 títulos para os times brasileiros e 25 para os argentinos",
+        "conteudo": "<p>O Palmeiras retornou a Montevidéu, no Uruguai, cinco anos depois do tri para buscar o tetra da Libertadores.</p><h2>As informações principais do assunto</h2><p>No lendário Estádio Centenário, o time alviverde mostrou ter aprendido com os erros cometidos na final de 2025 e conquistou pela quarta vez a taça da competição mais importante do continente ao derrotar o Estudiantes na decisão por 1 a 0.</p><p>O Centenário, palco do título do Estudiantes de 1968 sobre o Palmeiras, foi neste sábado o lugar onde o time paulista reconquistou a América.</p><p>Se em 2021 o protagonista improvável foi o predestinado Deyverson, em 2026, foi a vez do paraguaio Ramón Sosa brilhar.</p><h2>Contexto e informações complementares</h2><p>Escolha surpreendente de Abel entre os titulares, o atacante definiu o resultado com um gol no segundo tempo. Impecável, Carlos Miguel foi novamente decisivo e figura importante para o título na capital uruguaia.</p><p>O troféu nas mãos do Palmeiras serviu para o desempate continental que colocou o Brasil no topo da América. Agora, são 26 títulos para os times brasileiros e 25 para os argentinos.</p><p>Depois de anos de sucesso dos clubes da Argentina, o futebol sul-americano vive quase uma década de hegemonia brasileira.</p><p>A última vez que um time estrangeiro venceu a Libertadores foi em 2018, quando o River Plate se sagrou campeão em cima do rival Boca Juniors.</p><p>Todo dia você tem acesso antecipado a conteúdos do InfoMoney</p><p>A quarta conquista continental é a primeira da maioria do elenco, renovado em 2025, e virou rotina para alguns líderes do elenco, como o capitão Gustavo Gómez, o maior campeão da história do clube, e Abel Ferreira, o técnico mais vitorioso.</p><p>Campeão continental em 1999, 2020, 2021 e agora em 2026, o Palmeiras se iguala ao Flamengo como os brasileiros que mais vezes venceram a competição.</p><p>Passa a ter o mesmo número de conquistas do Estudiantes, que perseguia o tetra. O maior vencedor ainda é o Independiente, com sete taças.</p><p>O tetra da América garante ao Palmeiras a vaga no Intercontinental, com jogos já em dezembro, no Mundial de 2029 e na Recopa.</p><p>Também enche os cofres do clube, que ganhou US$ 25 milhões (R$ 138 milhões), valor da premiação paga pela Conmebol ao campeão.</p><p>Será uma intensa maratona de jogos em dezembro, já que a equipe paulista também decide, no próximo domingo, a Copa do Brasil contra o Grêmio, em Brasília.</p><p>Para alcançar a Glória Eterna, o Palmeiras, acostumado a atropelar seus adversários na fase de grupos, experimentou uma jornada mais acidentada nesta edição.</p><p>Passou apenas em segundo, depois de tropeços inesperados, e foi buscar fora de casa, duas vezes, nas oitavas e nas quartas, a classificação.</p><p>Também teve de avançar nas penalidades em duas fases: nas quartas e nas semifinais, graças ao seu goleiro, o gigante Carlos Miguel, um dos personagens mais importantes da trajetória vitoriosa na Libertadores.</p><p>Foi ele o responsável por obliterar a sina palmeirenses em cobranças de pênalti.</p><p>O Palmeiras fez tudo o que quis o Estudiantes no primeiro tempo. Os argentinos, como previsto, amarraram o jogo, provocaram e catimbaram. Nervoso, o time paulista aceitou a estratégia do rival.</p><p>Mais do que isso, não conseguiu jogar. Aparentemente sem senso de urgência, a equipe de Abel Ferreira foi incapaz de desarmar o ferrolho do adversário, montado, é verdade, com competência.</p><p>Mais técnico, o Palmeiras teve a bola, mas não progrediu e pouco atacou. Exagerou nos esticões para Flaco López e Sosa, escolhido por Abel para ser titular. O paraguaio nada fez entre os zagueiros argentinos e foi facilmente marcado.</p><p>A única chance de romper o bloqueio do rival nasceu de uma jogada individual de Arias e Evangelista que terminou com a bola na trave direita de Muslera após desvio em Rojo.</p><p>Foram mais cartões amarelos – cinco – do que oportunidades de gol na etapa inicial.</p><p>O Estudiantes escapou algumas vezes, sobretudo com o centroavante Carrillo, que levou perigo de cabeça e em chute de mascado de fora da área.</p><p>O Palmeiras, cauteloso, lento e improdutivo, não acelerou o jogo e deu sinais de que deixaria para arriscar no segundo tempo. E deixou mesmo.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Palmeiras retornou a Montevidéu, no Uruguai, cinco anos depois do tri para buscar o tetra da Libertadores. No lendário Estádio Centenário, o time alviverde mostrou ter aprendido com os erros cometidos na final de 2025 e conquistou pela quarta vez a taça da competição mais importante do continente ao derrotar o Estudiantes na decisão por 1 a 0."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Centenário, palco do título do Estudiantes de 1968 sobre o Palmeiras, foi neste sábado o lugar onde o time paulista reconquistou a América. Se em 2021 o protagonista improvável foi o predestinado Deyverson, em 2026, foi a vez do paraguaio Ramón Sosa brilhar."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O troféu nas mãos do Palmeiras serviu para o desempate continental que colocou o Brasil no topo da América. Agora, são 26 títulos para os times brasileiros e 25 para os argentinos. Depois de anos de sucesso dos clubes da Argentina, o futebol sul-americano vive quase uma década de hegemonia brasileira."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Todo dia você tem acesso antecipado a conteúdos do InfoMoney"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A quarta conquista continental é a primeira da maioria do elenco, renovado em 2025, e virou rotina para alguns líderes do elenco, como o capitão Gustavo Gómez, o maior campeão da história do clube, e Abel Ferreira, o técnico mais vitorioso."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/11/palmeiras.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "cbe876931732a1b9",
+      "titulo": "Palmeiras fatura premiação milionária com título da Libertadores",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-fatura-premiacao-milionaria-com-titulo-da-libertadores/",
+      "dataFonte": "2026-11-28T22:21:56.000Z",
+      "resumoFonte": "Com gol de Ramón Sosa, herói improvável no Estádio Centenario, Verdão conquista do tetracampeonato da América em cima do Estudiantes",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/GettyImages-2307272420-e1795904447248.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-11-28T23:20:39.999Z"
+    },
+    {
+      "id": "ea3a1ee942e829c0",
+      "titulo": "PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia/",
+      "dataFonte": "2026-11-28T22:30:00.000Z",
+      "resumoFonte": "Prisão preventiva foi autorizada pelo presidente do STF, Edson Fachin; empresário teria descumprido medida cautelar imposta após ser preso na primeira fase da Operação Compliance Zero",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/imagem-jvp-2026-02-18t071925.200.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília",
+        "slug": "pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia",
+        "categoria": "Justiça",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia.jpg",
+        "resumo": "Prisão preventiva foi autorizada pelo presidente do STF, Edson Fachin; empresário teria descumprido medida cautelar imposta após ser preso na primeira fase da Operação Compliance Zero",
+        "conteudo": "<p>A Polícia Federal (PF) prendeu neste sábado (28) Augusto Ferreira Lima, ex-CEO do Banco Master e ex-sócio do banqueiro Daniel Vorcaro .</p><h2>O contexto da decisão judicial</h2><p>O mandado de prisão preventiva foi autorizado pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, e cumprido por volta das 17h30, em Brasília.</p><p>Segundo investigadores, Lima teria descumprido uma medida cautelar que o impedia de gerir, dirigir ou administrar empresas ligadas às investigações sobre o Banco Master.</p><p>O empresário já havia sido preso em 18 de novembro de 2025, na primeira fase da Operação Compliance Zero.</p><h2>Detalhes e consequências do caso</h2><p>Dez dias depois, ele foi solto por determinação do Tribunal Regional Federal da 1ª Região (TRF-1) , assim como Vorcaro e outros três executivos da instituição financeira.</p><p>Na ocasião, a Justiça estabeleceu uma série de medidas cautelares.</p><p>Em dezembro do ano passado, o ministro Dias Toffoli determinou o envio das investigações sobre o Master ao Supremo. Desde então, as decisões relacionadas às medidas cautelares impostas aos investigados passaram a tramitar na Corte.</p><p>Conhecido como Guga Lima, o empresário foi um dos principais executivos do Banco Master, onde comandou a área de originação de crédito consignado.</p><p>Sua relação com a instituição financeira começou em 2019, após a incorporação da Credcesta, operação de crédito voltada a servidores públicos e implementada originalmente na Bahia.</p><p>Embora a defesa de Lima sustente que ele tenha deixado as funções executivas do Master em maio de 2024, registros da agenda oficial do Banco Central (BC) mostram que o empresário participou de pelo menos sete reuniões como CEO da instituição em 2025 .</p><p>Em agosto daquele ano, o Banco Central aprovou a transferência do controle societário do Banco Voiter, que integrava o conglomerado do Master, para Augusto Lima. A instituição passou a se chamar Banco Pleno.</p><p>Em fevereiro deste ano, o BC decretou a liquidação extrajudicial do Banco Pleno , apontando problemas de liquidez, violações às normas do Sistema Financeiro Nacional e descumprimento de determinações da autoridade monetária.</p><p>Augusto Lima também é investigado pela Polícia Federal por suas relações com o senador Jaques Wagner (PT-BA), ex-governador da Bahia e ex-líder do governo Lula no Senado.</p><p>Em junho deste ano, o empresário e o parlamentar foram alvos da nona fase da Operação Compliance Zero , que apura a suposta participação de agentes públicos no esquema de irregularidades envolvendo o Banco Master.</p><p>Segundo a PF, Wagner teria recebido vantagens econômicas de Lima, entre elas um apartamento avaliado em R$ 2,45 milhões em Salvador. Os investigadores também identificaram repasses superiores a R$ 5,5 milhões a uma empresa administrada por familiares do senador .</p><p>Um relatório da Polícia Federal identificou ainda 74 ligações telefônicas entre Wagner e Lima , que somaram cinco horas e meia de conversas entre novembro de 2023 e maio de 2025.</p><p>O senador reconheceu a proximidade com o empresário, mas negou irregularidades. Dias após a operação, Wagner deixou a liderança do governo no Senado .</p><p>Na última quinta-feira (26), dois dias antes da nova prisão de Lima, Fachin autorizou a prorrogação por mais 60 dias do inquérito que investiga Wagner e o empresário .</p><p>Deflagrada em novembro de 2025, a Operação Compliance Zero investiga um suposto esquema de fraudes financeiras envolvendo o Banco Master, incluindo a negociação de carteiras de crédito fictícias com o Banco de Brasília (BRB).</p><p>Durante o cumprimento dos mandados de busca e apreensão da primeira fase da operação, agentes da PF encontraram R$ 1,6 milhão em espécie na residência de Augusto Lima .</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A Polícia Federal (PF) prendeu neste sábado (28) Augusto Ferreira Lima, ex-CEO do Banco Master e ex-sócio do banqueiro Daniel Vorcaro . O mandado de prisão preventiva foi autorizado pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, e cumprido por volta das 17h30, em Brasília."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Segundo investigadores, Lima teria descumprido uma medida cautelar que o impedia de gerir, dirigir ou administrar empresas ligadas às investigações sobre o Banco Master."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O empresário já havia sido preso em 18 de novembro de 2025, na primeira fase da Operação Compliance Zero. Dez dias depois, ele foi solto por determinação do Tribunal Regional Federal da 1ª Região (TRF-1) , assim como Vorcaro e outros três executivos da instituição financeira. Na ocasião, a Justiça estabeleceu uma série de medidas cautelares."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em dezembro do ano passado, o ministro Dias Toffoli determinou o envio das investigações sobre o Master ao Supremo. Desde então, as decisões relacionadas às medidas cautelares impostas aos investigados passaram a tramitar na Corte."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Conhecido como Guga Lima, o empresário foi um dos principais executivos do Banco Master, onde comandou a área de originação de crédito consignado. Sua relação com a instituição financeira começou em 2019, após a incorporação da Credcesta, operação de crédito voltada a servidores públicos e implementada originalmente na Bahia."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/imagem-jvp-2026-02-18t071925.200.png?w=1000&h=600&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "947ddedc76d26d5a",
+      "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
+      "dataFonte": "2026-11-28T22:05:17.000Z",
+      "resumoFonte": "Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco Edilson Rodrigues/Agência Senado O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º). O encontro ocorrerá no almoço anual da Federação Brasileira de Bancos (Febraban) em São…",
+      "imagem": "https://s2-g1.glbimg.com/4_tR4Fe2sfNbi_qGoMCg9SNE0nw=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/41/79/15287941",
+      "descobertaEm": "2026-11-28T23:18:16.670Z",
+      "reportagem": {
+        "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+        "slug": "trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe",
+        "categoria": "Justiça",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe.jpg",
+        "resumo": "Em uma live com estudantes neste sábado (28), o presidente Lula disse que o presidente do Conselho de Administração do Bradesco, escolhido por ele para o Ministério da Fazenda, é um nome \"top\".",
+        "conteudo": "<p>O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º). O encontro ocorrerá no almoço anual da Federação Brasileira de Bancos (Febraban) em São Paulo.</p><h2>O contexto da decisão judicial</h2><p>Neste sábado (28), o presidente Luiz Inácio Lula da Silva (PT) disse em uma live com estudantes universitários que o presidente do Conselho de Administração do Bradesco, escolhido por ele para o Ministério da Fazenda, é um nome &quot;top&quot; , que vai ajudá-lo a mudar o patamar de desenvolvimento do país.</p><p>Sobre as críticas de parte da base aliada pela escolha de Trabuco, Lula afirmou que a desconfiança é normal, que o futuro ministro irá surpreender os críticos na condução da economia.</p><p>&quot;Aqueles que desconfiam, eu também acho normal desconfiar. Ninguém conhece. Nós vamos mudar o padrão de desenvolvimento do Brasil. Esse país vai deixar de ser um país que sobe um degrau e cai dois.</p><h2>Detalhes e consequências do caso</h2><p>Esse país vai crescer definitivamente. Vocês vão ter muito orgulho do trabalho do amigo Trabuco, que eu já chamo de companheiro, no Ministério da Fazenda.</p><p>É uma gente de confiança, de muito caráter e seu confio nele, pode confiar. Porque eu jamais traria alguém para trabalhar contra o povo pobre desse país&quot;, declarou Lula.</p><p>A transição será conduzida pela equipe chefiada por Durigan. O secretário-executivo da Fazenda, Rogério Ceron, ficará responsável pela interlocução entre os atuais secretários e os que serão indicados por Trabuco.</p><p>Secretaria-executiva; Secretaria Especial da Receita Federal; Secretaria do Tesouro Nacional; Secretaria de Assuntos Internacionais; Secretaria de Política Econômica; Secretaria de Reformas Econômicas; Secretaria de Prêmios e Apostas; e Secretaria Extraordinária do Mercado de Carbono.</p><p>O chefe de gabinete, Fábio Terra, cuidará dos detalhes da passagem de bastão do gabinete ministerial.</p><p>Trabuco ainda não indicou os nomes que farão parte do Ministério da Fazenda sob o seu comando e se manterá o atual desenho da pasta.</p>",
+        "fonteNome": "g1 - Política",
+        "fonteUrl": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º). O encontro ocorrerá no almoço anual da Federação Brasileira de Bancos (Febraban) em São Paulo."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Neste sábado (28), o presidente Luiz Inácio Lula da Silva (PT) disse em uma live com estudantes universitários que o presidente do Conselho de Administração do Bradesco, escolhido por ele para o Ministério da Fazenda, é um nome \"top\" , que vai ajudá-lo a mudar o patamar de desenvolvimento do país."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Sobre as críticas de parte da base aliada pela escolha de Trabuco, Lula afirmou que a desconfiança é normal, que o futuro ministro irá surpreender os críticos na condução da economia."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Aqueles que desconfiam, eu também acho normal desconfiar. Ninguém conhece. Nós vamos mudar o padrão de desenvolvimento do Brasil. Esse país vai deixar de ser um país que sobe um degrau e cai dois. Esse país vai crescer definitivamente. Vocês vão ter muito orgulho do trabalho do amigo Trabuco, que eu já chamo de companheiro, no Ministério da Fazenda."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A transição será conduzida pela equipe chefiada por Durigan. O secretário-executivo da Fazenda, Rogério Ceron, ficará responsável pela interlocução entre os atuais secretários e os que serão indicados por Trabuco."
+          }
+        ],
+        "imagemOriginal": "https://s2-g1.glbimg.com/4_tR4Fe2sfNbi_qGoMCg9SNE0nw=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/41/79/15287941",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
     {
       "id": "a004fe9f4b1e0bd4",
       "titulo": "Congresso pode dar um golpe a jato no governo das políticas públicas",
@@ -105,354 +653,6 @@
         ],
         "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/24/17955476126b05e1dc74704_1795547612_3x2_rt.jpg",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/opiniao-vinicius-torres-freire-congresso-pode-dar-um-golpe-a-jato-no-governo-das-politicas.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "30cacdc88fc2f926",
-      "titulo": "Do sonho ao primeiro cliente: os desafios de quem começa a empreender no ES",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/ta-no-lucro/do-sonho-ao-primeiro-cliente-os-desafios-de-quem-comeca-a-empreender-no-es-1126",
-      "dataFonte": "2026-11-28T21:22:27.000Z",
-      "resumoFonte": "Planejamento, pesquisa de mercado e conquista dos primeiros clientes estão entre os principais desafios dos novos empreendedores no Estado",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795803695397_whatsapp_image_2026_11_27_at_15.jpeg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Do sonho ao primeiro cliente: os desafios de quem começa a empreender no ES",
-        "slug": "do-sonho-ao-primeiro-cliente-os-desafios-de-quem-comeca-a-empreender-no-es",
-        "categoria": "Economia",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/do-sonho-ao-primeiro-cliente-os-desafios-de-quem-comeca-a-empreender-no-es.jpg",
-        "resumo": "Planejamento, pesquisa de mercado e conquista dos primeiros clientes estão entre os principais desafios dos novos empreendedores no Estado",
-        "conteudo": "<p>Ter o próprio negócio é um sonho comum, mas transformar uma ideia em fonte de renda está longe de ser uma tarefa fácil.</p><h2>Dados e contexto do setor</h2><p>Planejamento financeiro, investimento e conquista dos primeiros clientes são algumas das etapas enfrentadas por quem decide empreender.</p><p>Para quem deseja começar, conhecer esses desafios e preparar-se para superá-los pode fazer a diferença na construção de um negócio duradouro.</p><p>Não basta ter uma boa ideia: é preciso entender o mercado, definir o produto ou serviço, estabelecer preços e conhecer o público-alvo.</p><h2>Impactos e informações adicionais</h2><p>Em um cenário no qual novos negócios surgem constantemente, o planejamento é uma etapa importante para aumentar as chances de sucesso de um empreendimento.</p><p>Uma ideia pode surgir de diferentes formas. Foi a partir da identificação de uma dificuldade do cotidiano que Isabelly Possatto, estudante de Administração, e um grupo de alunos da Faesa criaram a LivyeCon, uma plataforma que organiza reclamações de moradores e facilita a gestão de demandas em condomínios.</p><p>Na época, Isabelly morava em um prédio residencial e enfrentava dificuldades para entrar em contato com o síndico quando precisava resolver problemas.</p><p>A partir dessa experiência, percebeu que a comunicação entre moradores e responsáveis pela administração dos espaços poderia ser melhorada. “Eu fui reclamar com o meu síndico e não consegui contato com ele.</p><p>Tentei por semanas, não tive retorno. Foi quando percebi que a comunicação com o síndico era difícil para quem mora em condomínio”, lembra.</p><p>A estudante explica que, durante a escolha da área de atuação do empreendimento, foi necessário direcionar os esforços para uma demanda que ela realmente pudesse atender.</p><p>Segundo a jovem, tentar abraçar questões muito amplas pode dificultar a definição do público e do objetivo do negócio.</p><p>Antes de investir na abertura de um empreendimento, é importante pesquisar para evitar apostar em uma ideia sem demanda no mercado.</p><p>A LivyeCon surgiu durante um projeto acadêmico na Faesa, que propõe aos alunos a criação de novos negócios a partir da identificação de problemas reais.</p><p>Segundo o professor Henrique Hamerski, da Unidade de Gestão e Negócios da Faesa, a metodologia utilizada pelos estudantes envolve diferentes etapas, desde a identificação de uma necessidade do mercado até a avaliação da viabilidade financeira da proposta.</p><p>“Muita gente acha que abrir um negócio e ter sucesso é sorte, mas é técnica. Os alunos partem de um processo de identificação de problemas no mercado, pesquisa qualitativa com pessoas que têm esse problema, pesquisa quantitativa para verificar a demanda e, a partir disso, em um processo de ideação, pensam em uma solução”, afirma.</p><p>Analista da Unidade de Ambiente de Negócios do Sebrae/ES, Renata Braga também destaca a importância de conhecer as necessidades do público-alvo antes de alocar dinheiro no empreendimento.</p><p>Para ela, entender se existe demanda pelo produto ou serviço é fundamental para reduzir os riscos.</p><p>“É preciso saber se as pessoas realmente precisam daquele produto ou serviço e se estão dispostas a pagar por ele. Então, minha dica é: converse com as pessoas, conheça seus possíveis clientes, observe a concorrência e faça as contas antes de investir”, orienta.</p><p>Um dos principais obstáculos para quem está começando é conquistar os primeiros clientes. Muitas vezes, a ideia é promissora, mas o empreendedor ainda não sabe como chegar ao público certo.</p><p>Isabelly conta que, no início da LivyeCon, o grupo oferecia a plataforma sem uma estratégia bem definida, apresentando a proposta a diferentes possíveis clientes.</p><p>Depois de realizar pesquisas, os estudantes perceberam que o produto teria maior potencial entre síndicos profissionais e administradoras de condomínios.</p><p>“Quando entendemos que o objetivo era chegar ao síndico profissional, paramos de oferecer a plataforma para qualquer pessoa. No começo, queríamos alcançar o maior número possível de clientes, porque, quando estamos empreendendo, o que mais queremos é faturar”, comenta.</p><p>O professor Henrique Hamerski também aponta a dificuldade de apresentar o produto ao mercado como um desafio comum entre os empreendedores iniciantes.</p><p>Segundo ele, durante o projeto, os estudantes perceberam que apenas publicar nas redes sociais não era o suficiente para garantir as vendas.</p><p>“Depois, eles perceberam que é preciso correr atrás, conversar com as pessoas, oferecer o produto e explicar como funciona para que a venda aconteça. Só ter uma ideia não garante que alguém vai comprar.</p><p>É preciso se empenhar, conhecer o mercado e os concorrentes e trabalhar para que as coisas aconteçam”, afirma.</p><p>A falta de recursos financeiros também pode representar um obstáculo para quem deseja abrir o próprio negócio.</p><p>No entanto, segundo Renata Braga, não ter um grande capital inicial não significa que seja necessário desistir do projeto. A orientação é começar de forma gradual, evitando despesas que não sejam essenciais.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/ta-no-lucro/do-sonho-ao-primeiro-cliente-os-desafios-de-quem-comeca-a-empreender-no-es-1126",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Ter o próprio negócio é um sonho comum, mas transformar uma ideia em fonte de renda está longe de ser uma tarefa fácil. Planejamento financeiro, investimento e conquista dos primeiros clientes são algumas das etapas enfrentadas por quem decide empreender."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Não basta ter uma boa ideia: é preciso entender o mercado, definir o produto ou serviço, estabelecer preços e conhecer o público-alvo. Em um cenário no qual novos negócios surgem constantemente, o planejamento é uma etapa importante para aumentar as chances de sucesso de um empreendimento."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Uma ideia pode surgir de diferentes formas. Foi a partir da identificação de uma dificuldade do cotidiano que Isabelly Possatto, estudante de Administração, e um grupo de alunos da Faesa criaram a LivyeCon, uma plataforma que organiza reclamações de moradores e facilita a gestão de demandas em condomínios."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A partir dessa experiência, percebeu que a comunicação entre moradores e responsáveis pela administração dos espaços poderia ser melhorada. “Eu fui reclamar com o meu síndico e não consegui contato com ele. Tentei por semanas, não tive retorno. Foi quando percebi que a comunicação com o síndico era difícil para quem mora em condomínio”, lembra."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A estudante explica que, durante a escolha da área de atuação do empreendimento, foi necessário direcionar os esforços para uma demanda que ela realmente pudesse atender. Segundo a jovem, tentar abraçar questões muito amplas pode dificultar a definição do público e do objetivo do negócio."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795803695397_whatsapp_image_2026_11_27_at_15.jpeg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/do-sonho-ao-primeiro-cliente-os-desafios-de-quem-comeca-a-empreender-no-es.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "799db8f7db79ad11",
-      "titulo": "Avião aborta pouso nos EUA em tremor: ‘Arremeta, estamos tendo um terremoto’",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/aviao-aborta-pouso-nos-eua-em-tremor-arremeta-estamos-tendo-um-terremoto/",
-      "dataFonte": "2026-11-28T20:56:00.000Z",
-      "resumoFonte": "Um voo da Delta Airlines decola do Aeroporto Internacional de Logan, em Boston 7 de novembro de 2025 REUTERS/Brian Snyder \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-09T213737Z_1_LYNXMPEM681EH_RTROPTP_4_USA-SHUTDOWN-AIR-TRAVEL.jpg?fit=1280%2C853&quality=70&strip=all\" />O vídeo mostra que o avião da Delta Air…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-09T213737Z_1_LYNXMPEM681EH_RTROPTP_4_USA-SHUTDOWN-AIR-TRAVEL.jpg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z"
-    },
-    {
-      "id": "6aad984fa2f066fd",
-      "titulo": "Palmeiras tetracampeão da Libertadores em 2026",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/esportes/futebol/palmeiras-tetracampeao-libertadores/",
-      "dataFonte": "2026-11-28T22:13:38.000Z",
-      "resumoFonte": "Palmeiras tetracampeão da Libertadores ao vencer o Estudiantes por 1 a 0 no estádio Centenario, em Montevidéu, com gol do paraguaio Ramón Sosa.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/ANA-2026-11-28T190913.075.jpg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Palmeiras tetracampeão da Libertadores em 2026",
-        "slug": "palmeiras-tetracampeao-da-libertadores-em-2026",
-        "categoria": "Esporte",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/palmeiras-tetracampeao-da-libertadores-em-2026.jpg",
-        "resumo": "Palmeiras tetracampeão da Libertadores ao vencer o Estudiantes por 1 a 0 no estádio Centenario, em Montevidéu, com gol do paraguaio Ramón Sosa.",
-        "conteudo": "<p>O Palmeiras conquistou a Copa Libertadores de 1999, em final contra o Deportivo Cali, nos pênaltis. Em 2020, superou o Santos com um gol aos 54 minutos do segundo tempo. Em 2021, derrubou o Flamengo na prorrogação. No tetra, em 2026, sofreu um pouco menos.</p><h2>As informações principais do assunto</h2><p>“Para conseguir algo extraordinário, não precisa ser tudo perfeito”, disse o zagueiro Gustavo Gómez, repetidas vezes, no trajeto até o troféu, uma frase que virou mantra do time, impressa na poltrona de cada jogador no avião que o levou ao Uruguai , nesta versão: “Vamos viver o extraordinário aqui e agora”.</p><p>A equipe alviverde alcançou o extraordinário na tarde de sábado (28), no estádio Centenario, em Montevidéu . Bateu o Estudiantes, da Argentina , por 1 a 0, com menos drama do que teve nos triunfos anteriores e na própria campanha deste ano.</p><p>No duelo decisivo, teve clara superioridade técnica sobre o adversário. A formação argentina se segurou durante o primeiro tempo, mas sucumbiu no início do segundo, quando o paraguaio Ramón Sosa -aposta do técnico Abel Ferreira para final- apareceu para definir o placar.</p><h2>Contexto e informações complementares</h2><p>A dificuldade não foi a mesma observada nas fases anteriores. Nas oitavas de final, após empate em casa, o time teve de buscar uma vitória pelo placar mínimo sobre o Cerro Porteño em Assunção, no Paraguai .</p><p>Na sequência, derrotado nos jogos de volta pela LDU, do Equador, e pelo Fluminense, sobreviveu nos pênaltis, com participação importante do goleiro Carlos Miguel .</p><p>O gigante de 2,04 m , na final, teve trabalho apenas na etapa final. O Estudiantes, como fizera nos triunfos sobre os brasileiros Corinthians e Flamengo, usou sua estratégia de truncar o jogo, com boa postura defensiva e catimba. Quanto menos futebol houvesse, melhor.</p><p>Funcionou no primeiro tempo, com apenas um lance de perigo: aos 45 minutos, após bom lance de Arias e de Evangelista, Rojo tentou cortar passe rasteiro e acertou a própria trave. Após o intervalo, a barreira foi rompida.</p><p>O lance decisivo ocorreu aos sete minutos da etapa final. O jovem lateral esquerdo Arthur, de 21 anos, que entrou no intervalo no lugar do combalido Piquerez, fez bom cruzamento para Arias, que cabeceou a bola para a entrada da pequena área.</p><p>A partir daí, o Estudiantes teve de buscar o ataque de maneira mais agressiva, embora não tivesse grande qualidade técnica para isso. Houve dois lances que ameaçaram o placar.</p><p>Aos 11 do segundo tempo, Carrilo ficou com sobra pelo alto na área e tentou uma bicicleta. Carlos Miguel foi bem e caiu no canto direito para defender.</p><p>Aos 39, Palacios, também sem sobra na área, bateu de pé esquerdo e balançou a rede, mas pelo lado de fora.</p><p>O Palmeiras agora é quatro vezes campeão da Libertadores, número que o iguala ao Flamengo como o maior vencedor do torneio entre os clubes brasileiros.</p><p>E amplia uma sequência de títulos quase sem paralelo em seus 112 anos de história.</p><p>Desde que escapou do que seria seu terceiro rebaixamento no Campeonato Brasileiro, em 2014 -com 40 pontos , aproveitamento de 35% e saldo de gols menos 25, uma salvação que ainda deixa matemáticos embasbacados- a equipe da zona oeste paulistana acumulou cinco títulos do Campeonato Paulista (2020, 2022, 2023, 2024 e 2026), dois da Copa do Brasil (2015 e 2020), quatro do Campeonato Brasileiro (2016, 2018, 2022 e 2023), um da Supercopa do Brasil (2023) e três da Copa Libertadores (2020, 2021 e 2026).</p><p>Falta o triunfo mundial, e agora o clube está classificado para a Copa Intercontinental, já em andamento. A fase final será no Qatar .</p><p>A formação verde precisa vencer o Toluca, do México , campeão da América do Norte, no dia 9 de dezembro, e o Mamelodi Sundowns, da África do Sul , campeão da África, no dia 12, para ir à decisão contra o Paris Saint-Germain, da França , campeão da Europa, no dia 16.</p><p>Antes do embarque ao Oriente Médio, os comandados de Abel Ferreira têm outra decisão. Enfrentarão o Grêmio, no domingo (6), no estádio Mané Garrincha, em Brasília , na final da Copa do Brasil. Mais uma chance de troféu para um time que tem sido extraordinário.</p>",
-        "fonteNome": "Tribuna Online - Capa",
-        "fonteUrl": "https://tribunaonline.com.br/esportes/futebol/palmeiras-tetracampeao-libertadores/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Palmeiras conquistou a Copa Libertadores de 1999, em final contra o Deportivo Cali, nos pênaltis. Em 2020, superou o Santos com um gol aos 54 minutos do segundo tempo. Em 2021, derrubou o Flamengo na prorrogação. No tetra, em 2026, sofreu um pouco menos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Para conseguir algo extraordinário, não precisa ser tudo perfeito”, disse o zagueiro Gustavo Gómez, repetidas vezes, no trajeto até o troféu, uma frase que virou mantra do time, impressa na poltrona de cada jogador no avião que o levou ao Uruguai , nesta versão: “Vamos viver o extraordinário aqui e agora”."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A equipe alviverde alcançou o extraordinário na tarde de sábado (28), no estádio Centenario, em Montevidéu . Bateu o Estudiantes, da Argentina , por 1 a 0, com menos drama do que teve nos triunfos anteriores e na própria campanha deste ano."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "No duelo decisivo, teve clara superioridade técnica sobre o adversário. A formação argentina se segurou durante o primeiro tempo, mas sucumbiu no início do segundo, quando o paraguaio Ramón Sosa -aposta do técnico Abel Ferreira para final- apareceu para definir o placar."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A dificuldade não foi a mesma observada nas fases anteriores. Nas oitavas de final, após empate em casa, o time teve de buscar uma vitória pelo placar mínimo sobre o Cerro Porteño em Assunção, no Paraguai ."
-          }
-        ],
-        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/ANA-2026-11-28T190913.075.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/palmeiras-tetracampeao-da-libertadores-em-2026.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "bee039a4bd917b1a",
-      "titulo": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
-      "dataFonte": "2026-11-28T22:02:52.000Z",
-      "resumoFonte": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/luis-salomao-davi-alcolumbre-stj-1200x675.jpg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
-        "slug": "alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf",
-        "categoria": "Justiça",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf.jpg",
-        "resumo": "Avaliação é que presidente do STJ seria meio-termo entre Pacheco e Messias; petista cogita indicar AGU novamente.",
-        "conteudo": "<p>Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU</p><h2>O contexto da decisão judicial</h2><p>O presidente do Senado, Davi Alcolumbre (União Brasil-AP), vai sugerir ao presidente Luiz Inácio Lula da Silva (PT) o nome do presidente do Superior Tribunal de Justiça, Luis Felipe Salomão, para a cadeira vaga no Supremo Tribunal Federal.</p><p>Alcolumbre comunicou a Salomão na 6ª feira (27.nov.2026) que iria indicar seu nome a Lula.</p><p>A avaliação do presidente do Senado é que sua indicação seria um meio-termo entre o ministro do TCU Rodrigo Pacheco , defendido por Alcolumbre e alguns ministros do Supremo, e Jorge Messias, que Lula gostaria de indicar novamente.</p><h2>Detalhes e consequências do caso</h2><p>O advogado-geral da União foi rejeitado pelos senadores em abril.</p><p>Também pesa a favor de Salomão o fato de já ter sido aprovado em 2022 para o cargo de corregedor-geral do Conselho Nacional de Justiça.</p><p>Outro argumento que será levado a Lula é que, se Salomão for indicado, mais uma cadeira no STJ ficará vaga. Com isso, o presidente poderá indicar mais um nome.</p><p>A 11ª cadeira do Supremo está vaga desde a aposentadoria antecipada do ministro Luís Roberto Barroso, em outubro de 2025.</p><p>O entorno de Salomão diz que o ministro está satisfeito no STJ e tem um projeto de administração para o restante do seu mandato. Ele foi indicado por Lula e tomou posse na Corte em 2008.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), vai sugerir ao presidente Luiz Inácio Lula da Silva (PT) o nome do presidente do Superior Tribunal de Justiça, Luis Felipe Salomão, para a cadeira vaga no Supremo Tribunal Federal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Alcolumbre comunicou a Salomão na 6ª feira (27.nov.2026) que iria indicar seu nome a Lula."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A avaliação do presidente do Senado é que sua indicação seria um meio-termo entre o ministro do TCU Rodrigo Pacheco , defendido por Alcolumbre e alguns ministros do Supremo, e Jorge Messias, que Lula gostaria de indicar novamente. O advogado-geral da União foi rejeitado pelos senadores em abril."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Também pesa a favor de Salomão o fato de já ter sido aprovado em 2022 para o cargo de corregedor-geral do Conselho Nacional de Justiça."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/luis-salomao-davi-alcolumbre-stj-1200x675.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "390de6f8d9763a13",
-      "titulo": "Coalizão de centro-direita ganha as eleições em Victoria, na Austrália",
-      "categoria": "Política ES",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/mundo/coalizao-de-centro-direita-ganha-as-eleicoes-em-victoria-na-australia/",
-      "dataFonte": "2026-11-28T19:43:57.000Z",
-      "resumoFonte": "Neste sábado, 28, uma coalizão de centro-direita venceu uma eleição bastante disputada no estado australiano de Victoria. Dessa forma, a coligação impediu uma possível vitória do partido anti-imigração One Nation, além de tirar do poder um governo trabalhista em uma região considerada um reduto da centro-esquerda no país. De acordo com projeções da…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/11/960px-Australianflagatnewport.jpg.webp",
-      "descobertaEm": "2026-11-28T20:18:24.832Z",
-      "reportagem": {
-        "titulo": "Coalizão de centro-direita ganha as eleições em Victoria, na Austrália",
-        "slug": "coalizao-de-centro-direita-ganha-as-eleicoes-em-victoria-na-australia",
-        "categoria": "Política ES",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/coalizao-de-centro-direita-ganha-as-eleicoes-em-victoria-na-australia.jpg",
-        "resumo": "Resultado deve acender um alerta para os governos trabalhistas do estado de Nova Gales do Sul, o mais populoso do país",
-        "conteudo": "<p>Neste sábado, 28, uma coalizão de centro-direita venceu as eleições no estado australiano de Victoria, derrubando o governo trabalhista e impedindo a ascensão do partido anti-imigração One Nation.</p><h2>O contexto do cenário político</h2><p>A coligação, composta pelos partidos Liberal e Nacional, conquistou pelo menos 49 das 88 cadeiras da Câmara Baixa estadual.</p><p>Jess Wilson, líder do Partido Liberal, afirmou que os moradores de Victoria desejam um novo começo.</p><p>Neste sábado, 28, uma coalizão de centro-direita venceu uma eleição bastante disputada no estado australiano de Victoria.</p><h2>Informações e repercussões do episódio</h2><p>Dessa forma, a coligação impediu uma possível vitória do partido anti-imigração One Nation, além de tirar do poder um governo trabalhista em uma região considerada um reduto da centro-esquerda no país.</p><p>De acordo com projeções da emissora pública Australian Broadcasting Corporation (ABC) , a coalizão, formada pelos partidos Liberal e Nacional, havia conquistado pelo menos 49 das 88 cadeiras da Câmara Baixa estadual até o início da noite.</p><p>“Os moradores de Victoria enviaram uma mensagem clara de que não podem permitir que o estado continue seguindo o rumo que vinha tomando”, declarou Jess Wilson, líder estadual do Partido Liberal. “Os moradores de Victoria querem um novo começo”, complementou.</p><p>O resultado deve acender um alerta para os governos trabalhistas do estado de Nova Gales do Sul, o mais populoso da Austrália, e para o governo federal, que em breve enfrentará eleições sob as mesmas pressões econômicas.</p><p>O resultado em Victoria sugere que os australianos continuam mais à vontade para expressar sua insatisfação por meio de partidos tradicionais do que para confiar o poder a movimentos anti-establishment , como é o caso do One Nation.</p><p>Fundado em 1997, o partido ganhou força nas pesquisas realizadas no ano passado em meio à crescente insatisfação com os custos da moradia, a imigração e o padrão de vida.</p><p>Apesar disso, a legenda deve conquistar apenas uma cadeira, segundo a ABC.</p><p>Para o Partido Trabalhista, a derrota era amplamente esperada após um período no poder marcado, entre outros episódios, pela imposição do lockdown mais longo do mundo em uma cidade — Melbourne — durante a pandemia de Covid-19.</p><p>A medida deixou desconfiança entre parte dos eleitores e contribuiu para que o estado acumulasse a maior dívida pública da Austrália.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/mundo/coalizao-de-centro-direita-ganha-as-eleicoes-em-victoria-na-australia/",
-        "fontesAdicionais": [
-          {
-            "nome": "Assembleia Legislativa do ES",
-            "url": "https://www.al.es.gov.br/"
-          },
-          {
-            "nome": "Governo do Estado do ES",
-            "url": "https://www.es.gov.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Neste sábado, 28, uma coalizão de centro-direita venceu as eleições no estado australiano de Victoria, derrubando o governo trabalhista e impedindo a ascensão do partido anti-imigração One Nation. A coligação, composta pelos partidos Liberal e Nacional, conquistou pelo menos 49 das 88 cadeiras da Câmara Baixa estadual."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Neste sábado, 28, uma coalizão de centro-direita venceu uma eleição bastante disputada no estado australiano de Victoria. Dessa forma, a coligação impediu uma possível vitória do partido anti-imigração One Nation, além de tirar do poder um governo trabalhista em uma região considerada um reduto da centro-esquerda no país."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De acordo com projeções da emissora pública Australian Broadcasting Corporation (ABC) , a coalizão, formada pelos partidos Liberal e Nacional, havia conquistado pelo menos 49 das 88 cadeiras da Câmara Baixa estadual até o início da noite."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Os moradores de Victoria enviaram uma mensagem clara de que não podem permitir que o estado continue seguindo o rumo que vinha tomando”, declarou Jess Wilson, líder estadual do Partido Liberal. “Os moradores de Victoria querem um novo começo”, complementou."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O resultado deve acender um alerta para os governos trabalhistas do estado de Nova Gales do Sul, o mais populoso da Austrália, e para o governo federal, que em breve enfrentará eleições sob as mesmas pressões econômicas."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/11/960px-Australianflagatnewport.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/coalizao-de-centro-direita-ganha-as-eleicoes-em-victoria-na-australia.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1e9c874906922225",
-      "titulo": "Homicídio em Vitória: homem é executado a tiros",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homicidio-em-vitoria/",
-      "dataFonte": "2026-11-28T20:52:20.000Z",
-      "resumoFonte": "Homicídio em Vitória: homem de 32 anos é executado a tiros no bairro São José após ser levado à força por três homens, segundo moradores.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2018/05/giroflex-6171792097af87bdd44381ee5ea7dc69.jpg",
-      "descobertaEm": "2026-11-28T21:00:04.105Z"
-    },
-    {
-      "id": "19748ad33d75d205",
-      "titulo": "Mulher grita por socorro e populares cercam suspeito de assalto em BH",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/minas-gerais/mulher-grita-por-socorro-e-populares-cercam-suspeito-de-assalto-em-bh",
-      "dataFonte": "2026-11-28T20:10:00.000Z",
-      "resumoFonte": "Motociclista teria tentado arrancar celular de mulher na rua; pessoas que passavam pelo local perseguiram e detiveram o homem",
-      "imagem": "https://i.metroimg.com/cuDGjjmMnZeKBu8aJAsLoMHolbDPez5CavZjt4A-Zu8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/metadinha-2x-1795894486849.jpg",
-      "descobertaEm": "2026-11-28T20:18:24.832Z"
-    },
-    {
-      "id": "cd9a5dffd9d1edcd",
-      "titulo": "Valdemar diz que falará terça com Lula sobre indulto aos condenados no 8/1",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "UOL Notícias",
-      "urlFonte": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/28/valdemar-diz-que-falara-terca-com-lula-sobre-anistia-aos-condenados-no-81.ghtm",
-      "dataFonte": "2026-11-28T20:23:05.000Z",
-      "resumoFonte": "O presidente do PL, Valdemar Costa Neto, afirmou que irá se reunir com o presidente Lula (PT) no Palácio do Planalto na próxima terça-feira (1º). O encontro foi noticiado pelo G1 e confirmado pelo UOL.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/08/valdemar.png",
-      "descobertaEm": "2026-11-28T22:18:15.977Z"
-    },
-    {
-      "id": "974110aecad50527",
-      "titulo": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "UOL Notícias",
-      "urlFonte": "https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml",
-      "dataFonte": "2026-11-28T20:23:00.000Z",
-      "resumoFonte": "O governo Lula e o Congresso estudam maneiras para driblar as restrições impostas pela Lei das Estatais e abrir caminho para acomodar políticos derrotados nas urnas e aliados do centrão em agências reguladoras e empresas controladas pelo Executivo federal.",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/26/17957316426b08b0baf3cd0_1795731642_3x2_rt.jpg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
-        "slug": "governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas",
-        "categoria": "Política Nacional",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.jpg",
-        "resumo": "Senado abre caminho para votar semana que vem flexibilização da lei, enquanto governo Lula estuda plano B",
-        "conteudo": "<p>O governo Lula e o Congresso estudam maneiras para driblar as restrições impostas pela Lei das Estatais e abrir caminho para acomodar políticos derrotados nas urnas e aliados do centrão em agências reguladoras e empresas controladas pelo Executivo federal.</p><h2>O contexto do cenário político</h2><p>Na quarta-feira (25), o Senado Federal resgatou um projeto aprovado pela Câmara dos Deputados quatro anos atrás para mudar a lei das agências reguladoras e acabar com a quarentena de 36 meses para a indicação de políticos para cargos de diretor.</p><p>Caso o Congresso não aprove a medida, a ala jurídica do Palácio do Planalto estuda maneiras de contornar as restrições.</p><p>Uma das hipóteses aventadas é acionar a AGU (Advocacia-Geral da União) para elaborar um parecer que flexibilize a interpretação da lei e autorize eventuais nomeações com o risco já calculado de ter a medida contestada no Poder Judiciário.</p><h2>Informações e repercussões do episódio</h2><p>A preocupação do entorno do presidente Lula (PT) é com o alto número de aliados que foram derrotados nas urnas e que brigam por espaço no quarto mandato. Sem a possibilidade de indicar esses nomes para cargos em estatais, o desafio de acomodar todos seria ainda maior.</p><p>Também ficaria mais difícil a construção de uma base governista sólida, uma vez que cargos em estatais e em agências reguladoras costumam ser cobiçados pelos partidos e podem servir como moeda de troca em negociações.</p><p>Em 2023, Lula driblou a restrição por meio de uma decisão liminar do então ministro do STF Ricardo Lewandowski, que atendeu a um pedido do PCdoB e liberou as indicações de políticos para cargos em estatais.</p><p>Pouco mais de um ano depois, porém, o plenário da corte derrubou a decisão e retomou as restrições –foi aberta exceção apenas para manter as nomeações que já haviam sido feitas.</p><p>No Congresso Nacional , senadores tentam pegar carona em um projeto de lei proposto pela governadora do Distrito Federal, Celina Leão (PP), então deputada federal, que originalmente propunha mexer na Lei das Estatais.</p><p>A articulação foi conduzida pela senadora Daniella Ribeiro (PP-PB), em uma dobradinha com a relatora, senadora Eliziane Gama (PT-MA). Daniella ficará sem mandato a partir do ano que vem por não ter se candidatado. Eliziane disputou as eleições , mas não se reelegeu.</p><p>O texto aprovado pelos deputados em 2022 modifica a Lei das Estatais, mas o relatório apresentado por Eliziane restringe as mudanças às agências.</p><p>A votação acelerada (regime de urgência) aprovada na última semana no Senado, no entanto, diz respeito à toda a proposta original, o que autoriza a votação direta em plenário de alterações na lei tanto em estatais quanto em agências.</p><p>O texto reduz de três anos para 30 dias a quarentena de políticos para assumir cargos de direção em empresa pública ou estatal. O intervalo recai também sobre aqueles que tenham atuado como dirigentes partidários ou em função de coordenação de campanha eleitoral.</p><p>No caso das agências, o texto submetido ao rito acelerado de votação acaba com a exigência de quarentena para dirigentes partidários ou aqueles que coordenaram campanhas. Basta que eles estejam desligados na véspera da formalização da indicação.</p><p>Sindicalistas, políticos inelegíveis e pessoas que atuaram no setor regulado também poderiam ser indicados para compor a diretoria das agências reguladoras.</p><p>Sobre alterações na Lei das Estatais, Eliziane afirma que &quot;é necessário maior debate para aprofundamento das possibilidades e modelos&quot;.</p><p>Já na legislação das agências reguladoras federais, a senadora diz que &quot;é possível avançar&quot;. Segundo ela, tirar a quarentena levará mais diversidade para as posições de comando desses órgãos.</p><p>Dois senadores ouvidos sob reserva afirmaram à Folha que há uma articulação para que a decisão também alcance as estatais. Como a urgência vale para o projeto que saiu da Câmara dos Deputados, o plenário poderia aprovar de maneira definitiva uma medida mais ampla.</p>",
-        "fonteNome": "UOL Notícias",
-        "fonteUrl": "https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo Lula e o Congresso estudam maneiras para driblar as restrições impostas pela Lei das Estatais e abrir caminho para acomodar políticos derrotados nas urnas e aliados do centrão em agências reguladoras e empresas controladas pelo Executivo federal."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Na quarta-feira (25), o Senado Federal resgatou um projeto aprovado pela Câmara dos Deputados quatro anos atrás para mudar a lei das agências reguladoras e acabar com a quarentena de 36 meses para a indicação de políticos para cargos de diretor."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Caso o Congresso não aprove a medida, a ala jurídica do Palácio do Planalto estuda maneiras de contornar as restrições. Uma das hipóteses aventadas é acionar a AGU (Advocacia-Geral da União) para elaborar um parecer que flexibilize a interpretação da lei e autorize eventuais nomeações com o risco já calculado de ter a medida contestada no Poder Judiciário."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A preocupação do entorno do presidente Lula (PT) é com o alto número de aliados que foram derrotados nas urnas e que brigam por espaço no quarto mandato. Sem a possibilidade de indicar esses nomes para cargos em estatais, o desafio de acomodar todos seria ainda maior."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Também ficaria mais difícil a construção de uma base governista sólida, uma vez que cargos em estatais e em agências reguladoras costumam ser cobiçados pelos partidos e podem servir como moeda de troca em negociações."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/26/17957316426b08b0baf3cd0_1795731642_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -518,6 +718,66 @@
       }
     },
     {
+      "id": "351cdbea287dd9ce",
+      "titulo": "GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
+      "dataFonte": "2026-11-28T21:00:00.000Z",
+      "resumoFonte": "(Foto: Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all\" />Alternativas mais baratas entram no mercado e demanda deve sofrer diluição The post GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas appeared…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all",
+      "descobertaEm": "2026-11-28T21:00:04.105Z",
+      "reportagem": {
+        "titulo": "GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
+        "slug": "glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas",
+        "categoria": "Economia",
+        "data": "2026-11-28",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas.jpg",
+        "resumo": "Alternativas mais baratas entram no mercado e demanda deve sofrer diluição",
+        "conteudo": "<p>O mercado de GLP-1 no Brasil começou a enfrentar um novo desafio. Enquanto alternativas mais baratas de semaglutida entram no mercado, o Mounjaro passou a enfrentar uma base de comparação mais difícil.</p><h2>Dados e contexto do setor</h2><p>Considerando esse novo cenário, a XP reiterou a recomendação e compra para RD Saúde ( RADL3 ), Pague Menos ( PGMN3 ) e Panvel ( PNVL3 ).</p><p>Para a RD Saúde, os analistas reduziram a estimativa de receita para 2027 em cerca de 5%, refletindo a expansão mais gradual de GLP-1.</p><p>Dentre as três companhias, a XP escolheu a RD como preferida, considerando a execução consistente e sustentada por um balanço sólido no último trimestre.</p><h2>Impactos e informações adicionais</h2><p>A Pague Menos passou por uma revisão parecida, em que a XP cortou a projeção de lucro liquido para 2027 em 14%. Para a Panvel, a casa manteve a estimativa de receita estável, mas reduziu o lucro líquido esperado para o próximo ano, em 6%.</p><p>Número de pedidos cresce 10,5%, mas tíquete médio recua 5,5%. Eletrodomésticos lideram em faturamento, enquanto Beleza e Perfumaria registra maior avanço</p><p>Para os analistas da XP Investimentos, a deflação de preços de GLP-1 se tornou a principal preocupação para as varejistas farmacêuticas no país.</p><p>Conforme a nova estimativa da casa, o mercado de canetas emagrecedoras, como ficaram popularmente conhecidas, deve atingir R$ 20,8 bilhões em 2027, 23% abaixo da expectativa anterior. Para 2026, a estimativa é de R$ 18,5 bilhões.</p><p>Essa estimativa considera que, com preços mais baixos, novos pacientes e maiores volumes mais do que compensem os cortes de preços no profit pool.</p><p>Em 2027, a expectativa é de que as alternativas mais baratas correspondam a 24% do mercado, representando uma migração dentro do mercado e não uma destruição de demanda. Até 2030, a projeção segue inalterada, a R$ 35 bilhões.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O mercado de GLP-1 no Brasil começou a enfrentar um novo desafio. Enquanto alternativas mais baratas de semaglutida entram no mercado, o Mounjaro passou a enfrentar uma base de comparação mais difícil."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Considerando esse novo cenário, a XP reiterou a recomendação e compra para RD Saúde ( RADL3 ), Pague Menos ( PGMN3 ) e Panvel ( PNVL3 )."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Para a RD Saúde, os analistas reduziram a estimativa de receita para 2027 em cerca de 5%, refletindo a expansão mais gradual de GLP-1. Dentre as três companhias, a XP escolheu a RD como preferida, considerando a execução consistente e sustentada por um balanço sólido no último trimestre."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A Pague Menos passou por uma revisão parecida, em que a XP cortou a projeção de lucro liquido para 2027 em 14%. Para a Panvel, a casa manteve a estimativa de receita estável, mas reduziu o lucro líquido esperado para o próximo ano, em 6%."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Número de pedidos cresce 10,5%, mas tíquete médio recua 5,5%. Eletrodomésticos lideram em faturamento, enquanto Beleza e Perfumaria registra maior avanço"
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "5a99073120cce03c",
       "titulo": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45%",
       "categoria": "Economia",
@@ -578,6 +838,18 @@
       }
     },
     {
+      "id": "4eaea094f82f954d",
+      "titulo": "Beto Monteiro reencontra palco de conquistas e mira pódio em Brasília",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/beto-monteiro-reencontra-palco-de-conquistas-e-mira-podio-em-brasilia",
+      "dataFonte": "2026-11-28T20:34:41.000Z",
+      "resumoFonte": "Pernambucano guarda boas lembranças do circuito, onde conquistou sua primeira vitória com caminhões, e aposta em uma reação na última etapa",
+      "imagem": "https://i.metroimg.com/j6IusVPhRx22_XBrl9AhsQqP6aIwq1bDChL2vd7TrLo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/beto-gomes-copa-truck.jpg",
+      "descobertaEm": "2026-11-28T21:00:04.105Z"
+    },
+    {
       "id": "b0c47c4e74b52a0d",
       "titulo": "Palmeiras vence Libertadores e fatura R$ 198,8 milhões em premiações",
       "categoria": "Esporte",
@@ -587,55 +859,7 @@
       "dataFonte": "2026-11-28T22:16:04.000Z",
       "resumoFonte": "Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube",
       "imagem": "https://static.poder360.com.br/uploads/2026/11/Taca-Libertadores-1-1200x675.png",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Palmeiras vence Libertadores e fatura R$ 198,8 milhões em premiações",
-        "slug": "palmeiras-vence-libertadores-e-fatura-r-198-8-milhoes-em-premiacoes",
-        "categoria": "Esporte",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/palmeiras-vence-libertadores-e-fatura-r-198-8-milhoes-em-premiacoes.jpg",
-        "resumo": "Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube.",
-        "conteudo": "<p>Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube</p><h2>As informações principais do assunto</h2><p>O Palmeiras conquistou neste sábado (28.nov.2026) o tetracampeonato da Copa Libertadores da América ao vencer o Estudiantes, da Argentina, por 1 a 0.</p><p>A final foi disputada no Estádio Centenário, em Montevidéu, no Uruguai. Com o título, o clube paulista acumula US$ 34,27 milhões (R$ 198,8 milhões) em premiações ao longo da competição.</p><p>O gol foi marcado pelo atacante paraguaio Ramón Sosa, aos 6 minutos do 2º tempo, depois de cruzamento de Arthur, que substituiu Piquerez no intervalo.</p><h2>Contexto e informações complementares</h2><p>O Palmeiras volta a conquistar a principal competição de clubes da América do Sul depois de 5 anos. Os títulos anteriores foram em 1999, 2020 e 2021. É a 3ª conquista sob o comando do técnico português Abel Ferreira.</p><p>A Conmebol (Confederação Sul-Americana de Futebol) elevou a premiação destinada ao campeão da Libertadores para US$ 25 milhões (R$ 145 milhões) em 2026, US$ 1 milhão a mais que na edição anterior. É o maior valor já destinado ao vencedor do torneio.</p><p>O Estudiantes, vice-campeão, receberá US$ 7 milhões (R$ 40,6 milhões) pela participação na decisão, além dos valores acumulados nas etapas anteriores.</p><p>Eis quanto o Palmeiras arrecadou em cada etapa da competição:</p><p>Os valores em reais consideram a cotação de R$ 5,80 por dólar.</p><p>Além da premiação financeira, o título garante ao Palmeiras vagas na Copa Intercontinental de 2026, na Recopa Sul-Americana de 2027 e no Mundial de Clubes da Fifa de 2029.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-libertadores-e-fatura-r-1988-milhoes-em-premiacoes/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Palmeiras conquistou neste sábado (28.nov.2026) o tetracampeonato da Copa Libertadores da América ao vencer o Estudiantes, da Argentina, por 1 a 0. A final foi disputada no Estádio Centenário, em Montevidéu, no Uruguai. Com o título, o clube paulista acumula US$ 34,27 milhões (R$ 198,8 milhões) em premiações ao longo da competição."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O gol foi marcado pelo atacante paraguaio Ramón Sosa, aos 6 minutos do 2º tempo, depois de cruzamento de Arthur, que substituiu Piquerez no intervalo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O Palmeiras volta a conquistar a principal competição de clubes da América do Sul depois de 5 anos. Os títulos anteriores foram em 1999, 2020 e 2021. É a 3ª conquista sob o comando do técnico português Abel Ferreira."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A Conmebol (Confederação Sul-Americana de Futebol) elevou a premiação destinada ao campeão da Libertadores para US$ 25 milhões (R$ 145 milhões) em 2026, US$ 1 milhão a mais que na edição anterior. É o maior valor já destinado ao vencedor do torneio."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/Taca-Libertadores-1-1200x675.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/palmeiras-vence-libertadores-e-fatura-r-198-8-milhoes-em-premiacoes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "descobertaEm": "2026-11-28T22:18:15.977Z"
     },
     {
       "id": "7d5a21949f8e62a2",
@@ -667,7 +891,7 @@
         "data": "2026-11-28",
         "imagem": "https://noticiaes.com.br/imagens/lapis/sosa-justifica-aposta-de-abel-e-vira-heroi-do-tetra-do-palmeiras.jpg",
         "resumo": "Aposta de Abel Ferreira, atacante paraguaio marcou contra o Estudiantes, maior rival de seu ex-clube, o Gimnasia",
-        "conteudo": "<p>Ramón Sosa foi de escalação surpresa a herói do tetracampeonato do Palmeiras na Copa Libertadores. O atacante paraguaio justificou a aposta do técnico Abel Ferreira e protagonizou a conquista neste sábado (28), em Montevidéu, no Uruguai, contra o Estudiantes-ARG.</p><h2>As informações principais do assunto</h2><p>Escolha inesperada para iniciar a final ao lado de Flaco López, Sosa abriu o placar aos sete minutos do segundo tempo. O gol, marcado no Estádio Centenario, teve um sabor especial: o jogador defendeu o Gimnasia, maior rival do Estudiantes na Argentina.</p><p>Ao ser substituído por Maurício aos 32 minutos da etapa final, o paraguaio foi intensamente ovacionado pela torcida palmeirense presente em Montevidéu . A presença do atleta entre os titulares foi a grande cartada de Abel Ferreira.</p><p>Para muitos, Vítor Roque, Maurício ou Andreas Pereira eram nomes mais cotados para começar a decisão. Abel Ferreira, no entanto, &quot;transformou&quot; Sosa em centroavante para o confronto decisivo. Ele não era titular na Libertadores desde a quarta rodada da fase de grupos.</p><h2>Contexto e informações complementares</h2><p>Nessa ocasião, Sosa marcou um gol na vitória por 2 a 0 sobre o Sporting Cristal-PER. Desde então, somou apenas 54 minutos em três partidas pela competição. A surpresa também se deu pelo atacante ter se recuperado recentemente de uma lesão muscular na coxa.</p><p>Apesar da pouca minutagem na campanha da Libertadores, o atacante chegou à final com números expressivos na temporada: dez gols e sete assistências em 47 partidas pelo Palmeiras.</p><p>A conquista da Libertadores também representou uma revanche particular para Ramón Sosa. Em 2022, enquanto defendia o Gimnasia, o atacante disputou dois clássicos de La Plata contra o Estudiantes. Ambos os jogos terminaram empatados em 1 a 1.</p><p>No segundo encontro, válido pelo Campeonato Argentino, Sosa deu a assistência para o gol de Cristian Tarragona. Quatro anos depois, ele finalmente conquistou sua primeira vitória sobre o antigo rival, e justo na final da Glória Eterna .</p><p>O atacante disputou 42 partidas e marcou seis gols pelo Gimnasia antes de se transferir para o Talleres, em janeiro de 2023. Seu destaque no futebol argentino o levou ao Nottingham Forest, da Inglaterra, em agosto de 2024, e, no ano seguinte, ao Palmeiras.</p><p>Não foi a primeira vez que Ramón Sosa brilhou em um momento decisivo pelo Palmeiras na competição continental. Em 2025, o paraguaio marcou o primeiro gol da histórica vitória por 4 a 0 sobre a LDU-EQU.</p><p>Esse resultado garantiu a classificação do Palmeiras à final após reverter uma derrota por 3 a 0 na partida de ida da semifinal. Naquela edição, contudo, o time de Abel Ferreira foi superado pelo Flamengo na decisão, em Lima, no Peru.</p><p>Um ano depois, Sosa voltou a ser protagonista e ajudou o Palmeiras a conquistar a América pela quarta vez. O feito iguala o próprio Flamengo como maior campeão brasileiro da Libertadores.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>MONTEVIDEO, URUGUAY - NOVEMBER 28: Ramón Sosa of Palmeiras celebrates scoring his team&#39;s first goal during the Copa CONMEBOL Libertadores 2026 Final match between Palmeiras and Estudiantes at Centenario Stadium on November 28, 2026 in Montevideo, Uruguay. (Photo by Buda Mendes/Getty Images)</p>",
+        "conteudo": "<p>Ramón Sosa foi de escalação surpresa a herói do tetracampeonato do Palmeiras na Copa Libertadores. O atacante paraguaio justificou a aposta do técnico Abel Ferreira e protagonizou a conquista neste sábado (28), em Montevidéu, no Uruguai, contra o Estudiantes-ARG.</p><h2>As informações principais do assunto</h2><p>Escolha inesperada para iniciar a final ao lado de Flaco López, Sosa abriu o placar aos sete minutos do segundo tempo. O gol, marcado no Estádio Centenario, teve um sabor especial: o jogador defendeu o Gimnasia, maior rival do Estudiantes na Argentina.</p><p>Ao ser substituído por Maurício aos 32 minutos da etapa final, o paraguaio foi intensamente ovacionado pela torcida palmeirense presente em Montevidéu . A presença do atleta entre os titulares foi a grande cartada de Abel Ferreira.</p><p>Para muitos, Vítor Roque, Maurício ou Andreas Pereira eram nomes mais cotados para começar a decisão. Abel Ferreira, no entanto, &quot;transformou&quot; Sosa em centroavante para o confronto decisivo. Ele não era titular na Libertadores desde a quarta rodada da fase de grupos.</p><h2>Contexto e informações complementares</h2><p>Nessa ocasião, Sosa marcou um gol na vitória por 2 a 0 sobre o Sporting Cristal-PER. Desde então, somou apenas 54 minutos em três partidas pela competição. A surpresa também se deu pelo atacante ter se recuperado recentemente de uma lesão muscular na coxa.</p><p>Apesar da pouca minutagem na campanha da Libertadores, o atacante chegou à final com números expressivos na temporada: dez gols e sete assistências em 47 partidas pelo Palmeiras.</p><p>A conquista da Libertadores também representou uma revanche particular para Ramón Sosa. Em 2022, enquanto defendia o Gimnasia, o atacante disputou dois clássicos de La Plata contra o Estudiantes. Ambos os jogos terminaram empatados em 1 a 1.</p><p>No segundo encontro, válido pelo Campeonato Argentino, Sosa deu a assistência para o gol de Cristian Tarragona. Quatro anos depois, ele finalmente conquistou sua primeira vitória sobre o antigo rival, e justo na final da Glória Eterna .</p><p>O atacante disputou 42 partidas e marcou seis gols pelo Gimnasia antes de se transferir para o Talleres, em janeiro de 2023. Seu destaque no futebol argentino o levou ao Nottingham Forest, da Inglaterra, em agosto de 2024, e, no ano seguinte, ao Palmeiras.</p><p>Não foi a primeira vez que Ramón Sosa brilhou em um momento decisivo pelo Palmeiras na competição continental. Em 2025, o paraguaio marcou o primeiro gol da histórica vitória por 4 a 0 sobre a LDU-EQU.</p><p>Esse resultado garantiu a classificação do Palmeiras à final após reverter uma derrota por 3 a 0 na partida de ida da semifinal. Naquela edição, contudo, o time de Abel Ferreira foi superado pelo Flamengo na decisão, em Lima, no Peru.</p><p>Um ano depois, Sosa voltou a ser protagonista e ajudou o Palmeiras a conquistar a América pela quarta vez. O feito iguala o próprio Flamengo como maior campeão brasileiro da Libertadores.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p>",
         "fonteNome": "CNN Brasil - Capa",
         "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/sosa-justifica-aposta-de-abel-e-vira-heroi-do-tetra-do-palmeiras/",
         "fontesAdicionais": [
@@ -722,66 +946,6 @@
       "descobertaEm": "2026-11-28T22:18:15.977Z"
     },
     {
-      "id": "54ea1a0275322ac8",
-      "titulo": "Campeão! Palmeiras vence o Estudiantes e leva a Libertadores",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
-      "dataFonte": "2026-11-28T22:05:47.000Z",
-      "resumoFonte": "O paraguaio Ramón 'El Rayo' Sosa, no início do segundo tempo (52'), marcou o gol decisivo que destravou uma partida tensa e muito acirrada",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/ODR20261128114.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Campeão! Palmeiras vence o Estudiantes e leva a Libertadores",
-        "slug": "campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores",
-        "categoria": "Esporte",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores.jpg",
-        "resumo": "O paraguaio Ramón 'El Rayo' Sosa, no início do segundo tempo (52'), marcou o gol decisivo que destravou uma partida tensa e muito acirrada",
-        "conteudo": "<p>O Palmeiras retornou a Montevidéu, no Uruguai, cinco anos depois do tri para buscar o tetra da Libertadores.</p><h2>As informações principais do assunto</h2><p>No lendário Estádio Centenário, o time alviverde mostrou ter aprendido com os erros cometidos na final de 2025 e conquistou pela quarta vez a taça da competição mais importante do continente ao derrotar o Estudiantes na decisão por 1 a 0.</p><p>O Centenário, palco do título do Estudiantes de 1968 sobre o Palmeiras, foi neste sábado o lugar onde o time paulista reconquistou a América.</p><p>Se em 2021 o protagonista improvável foi o predestinado Deyverson, em 2026, foi a vez do paraguaio Ramón Sosa brilhar.</p><h2>Contexto e informações complementares</h2><p>Escolha surpreendente de Abel entre os titulares, o atacante definiu o resultado com um gol no segundo tempo. Impecável, Carlos Miguel foi novamente decisivo e figura importante para o título na capital uruguaia.</p><p>O troféu nas mãos do Palmeiras serviu para o desempate continental que colocou o Brasil no topo da América. Agora, são 26 títulos para os times brasileiros e 25 para os argentinos.</p><p>Depois de anos de sucesso dos clubes da Argentina, o futebol sul-americano vive quase uma década de hegemonia brasileira.</p><p>A última vez que um time estrangeiro venceu a Libertadores foi em 2018, quando o River Plate se sagrou campeão em cima do rival Boca Juniors.</p><p>A quarta conquista continental é a primeira da maioria do elenco, renovado em 2025, e virou rotina para alguns líderes do elenco, como o capitão Gustavo Gómez, o maior campeão da história do clube, e Abel Ferreira, o técnico mais vitorioso.</p><p>Campeão continental em 1999, 2020, 2021 e agora em 2026, o Palmeiras se iguala ao Flamengo como os brasileiros que mais vezes venceram a competição.</p><p>Passa a ter o mesmo número de conquistas do Estudiantes, que perseguia o tetra. O maior vencedor ainda é o Independiente, com sete taças.</p><p>O tetra da América garante ao Palmeiras a vaga no Intercontinental, com jogos já em dezembro, no Mundial de 2029 e na Recopa.</p><p>Também enche os cofres do clube, que ganhou US$ 25 milhões (R$ 138 milhões), valor da premiação paga pela Conmebol ao campeão.</p><p>Será uma intensa maratona de jogos em dezembro, já que a equipe paulista também decide, no próximo domingo, a Copa do Brasil contra o Grêmio, em Brasília.</p><p>Para alcançar a Glória Eterna, o Palmeiras, acostumado a atropelar seus adversários na fase de grupos, experimentou uma jornada mais acidentada nesta edição.</p><p>Passou apenas em segundo, depois de tropeços inesperados, e foi buscar fora de casa, duas vezes, nas oitavas e nas quartas, a classificação.</p><p>Também teve de avançar nas penalidades em duas fases: nas quartas e nas semifinais, graças ao seu goleiro, o gigante Carlos Miguel, um dos personagens mais importantes da trajetória vitoriosa na Libertadores.</p><p>Foi ele o responsável por obliterar a sina palmeirenses em cobranças de pênalti.</p><p>O Palmeiras fez tudo o que quis o Estudiantes no primeiro tempo. Os argentinos, como previsto, amarraram o jogo, provocaram e catimbaram. Nervoso, o time paulista aceitou a estratégia do rival.</p><p>Mais do que isso, não conseguiu jogar. Aparentemente sem senso de urgência, a equipe de Abel Ferreira foi incapaz de desarmar o ferrolho do adversário, montado, é verdade, com competência.</p><p>Mais técnico, o Palmeiras teve a bola, mas não progrediu e pouco atacou. Exagerou nos esticões para Flaco López e Sosa, escolhido por Abel para ser titular. O paraguaio nada fez entre os zagueiros argentinos e foi facilmente marcado.</p><p>A única chance de romper o bloqueio do rival nasceu de uma jogada individual de Arias e Evangelista que terminou com a bola na trave direita de Muslera após desvio em Rojo.</p><p>Foram mais cartões amarelos – cinco – do que oportunidades de gol na etapa inicial.</p><p>O Estudiantes escapou algumas vezes, sobretudo com o centroavante Carrillo, que levou perigo de cabeça e em chute de mascado de fora da área.</p><p>O Palmeiras, cauteloso, lento e improdutivo, não acelerou o jogo e deu sinais de que deixaria para arriscar no segundo tempo. E deixou mesmo.</p><p>Bastaram seis minutos para o time alviverde se encaixar e encontrar o seu gol com Ramón Sosa.</p><p>Predestinado, ele estava no lugar e no momento certos quando a casquinha cabeça de Arias depois de passe de Arthur encontrou o paraguaio na grande área. Ele cutucou de esquerda para o gol e foi celebrar.</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Palmeiras retornou a Montevidéu, no Uruguai, cinco anos depois do tri para buscar o tetra da Libertadores. No lendário Estádio Centenário, o time alviverde mostrou ter aprendido com os erros cometidos na final de 2025 e conquistou pela quarta vez a taça da competição mais importante do continente ao derrotar o Estudiantes na decisão por 1 a 0."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Centenário, palco do título do Estudiantes de 1968 sobre o Palmeiras, foi neste sábado o lugar onde o time paulista reconquistou a América. Se em 2021 o protagonista improvável foi o predestinado Deyverson, em 2026, foi a vez do paraguaio Ramón Sosa brilhar."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O troféu nas mãos do Palmeiras serviu para o desempate continental que colocou o Brasil no topo da América. Agora, são 26 títulos para os times brasileiros e 25 para os argentinos. Depois de anos de sucesso dos clubes da Argentina, o futebol sul-americano vive quase uma década de hegemonia brasileira."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A quarta conquista continental é a primeira da maioria do elenco, renovado em 2025, e virou rotina para alguns líderes do elenco, como o capitão Gustavo Gómez, o maior campeão da história do clube, e Abel Ferreira, o técnico mais vitorioso."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Campeão continental em 1999, 2020, 2021 e agora em 2026, o Palmeiras se iguala ao Flamengo como os brasileiros que mais vezes venceram a competição. Passa a ter o mesmo número de conquistas do Estudiantes, que perseguia o tetra. O maior vencedor ainda é o Independiente, com sete taças."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/ODR20261128114.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "3e3ad964d324e519",
       "titulo": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Libertadores",
       "categoria": "Esporte",
@@ -799,7 +963,7 @@
         "data": "2026-11-28",
         "imagem": "https://noticiaes.com.br/imagens/lapis/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores.jpg",
         "resumo": "Clube paulista volta ao topo do continente após cinco anos. Com o resultado, Abel Ferreira conquista seu 12º título no comando do Verdão",
-        "conteudo": "<p>O Palmeiras conquistou o tetracampeonato na Libertadores. O título da competição veio após o Palmeiras vencer o Estudiantes por 1 a 0 neste sábado (28). A final foi disputada no Estádio Centenário, em Montevidéu.</p><h2>As informações principais do assunto</h2><p>Ramón Sosa foi o autor do gol do título. O meio-campista balançou as redes na segunda etapa. Marlon Freitas encontrou Arthur na esquerda.</p><p>O lateral dominou e fez o cruzamento. Ramón Sosa apareceu na área e balançou as redes para o Verdão.</p><p>O Palmeiras chegou à sua oitava final de Libertadores e conquistou o quarto título de sua história. Campeão em 1999, 2020, 2021 e, agora, em 2026, o clube paulista voltou ao topo do continente após cinco anos.</p><h2>Contexto e informações complementares</h2><p>Com o resultado, Abel Ferreira conquistou seu 12º título no comando da equipe.</p><p>O primeiro tempo foi marcado pela disputa física e com poucas oportunidades de gol. A grande chance da primeira etapa foi do Palmeiras.</p><p>Aos 44 minutos, Lucas Evangelista invadiu a área e deixou o zagueiro do Estudiantes no chão antes de finalizar.</p><p>A bola acertou a trave. Na sequência, Sosa tentou o chute, a bola voltou para Evangelista e Muslera ficou com a bola.</p><p>Na segunda etapa, o Palmeiras abriu o placar. Aos 6 minutos, Marlon Freitas encontrou Arthur na esquerda. O lateral dominou e fez o cruzamento. Ramón Sosa apareceu na área e balançou as redes para o Verdão.</p><p>O Estudiantes tentou reagir aos 10 minutos. Cetré entrou e no primeiro lance descolou um cruzamento para Carrillo, que tentou uma bicicleta.</p><p>Carlos Miguel fez grande defesa e salvou o Palmeiras.</p><p>O Estudiantes criou várias oportunidades para empatar. Após um cruzamento, Cetré cabeceou na segunda trave, mas Carlos Miguel fez uma grande defesa.</p><p>O clube argentino manteve a pressão ofensiva, mas não conseguiu balançar as redes.</p><p>Com o título do Palmeiras, o Brasil ficou com 26 títulos na Copa da Libertadores da América.</p><p>O equilíbrio entre os países mudou nos últimos anos. A Argentina manteve a liderança durante décadas, mas os clubes brasileiros reduziram a diferença com uma sequência de conquistas recentes.</p><p>Desde 2019, Flamengo, Palmeiras, Botafogo e Fluminense levantaram a taça e ampliaram a presença do Brasil entre os campeões.</p>",
+        "conteudo": "<p>O Palmeiras conquistou o tetracampeonato da Copa Libertadores. O título da competição veio após vencer o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenario, em Montevidéu.</p><h2>As informações principais do assunto</h2><p>Ramón Sosa foi o autor do gol do título. O meio-campista balançou as redes no início da segunda etapa.</p><p>Marlon Freitas encontrou Arthur na esquerda, o lateral dominou e fez o cruzamento. Depois do toque de cabeça de Arias, Sosa apareceu na área e desviou para marcar o gol do título do Verdão.</p><p>O Palmeiras chegou à sua oitava final de Libertadores e conquistou o quarto título de sua história. Campeão em 1999, 2020, 2021 e, agora, em 2026, o clube paulista voltou ao topo do continente após cinco anos.</p><h2>Contexto e informações complementares</h2><p>Com o resultado, Abel Ferreira conquistou seu 12º título no comando da equipe, o terceiro do torneio continental.</p><p>O primeiro tempo foi marcado pela disputa física e com poucas oportunidades de gol. A grande chance da primeira etapa foi do Palmeiras.</p><p>Aos 44 minutos, Lucas Evangelista invadiu a área e deixou o zagueiro do Estudiantes no chão antes de finalizar. A bola acertou a trave. Na sequência, Sosa tentou o chute, a bola voltou para Evangelista e Muslera ficou com a bola.</p><p>Na segunda etapa, o Palmeiras abriu o placar. Aos 6 minutos, Marlon Freitas encontrou Arthur na esquerda. O lateral dominou e fez o cruzamento. Depois do toque de cabeça de Arias, Ramón Sosa apareceu na área e balançou as redes para o Verdão.</p><p>O Estudiantes tentou reagir aos 10 minutos. Cetré entrou e no primeiro lance descolou um cruzamento para Carrillo, que tentou uma bicicleta. Carlos Miguel fez grande defesa e salvou o Palmeiras.</p><p>O Estudiantes criou várias oportunidades para empatar. Após um cruzamento, Cetré cabeceou na segunda trave, mas Carlos Miguel fez grande defesa.</p><p>O clube argentino manteve a pressão ofensiva, mas não conseguiu empatar a partida.</p><p>Com o título do Palmeiras, o Brasil ficou com 26 títulos na Copa da Libertadores da América.</p><p>O equilíbrio entre os países mudou nos últimos anos. A Argentina manteve a liderança durante décadas, mas os clubes brasileiros reduziram a diferença com uma sequência de conquistas recentes.</p><p>Desde 2019, Flamengo, Palmeiras, Botafogo e Fluminense levantaram a taça e ampliaram a presença do Brasil entre os campeões.</p><p>Os argentinos, por outro lado, não conquistam a Libertadores desde 2018, quando o River Plate venceu o Boca Juniors na final. A sequência de títulos brasileiros igualou o ranking por países em 2025, e a decisão deste ano colocou o Brasil na liderança isolada.</p><p>Na final da Libertadores de 1968, os argentinos levaram a melhor em uma decisão que precisou de três partidas. Na ida, em La Plata, venceram por 2 a 1. Na volta, no Pacaembu, o Palmeiras ganhou por 3 a 1, resultado que levou a disputa para um terceiro confronto.</p>",
         "fonteNome": "CNN Brasil - Capa",
         "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/",
         "fontesAdicionais": [
@@ -816,15 +980,15 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Palmeiras conquistou o tetracampeonato na Libertadores. O título da competição veio após o Palmeiras vencer o Estudiantes por 1 a 0 neste sábado (28). A final foi disputada no Estádio Centenário, em Montevidéu."
+            "resposta": "O Palmeiras conquistou o tetracampeonato da Copa Libertadores. O título da competição veio após vencer o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenario, em Montevidéu."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Ramón Sosa foi o autor do gol do título. O meio-campista balançou as redes na segunda etapa. Marlon Freitas encontrou Arthur na esquerda."
+            "resposta": "Ramón Sosa foi o autor do gol do título. O meio-campista balançou as redes no início da segunda etapa."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O lateral dominou e fez o cruzamento. Ramón Sosa apareceu na área e balançou as redes para o Verdão."
+            "resposta": "Marlon Freitas encontrou Arthur na esquerda, o lateral dominou e fez o cruzamento. Depois do toque de cabeça de Arias, Sosa apareceu na área e desviou para marcar o gol do título do Verdão."
           },
           {
             "pergunta": "Qual é o contexto?",
@@ -832,7 +996,7 @@
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com o resultado, Abel Ferreira conquistou seu 12º título no comando da equipe."
+            "resposta": "Com o resultado, Abel Ferreira conquistou seu 12º título no comando da equipe, o terceiro do torneio continental."
           }
         ],
         "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/GettyImages-2307287927-e1795902742183.jpg?w=1200&h=630&crop=1",
@@ -1022,294 +1186,6 @@
       }
     },
     {
-      "id": "5420fc9597ca4b31",
-      "titulo": "Palmeiras se impõe sobre o Estudiantes e leva o tetra da Copa Libertadores",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "UOL Notícias",
-      "urlFonte": "https://www1.folha.uol.com.br/esporte/2026/11/palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores.shtml",
-      "dataFonte": "2026-11-28T21:05:00.000Z",
-      "resumoFonte": "",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/28/17959013836b0b47c7de1f5_1795901383_3x2_rt.jpg",
-      "descobertaEm": "2026-11-28T22:18:15.977Z",
-      "reportagem": {
-        "titulo": "Palmeiras se impõe sobre o Estudiantes e leva o tetra da Copa Libertadores",
-        "slug": "palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores",
-        "categoria": "Esporte",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores.jpg",
-        "resumo": "Alviverde derruba rival argentino com gol do paraguaio Ramón Sosa, aposta do técnico Abel Ferreira para a decisão",
-        "conteudo": "<p>O Palmeiras conquistou a Copa Libertadores de 1999, em final contra o Deportivo Cali, nos pênaltis. Em 2020, superou o Santos com um gol aos 54 minutos do segundo tempo. Em 2021, derrubou o Flamengo na prorrogação. No tetra, em 2026, sofreu um pouco menos.</p><h2>As informações principais do assunto</h2><p>A equipe alviverde ergueu novamente o troféu na tarde de sábado (28), no estádio Centenario, em Montevidéu. Bateu o Estudiantes, da Argentina, por 1 a 0, com menos drama do que teve nos triunfos anteriores e na própria campanha deste ano.</p><p>No duelo decisivo, teve clara superioridade técnica sobre o adversário. A formação argentina se segurou durante o primeiro tempo, mas sucumbiu no início do segundo, quando o paraguaio Ramón Sosa –aposta do técnico Abel Ferreira para final– apareceu para definir o placar.</p><p>A dificuldade não foi a mesma observada nas fases anteriores. Nas oitavas de final, após empate em casa, o time teve de buscar uma suada vitória pelo placar mínimo sobre o Cerro Porteño em Assunção, no Paraguai.</p><h2>Contexto e informações complementares</h2><p>Na sequência, derrotado nos jogos de volta pela LDU, do Equador, e pelo Fluminense, sobreviveu nos pênaltis, com participação importante do goleiro Carlos Miguel.</p><p>O gigante de 2,04 m, na decisão, teve trabalho apenas na etapa final. O Estudiantes, como fizera nos triunfos sobre os brasileiros Corinthians e Flamengo, usou sua estratégia de truncar o jogo, com boa postura defensiva e catimba. Quanto menos futebol houvesse, melhor.</p><p>Funcionou no primeiro tempo, com apenas um lance de perigo: aos 45 minutos, após bom lance de Arias e de Evangelista, Rojo tentou cortar passe rasteiro e acertou a própria trave. Após o intervalo, a barreira foi rompida.</p><p>O lance decisivo ocorreu aos sete minutos da etapa final. O jovem lateral esquerdo Arthur, de 21 anos, que entrou no intervalo no lugar do combalido Piquerez, fez bom cruzamento para Arias, que cabeceou a bola para a entrada da pequena área.</p><p>A partir daí, o Estudiantes teve de buscar o ataque de maneira mais agressiva, embora não tivesse grande qualidade técnica para isso. Houve dois lances que ameaçaram o placar.</p><p>Aos 11 do segundo tempo, Carrilo ficou com sobra pelo alto na área e tentou uma bicicleta. Carlos Miguel foi bem e caiu no canto direito para defender. Aos 39, Palacios, também em sobra na área, bateu de pé esquerdo e balançou a rede, mas pelo lado de fora.</p><p>O Palmeiras agora é quatro vezes campeão da Libertadores, número que o iguala ao Flamengo como o maior vencedor do torneio entre os clubes brasileiros. E amplia uma sequência de títulos quase sem paralelo em seus 112 anos de história.</p><p>Desde que escapou do que seria seu terceiro rebaixamento no Campeonato Brasileiro, em 2014 –com 40 pontos, aproveitamento de 35% e saldo de gols menos 25, uma salvação que ainda deixa matemáticos embasbacados– a equipe da zona oeste paulistana acumulou cinco títulos do Campeonato Paulista (2020, 2022, 2023, 2024 e 2026), dois da Copa do Brasil (2015 e 2020), quatro do Campeonato Brasileiro (2016, 2018, 2022 e 2023), um da Supercopa do Brasil (2023) e três da Copa Libertadores (2020, 2021 e 2026).</p><p>Falta o triunfo mundial, e agora o clube está classificado para a Copa Intercontinental, já em andamento. A fase final será no Qatar.</p><p>A formação verde precisa vencer o Toluca, do México, campeão da América do Norte, no dia 9 de dezembro, e o Mamelodi Sundowns, da África do Sul, campeão da África, no dia 12, para ir à decisão contra o Paris Saint-Germain, da França, campeão da Europa, no dia 16.</p><p>Antes do embarque ao Oriente Médio, os comandados de Abel Ferreira têm outra decisão. Enfrentarão o Grêmio, no domingo (6), no estádio Mané Garrincha, em Brasília, na final da Copa do Brasil. Mais uma chance de troféu para um time que tem sido extraordinário.</p><p>O Palmeiras conquistou a Copa Libertadores de 1999, em final contra o Deportivo Cali, nos pênaltis. Em 2020, superou o Santos com um gol aos 54 minutos do segundo tempo. Em 2021, derrubou o Flamengo na prorrogação.</p><p>No tetra, em 2026, sofreu um pouco menos. A equipe alviverde ergueu novamente o troféu na tarde de sábado (28), no estádio Centenario, em Montevidéu.</p><p>Bateu o Estudiantes, da Argentina, por 1 a 0, com menos drama do que teve nos triunfos anteriores e na própria campanha deste ano. No duelo decisivo, teve clara superioridade técnica sobre o adversário.</p><p>A formação argentina se segurou durante o primeiro tempo, mas sucumbiu no início do segundo, quando o paraguaio Ramón Sosa –aposta do técnico Abel Ferreira para final– apareceu para definir o placar.</p>",
-        "fonteNome": "UOL Notícias",
-        "fonteUrl": "https://www1.folha.uol.com.br/esporte/2026/11/palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Palmeiras conquistou a Copa Libertadores de 1999, em final contra o Deportivo Cali, nos pênaltis. Em 2020, superou o Santos com um gol aos 54 minutos do segundo tempo. Em 2021, derrubou o Flamengo na prorrogação. No tetra, em 2026, sofreu um pouco menos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A equipe alviverde ergueu novamente o troféu na tarde de sábado (28), no estádio Centenario, em Montevidéu. Bateu o Estudiantes, da Argentina, por 1 a 0, com menos drama do que teve nos triunfos anteriores e na própria campanha deste ano."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "No duelo decisivo, teve clara superioridade técnica sobre o adversário. A formação argentina se segurou durante o primeiro tempo, mas sucumbiu no início do segundo, quando o paraguaio Ramón Sosa –aposta do técnico Abel Ferreira para final– apareceu para definir o placar."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A dificuldade não foi a mesma observada nas fases anteriores. Nas oitavas de final, após empate em casa, o time teve de buscar uma suada vitória pelo placar mínimo sobre o Cerro Porteño em Assunção, no Paraguai."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O gigante de 2,04 m, na decisão, teve trabalho apenas na etapa final. O Estudiantes, como fizera nos triunfos sobre os brasileiros Corinthians e Flamengo, usou sua estratégia de truncar o jogo, com boa postura defensiva e catimba. Quanto menos futebol houvesse, melhor."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/28/17959013836b0b47c7de1f5_1795901383_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "2c5f6a091c3e8a9b",
-      "titulo": "Tráfico de drogas: investigação cita jogadores no ES",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/trafico-de-drogas-jogadores-es/",
-      "dataFonte": "2026-11-28T20:11:08.000Z",
-      "resumoFonte": "Tráfico de drogas: investigação no Espírito Santo usa fotos com armas, áudios e mensagens para apontar elo de jogadores com organização criminosa.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/Nova-dimensao1-8-2.jpg",
-      "descobertaEm": "2026-11-28T20:18:24.832Z"
-    },
-    {
-      "id": "eecc99d452c31308",
-      "titulo": "Trabuco na Fazenda: bendita seja a traição de Lula à esquerda",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda/",
-      "dataFonte": "2026-11-28T21:00:00.000Z",
-      "resumoFonte": "Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro. Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Lula-3-910x568.jpg.webp",
-      "descobertaEm": "2026-11-28T21:00:04.105Z",
-      "reportagem": {
-        "titulo": "Mario Sabino: 'Trabuco na Fazenda: bendita seja a traição de Lula à esquerda'",
-        "slug": "mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda",
-        "categoria": "Economia",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda.jpg",
-        "resumo": "O mercado financeiro obrigou o petista a reconhecer que a irresponsabilidade fiscal conduzia o país ao desastre",
-        "conteudo": "<p>É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país.</p><h2>Dados e contexto do setor</h2><p>Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro.</p><p>Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se avizinhava com a manutenção da lambança fiscal.</p><p>O chefão petista, porém, deve ganhar com o xeque-mate que o mercado lhe aplicou, se tudo correr como o desejável — ou seja, se Trabuco tiver mesmo autonomia para pôr as contas do governo em ordem.</p><h2>Impactos e informações adicionais</h2><p>Com um profissional no comando da Fazenda, a trajetória da dívida pública deve se estabilizar, a taxa de juros vai baixar, os cidadãos e as empresas poderão pagar as suas dívidas, a oferta de crédito aumentará, e o país voltará a crescer o suficiente para reacender a ilusão de que esta joça aqui tem jeito.</p><p>Economia recolocada nos trilhos depois de quatro anos de amadorismo, Lula verá a sua taxa de aprovação sair do negativo e terá mais chance de fazer o sucessor nas eleições de 2030.</p><p>Para ficar na imagem enxadrística, ao dobrar-se à obviedade de que uma catástrofe estava próxima, o chefão petista deu xeque-mate em quem votou nele para que o Brasil continuasse a chafurdar na irresponsabilidade.</p><p>A esquerda quer chamar de estelionato eleitoral? Que o faça. Logo, logo, a chiadeira desse pessoal deve acalmar, porque, se nada atrapalhar muito, Trabuco encontrará dinheiro para que boa parte das promessas eleitoreiras de Lula sejam cumpridas.</p><p>Gente burra merece mesmo ser enganada, traída, ainda mais quando é para nos resgatar do abismo. Graças a Deus, Lula praticou esse estelionato.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Ontem, ouvi um jornalista de uma emissora de TV dizer que, ao levar Trabuco para o Ministério da Fazenda, Lula deu um “xeque-mate” no mercado financeiro."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Dá até preguiça de confrontar a bobagem, mas vamos lá: se alguém deu xeque-mate nessa história foi o mercado financeiro, que obrigou Lula a dobrar-se à evidência de que um desastre econômico se avizinhava com a manutenção da lambança fiscal."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O chefão petista, porém, deve ganhar com o xeque-mate que o mercado lhe aplicou, se tudo correr como o desejável — ou seja, se Trabuco tiver mesmo autonomia para pôr as contas do governo em ordem."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com um profissional no comando da Fazenda, a trajetória da dívida pública deve se estabilizar, a taxa de juros vai baixar, os cidadãos e as empresas poderão pagar as suas dívidas, a oferta de crédito aumentará, e o país voltará a crescer o suficiente para reacender a ilusão de que esta joça aqui tem jeito."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Lula-3-910x568.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/mario-sabino-trabuco-na-fazenda-bendita-seja-a-traicao-de-lula-a-esquerda.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "351cdbea287dd9ce",
-      "titulo": "GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
-      "dataFonte": "2026-11-28T21:00:00.000Z",
-      "resumoFonte": "(Foto: Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all\" />Alternativas mais baratas entram no mercado e demanda deve sofrer diluição The post GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas appeared…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all",
-      "descobertaEm": "2026-11-28T21:00:04.105Z",
-      "reportagem": {
-        "titulo": "GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
-        "slug": "glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas",
-        "categoria": "Economia",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas.jpg",
-        "resumo": "Alternativas mais baratas entram no mercado e demanda deve sofrer diluição",
-        "conteudo": "<p>O mercado de GLP-1 no Brasil começou a enfrentar um novo desafio. Enquanto alternativas mais baratas de semaglutida entram no mercado, o Mounjaro passou a enfrentar uma base de comparação mais difícil.</p><h2>Dados e contexto do setor</h2><p>Considerando esse novo cenário, a XP reiterou a recomendação e compra para RD Saúde ( RADL3 ), Pague Menos ( PGMN3 ) e Panvel ( PNVL3 ).</p><p>Para a RD Saúde, os analistas reduziram a estimativa de receita para 2027 em cerca de 5%, refletindo a expansão mais gradual de GLP-1.</p><p>Dentre as três companhias, a XP escolheu a RD como preferida, considerando a execução consistente e sustentada por um balanço sólido no último trimestre.</p><h2>Impactos e informações adicionais</h2><p>A Pague Menos passou por uma revisão parecida, em que a XP cortou a projeção de lucro liquido para 2027 em 14%. Para a Panvel, a casa manteve a estimativa de receita estável, mas reduziu o lucro líquido esperado para o próximo ano, em 6%.</p><p>Número de pedidos cresce 10,5%, mas tíquete médio recua 5,5%. Eletrodomésticos lideram em faturamento, enquanto Beleza e Perfumaria registra maior avanço</p><p>Para os analistas da XP Investimentos, a deflação de preços de GLP-1 se tornou a principal preocupação para as varejistas farmacêuticas no país.</p><p>Conforme a nova estimativa da casa, o mercado de canetas emagrecedoras, como ficaram popularmente conhecidas, deve atingir R$ 20,8 bilhões em 2027, 23% abaixo da expectativa anterior. Para 2026, a estimativa é de R$ 18,5 bilhões.</p><p>Essa estimativa considera que, com preços mais baixos, novos pacientes e maiores volumes mais do que compensem os cortes de preços no profit pool.</p><p>Em 2027, a expectativa é de que as alternativas mais baratas correspondam a 24% do mercado, representando uma migração dentro do mercado e não uma destruição de demanda. Até 2030, a projeção segue inalterada, a R$ 35 bilhões.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O mercado de GLP-1 no Brasil começou a enfrentar um novo desafio. Enquanto alternativas mais baratas de semaglutida entram no mercado, o Mounjaro passou a enfrentar uma base de comparação mais difícil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Considerando esse novo cenário, a XP reiterou a recomendação e compra para RD Saúde ( RADL3 ), Pague Menos ( PGMN3 ) e Panvel ( PNVL3 )."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para a RD Saúde, os analistas reduziram a estimativa de receita para 2027 em cerca de 5%, refletindo a expansão mais gradual de GLP-1. Dentre as três companhias, a XP escolheu a RD como preferida, considerando a execução consistente e sustentada por um balanço sólido no último trimestre."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Pague Menos passou por uma revisão parecida, em que a XP cortou a projeção de lucro liquido para 2027 em 14%. Para a Panvel, a casa manteve a estimativa de receita estável, mas reduziu o lucro líquido esperado para o próximo ano, em 6%."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Número de pedidos cresce 10,5%, mas tíquete médio recua 5,5%. Eletrodomésticos lideram em faturamento, enquanto Beleza e Perfumaria registra maior avanço"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=640%2C480&quality=70&strip=all",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "71e70e7cf7f4a68e",
-      "titulo": "Adolescente de 16 anos é assassinado a tiros em Colatina",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/agora/adolescente-de-16-anos-e-assassinado-a-tiros-em-colatina-1126",
-      "dataFonte": "2026-11-28T20:19:53.000Z",
-      "resumoFonte": "Segundo testemunhas, suspeitos chegaram em um veículo, atiraram contra a vítima e fugiram do local",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1790609922760_midias_jpg_2019_02_21_estupro_dpj_colatina_02_6016969.jpg",
-      "descobertaEm": "2026-11-28T21:00:04.105Z"
-    },
-    {
-      "id": "dabe61a0bd9240dd",
-      "titulo": "Sistema aquaviário: horários extras neste domingo",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/sistema-aquaviario-horarios-extras/",
-      "dataFonte": "2026-11-28T20:18:33.000Z",
-      "resumoFonte": "Sistema aquaviário terá horários extras neste domingo para atender visitantes das vilas natalinas entre Vitória e Vila Velha.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/ANA-2026-11-28T171456.513.jpg",
-      "descobertaEm": "2026-11-28T21:00:04.105Z"
-    },
-    {
-      "id": "4eaea094f82f954d",
-      "titulo": "Beto Monteiro reencontra palco de conquistas e mira pódio em Brasília",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/beto-monteiro-reencontra-palco-de-conquistas-e-mira-podio-em-brasilia",
-      "dataFonte": "2026-11-28T20:34:41.000Z",
-      "resumoFonte": "Pernambucano guarda boas lembranças do circuito, onde conquistou sua primeira vitória com caminhões, e aposta em uma reação na última etapa",
-      "imagem": "https://i.metroimg.com/j6IusVPhRx22_XBrl9AhsQqP6aIwq1bDChL2vd7TrLo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/beto-gomes-copa-truck.jpg",
-      "descobertaEm": "2026-11-28T21:00:04.105Z"
-    },
-    {
-      "id": "90f99cbdb51d6e7c",
-      "titulo": "Terremoto de magnitude 5 atinge o sul da Califórnia",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/mundo/terremoto-de-magnitude-5-atinge-o-sul-da-california/",
-      "dataFonte": "2026-11-28T20:11:25.000Z",
-      "resumoFonte": "Serviço Geológico dos Estados Unidos informou que o tremor não causou danos significativos nem ativou o alerta de tsunami",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/design-sem-nome-2022-09-25t002508.515.png?w=850&h=490&crop=1",
-      "descobertaEm": "2026-11-28T20:18:24.832Z",
-      "reportagem": {
-        "titulo": "Terremoto de magnitude 5 atinge o sul da Califórnia",
-        "slug": "terremoto-de-magnitude-5-atinge-o-sul-da-california",
-        "categoria": "Cidades",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/terremoto-de-magnitude-5-atinge-o-sul-da-california.jpg",
-        "resumo": "Serviço Geológico dos Estados Unidos informou que o tremor não causou danos significativos nem ativou o alerta de tsunami",
-        "conteudo": "<p>Um terremoto de cinco graus na escala Richter atingiu neste sábado (28) o sul da Califórnia , segundo informou o Serviço Geológico dos Estados Unidos, sem que tenham sido relatados danos significativos nem ativado alerta de tsunami .</p><h2>Dados e informações dos municípios</h2><p>O tremor, seguido por várias réplicas mais fracas, ocorreu às 9h30 (horário local, 14h30 de Brasília) e teve epicentro próximo à costa da cidade de Manhattan Beach , cerca de 30 quilômetros ao sul de Los Angeles.</p><p>O epicentro foi localizado a cerca de 12,2 quilômetros de profundidade e, embora o sismo tenha sido sentido em uma ampla área da região, uma das mais populosas do país, a imprensa local não relatou danos importantes até o momento.</p><p>O tremor de hoje foi o mais recente de uma série de sismos de menor intensidade que atingiram a região nas últimas semanas.</p><h2>Contexto e diferenças locais</h2><p>Segundo o Serviço Geológico dos Estados Unidos, próximo ao epicentro foi sentido um abalo “moderado” , que, em geral, pode provocar a quebra de janelas ou louças, além da queda de objetos instáveis.</p><p>Serviço Geológico dos Estados Unidos informou que o tremor não causou danos significativos nem ativou o alerta de tsunami</p><p>EUA negam cobrança de ‘pedágio’ em Ormuz e roubo de 2 petroleiros do Irã</p><p>Entretanto, a Centcom garantiu que as forças americanas e seus parceiros &#39;controlam, sim&#39; a referida passagem marítima</p><p>Tribunal do Mar rejeita pedido argentino contra exploração britânica nas Malvinas</p><p>Explosão em escola no Afeganistão deixa sete mortos e mais de 90 feridos</p><p>Justiça do Paraguai ordena prisão de ex-ministro da Economia por crise bancária</p><p>Mulheres relatam hemorragias e abortos após uso de gás lacrimogêneo pela polícia na França</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/mundo/terremoto-de-magnitude-5-atinge-o-sul-da-california/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um terremoto de cinco graus na escala Richter atingiu neste sábado (28) o sul da Califórnia , segundo informou o Serviço Geológico dos Estados Unidos, sem que tenham sido relatados danos significativos nem ativado alerta de tsunami ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O tremor, seguido por várias réplicas mais fracas, ocorreu às 9h30 (horário local, 14h30 de Brasília) e teve epicentro próximo à costa da cidade de Manhattan Beach , cerca de 30 quilômetros ao sul de Los Angeles."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O epicentro foi localizado a cerca de 12,2 quilômetros de profundidade e, embora o sismo tenha sido sentido em uma ampla área da região, uma das mais populosas do país, a imprensa local não relatou danos importantes até o momento."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O tremor de hoje foi o mais recente de uma série de sismos de menor intensidade que atingiram a região nas últimas semanas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo o Serviço Geológico dos Estados Unidos, próximo ao epicentro foi sentido um abalo “moderado” , que, em geral, pode provocar a quebra de janelas ou louças, além da queda de objetos instáveis."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/design-sem-nome-2022-09-25t002508.515.png?w=850&h=490&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/terremoto-de-magnitude-5-atinge-o-sul-da-california.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "ab029c5143ae6f6a",
       "titulo": "Libertadores: torcedores detonam primeiro tempo de Palmeiras x Estudiantes",
       "categoria": "Esporte",
@@ -1382,16 +1258,16 @@
       "descobertaEm": "2026-11-28T21:00:04.105Z"
     },
     {
-      "id": "36bd251e8b9814d3",
-      "titulo": "André Bragantini celebra retorno a Brasília e mira título da Copa HB20",
-      "categoria": "Esporte",
+      "id": "bee039a4bd917b1a",
+      "titulo": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/andre-bragantini-celebra-retorno-a-brasilia-e-mira-titulo-da-copa-hb20",
-      "dataFonte": "2026-11-28T20:14:42.000Z",
-      "resumoFonte": "Piloto destaca ligação histórica com a capital federal, elogia o circuito e chega à decisão da categoria Platinum ao lado de Victor Guerin",
-      "imagem": "https://i.metroimg.com/FBN1Rq2beL9AIisV7Qw_5ueBDTefWkIbaN_q0fqXmyE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/andre-bragantini.jpg",
-      "descobertaEm": "2026-11-28T20:18:24.832Z"
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
+      "dataFonte": "2026-11-28T22:02:52.000Z",
+      "resumoFonte": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/luis-salomao-davi-alcolumbre-stj-1200x675.jpg",
+      "descobertaEm": "2026-11-28T22:18:15.977Z"
     },
     {
       "id": "b1908830412af7a6",
@@ -1403,70 +1279,22 @@
       "dataFonte": "2026-11-28T20:29:36.000Z",
       "resumoFonte": "Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela \"gafe\"",
       "imagem": "https://static.poder360.com.br/uploads/2026/10/Gilmar-Mendes-ministro-STF-1200x675.jpg",
-      "descobertaEm": "2026-11-28T21:00:04.105Z",
-      "reportagem": {
-        "titulo": "Gilmar enaltece FHC depois de Lula chamá-lo de \"morto-vivo\"",
-        "slug": "gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo",
-        "categoria": "Justiça",
-        "data": "2026-11-28",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo.jpg",
-        "resumo": "Ministro do STF classifica o Plano Real como o maior programa social do país; petista chamou o tucano de “morto-vivo”.",
-        "conteudo": "<p>Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela “gafe”</p><h2>O contexto da decisão judicial</h2><p>O ministro Gilmar Mendes, do Supremo Tribunal Federal, exaltou neste sábado (28.nov.2026) o legado do ex-presidente Fernando Henrique Cardoso (PSDB).</p><p>A manifestação se deu um dia depois de o presidente Luiz Inácio Lula da Silva (PT) chamar o tucano de “ morto-vivo ” ao comentar seu estado de saúde. O petista pediu desculpas .</p><p>Em seu perfil no X, Gilmar citou os avanços econômicos, sociais e institucionais promovidos durante o governo FHC (1995-2002). Sem mencionar Lula diretamente, o magistrado classificou o ex-presidente como o “grande artífice da estabilização da moeda no Brasil” .</p><h2>Detalhes e consequências do caso</h2><p>O ministro lembrou que, antes da implementação do real, em 1994, o Brasil havia trocado de padrão monetário 4 vezes em 8 anos e registrado inflação de 2.477% em 1993.</p><p>“Não por outra razão, costumo dizer que o Plano Real foi o maior programa social já implementado entre nós.</p><p>Devolveu poder de compra às famílias e abriu caminho para o mais amplo ciclo de inclusão social das últimas décadas” , declarou.</p><p>Gilmar afirmou que a responsabilidade fiscal, a modernização do Estado e o fortalecimento das instituições durante o governo FHC contribuíram para recuperar a confiança dos investidores no Brasil.</p><p>Também destacou iniciativas como a criação do Ministério da Defesa, a Lei dos Medicamentos Genéricos, a distribuição gratuita de antirretrovirais pelo SUS (Sistema Único de Saúde) e a universalização do ensino fundamental.</p><p>Gilmar foi advogado-geral da União de 2000 a 2002, durante o 2º mandato de FHC. Foi indicado pelo tucano ao STF em 2002.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela “gafe”"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O ministro Gilmar Mendes, do Supremo Tribunal Federal, exaltou neste sábado (28.nov.2026) o legado do ex-presidente Fernando Henrique Cardoso (PSDB). A manifestação se deu um dia depois de o presidente Luiz Inácio Lula da Silva (PT) chamar o tucano de “ morto-vivo ” ao comentar seu estado de saúde. O petista pediu desculpas ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em seu perfil no X, Gilmar citou os avanços econômicos, sociais e institucionais promovidos durante o governo FHC (1995-2002). Sem mencionar Lula diretamente, o magistrado classificou o ex-presidente como o “grande artífice da estabilização da moeda no Brasil” ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O ministro lembrou que, antes da implementação do real, em 1994, o Brasil havia trocado de padrão monetário 4 vezes em 8 anos e registrado inflação de 2.477% em 1993. “Não por outra razão, costumo dizer que o Plano Real foi o maior programa social já implementado entre nós."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Gilmar afirmou que a responsabilidade fiscal, a modernização do Estado e o fortalecimento das instituições durante o governo FHC contribuíram para recuperar a confiança dos investidores no Brasil."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/10/Gilmar-Mendes-ministro-STF-1200x675.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "descobertaEm": "2026-11-28T21:00:04.105Z"
     }
   ],
-  "reapuradoEm": "2026-11-28T22:48:59.980Z",
+  "reapuradoEm": "2026-11-28T23:49:22.059Z",
   "diagnosticoReapuracao": {
-    "produzidas": 21,
+    "produzidas": 18,
     "jaProntas": 0,
-    "incompletas": 12,
+    "incompletas": 13,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 21,
+    "geradas": 18,
     "reaproveitadas": 0,
-    "puladas": 12,
+    "puladas": 13,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-11-28T22:50:04.888Z"
+  "lapisEm": "2026-11-28T23:50:44.393Z"
 }
