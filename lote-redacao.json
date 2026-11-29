@@ -1,114 +1,759 @@
 {
-  "geradoEm": "2026-11-29T22:48:59.987Z",
+  "geradoEm": "2026-11-29T23:49:09.063Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 1,
-    "bloqueadasEditoriais": 3,
-    "semImagem": 2,
+    "bloqueadasEditoriais": 4,
+    "semImagem": 0,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 1,
-    "foraCategorias": 34
+    "foraCategorias": 38
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "f843619995090464": 1795992539987,
-    "b0eaaf0ddbdd78a2": 1795992539987,
-    "53066eb238c63f52": 1795992539987,
-    "aef49bbf5407bb48": 1795988939088,
-    "8bb85202c7b267ef": 1795992539987,
-    "651af52d41579f3a": 1795992539987,
-    "e357a986358ffcd4": 1795992539987,
-    "fe079bc10f44ea64": 1795992539987,
-    "1d1f58865843c93c": 1795992539987,
-    "c6109fa01e9f4a2e": 1795992539987,
-    "5c54b3335f9bb032": 1795988939088,
-    "5e8dc28a1c1e1b9d": 1795992539987,
-    "c45c839f80a553fb": 1795992539987,
-    "b592a6aaf2be8f7c": 1795992539987,
-    "f008e367f5a97cab": 1795992539987,
-    "b44ec5a307a11948": 1795992539987,
-    "c1814eef103f1b12": 1795992539987,
-    "d4f9a5e05cc6d61e": 1795992539987,
-    "dcb6125015ad1773": 1795992539987,
-    "36362d85befd1e62": 1795992539987,
-    "fc3fedc71cc43066": 1795992539987,
-    "2bc3cc204cf034d9": 1795988939088,
-    "ff6a9ffc077b5279": 1795988939088,
-    "60629fe675c9cfc8": 1795988939088,
-    "80bc2a07cab39401": 1795988939088,
-    "b37b145de64dc34d": 1795992539987,
-    "7debad34f7d42f7f": 1795992539987,
-    "cacd3e08af52b191": 1795992539987,
-    "db94de8e7d453c81": 1795992539987,
-    "453a344cab1034fd": 1795992539987,
-    "ca58e76e11910650": 1795992539987,
-    "2516ae3b188315c2": 1795992539987,
-    "ae626905793b8aaf": 1795992539987,
-    "ff95544c68e8b14b": 1795992539987,
-    "6384c03d7f312617": 1795992539987,
-    "e9ab22a5f6e2cede": 1795992539987,
-    "badf91d618766a0a": 1795992539987,
-    "5d887b76f6548a12": 1795992539987,
-    "a6b249a7f1c55dca": 1795992539987
+    "e357a986358ffcd4": 1795996149063,
+    "c6109fa01e9f4a2e": 1795996149063,
+    "5c54b3335f9bb032": 1795996149063,
+    "b44ec5a307a11948": 1795996149063,
+    "c1814eef103f1b12": 1795996149063,
+    "d4f9a5e05cc6d61e": 1795996149063,
+    "dcb6125015ad1773": 1795996149063,
+    "36362d85befd1e62": 1795992552592,
+    "fc3fedc71cc43066": 1795992552592,
+    "2bc3cc204cf034d9": 1795996149063,
+    "7debad34f7d42f7f": 1795996149063,
+    "cacd3e08af52b191": 1795996149063,
+    "db94de8e7d453c81": 1795996149063,
+    "453a344cab1034fd": 1795992552592,
+    "ca58e76e11910650": 1795996149063,
+    "2516ae3b188315c2": 1795996149063,
+    "ae626905793b8aaf": 1795996149063,
+    "ff95544c68e8b14b": 1795996149063,
+    "6384c03d7f312617": 1795996149063,
+    "e9ab22a5f6e2cede": 1795996149063,
+    "badf91d618766a0a": 1795996149063,
+    "5d887b76f6548a12": 1795996149063,
+    "a6b249a7f1c55dca": 1795996149063,
+    "caa1098bd7f913cf": 1795996149063,
+    "8adea65e232c9eb0": 1795996149063,
+    "24df241f64605a84": 1795996149063,
+    "990feb2ea836f71f": 1795996149063,
+    "f987a09cae34e24e": 1795996149063,
+    "abf80b4b9254f97c": 1795996149063,
+    "66230addb78cd977": 1795996149063,
+    "4a2237dde997fa3c": 1795996149063,
+    "d948705d9f65d5a6": 1795996149063,
+    "c67af10d7cad5cc2": 1795996149063,
+    "c13e92caa3de381a": 1795996149063,
+    "e35faa1548e7749f": 1795996149063,
+    "9010d0a59a04d6a0": 1795996149063
   },
   "candidatas": [
     {
-      "id": "b37b145de64dc34d",
-      "titulo": "Eleições na Espanha: PP vence e pode governar com extrema direita | G1",
-      "categoria": "Política ES",
+      "id": "caa1098bd7f913cf",
+      "titulo": "Homem é morto por cunhado após discussão envolvendo cachorro - TribunaOnline - Espirito Santo",
+      "categoria": "Segurança Pública",
       "radar": null,
-      "fonteNome": "g1 - Capa",
-      "urlFonte": "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
-      "dataFonte": "2026-11-29T22:02:07.734Z",
-      "resumoFonte": "Após crise de moradia, PP vence eleições na Espanha e busca aliança com o Vox para formar maioria e levar a extrema direita ao poder após quase 50 anos.",
-      "imagem": "https://s2-g1.glbimg.com/RH9bzKDPh3rcgd9nwk1_iQZ6Gm4=/3290x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/u/K3o6SURTGZIblJcjN0kg/2026-11-26t194511z-1154418883-rc2vvoadxxk5-rtrmadp-3-spain-election-debate.jpg",
-      "descobertaEm": "2026-11-29T22:20:56.254Z",
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/homem-e-morto-por-cunhado-apos-discussao-sobre-cachorro/",
+      "dataFonte": "2026-11-29T22:28:22.000Z",
+      "resumoFonte": "Quando a polícia chegou no local do crime, na Serra, encontrou a vítima sem vida, na tarde deste sábado (28). O suspeito fugiu, e não foi localizado.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2018/01/1517167891_giroflex.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z"
+    },
+    {
+      "id": "8adea65e232c9eb0",
+      "titulo": "Valdemar cancela reunião com Lula depois de exposição das articulações com o PT",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt/",
+      "dataFonte": "2026-11-29T22:40:31.000Z",
+      "resumoFonte": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria com o presidente Luiz Inácio Lula da Silva. O encontro estava marcado para a próxima terça-feira, 1º, às 16h, no Palácio do Planalto. Em nota oficial, Valdemar acusou integrantes do Partido dos Trabalhadores…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Valdemar-1-910x568.jpg.webp",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
       "reportagem": {
-        "titulo": "Eleições na Espanha: PP vence e pode governar com extrema direita",
-        "slug": "eleicoes-na-espanha-pp-vence-e-pode-governar-com-extrema-direita",
-        "categoria": "Política ES",
+        "titulo": "Valdemar cancela reunião com Lula depois de exposição das articulações com o PT",
+        "slug": "valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt",
+        "categoria": "Política Nacional",
         "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/eleicoes-na-espanha-pp-vence-e-pode-governar-com-extrema-direita.jpg",
-        "resumo": "Após crise de moradia, PP vence eleições na Espanha e busca aliança com o Vox para formar maioria e levar a extrema direita ao poder após quase 50 anos.",
-        "conteudo": "<p>O Partido Popular (PP), de direita, venceu as eleições parlamentares da Espanha neste domingo (29) e consquistou a maior bancada do Congresso dos Deputados.</p><h2>O contexto do cenário político</h2><p>O partido tem, junto com o Vox, de extrema direita, cadeiras suficientes para eleger Alberto Núñez Feijóo, candidato do PP a presidente do governo.</p><p>Se as duas siglas fecharem um acordo e o Vox assumir cargos no Executivo, será a primeira vez que a extrema direita integrará o governo nacional desde o fim da ditadura de Francisco Franco, em 1975.</p><p>Com 92,5% dos votos apurados, o PP aparece com 133 das 350 cadeiras do Congresso dos Deputados. O Partido Socialista Operário Espanhol (PSOE), do atual primeiro-ministro Pedro Sánchez, tem 115, e o Vox, 52.</p><h2>Informações e repercussões do episódio</h2><p>Juntos, PP e Vox somam 185 cadeiras na parcial, nove a mais que as 176 necessárias para eleger o chefe de governo na primeira votação no Congresso.</p><p>Na Espanha, os eleitores vão às urnas para escolher deputados e senadores. São os deputados que votam para definir quem vai governar. É nessa etapa que o Vox pode ser decisivo.</p><p>Os votos do partido podem viabilizar a eleição de Feijóo, e seu líder, Santiago Abascal, pode negociar a indicação de ministros como parte do acordo.</p><p>Quem é Feijóo e por que o resultado desta vez é diferente</p><p>Feijóo, candidato do PP a primeiro-ministro, foi chefe do governo regional da Galícia e preside o partido desde 2022. Em 2023, ele já liderava a sigla quando ela venceu as eleições e conquistou 137 cadeiras.</p><p>Naquele ano, o Vox elegeu 33 deputados. As duas bancadas somavam 170 cadeiras, seis a menos que a maioria absoluta.</p><p>Feijóo foi submetido a uma votação no Congresso, mas não conseguiu apoio suficiente para assumir o cargo. Sánchez reuniu votos de outras siglas e permaneceu no governo. Desta vez, PP e Vox têm, juntos, os votos que faltaram há três anos.</p><p>Durante a campanha, o líder do partido disse que preferia governar com maioria própria, mas deixou aberta a possibilidade de negociar com o Vox. As duas siglas já fizeram acordos para governar juntas em algumas regiões da Espanha.</p><p>Depois da eleição, o rei Felipe VI consulta os partidos com representação no Congresso e indica um candidato a chefe de governo. O candidato apresenta seu programa aos deputados e precisa de 176 votos favoráveis na primeira votação.</p><p>Se ficar abaixo desse número, os deputados votam novamente 48 horas depois. Na segunda tentativa, basta receber mais votos a favor do que contra. Se nenhum candidato conseguir o apoio do Congresso em até dois meses a partir da primeira votação, novas eleições são convocadas.</p>",
-        "fonteNome": "g1 - Capa",
-        "fonteUrl": "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt.jpg",
+        "resumo": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria com o presidente Luiz Inácio Lula da Silva. O encontro estava marcado para a próxima terça-feira, 1º, às 16h, no Palácio do Planalto.",
+        "conteudo": "<p>O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria com o presidente Luiz Inácio Lula da Silva. O encontro estava marcado para a próxima terça-feira, 1º, às 16h, no Palácio do Planalto.</p><h2>O contexto do cenário político</h2><p>Em nota oficial, Valdemar acusou integrantes do Partido dos Trabalhadores (PT) de distorcerem a finalidade da reunião.</p><p>Segundo o dirigente, a conversa trataria exclusivamente da anistia aos condenados pelo 8 de janeiro e pelos processos relacionados à suposta tentativa de golpe de Estado, incluindo o ex-presidente Jair Bolsonaro (PL).</p><p>“Nenhum deputado do PL será base desse governo”, afirmou Valdemar, no comunicado.</p><h2>Informações e repercussões do episódio</h2><p>Na manhã deste domingo, Oeste revelou que Lula pretendia discutir com Valdemar uma eventual participação da oposição no quarto mandato do petista.</p><p>A revista também apurou que o presidente do PL aceitou o convite antes de comunicar a decisão a Bolsonaro, circunstância que provocou desconforto entre integrantes da ala bolsonarista da legenda .</p><p>Em outra reportagem, Oeste informou que um dos objetivos reservados de Valdemar era estabelecer um canal de interlocução com o ministro Flávio Dino , do Supremo Tribunal Federal (STF) , para tentar liberar emendas parlamentares.</p><p>Desde julho, o dirigente é alvo de decisões judiciais relacionadas à suspeita de interferência irregular na destinação de recursos do Orçamento.</p><p>Dino suspendeu a execução de 21 emendas atribuídas a Valdemar e determinou o bloqueio de bens do presidente do PL.</p><p>Conforme a Polícia Federal , o dirigente teria participado da indicação de verbas públicas mesmo sem exercer mandato parlamentar.</p><p>Valdemar nega irregularidades e afirma que apenas apresentava sugestões para atender às demandas de municípios. A Procuradoria-Geral da República manifestou-se contra o bloqueio patrimonial.</p><p>O presidente do PL iria ao Planalto acompanhado do deputado federal Altineu Côrtes (PL-RJ), primeiro vice-presidente da Câmara dos Deputados e atuante nas negociações sobre a distribuição de emendas parlamentares.</p><p>Antes do cancelamento, Valdemar havia admitido, em entrevista ao jornal Folha de S.Paulo , a possibilidade de o PL atenuar a oposição ao governo caso Lula concedesse um indulto aos condenados pelo 8 de janeiro.</p><p>Conforme apurou Oeste , embora apresentasse a medida como uma das principais reivindicações da legenda, o dirigente desconhecia até mesmo o número de pessoas que permaneciam presas.</p><p>A disposição de dialogar com Lula também havia ficado explícita em uma entrevista ao SBT News, na qual Valdemar atribuiu a organização do encontro a Edinho Silva.</p><p>O cancelamento ocorre durante as negociações para a composição da equipe ministerial de Lula e as eleições para o comando da Câmara e do Senado , previstas para fevereiro de 2027.</p><p>Com 121 deputados federais eleitos, o PL dispõe da maior bancada da próxima legislatura. A adesão de parte desses parlamentares ampliaria a capacidade de articulação do governo no Congresso.</p><p>Na nota divulgada neste domingo, entretanto, Valdemar adotou um tom diferente e descartou a participação do partido na base governista. “Nossa oposição ao governo é inegociável”, disse. “Nossa luta pela anistia também.”</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt/",
         "fontesAdicionais": [
           {
-            "nome": "Assembleia Legislativa do ES",
-            "url": "https://www.al.es.gov.br/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "Governo do Estado do ES",
-            "url": "https://www.es.gov.br/"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Partido Popular (PP), de direita, venceu as eleições parlamentares da Espanha neste domingo (29) e consquistou a maior bancada do Congresso dos Deputados. O partido tem, junto com o Vox, de extrema direita, cadeiras suficientes para eleger Alberto Núñez Feijóo, candidato do PP a presidente do governo."
+            "resposta": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria com o presidente Luiz Inácio Lula da Silva. O encontro estava marcado para a próxima terça-feira, 1º, às 16h, no Palácio do Planalto."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Com 92,5% dos votos apurados, o PP aparece com 133 das 350 cadeiras do Congresso dos Deputados. O Partido Socialista Operário Espanhol (PSOE), do atual primeiro-ministro Pedro Sánchez, tem 115, e o Vox, 52. Juntos, PP e Vox somam 185 cadeiras na parcial, nove a mais que as 176 necessárias para eleger o chefe de governo na primeira votação no Congresso."
+            "resposta": "Em nota oficial, Valdemar acusou integrantes do Partido dos Trabalhadores (PT) de distorcerem a finalidade da reunião. Segundo o dirigente, a conversa trataria exclusivamente da anistia aos condenados pelo 8 de janeiro e pelos processos relacionados à suposta tentativa de golpe de Estado, incluindo o ex-presidente Jair Bolsonaro (PL)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na Espanha, os eleitores vão às urnas para escolher deputados e senadores. São os deputados que votam para definir quem vai governar. É nessa etapa que o Vox pode ser decisivo. Os votos do partido podem viabilizar a eleição de Feijóo, e seu líder, Santiago Abascal, pode negociar a indicação de ministros como parte do acordo."
+            "resposta": "“Nenhum deputado do PL será base desse governo”, afirmou Valdemar, no comunicado."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Quem é Feijóo e por que o resultado desta vez é diferente"
+            "resposta": "Na manhã deste domingo, Oeste revelou que Lula pretendia discutir com Valdemar uma eventual participação da oposição no quarto mandato do petista. A revista também apurou que o presidente do PL aceitou o convite antes de comunicar a decisão a Bolsonaro, circunstância que provocou desconforto entre integrantes da ala bolsonarista da legenda ."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Feijóo, candidato do PP a primeiro-ministro, foi chefe do governo regional da Galícia e preside o partido desde 2022. Em 2023, ele já liderava a sigla quando ela venceu as eleições e conquistou 137 cadeiras. Naquele ano, o Vox elegeu 33 deputados. As duas bancadas somavam 170 cadeiras, seis a menos que a maioria absoluta."
+            "resposta": "Em outra reportagem, Oeste informou que um dos objetivos reservados de Valdemar era estabelecer um canal de interlocução com o ministro Flávio Dino , do Supremo Tribunal Federal (STF) , para tentar liberar emendas parlamentares."
           }
         ],
-        "imagemOriginal": "https://s2-g1.glbimg.com/RH9bzKDPh3rcgd9nwk1_iQZ6Gm4=/3290x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/u/K3o6SURTGZIblJcjN0kg/2026-11-26t194511z-1154418883-rc2vvoadxxk5-rtrmadp-3-spain-election-debate.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/eleicoes-na-espanha-pp-vence-e-pode-governar-com-extrema-direita.jpg",
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Valdemar-1-910x568.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "24df241f64605a84",
+      "titulo": "Banco Central promete novo Pix a brasileiros em até 80 dias - TribunaOnline - Espirito Santo",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/variedades/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-dias/",
+      "dataFonte": "2026-11-29T21:48:00.000Z",
+      "resumoFonte": "O prazo para contestar uma devolução do MED subiu de 30 para 80 dias, com contagem que varia conforme a situação de quem enviou ou recebeu o Pix.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-1200x800.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "Banco Central promete novo Pix a brasileiros em até 80 dias - TribunaOnline - Espirito Santo",
+        "slug": "banco-central-promete-novo-pix-a-brasileiros-em-ate-80-dias-tribunaonline-espirito-santo",
+        "categoria": "Economia",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-dias-tribunaonline-espirito-santo.jpg",
+        "resumo": "O prazo para contestar uma devolução do MED subiu de 30 para 80 dias, com contagem que varia conforme a situação de quem enviou ou recebeu o Pix.",
+        "conteudo": "<p>Brasileiros que perderam dinheiro por meio de uma devolução fraudulenta do Pix ganharam mais tempo para recuperar os valores.</p><h2>Dados e contexto do setor</h2><p>O Banco Central (BC) ampliou de 30 para 80 dias o prazo para contestar operações realizadas indevidamente pelo Mecanismo Especial de Devolução (MED), ferramenta criada para combater fraudes envolvendo o sistema de pagamentos instantâneos.</p><p>A mudança está em vigor desde 1º de setembro de 2026 e beneficia especialmente comerciantes, trabalhadores autônomos e pequenos empresários que recebem pagamentos pelo Pix.</p><p>Com a atualização, essas pessoas passaram a contar com 50 dias adicionais para identificar irregularidades, reunir provas e solicitar a recuperação do dinheiro.</p><h2>Impactos e informações adicionais</h2><p>O novo prazo foi estabelecido pela Instrução Normativa BCB nº 766/2026 . A devolução dos recursos, entretanto, depende da confirmação da fraude pelas instituições financeiras e da existência de saldo nas contas envolvidas.</p><p>Criado em 2021, o Mecanismo Especial de Devolução permite que vítimas de golpes solicitem aos bancos a recuperação de valores transferidos pelo Pix. Entretanto, criminosos também passaram a explorar a ferramenta para contestar pagamentos legítimos e prejudicar comerciantes.</p><p>Uma das situações envolve pedidos fraudulentos de estorno de pagamentos. Nesses casos, o estabelecimento comercial pode sofrer uma devolução indevida mesmo após entregar corretamente o produto ou prestar o serviço contratado.</p><p>Para evitar prejuízos, a recomendação é que eventuais estornos sejam realizados exclusivamente pela função de devolução disponível nos detalhes da transferência original, dentro do aplicativo bancário. Dessa forma, a operação permanece vinculada ao pagamento recebido.</p><p>Notas fiscais, comprovantes de entrega, recibos e registros de conversas com clientes também podem ajudar a demonstrar a legitimidade de uma transação durante a contestação.</p><p>Desde outubro de 2025, as instituições financeiras participantes do Pix são obrigadas a disponibilizar uma funcionalidade de contestação nos próprios aplicativos.</p><p>O recurso permite que os clientes comuniquem uma fraude sem precisar recorrer inicialmente ao atendimento telefônico ou presencial.</p><p>Para iniciar o procedimento, o usuário deve acessar o extrato bancário, localizar a transferência relacionada à irregularidade e procurar a opção de contestação. Também é possível acompanhar o andamento da solicitação pelo aplicativo da instituição financeira.</p><p>O prazo de 80 dias começa a ser contado em momentos diferentes, dependendo da situação:</p><p>– Quem enviou dinheiro e foi vítima de um golpe tem até 80 dias após a transferência original para solicitar a devolução;</p><p>– Quem recebeu um pagamento legítimo e sofreu uma devolução fraudulenta tem até 80 dias após o estorno para contestar a operação.</p><p>Apesar do prazo estabelecido pelo Banco Central, comunicar a irregularidade imediatamente aumenta as possibilidades de localizar e bloquear os recursos.</p><p>O mecanismo não pode ser utilizado para solucionar casos de arrependimento de compra, erros cometidos pelo próprio usuário ao informar uma chave Pix ou desacordos comerciais sem indícios de fraude.</p><p>Após o registro de uma contestação por fraude, as instituições financeiras têm até sete dias para analisar a ocorrência. Caso a irregularidade seja confirmada, a devolução dos recursos disponíveis deve ocorrer em até 96 horas.</p><p>Desde fevereiro de 2026, uma atualização conhecida como MED 2.0 também permite rastrear o dinheiro movimentado entre diferentes contas bancárias. Anteriormente, a recuperação dos valores estava mais concentrada na conta que havia recebido a transferência original.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/variedades/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-dias/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Brasileiros que perderam dinheiro por meio de uma devolução fraudulenta do Pix ganharam mais tempo para recuperar os valores."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A mudança está em vigor desde 1º de setembro de 2026 e beneficia especialmente comerciantes, trabalhadores autônomos e pequenos empresários que recebem pagamentos pelo Pix. Com a atualização, essas pessoas passaram a contar com 50 dias adicionais para identificar irregularidades, reunir provas e solicitar a recuperação do dinheiro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O novo prazo foi estabelecido pela Instrução Normativa BCB nº 766/2026 . A devolução dos recursos, entretanto, depende da confirmação da fraude pelas instituições financeiras e da existência de saldo nas contas envolvidas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Criado em 2021, o Mecanismo Especial de Devolução permite que vítimas de golpes solicitem aos bancos a recuperação de valores transferidos pelo Pix. Entretanto, criminosos também passaram a explorar a ferramenta para contestar pagamentos legítimos e prejudicar comerciantes."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Uma das situações envolve pedidos fraudulentos de estorno de pagamentos. Nesses casos, o estabelecimento comercial pode sofrer uma devolução indevida mesmo após entregar corretamente o produto ou prestar o serviço contratado."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-1200x800.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/banco-central-promete-novo-pix-a-brasileiros-em-ate-80-dias-tribunaonline-espirito-santo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "990feb2ea836f71f",
+      "titulo": "Supercelulares com braço robótico e alerta de golpes - TribunaOnline - Espirito Santo",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/supercelulares-com-braco-robotico-e-alerta-de-golpes/",
+      "dataFonte": "2026-11-29T21:47:07.000Z",
+      "resumoFonte": "Já vendido na China, aparelho da Honor segue pessoas em vídeos. Outro sistema analisa chamadas em busca de vozes falsas",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/Supercelulares-com-braco-robotico-e-alerta-de-golpes.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "Supercelulares com braço robótico e alerta de golpes - TribunaOnline - Espirito Santo",
+        "slug": "supercelulares-com-braco-robotico-e-alerta-de-golpes-tribunaonline-espirito-santo",
+        "categoria": "Cidades",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/supercelulares-com-braco-robotico-e-alerta-de-golpes-tribunaonline-espirito-santo.jpg",
+        "resumo": "Já vendido na China, aparelho da Honor segue pessoas em vídeos. Outro sistema analisa chamadas em busca de vozes falsas",
+        "conteudo": "<p>E se o celular pudesse se movimentar para acompanhar você, organizar sua rotina e ainda avisar quando alguém tentasse aplicar um golpe? Parece roteiro de ficção científica?</p><h2>Dados e informações dos municípios</h2><p>Pois modelos com braços robóticos, câmeras que acompanham movimentos e Inteligência Artificial (IA) capaz de identificar ameaças já saíram do papel e vão chegar às lojas.</p><p>O Honor Robot Phone é um desses casos. A fabricante incorporou ao aparelho um gimbal mecânico motorizado, uma espécie de braço robótico com câmera, capaz de se movimentar em diferentes direções. O motor alcança velocidade de controle de até 360 graus por segundo.</p><p>A IA controla os movimentos da câmera e consegue acompanhar automaticamente uma pessoa durante a gravação de vídeos, transmissões ao vivo e videochamadas.</p><h2>Contexto e diferenças locais</h2><p>Mas o recurso também tem um lado divertido: o celular consegue movimentar a câmera no ritmo de uma música, como se estivesse dançando. Assim, o gimbal transforma o aparelho em uma espécie de robô que reage ao ambiente.</p><p>Por enquanto, só está sendo vendido na China, tendo sido lançado em agosto. O preço varia de 9,999 RMB a 12,999 RMB (R$ 8.734,52 a R$ 11.355,13). Isso não significa que ninguém tenha comprado o modelo no País.</p><p>A reportagem encontrou duas importadoras que anunciaram o modelo nas redes sociais. Uma delas confirmou a venda a um médico, sem informar preço.</p><p>Em sites independentes especializados em importação, os preços variam de cerca de R$ 4 mil, na versão de 512 GB, a R$ 16 mil, na versão de 1 TB. Os valores não incluem possíveis taxas, frete e impostos.</p><p>O especialista em tecnologia da informação Eduardo Pinheiro acredita que tecnologias como o Robot Phone não devem demorar a chegar ao País, embora câmeras com braços robotizados devam ficar concentradas nos modelos premium.</p><p>Ele avalia que outro avanço está mais próximo: o AI Call Guard, um detector de vozes geradas por IA criado pela Oppo para prevenir golpes.</p><p>“A marca já divulga o recurso no site nacional do ColorOS 17 para ligações telefônicas e chamadas do WhatsApp. Porém, a detecção de rostos manipulados em videochamadas segue sem confirmação por aqui”.</p><p>Tecnologia ajuda, mas o cuidado humano é essencial No mês passado, a chinesa OPPO anunciou seu sistema operacional ColorOS 17. Entre os recursos disponibilizados, está o AI Call Guard.</p><p>Segundo a fabricante, ele utiliza recursos de IA integrados ao dispositivo para identificar possíveis riscos de fraude, incluindo vozes geradas por IA e substituição de rostos por IA, e alertar os usuários quando atividades suspeitas são detectadas.</p><p>Inicialmente, o sistema foi lançado na série OPPO Find X10.</p><p>Para Stefano Levorato, especialista em IA, cofundador da Sociedade Brasileira de Inovação e Diretor Nacional da Global Innovation Institute no Brasil, recursos que ajudam a detectar golpes “ajudam bastante e chegam num momento necessário, porque os golpes com voz clonada e vídeo manipulado cresceram muito no Brasil”.</p><p>Mas é preciso que o consumidor esteja ciente de que há limitações, explica, já que a tecnologia de falsificação também evolui.</p><p>“É uma proteção importante, mas não é uma garantia, e o cuidado humano continua essencial, desconfiando de pedidos urgentes, confirmando por outro canal e combinando uma palavra de segurança com a família, porque a tecnologia reduz o risco, mas quem fecha a porta ainda é a pessoa”.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/cotidiano/supercelulares-com-braco-robotico-e-alerta-de-golpes/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "E se o celular pudesse se movimentar para acompanhar você, organizar sua rotina e ainda avisar quando alguém tentasse aplicar um golpe? Parece roteiro de ficção científica? Pois modelos com braços robóticos, câmeras que acompanham movimentos e Inteligência Artificial (IA) capaz de identificar ameaças já saíram do papel e vão chegar às lojas."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Honor Robot Phone é um desses casos. A fabricante incorporou ao aparelho um gimbal mecânico motorizado, uma espécie de braço robótico com câmera, capaz de se movimentar em diferentes direções. O motor alcança velocidade de controle de até 360 graus por segundo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A IA controla os movimentos da câmera e consegue acompanhar automaticamente uma pessoa durante a gravação de vídeos, transmissões ao vivo e videochamadas. Mas o recurso também tem um lado divertido: o celular consegue movimentar a câmera no ritmo de uma música, como se estivesse dançando."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Por enquanto, só está sendo vendido na China, tendo sido lançado em agosto. O preço varia de 9,999 RMB a 12,999 RMB (R$ 8.734,52 a R$ 11.355,13). Isso não significa que ninguém tenha comprado o modelo no País. A reportagem encontrou duas importadoras que anunciaram o modelo nas redes sociais. Uma delas confirmou a venda a um médico, sem informar preço."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Em sites independentes especializados em importação, os preços variam de cerca de R$ 4 mil, na versão de 512 GB, a R$ 16 mil, na versão de 1 TB. Os valores não incluem possíveis taxas, frete e impostos."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/Supercelulares-com-braco-robotico-e-alerta-de-golpes.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/supercelulares-com-braco-robotico-e-alerta-de-golpes-tribunaonline-espirito-santo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f987a09cae34e24e",
+      "titulo": "IA integrada e satélite são o futuro - TribunaOnline - Espirito Santo",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/ia-integrada-e-satelite-sao-o-futuro/",
+      "dataFonte": "2026-11-29T21:59:34.000Z",
+      "resumoFonte": "A indústria dos celulares já começou a avançar nesse sentido, mas esse tipo de recurso ainda está restrito a celulares de última geração.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/01/Santander-e-Google-abrem-cursos-gratuitos-de-IA-pa0028558400202512191753.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "IA integrada e satélite são o futuro - TribunaOnline - Espirito Santo",
+        "slug": "ia-integrada-e-satelite-sao-o-futuro-tribunaonline-espirito-santo",
+        "categoria": "Tecnologia",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/ia-integrada-e-satelite-sao-o-futuro-tribunaonline-espirito-santo.jpg",
+        "resumo": "A indústria dos celulares já começou a avançar nesse sentido, mas esse tipo de recurso ainda está restrito a celulares de última geração.",
+        "conteudo": "<p>Nos próximos dois a três anos, a Inteligência Artificial (IA) integrada ao celular e a conexão direta com satélites devem trazer as mudanças mais perceptíveis no dia a dia. É o que afirma o especialista em tecnologia da informação Eduardo Pinheiro.</p><h2>Dados e contexto do setor</h2><p>“A IA embarcada é uma das grandes apostas da indústria de smartphones. Ao executar modelos de IA no próprio aparelho, o celular pode resumir textos, sugerir respostas, interpretar imagens e até analisar o aúdio de uma ligação em tempo real para alertar sobre possíveis golpes”, explica Eduardo.</p><p>A indústria dos celulares já começou a avançar nesse sentido, mas esse tipo de recurso ainda está restrito a celulares de última geração.</p><p>O especialista em IA Otávio Lube estima dois a três anos para que parte dessas funcionalidade esteja disponível em aparelhos intermediários e mais acessíveis.</p><h2>Impactos e informações adicionais</h2><p>“Assim como aconteceu com as câmeras de alta resolução e a tecnologia 5G, os recursos de IA tendem a se popularizar à medida que os custos de produção diminuem.</p><p>A IA deverá deixar de ser um diferencial comercial para se tornar uma característica básica”.</p><p>Já a comunicação via satélite pode reduzir os chamados “pontos cegos” de cobertura, permitindo que o celular continue conectado mesmo em locais afastados, como trechos de rodovias.</p><p>No Brasil, isso já começou a acontecer, explica Eduardo Pinheiro. “A conexão via satélite já permite usar mensagens, mapas e chamadas de voz pelo WhatsApp em áreas abertas sem sinal de rede móvel”.</p><p>É o caso do Vivo Satélite, lançado no final de outubro. Segundo comunicado da empresa, o serviço é resultado de uma parceria com a Starlink Mobile.</p><p>Por enquanto, é limitado a aplicativos selecionados, mas a ideia é ampliar a oferta quando a próxima geração de rede de satélites for lançada.</p><p>“No futuro, o serviço oferecerá conectividade em alta velocidade”, afirma Stephanie Bednarek, vice-presidente de vendas da SpaceX.</p><p>Para Jadir Eduardo, do departamento de informática da Ufes, os satélites permitiriam usar a IA em qualquer lugar do mundo.</p><p>Aplicativos tendem a desaparecer Diante das inovações que começam a chegar aos smartphones, uma das principais transformações será a maneira de usar os aplicativos.</p><p>Para Stefano Levorato, cofundador da Sociedade Brasileira de Inovação e diretor nacional da Global Innovation Institute (GInI) no Brasil, eles tendem a desaparecer.</p><p>“O celular passa a funcionar a partir da intenção da pessoa, com foco no resultado que ela quer alcançar e não no caminho que precisa para chegar lá”, afirma.</p><p>Para Levorato, o movimento é semelhante ao que a IA generativa já faz nos computadores, integrando ferramentas antes separadas. “Essa mudança mexe também com a forma como as empresas de tecnologia desenvolvem seus produtos e abre uma oportunuidade de mercado grande”, destaca.</p><p>Para Jadir Eduardo Lucas, do Departamento de Informática da Universidade Federal do Espírito Santo (Ufes), o processamento ainda é um obstáculo.</p><p>Segundo ele, já existem recursos de Inteligência Artificial (IA) embarcada, mas são mais limitados que os sistemas executados em grandes servidores.</p><p>Uma IA generativa semelhante ao ChatGPT, funcionando totalmente no aparelho, ainda pode levar cerca de 20 anos para se tornar realidade.</p><p>Até lá, parte do processamento continuará remota, explica o professor, o que levanta preocupações com a privacidade, já que os dados precisam circular pela internet.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/cotidiano/ia-integrada-e-satelite-sao-o-futuro/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Nos próximos dois a três anos, a Inteligência Artificial (IA) integrada ao celular e a conexão direta com satélites devem trazer as mudanças mais perceptíveis no dia a dia. É o que afirma o especialista em tecnologia da informação Eduardo Pinheiro."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“A IA embarcada é uma das grandes apostas da indústria de smartphones. Ao executar modelos de IA no próprio aparelho, o celular pode resumir textos, sugerir respostas, interpretar imagens e até analisar o aúdio de uma ligação em tempo real para alertar sobre possíveis golpes”, explica Eduardo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A indústria dos celulares já começou a avançar nesse sentido, mas esse tipo de recurso ainda está restrito a celulares de última geração. O especialista em IA Otávio Lube estima dois a três anos para que parte dessas funcionalidade esteja disponível em aparelhos intermediários e mais acessíveis."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“Assim como aconteceu com as câmeras de alta resolução e a tecnologia 5G, os recursos de IA tendem a se popularizar à medida que os custos de produção diminuem. A IA deverá deixar de ser um diferencial comercial para se tornar uma característica básica”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "No Brasil, isso já começou a acontecer, explica Eduardo Pinheiro. “A conexão via satélite já permite usar mensagens, mapas e chamadas de voz pelo WhatsApp em áreas abertas sem sinal de rede móvel”."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/01/Santander-e-Google-abrem-cursos-gratuitos-de-IA-pa0028558400202512191753.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/ia-integrada-e-satelite-sao-o-futuro-tribunaonline-espirito-santo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "abf80b4b9254f97c",
+      "titulo": "O novo memorial dedicado às vítimas da tragédia da Chapecoense, que completa 10 anos",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/esporte/o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos/",
+      "dataFonte": "2026-11-29T22:20:27.000Z",
+      "resumoFonte": "Das 77 pessoas a bordo, 71 morreram na queda da aeronave que levava delegação para final da Copa Sul-Americana em 2016",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/Chapecoense.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "O novo memorial dedicado às vítimas da tragédia da Chapecoense, que completa 10 anos",
+        "slug": "o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos",
+        "categoria": "Esporte",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos.jpg",
+        "resumo": "Das 77 pessoas a bordo, 71 morreram na queda da aeronave que levava delegação para final da Copa Sul-Americana em 2016",
+        "conteudo": "<p>Um memorial foi inaugurado neste domingo, 29, para homenagear os 71 mortos do acidente da Chapecoense , que completa 10 anos.</p><h2>As informações principais do assunto</h2><p>Pouco antes, familiares das vítimas, sobreviventes e torcedores participaram de um culto ecumênico no átrio Daví Barela Dávi , em Chapecó .Os tributos começaram no sábado, quando foi aberta ao público a exposição Pra Sempre Lembrados e foi realizada uma vigília na Arena Condá , sede do clube alviverde.</p><p>Mais cedo, a CBF também prestou uma homenagem às vítimas. “Os dez anos do acidente aéreo da Chapecoense representam um momento de homenagear aqueles que faleceram, celebrar a vida dos sobreviventes e reforçar o compromisso de todos os agentes do futebol com a segurança e a responsabilidade. é nosso dever trabalhar para que episódios como esse jamais se repitam”, disse Samir Xaud, presidente da ntidade máxima do futebol no Brasil.</p><p>O acidente ocorreu enquanto a delegação da Chapecoense viajava para a Colômbia, onde disputaria a final da Copa Sul-Americana contra o Atlético Nacional.</p><h2>Contexto e informações complementares</h2><p>O avião da companhia aérea boliviana LaMia caiu na área montanhosa Cerro Gordo, perto de Medellín, na madrugada de 29 de novembro de 2016, no horário de Brasília.</p><p>Segundo o relatório final da Aeronáutica Civil da Colômbia, divulgado em abril de 2018, a aeronave caiu por falta de combustível.</p><p>A empresa e a tripulação, segundo o documento, estavam cientes de que o combustível não era o suficiente.</p><p>Das 77 pessoas que estavam a bordo, apenas seis sobreviveram: os jogadores Alan Ruschel, Jakson Follmann e Neto, o jornalista Rafael Henzel e os tripulantes bolivianos Ximena Suárez e Erwin Tumir.</p><p>Entre as vítimas, estavam 19 atletas, 21 jornalistas, membros da comissão técnica, dirigentes e convidados.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/esporte/o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Um memorial foi inaugurado neste domingo, 29, para homenagear os 71 mortos do acidente da Chapecoense , que completa 10 anos."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Mais cedo, a CBF também prestou uma homenagem às vítimas. “Os dez anos do acidente aéreo da Chapecoense representam um momento de homenagear aqueles que faleceram, celebrar a vida dos sobreviventes e reforçar o compromisso de todos os agentes do futebol com a segurança e a responsabilidade."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O acidente ocorreu enquanto a delegação da Chapecoense viajava para a Colômbia, onde disputaria a final da Copa Sul-Americana contra o Atlético Nacional. O avião da companhia aérea boliviana LaMia caiu na área montanhosa Cerro Gordo, perto de Medellín, na madrugada de 29 de novembro de 2016, no horário de Brasília."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Segundo o relatório final da Aeronáutica Civil da Colômbia, divulgado em abril de 2018, a aeronave caiu por falta de combustível. A empresa e a tripulação, segundo o documento, estavam cientes de que o combustível não era o suficiente."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Segundo o relatório final da Aeronáutica Civil da Colômbia, divulgado em abril de 2018, a aeronave caiu por falta de combustível. A empresa e a tripulação, segundo o documento, estavam cientes de que o combustível não era o suficiente."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/Chapecoense.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5c54b3335f9bb032",
+      "titulo": "“Rogério Marinho estava cheio de dentes contra o Supremo, mas perdeu boa parte deles”, diz integrante do STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/rogerio-marinho-estava-cheio-de-dentes-contra-o-supremo-mas-perdeu-boa-parte-deles-diz-integrante-do-stf/",
+      "dataFonte": "2026-11-29T21:08:06.000Z",
+      "resumoFonte": "Nomes do Supremo identificam divisão na oposição e articulam votos com parlamentares moderados enquanto Alcolumbre promete barrar processos",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/05/flavio-bolsonaro-rogerio-marinho.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-11-29T21:18:17.857Z",
+      "reportagem": {
+        "titulo": "“Rogério Marinho estava cheio de dentes contra o Supremo, mas perdeu boa parte deles”, diz integrante do STF",
+        "slug": "rogerio-marinho-estava-cheio-de-dentes-contra-o-supremo-mas-perdeu-boa-parte-deles-diz-int",
+        "categoria": "Justiça",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/rogerio-marinho-estava-cheio-de-dentes-contra-o-supremo-mas-perdeu-boa-parte-deles-diz-int.jpg",
+        "resumo": "Nomes do Supremo identificam divisão na oposição e articulam votos com parlamentares moderados enquanto Alcolumbre promete barrar processos",
+        "conteudo": "<p>O vácuo de comando na oposição passou a ser mapeado por integrantes do Supremo Tribunal Federal , que buscam contatos no Senado para frear investidas contra magistrados da Corte, como mostra reportagem da edição da semana de VEJA .</p><h2>O contexto da decisão judicial</h2><p>Interlocutores do tribunal elaboram listas de parlamentares rotulados como “não bolsonaristas raiz” com a intenção de negociar apoios contrários a pedidos de deposição, como o direcionado a Alexandre de Moraes .</p><p>A articulação ocorre em um momento em que a contagem a favor do impeachment é estimada em 49 votos, número inferior aos 54 necessários para aprovar a medida. Leia a reportagem completa .</p><p>Candidato à reeleição no comando do Senado, Davi Alcolumbre já deu garantias diretas ao tribunal de que não dará andamento a nenhum processo de afastamento contra integrantes da Corte.</p><h2>Detalhes e consequências do caso</h2><p>A promessa do parlamentar tranquiliza o Supremo Tribunal Federal , uma vez que o rito de análise dessas matérias passa necessariamente pela decisão do presidente da Casa.</p><p>Na avaliação dos ministros, sem a disposição da presidência em pautar os pedidos, a pressão promovida pela ala oposicionista perde força regimental.</p><p>A postura de lideranças oposicionistas passou a ser ironizada por magistrados do Supremo Tribunal Federal.</p><p>Segundo um integrante da Corte, o senador Rogério Marinho perdeu capacidade de pressão após a derrota eleitoral de Flávio Bolsonaro .</p><p>“Rogério Marinho estava cheio de dentes contra o Supremo, mas perdeu boa parte deles com a derrota do Flávio Bolsonaro. Ele não é tão cacique quanto acha que é para pressionar por qualquer impeachment.</p><p>Enquanto estiver só fazendo poesia, não incomoda”, afirmou o ministro.</p><p>Alternativa de oposição a Marinho na corrida ao Senado, Tereza Cristina aposta na moderação para tentar vencer a disputa.</p><p>Com uma filiação ao PSB no currículo, ela é uma grande admiradora de Jair Bolsonaro, mas está longe de ser uma bolsonarista raiz.</p><p>Se for eleita, diz que fará uma análise técnica dos pedidos de impeachment e não permitirá que eles interditem os trabalhos do Senado.</p><p>Tereza já recebeu declarações de apoio de expoentes do Centrão e de aliados de longa data do ex-presidente, como a senadora Damares Alves (Republicanos-DF).</p><p>Especula-se que a ex-primeira-dama Michelle Bolsonaro também prefira a candidatura dela. Leia mais na reportagem completa .</p><p>VEJA+IA: Este conteúdo foi produzido com auxílio de inteligência artificial e supervisão humana.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/rogerio-marinho-estava-cheio-de-dentes-contra-o-supremo-mas-perdeu-boa-parte-deles-diz-integrante-do-stf/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O vácuo de comando na oposição passou a ser mapeado por integrantes do Supremo Tribunal Federal , que buscam contatos no Senado para frear investidas contra magistrados da Corte, como mostra reportagem da edição da semana de VEJA ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Candidato à reeleição no comando do Senado, Davi Alcolumbre já deu garantias diretas ao tribunal de que não dará andamento a nenhum processo de afastamento contra integrantes da Corte. A promessa do parlamentar tranquiliza o Supremo Tribunal Federal , uma vez que o rito de análise dessas matérias passa necessariamente pela decisão do presidente da Casa."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A postura de lideranças oposicionistas passou a ser ironizada por magistrados do Supremo Tribunal Federal. Segundo um integrante da Corte, o senador Rogério Marinho perdeu capacidade de pressão após a derrota eleitoral de Flávio Bolsonaro . “Rogério Marinho estava cheio de dentes contra o Supremo, mas perdeu boa parte deles com a derrota do Flávio Bolsonaro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Alternativa de oposição a Marinho na corrida ao Senado, Tereza Cristina aposta na moderação para tentar vencer a disputa. Com uma filiação ao PSB no currículo, ela é uma grande admiradora de Jair Bolsonaro, mas está longe de ser uma bolsonarista raiz."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "VEJA+IA: Este conteúdo foi produzido com auxílio de inteligência artificial e supervisão humana."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/05/flavio-bolsonaro-rogerio-marinho.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/rogerio-marinho-estava-cheio-de-dentes-contra-o-supremo-mas-perdeu-boa-parte-deles-diz-int.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "66230addb78cd977",
+      "titulo": "Partido Popular vence eleições na Espanha e encerra oito anos de governo socialista",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/mundo/partido-popular-vence-eleicoes-na-espanha-e-encerra-oito-anos-de-governo-socialista/",
+      "dataFonte": "2026-11-29T22:36:46.000Z",
+      "resumoFonte": "As eleições deste ano na Espanha ficaram marcadas por registrar a maior participação popular da história. Com quase todas as urnas apuradas, as bancadas do Partido Popular (PP) e do Vox — ambos de direita — somam mais de 180 cadeiras, número que supera os 176 assentos necessários para a maioria absoluta no Congresso. Liderado por Alberto Núñez…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Eleicao-na-Espanha-910x568.jpg.webp",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "Partido Popular vence eleições na Espanha e encerra oito anos de governo socialista",
+        "slug": "partido-popular-vence-eleicoes-na-espanha-e-encerra-oito-anos-de-governo-socialista",
+        "categoria": "Política Nacional",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/partido-popular-vence-eleicoes-na-espanha-e-encerra-oito-anos-de-governo-socialista.jpg",
+        "resumo": "Liderado por Alberto Núñez Feijóo, o PP declarou vitória quando tinha mais de 70% dos votos apurados",
+        "conteudo": "<p>As eleições na Espanha, realizadas neste domingo, 29, registraram a maior participação popular da história.</p><h2>O contexto do cenário político</h2><p>O Partido Popular (PP), liderado por Alberto Núñez Feijóo, e o Vox, ambos de direita, conquistaram mais de 180 cadeiras, superando a maioria absoluta de 176 no Congresso.</p><p>O PP declarou vitória com mais de 70% dos votos apurados, enquanto o atual primeiro-ministro Pedro Sánchez, do Partido Socialista Operário Espanhol (PSOE), enfrenta desgaste após oito anos</p><p>As eleições deste ano na Espanha ficaram marcadas por registrar a maior participação popular da história.</p><h2>Informações e repercussões do episódio</h2><p>Com quase todas as urnas apuradas, as bancadas do Partido Popular (PP) e do Vox — ambos de direita — somam mais de 180 cadeiras, número que supera os 176 assentos necessários para a maioria absoluta no Congresso.</p><p>Liderado por Alberto Núñez Feijóo, o PP declarou vitória quando tinha mais de 70% dos votos apurados. “Alberto Núñez Feijóo será o próximo primeiro-ministro da Espanha”, escreveu o partido nas redes sociais.</p><p>A apuração aponta para um desgaste de Pedro Sánchez, atual primeiro-ministro. A votação deste domingo, 29, põe fim a uma gestão de oito anos do Partido Socialista Operário Espanhol (PSOE).</p><p>Sánchez, que já enfrentava uma queda de popularidade em meio a acusações de corrupção e outros problemas no governo, passou a ser chamado de “traidor da pátria” por críticos da política migratória.</p><p>A despeito de o voto na Espanha não ser obrigatório, às 14h (horário de Brasília), a participação eleitoral estava com 68%, de acordo com dados do Ministério do Interior.</p><p>“A Espanha precisa de mudanças e, dentre as opções disponíveis — e levando em conta meus valores e ética pessoais — acredito que o PP seja a escolha mais sensata”, disse Angela Pastor, uma profissional de TI de 53 anos de Madri.</p><p>Apesar de o PP ter sido o partido mais votado, a vitória de hoje deve-se muito ao Vox, que aumentou sua bancada de 33 para 50 deputados.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/mundo/partido-popular-vence-eleicoes-na-espanha-e-encerra-oito-anos-de-governo-socialista/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "As eleições na Espanha, realizadas neste domingo, 29, registraram a maior participação popular da história. O Partido Popular (PP), liderado por Alberto Núñez Feijóo, e o Vox, ambos de direita, conquistaram mais de 180 cadeiras, superando a maioria absoluta de 176 no Congresso."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "As eleições deste ano na Espanha ficaram marcadas por registrar a maior participação popular da história. Com quase todas as urnas apuradas, as bancadas do Partido Popular (PP) e do Vox — ambos de direita — somam mais de 180 cadeiras, número que supera os 176 assentos necessários para a maioria absoluta no Congresso."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Liderado por Alberto Núñez Feijóo, o PP declarou vitória quando tinha mais de 70% dos votos apurados. “Alberto Núñez Feijóo será o próximo primeiro-ministro da Espanha”, escreveu o partido nas redes sociais."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A apuração aponta para um desgaste de Pedro Sánchez, atual primeiro-ministro. A votação deste domingo, 29, põe fim a uma gestão de oito anos do Partido Socialista Operário Espanhol (PSOE)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Sánchez, que já enfrentava uma queda de popularidade em meio a acusações de corrupção e outros problemas no governo, passou a ser chamado de “traidor da pátria” por críticos da política migratória."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Eleicao-na-Espanha-910x568.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/partido-popular-vence-eleicoes-na-espanha-e-encerra-oito-anos-de-governo-socialista.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4a2237dde997fa3c",
+      "titulo": "Bolsonaro evolui de dieta cremosa para pastosa, mas segue sem previsão de alta",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/bolsonaro-evolui-de-dieta-cremosa-para-pastosa-mas-segue-sem-previsao-de-alta/",
+      "dataFonte": "2026-11-29T23:10:11.000Z",
+      "resumoFonte": "O ex-presidente está internado desde 20 de novembro com diagnóstico de broncopneumonia e obstrução instestinal",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/03/fta20250306054.jpg?w=997&h=617&crop=1",
+      "descobertaEm": "2026-11-29T23:18:53.926Z"
+    },
+    {
+      "id": "d948705d9f65d5a6",
+      "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
+      "dataFonte": "2026-11-29T22:57:45.000Z",
+      "resumoFonte": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2023/10/ValdemarCostaNeto-PartidoLiberal-PF-JairBolsonaro-PoderEntrevista-55-scaled.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+        "slug": "valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula",
+        "categoria": "Política Nacional",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula.jpg",
+        "resumo": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro.",
+        "conteudo": "<p>Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro</p><h2>O contexto do cenário político</h2><p>O presidente do PL, Valdemar Costa Neto , afirmou em nota na noite deste domingo (29.nov.2026) que cancelou o encontro que teria com o presidente Luiz Inácio Lula da Silva (PT), na 3ª feira (1º.dez).</p><p>Valdemar afirmou que concordou em abrir um canal de diálogo com Lula, mas que “notícias divulgadas por integrantes do próprio Partido dos Trabalhadores estão distorcendo o propósito dessa iniciativa e atribuindo a ela um significado político que jamais existiu” .</p><p>No sábado (28.nov), Valdemar disse que a conversa com Lula seria para tratar da anistia aos presos do 8 de Janeiro.</p><h2>Informações e repercussões do episódio</h2><p>Neste domingo (29.nov), veículos de mídia informaram que, de acordo com o presidente do PT, Edinho Silva , Valdemar disse que cerca de 30 congressistas do PL poderia votar a favor dos interesses do governo na Câmara.</p><p>Ao Poder360 , Valdemar negou ter oferecido qualquer apoio a Lula. Declarou que iria ouvir primeiro o presidente, e depois conversar com deputados e senadores do PL.</p><p>“Com o objetivo de buscar uma solução definitiva para a questão da anistia aos presos políticos, concordei em abrir um canal de diálogo com o presidente Luiz Inácio Lula da Silva.</p><p>“Entretanto, notícias divulgadas por integrantes do próprio Partido dos Trabalhadores estão distorcendo o propósito dessa iniciativa e atribuindo a ela um significado político que jamais existiu.</p><p>“É preciso deixar absolutamente claro: o Partido Liberal é oposição a este governo e continuará sendo. Nenhum deputado do PL fará parte da base deste governo. Não integraremos sua base e não abriremos mão de nossas convicções.</p><p>“A eventual conversa teria um único objetivo: discutir caminhos para resolver a questão da anistia.</p><p>“Defendemos que seja feita justiça àqueles que, em nosso entendimento, estão presos injustamente, incluindo o presidente Jair Bolsonaro e todos os demais envolvidos nesse processo.</p><p>“A história brasileira já conheceu outros momentos de anistia. O próprio Lula foi anistiado em abril de 1993. Não podemos aceitar que esse direito seja tratado de maneira diferente agora.</p><p>“Diante da distorção deliberada do propósito da reunião, decidi cancelar o encontro com o presidente Lula.</p><p>“O Partido Liberal não abre mão da anistia e continuará trabalhando incansavelmente por ela.</p><p>“Nossa oposição ao governo é inegociável. Nossa luta pela anistia também.</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O presidente do PL, Valdemar Costa Neto , afirmou em nota na noite deste domingo (29.nov.2026) que cancelou o encontro que teria com o presidente Luiz Inácio Lula da Silva (PT), na 3ª feira (1º.dez)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Valdemar afirmou que concordou em abrir um canal de diálogo com Lula, mas que “notícias divulgadas por integrantes do próprio Partido dos Trabalhadores estão distorcendo o propósito dessa iniciativa e atribuindo a ela um significado político que jamais existiu” ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "No sábado (28.nov), Valdemar disse que a conversa com Lula seria para tratar da anistia aos presos do 8 de Janeiro."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Neste domingo (29.nov), veículos de mídia informaram que, de acordo com o presidente do PT, Edinho Silva , Valdemar disse que cerca de 30 congressistas do PL poderia votar a favor dos interesses do governo na Câmara."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/10/ValdemarCostaNeto-PartidoLiberal-PF-JairBolsonaro-PoderEntrevista-55-scaled.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "c67af10d7cad5cc2",
+      "titulo": "Hospital divulga novo boletim de Jair Bolsonaro neste domingo (29/11)",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/hospital-divulga-novo-boletim-medico-de-jair-bolsonaro-neste-domingo-29",
+      "dataFonte": "2026-11-29T22:57:31.000Z",
+      "resumoFonte": "Ex-presidente está internado na UTI do DF Star desde 20 de novembro com o diagnóstico de suboclusão intestinal e broncopneumonia",
+      "imagem": "https://i.metroimg.com/-ILTRptT3aUVdYtypADvb_MepxfKoaNDzeDMn8MeW0M/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/Ex-presidente-Jair-Bolsonaro-acompanhado-de-autoridades-concede-coletiva-de-imprensa-no-aeroporto-de-Brasilia-Metropoles-3-1.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z"
+    },
+    {
+      "id": "c13e92caa3de381a",
+      "titulo": "‘É uma noite triste para nosso país’, diz Sánchez após derrota eleitoral na Espanha",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/e-uma-noite-triste-para-nosso-pais-diz-sanchez-apos-derrota-eleitoral-na-espanha/",
+      "dataFonte": "2026-11-29T22:56:33.000Z",
+      "resumoFonte": "Com 98,86% dos votos apurados, o PP, a UPN e o Vax conquistaram um total de 186 cadeiras no Congresso",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/05/00841aba3b21528b87b102618b942b4e6d8a9e75.jpg?w=1000&h=625&crop=1",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "‘É uma noite triste para nosso país’, diz Sánchez após derrota eleitoral na Espanha",
+        "slug": "e-uma-noite-triste-para-nosso-pais-diz-sanchez-apos-derrota-eleitoral-na-espanha",
+        "categoria": "Política Nacional",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/e-uma-noite-triste-para-nosso-pais-diz-sanchez-apos-derrota-eleitoral-na-espanha.jpg",
+        "resumo": "Com 98,86% dos votos apurados, o PP, a UPN e o Vax conquistaram um total de 186 cadeiras no Congresso",
+        "conteudo": "<p>O primeiro-ministro da Espanha, Pedro Sánchez , lamentou neste domingo (29) a derrota de sua legenda, o Partido Socialista Operário Espanhol (PSOE) , na eleição parlamentar antecipada da Espanha. Em declaração, o premiê afirmou ser “uma noite triste para o país” .</p><h2>O contexto do cenário político</h2><p>Sánchez disse querer “reivindicar a esperança” apesar do resultado. Segundo o premiê, o PSOE continuará a resistir .</p><p>“Creio que fizemos uma grande campanha, mas, lamentavelmente, não atingimos os nossos objetivos que tínhamos proposto de reeditar um governo progressista”, declarou.</p><p>Sánchez acrescentou que o “movimento progressista não foi suficientemente forte” para superar o bloco direitista. “É nosso dever democrático reconhecer [o resultado].</p><h2>Informações e repercussões do episódio</h2><p>Nós, por confiarmos em nossas instituições e em seus trabalhadores, reconhecemos e aceitamos o resultado das eleições. Sem suspeitas, artimanhas ou teorias da conspiração”, afirmou.</p><p>O premiê contou que ligou para o líder do Partido Popular (PP), Alberto Núñez Feijóo, para felicitá-lo pelo resultado das eleições. Disse também reconhecer a vitória da legenda de centro-direita.</p><p>Com 99,09% dos votos apurados, a coligação composta pelo PP e pela União do Povo Navarro (UPN) conquistou 134 cadeiras das 350 em disputa no Congresso . O PSOE levou 116 assentos . O partido de extrema-direita Vox, liderado por Santiago Abascal , obteve 52.</p><p>Para formar um governo com maioria absoluta, o partido precisa ter, ao menos, 176 cadeiras . A expectativa é de que o Vox se una ao PP-UPN . Caso a aliança se confirme, o bloco terá 186 assentos , o que viabiliza a escolha de Feijóo como próximo premiê da Espanha.</p><p>No entanto, em 2023, nas últimas eleições, o PP venceu, mas não conseguiu formar maioria para o Congresso , o que levou o PSOE a continuar no poder. Sánchez lidera o governo espanhol desde 2018 , quando substituiu o direitista Mariano Rajoy Brey.</p><p>Ao contrário de 2023, em que Sánchez conseguiu formar maioria, o cenário em 2026 é diferente, já que o líder chega enfraquecido por vários escândalos e processos judiciais envolvendo pessoas em seu entorno, inclusive sua esposa, Begoña Gómez.</p><p>Ela foi investigada por suposta corrupção e tráfico de influência.</p><p>Líder conservador, de 65 anos, que se destaca por seu perfil pragmático , Feijóo quer um cenário diferente de 2023, quando sofreu um duro revés nas eleições ao não conseguir formar maioria no Congresso .</p><p>Depois de dominar por mais de uma década a política da região noroeste da Galícia, ele agora quer Moncloa.</p><p>“Estou pronto”, repete constantemente Feijóo. Inicialmente muito crítico em relação à legenda de Abascal, o líder do PP suavizou a sua posição e assegurou que respeitará o veredicto das urnas , o que deixa a porta aberta para um eventual acordo, já que sem ele, não deve conseguir, mais uma vez, formar um governo.</p><p>Uma mudança no governo espanhol, que passaria a ser de direita, pode afetar a relação com o Brasil .</p><p>Segundo especialistas ouvidos pela Jovem Pan , o impacto não teria tanta relação com o âmbito comercial, entretanto, estaria mais associado à diminuição do presidente Luiz Inácio Lula da Silva (PT) no cenário internacional .</p><p>O especialista cita como exemplo casos na Itália, com a ex-deputada Carla Zambelli, e nos Estados Unidos, nos quais os países não concordaram com as decisões brasileiras por considerarem arbitrárias.</p><p>Para Kai Enno Lehmann, professor associado do Instituto de Relações Internacionais da Universidade de São Paulo (USP), o Brasil não seria prioridade após a mudança de governo na Espanha .</p><p>Segundo o especialista, a União Europeia teria impacto mais imediato, já que os espanhóis devem priorizar mais assuntos internos.</p><p>A eleição foi antecipada por Sánchez em outubro . O pleito ocorre em um momento delicado da Espanha, que enfrentou, recentemente, a primeira greve geral em 14 anos .</p><p>Manifestantes cobraram medidas para conter o alto custo de vida e pediram soluções para a crise de moradia e para a alta da imigração no país , tendo Ceuta como foco principal.</p><p>Ao todo, mais de 70 mil pessoas entraram a nado ou a pé na cidade autônoma localizada no norte da África.</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/e-uma-noite-triste-para-nosso-pais-diz-sanchez-apos-derrota-eleitoral-na-espanha/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O primeiro-ministro da Espanha, Pedro Sánchez , lamentou neste domingo (29) a derrota de sua legenda, o Partido Socialista Operário Espanhol (PSOE) , na eleição parlamentar antecipada da Espanha. Em declaração, o premiê afirmou ser “uma noite triste para o país” ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Sánchez disse querer “reivindicar a esperança” apesar do resultado. Segundo o premiê, o PSOE continuará a resistir ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Creio que fizemos uma grande campanha, mas, lamentavelmente, não atingimos os nossos objetivos que tínhamos proposto de reeditar um governo progressista”, declarou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Sánchez acrescentou que o “movimento progressista não foi suficientemente forte” para superar o bloco direitista. “É nosso dever democrático reconhecer [o resultado]. Nós, por confiarmos em nossas instituições e em seus trabalhadores, reconhecemos e aceitamos o resultado das eleições. Sem suspeitas, artimanhas ou teorias da conspiração”, afirmou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O premiê contou que ligou para o líder do Partido Popular (PP), Alberto Núñez Feijóo, para felicitá-lo pelo resultado das eleições. Disse também reconhecer a vitória da legenda de centro-direita."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/05/00841aba3b21528b87b102618b942b4e6d8a9e75.jpg?w=1000&h=625&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/e-uma-noite-triste-para-nosso-pais-diz-sanchez-apos-derrota-eleitoral-na-espanha.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "e35faa1548e7749f",
+      "titulo": "Bolsonaro tem melhora clínica, mas segue sem previsão de alta hospitalar",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "UOL Notícias",
+      "urlFonte": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/bolsonaro-tem-melhora-clinica-mas-segue-sem-previsao-de-alta-hospitalar.ghtm",
+      "dataFonte": "2026-11-29T22:55:05.000Z",
+      "resumoFonte": "O ex-presidente Jair Bolsonaro (PL) apresentou \"boa evolução\" clínica, mas continua sem previsão de alta hospitalar, segundo novo boletim médico divulgado na noite de hoje.",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Jair_Bolsonaro_2022.jpg/800px-Jair_Bolsonaro_2022.jpg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z"
+    },
+    {
+      "id": "9010d0a59a04d6a0",
+      "titulo": "Lindbergh critica “silenciamento” de divergências sobre ajuste fiscal",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
+      "dataFonte": "2026-11-29T22:46:08.000Z",
+      "resumoFonte": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/lindbergh-farias-vinicius-loures-camara-deputados-23nov2026-1200x675.jpeg",
+      "descobertaEm": "2026-11-29T23:18:53.926Z",
+      "reportagem": {
+        "titulo": "Lindbergh critica \"silenciamento\" de divergências sobre ajuste fiscal",
+        "slug": "lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal",
+        "categoria": "Economia",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal.jpg",
+        "resumo": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia.",
+        "conteudo": "<p>Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia</p><h2>Dados e contexto do setor</h2><p>O deputado federal Lindbergh Farias (PT-RJ) publicou , neste domingo (29.nov.2026), um vídeo em defesa do direito ao debate interno no campo progressista sobre os rumos da economia e criticou o que classificou como uma “tentativa de interdição” das discussões em torno do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), aprovado em 24 de novembro .</p><p>Em sua declaração, o congressista afirmou estar impressionado com o nível de algumas críticas direcionadas a quem questiona o pacote de ajustes.</p><p>Ele citou o caso da deputada federal eleita Ana Elisa (PT-MG), alvo depois de declarar oposição permanente ao neoliberalismo, e afirmou que a pluralidade de ideias é um pilar histórico da esquerda.</p><h2>Impactos e informações adicionais</h2><p>“Sempre tive orgulho de ser de esquerda pela cultura democrática, pelo debate de ideias. Vou me insurgir violentamente contra essa tentativa que estão fazendo de interdição do debate” , afirmou.</p><p>Lindbergh mencionou também seu voto durante o 2º mandato da ex-presidente Dilma Rousseff (PT) contra o pacote de ajuste fiscal conduzido pelo então ministro da Fazenda, Joaquim Levy. Lindbergh, então senador, disse ter ficado isolado na bancada.</p><p>“Ninguém é infalível. Não existe um presidente da República ou um ministro da Fazenda que acerte sempre. Por que eu teria que me submeter ao Levy se eu achava que aquilo estava errado? Como se os tecnocratas da área da Fazenda sempre soubessem de tudo” , afirmou.</p><p>No ajuste de Lula aprovado em 24 de novembro, Lindbergh foi um dos 5 deputados que se abstiveram da proposta . Outros 10 votaram pela obstrução.</p><p>Para aprofundar a discussão sobre um projeto alternativo de desenvolvimento nacional e contrapor as medidas de austeridade, Lindbergh anunciou o início de uma série de vídeos em seus canais, programada para começar na 2ª feira (30.nov).</p><p>O 1º episódio será dedicado justamente a analisar os impactos políticos e econômicos do ajuste fiscal de 2015.</p><p>O deputado federal Lindbergh Farias (PT-RJ) publicou , neste domingo (29.nov.2026), um vídeo em defesa do direito ao debate interno no campo progressista sobre os rumos da economia e criticou o que classificou como uma</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O deputado federal Lindbergh Farias (PT-RJ) publicou , neste domingo (29.nov.2026), um vídeo em defesa do direito ao debate interno no campo progressista sobre os rumos da economia e criticou o que classificou como uma “tentativa de interdição” das discussões em torno do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), aprovado em 24 de novembro ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em sua declaração, o congressista afirmou estar impressionado com o nível de algumas críticas direcionadas a quem questiona o pacote de ajustes. Ele citou o caso da deputada federal eleita Ana Elisa (PT-MG), alvo depois de declarar oposição permanente ao neoliberalismo, e afirmou que a pluralidade de ideias é um pilar histórico da esquerda."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“Sempre tive orgulho de ser de esquerda pela cultura democrática, pelo debate de ideias. Vou me insurgir violentamente contra essa tentativa que estão fazendo de interdição do debate” , afirmou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Lindbergh mencionou também seu voto durante o 2º mandato da ex-presidente Dilma Rousseff (PT) contra o pacote de ajuste fiscal conduzido pelo então ministro da Fazenda, Joaquim Levy. Lindbergh, então senador, disse ter ficado isolado na bancada."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/lindbergh-farias-vinicius-loures-camara-deputados-23nov2026-1200x675.jpeg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "2bc3cc204cf034d9",
+      "titulo": "Corinthians x Grêmio hoje: onde assistir ao vivo e escalações",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/corinthians-x-gremio-hoje-escalacoes-29-11-2026/",
+      "dataFonte": "2026-11-29T21:00:51.000Z",
+      "resumoFonte": "Corinthians x Grêmio começa às 18h30 (de Brasília) neste domingo (29), na Neo Química Arena, em São Paulo, pela 37ª rodada do Campeonato Brasileiro de 2026.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/corinthians-x-gremio-1492473.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-11-29T21:18:17.857Z",
+      "reportagem": {
+        "titulo": "Corinthians x Grêmio hoje: onde assistir ao vivo e escalações",
+        "slug": "corinthians-x-gremio-hoje-onde-assistir-ao-vivo-e-escalacoes",
+        "categoria": "Esporte",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/corinthians-x-gremio-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "resumo": "Corinthians x Grêmio começa às 18h30 (de Brasília) neste domingo (29), na Neo Química Arena, em São Paulo, pela 37ª rodada do Campeonato Brasileiro de 2026.",
+        "conteudo": "<p>Corinthians x Grêmio começa às 18h30 (de Brasília) neste domingo (29), na Neo Química Arena, em São Paulo, pela 37ª rodada do Campeonato Brasileiro de 2026.</p><h2>As informações principais do assunto</h2><p>Corinthians x Grêmio passa ao vivo em Prime Video (streaming), Premiere (pay-per-view) e Globoplay (streaming). Também dá para acompanhar pela Jovem Pan, no canal Jovem Pan Esportes, no YouTube.</p><p>Corinthians (4-2-3-1): Hugo Souza; Matheuzinho, André Ramalho, Gustavo Henrique, F. Angileri; A. Carrillo, Breno, Kaio César, M. Depay, Matheus Bidu; Yuri Alberto. Técnico: C. Seedorf.</p><p>São três mudanças em relação ao último jogo, empate em 1 a 1 com o Atlético-MG. Entram André Ramalho, Carrillo e Yuri Alberto. Saem Joao Pedro, Raniele e Vitinho. A formação é a mesma, 4-2-3-1.</p><h2>Contexto e informações complementares</h2><p>Grêmio (3-4-3): Weverton; Gustavo Martins, F. Balbuena, Wallace; João Pedro, Dodi, M. Villasanti, Marlon; C. Pavón, Carlos Vinícius, F. Amuzu. Técnico: Renato Gaúcho.</p><p>São três mudanças em relação ao último jogo, vitória por 2 a 0 sobre o Santos. Entram Gustavo Martins, Balbuena e João Pedro. Saem Diego Caito, Walter Kannemann e Noriega. A formação passa de 4-1-4-1 para 3-4-3.</p><p>O Corinthians chega para o duelo na 15ª colocação, com 41 pontos. Na última partida, o time empatou com o Atlético-MG em 1 a 1. O time acumula duas vitórias, dois empates e uma derrota nos últimos cinco jogos da competição.</p><p>O Grêmio, por sua vez, ocupa a 16ª posição, com 41 pontos em 36 jogos, na zona de classificação para a Libertadores. No último compromisso, o time venceu o Santos por 2 a 0. O desempenho recente na competição soma três vitórias, um empate e uma derrota em cinco partidas.</p><p>Veja também o guia completo de Corinthians x Grêmio</p><p>Matéria produzida automaticamente com dados da partida.</p><p>‘Rebaixamento não passa pela minha cabeça’, diz presidente eleito do Corinthians</p><p>Corinthians x Grêmio: onde assistir ao vivo, horário e escalações</p><p>Saiba onde assistir, horário e local do jogo pelo Brasileirão</p><p>Com gol de Neymar da Silva Santos Júnior, Santos derrota o Vitória por 3 a 2</p><p>Internacional x Red Bull Bragantino hoje: onde assistir ao vivo e escalações</p><p>Bayer Leverkusen vira sobre o Borussia Dortmund e vence por 2 a 1</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/corinthians-x-gremio-hoje-escalacoes-29-11-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Corinthians x Grêmio começa às 18h30 (de Brasília) neste domingo (29), na Neo Química Arena, em São Paulo, pela 37ª rodada do Campeonato Brasileiro de 2026."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Corinthians x Grêmio passa ao vivo em Prime Video (streaming), Premiere (pay-per-view) e Globoplay (streaming). Também dá para acompanhar pela Jovem Pan, no canal Jovem Pan Esportes, no YouTube."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Corinthians (4-2-3-1): Hugo Souza; Matheuzinho, André Ramalho, Gustavo Henrique, F. Angileri; A. Carrillo, Breno, Kaio César, M. Depay, Matheus Bidu; Yuri Alberto. Técnico: C. Seedorf."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "São três mudanças em relação ao último jogo, empate em 1 a 1 com o Atlético-MG. Entram André Ramalho, Carrillo e Yuri Alberto. Saem Joao Pedro, Raniele e Vitinho. A formação é a mesma, 4-2-3-1."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Grêmio (3-4-3): Weverton; Gustavo Martins, F. Balbuena, Wallace; João Pedro, Dodi, M. Villasanti, Marlon; C. Pavón, Carlos Vinícius, F. Amuzu. Técnico: Renato Gaúcho."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/corinthians-x-gremio-1492473.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/corinthians-x-gremio-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -130,8 +775,8 @@
         "categoria": "Política Nacional",
         "data": "2026-11-29",
         "imagem": "https://noticiaes.com.br/imagens/lapis/espanha-pp-upn-e-vox-obtem-maioria-no-congresso-e-abrem-caminho-para-feijoo-ser-premie.jpg",
-        "resumo": "Com 95,50% dos votos apurados, as legendas conquistaram um total de 187 cadeiras na câmara baixa",
-        "conteudo": "<p>A coligação formada pelo Partido Popular (PP) , de Alberto Núñez Feijóo , e pela União do Povo Navarro (UPN) venceu neste domingo (29) as eleições parlamentares antecipadas da Espanha. O pleito define o próximo primeiro-ministro do país.</p><h2>O contexto do cenário político</h2><p>Com 95,50% dos votos apurados, o PP e a UPN conquistaram 135 cadeiras das 350 em disputa no Congresso . A legenda do primeiro-ministro Pedro Sánchez, o Partido Socialista Operário Espanhol (PSOE), levou 115 assentos .</p><p>O partido de extrema-direita Vox, liderado por Santiago Abascal , obteve 52.</p><p>Para formar um governo com maioria absoluta, o partido precisa ter, ao menos, 176 cadeiras . A expectativa é de que o Vox se una ao PP-UPN . Caso a aliança se confirme, o bloco terá 187 assentos , o que viabiliza a escolha de Feijóo como próximo premiê da Espanha.</p><h2>Informações e repercussões do episódio</h2><p>No entanto, em 2023, nas últimas eleições, o PP venceu, mas não conseguiu formar maioria para o Congresso , o que levou o PSOE a continuar no poder. Sánchez lidera o governo espanhol desde 2018 , quando substituiu o direitista Mariano Rajoy Brey.</p><p>Ao contrário de 2023, em que Sánchez conseguiu formar maioria, o cenário em 2026 é diferente, já que o líder chega enfraquecido por vários escândalos e processos judiciais envolvendo pessoas em seu entorno, inclusive sua esposa, Begoña Gómez.</p><p>Ela foi investigada por suposta corrupção e tráfico de influência.</p><p>Líder conservador, de 65 anos, que se destaca por seu perfil pragmático , Feijóo quer um cenário diferente de 2023, quando sofreu um duro revés nas eleições ao não conseguir formar maioria no Congresso .</p><p>Depois de dominar por mais de uma década a política da região noroeste da Galícia, ele agora quer Moncloa.</p><p>“Estou pronto”, repete constantemente Feijóo. Inicialmente muito crítico em relação à legenda de Abascal, o líder do PP suavizou a sua posição e assegurou que respeitará o veredicto das urnas , o que deixa a porta aberta para um eventual acordo, já que sem ele, não deve conseguir, mais uma vez, formar um governo.</p><p>Uma mudança no governo espanhol, que passaria a ser de direita, pode afetar a relação com o Brasil .</p><p>Segundo especialistas ouvidos pela Jovem Pan , o impacto não teria tanta relação com o âmbito comercial, entretanto, estaria mais associado à diminuição do presidente Luiz Inácio Lula da Silva (PT) no cenário internacional .</p><p>O especialista cita como exemplo casos na Itália, com a ex-deputada Carla Zambelli, e nos Estados Unidos, nos quais os países não concordaram com as decisões brasileiras por considerarem arbitrárias.</p><p>Para Kai Enno Lehmann, professor associado do Instituto de Relações Internacionais da Universidade de São Paulo (USP), o Brasil não seria prioridade após a mudança de governo na Espanha .</p><p>Segundo o especialista, a União Europeia teria impacto mais imediato, já que os espanhóis devem priorizar mais assuntos internos.</p><p>A eleição foi antecipada por Sánchez em outubro . O pleito ocorre em um momento delicado da Espanha, que enfrentou, recentemente, a primeira greve geral em 14 anos .</p><p>Manifestantes cobraram medidas para conter o alto custo de vida e pediram soluções para a crise de moradia e para a alta da imigração no país , tendo Ceuta como foco principal.</p><p>Ao todo, mais de 70 mil pessoas entraram a nado ou a pé na cidade autônoma localizada no norte da África.</p><p>Diferente das eleições no Brasil, em que se vota em um candidato, na Espanha, a votação é em um partido. O país é regido por uma monarquia parlamentar . Dessa forma, a legenda que conquistar a maioria no Congresso aponta um representante para ser o presidente de governo .</p><p>Ou seja, há o rei Filipe VI, que exerce funções simbólicas e constitucionais . O Poder Executivo é composto pelo presidente do Governo (primeiro-ministro) e pelo Conselho de Ministros , sendo os responsáveis pela administração do país .</p><p>Com 95,50% dos votos apurados, as legendas conquistaram um total de 187 cadeiras na câmara baixa</p><p>Quem é Alberto Núñez Feijóo, líder da direita espanhola que ameaça Sánchez e lidera pesquisas</p>",
+        "resumo": "Com 99,09% dos votos apurados, as legendas conquistaram um total de 186 cadeiras na câmara baixa",
+        "conteudo": "<p>A coligação formada pelo Partido Popular (PP) , de Alberto Núñez Feijóo , e pela União do Povo Navarro (UPN) venceu neste domingo (29) as eleições parlamentares antecipadas da Espanha. O pleito define o próximo primeiro-ministro do país.</p><h2>O contexto do cenário político</h2><p>Com 99,09% dos votos apurados, o PP e a UPN conquistaram 134 cadeiras das 350 em disputa no Congresso . A legenda do primeiro-ministro Pedro Sánchez, o Partido Socialista Operário Espanhol (PSOE), levou 116 assentos .</p><p>O partido de extrema-direita Vox, liderado por Santiago Abascal , obteve 52.</p><p>Para formar um governo com maioria absoluta, o partido precisa ter, ao menos, 176 cadeiras . A expectativa é de que o Vox se una ao PP-UPN . Caso a aliança se confirme, o bloco terá 186 assentos , o que viabiliza a escolha de Feijóo como próximo premiê da Espanha.</p><h2>Informações e repercussões do episódio</h2><p>No entanto, em 2023, nas últimas eleições, o PP venceu, mas não conseguiu formar maioria para o Congresso , o que levou o PSOE a continuar no poder. Sánchez lidera o governo espanhol desde 2018 , quando substituiu o direitista Mariano Rajoy Brey.</p><p>Ao contrário de 2023, em que Sánchez conseguiu formar maioria, o cenário em 2026 é diferente, já que o líder chega enfraquecido por vários escândalos e processos judiciais envolvendo pessoas em seu entorno, inclusive sua esposa, Begoña Gómez.</p><p>Ela foi investigada por suposta corrupção e tráfico de influência.</p><p>Líder conservador, de 65 anos, que se destaca por seu perfil pragmático , Feijóo quer um cenário diferente de 2023, quando sofreu um duro revés nas eleições ao não conseguir formar maioria no Congresso .</p><p>Depois de dominar por mais de uma década a política da região noroeste da Galícia, ele agora quer Moncloa.</p><p>“Estou pronto”, repete constantemente Feijóo. Inicialmente muito crítico em relação à legenda de Abascal, o líder do PP suavizou a sua posição e assegurou que respeitará o veredicto das urnas , o que deixa a porta aberta para um eventual acordo, já que sem ele, não deve conseguir, mais uma vez, formar um governo.</p><p>Uma mudança no governo espanhol, que passaria a ser de direita, pode afetar a relação com o Brasil .</p><p>Segundo especialistas ouvidos pela Jovem Pan , o impacto não teria tanta relação com o âmbito comercial, entretanto, estaria mais associado à diminuição do presidente Luiz Inácio Lula da Silva (PT) no cenário internacional .</p><p>O especialista cita como exemplo casos na Itália, com a ex-deputada Carla Zambelli, e nos Estados Unidos, nos quais os países não concordaram com as decisões brasileiras por considerarem arbitrárias.</p><p>Para Kai Enno Lehmann, professor associado do Instituto de Relações Internacionais da Universidade de São Paulo (USP), o Brasil não seria prioridade após a mudança de governo na Espanha .</p><p>Segundo o especialista, a União Europeia teria impacto mais imediato, já que os espanhóis devem priorizar mais assuntos internos.</p><p>A eleição foi antecipada por Sánchez em outubro . O pleito ocorre em um momento delicado da Espanha, que enfrentou, recentemente, a primeira greve geral em 14 anos .</p><p>Manifestantes cobraram medidas para conter o alto custo de vida e pediram soluções para a crise de moradia e para a alta da imigração no país , tendo Ceuta como foco principal.</p><p>Ao todo, mais de 70 mil pessoas entraram a nado ou a pé na cidade autônoma localizada no norte da África.</p><p>Diferente das eleições no Brasil, em que se vota em um candidato, na Espanha, a votação é em um partido. O país é regido por uma monarquia parlamentar . Dessa forma, a legenda que conquistar a maioria no Congresso aponta um representante para ser o presidente de governo .</p><p>Ou seja, há o rei Filipe VI, que exerce funções simbólicas e constitucionais . O Poder Executivo é composto pelo presidente do Governo (primeiro-ministro) e pelo Conselho de Ministros , sendo os responsáveis pela administração do país .</p><p>Com 99,09% dos votos apurados, as legendas conquistaram um total de 186 cadeiras na câmara baixa</p><p>Quem é Alberto Núñez Feijóo, líder da direita espanhola que ameaça Sánchez e lidera pesquisas</p>",
         "fonteNome": "Jovem Pan - Feed",
         "fonteUrl": "https://jovempan.com.br/mundo/espanha-pp-upn-e-vox-obtem-maioria-no-congresso-e-abrem-caminho-para-feijoo-ser-premie/",
         "fontesAdicionais": [
@@ -152,11 +797,11 @@
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Com 95,50% dos votos apurados, o PP e a UPN conquistaram 135 cadeiras das 350 em disputa no Congresso . A legenda do primeiro-ministro Pedro Sánchez, o Partido Socialista Operário Espanhol (PSOE), levou 115 assentos . O partido de extrema-direita Vox, liderado por Santiago Abascal , obteve 52."
+            "resposta": "Com 99,09% dos votos apurados, o PP e a UPN conquistaram 134 cadeiras das 350 em disputa no Congresso . A legenda do primeiro-ministro Pedro Sánchez, o Partido Socialista Operário Espanhol (PSOE), levou 116 assentos . O partido de extrema-direita Vox, liderado por Santiago Abascal , obteve 52."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para formar um governo com maioria absoluta, o partido precisa ter, ao menos, 176 cadeiras . A expectativa é de que o Vox se una ao PP-UPN . Caso a aliança se confirme, o bloco terá 187 assentos , o que viabiliza a escolha de Feijóo como próximo premiê da Espanha."
+            "resposta": "Para formar um governo com maioria absoluta, o partido precisa ter, ao menos, 176 cadeiras . A expectativa é de que o Vox se una ao PP-UPN . Caso a aliança se confirme, o bloco terá 186 assentos , o que viabiliza a escolha de Feijóo como próximo premiê da Espanha."
           },
           {
             "pergunta": "Qual é o contexto?",
@@ -169,258 +814,6 @@
         ],
         "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/79fc45056d65778682198fddc230730cd3019127.jpg?w=1200&h=630&crop=1",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/espanha-pp-upn-e-vox-obtem-maioria-no-congresso-e-abrem-caminho-para-feijoo-ser-premie.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "cacd3e08af52b191",
-      "titulo": "Bombeiros encontram corpo em lagoa de pedreira em Vitória",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/agora/bombeiros-encontram-corpo-em-lagoa-de-pedreira-em-vitoria-1126",
-      "dataFonte": "2026-11-29T22:06:08.000Z",
-      "resumoFonte": "Bombeiros fizeram buscas, neste domingo (29), e localizaram a vítima, que, segundo testemunhas, teria se afogado",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795988576287_template_radar_a_gazeta_1.jpg",
-      "descobertaEm": "2026-11-29T22:18:40.736Z"
-    },
-    {
-      "id": "db94de8e7d453c81",
-      "titulo": "Sérgio Janikian vence eleições e afasta ideia de SAF no Corinthians",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/brasil/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians/",
-      "dataFonte": "2026-11-29T21:37:05.000Z",
-      "resumoFonte": "O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28. Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel. + Leia mais…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Janikian.jpg.webp",
-      "descobertaEm": "2026-11-29T22:18:40.736Z",
-      "reportagem": {
-        "titulo": "Sérgio Janikian vence eleições e afasta ideia de SAF no Corinthians",
-        "slug": "sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians",
-        "categoria": "Esporte",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians.jpg",
-        "resumo": "Ele, que já foi diretor de futebol em 2015, assume um clube que tem uma dívida de cerca de R$ 3 bilhões",
-        "conteudo": "<p>O economista Sérgio Janikian, de 58 anos, foi eleito presidente do Corinthians para o período de 2027 a 2029, recebendo 971 dos 2.501 votos nas eleições realizadas em 28 de novembro de 2026.</p><h2>As informações principais do assunto</h2><p>Ele assume o clube em meio a quase R$ 3 bilhões em dívidas e descartou a transformação do futebol em Sociedade Anônima do Futebol (SAF), criticando o projeto SAFiel, que visava a profissionalização da gestão por meio da venda de ações a torcedores.</p><p>O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28.</p><p>Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel.</p><h2>Contexto e informações complementares</h2><p>A proposta da SAFiel era diferente da que norteia as SAFs tradicionais no futebol.</p><p>Neste caso, tal SAF seria formada por torcedores e empresários corintianos para profissionalizar a gestão do futebol do Corinthians e quitar suas dívidas por meio da venda de ações à própria torcida.</p><p>Não seria controlada por um único dono ou fundo estrangeiro, com o objetivo de pulverizar controle entre milhares de torcedores, seguindo o modelo do Bayern de Munique.</p><p>Janikian, porém, considera que o problema do Corinthians não está no formato associativo, mas na gestão e nas decisões de administrações anteriores. Ele ressaltou que parcerias só serão aceitas se preservarem a autonomia, o patrimônio e a identidade do clube.</p><p>Não é a primeira vez que Janikian assume um cargo na direção do clube. Janikian teve passagem pela diretoria de futebol do Corinthians em 2015, durante a gestão de Roberto de Andrade.</p><p>Sua atuação como dirigente durou três meses, mas foi marcada por algumas declarações intempestivas e contraditórias.</p><p>Nestas eleições, seu principal concorrente, Rozallah Santoro, recebeu 694 votos, uma diferença de 277 em relação ao vencedor.</p><p>José Augusto Mendes obteve 473 adesões, enquanto André Castro e Ilmar Schiavenato somaram 227 e 72, respectivamente. Outros 64 votos foram brancos (39) ou nulos (25).</p><p>A divulgação dos números foi feita pelo conselheiro Romeu Tuma Junior, responsável pela condução da Assembleia Geral de Associados.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/brasil/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O economista Sérgio Janikian, de 58 anos, foi eleito presidente do Corinthians para o período de 2027 a 2029, recebendo 971 dos 2.501 votos nas eleições realizadas em 28 de novembro de 2026."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28. Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A proposta da SAFiel era diferente da que norteia as SAFs tradicionais no futebol. Neste caso, tal SAF seria formada por torcedores e empresários corintianos para profissionalizar a gestão do futebol do Corinthians e quitar suas dívidas por meio da venda de ações à própria torcida."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Não seria controlada por um único dono ou fundo estrangeiro, com o objetivo de pulverizar controle entre milhares de torcedores, seguindo o modelo do Bayern de Munique."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Janikian, porém, considera que o problema do Corinthians não está no formato associativo, mas na gestão e nas decisões de administrações anteriores. Ele ressaltou que parcerias só serão aceitas se preservarem a autonomia, o patrimônio e a identidade do clube."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Janikian.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "453a344cab1034fd",
-      "titulo": "Oposição conquista maioria das vagas para o Conselho do São Paulo",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo/",
-      "dataFonte": "2026-11-29T21:35:44.000Z",
-      "resumoFonte": "Eleitos se juntam aos 152 integrantes vitalícios do Conselho Deliberativo e definirão o novo presidente do clube em dezembro",
-      "imagem": "https://static.poder360.com.br/uploads/2026/07/Sao-Paulo-Camisa-1.png",
-      "descobertaEm": "2026-11-29T22:18:40.736Z",
-      "reportagem": {
-        "titulo": "Oposição conquista maioria das vagas para o Conselho do São Paulo",
-        "slug": "oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo",
-        "categoria": "Justiça",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo.jpg",
-        "resumo": "Eleitos se juntam aos 152 integrantes vitalícios do Conselho Deliberativo e definirão o novo presidente do clube.",
-        "conteudo": "<p>Eleitos se juntam aos 152 integrantes vitalícios do Conselho Deliberativo e definirão o novo presidente do clube em dezembro</p><h2>O contexto da decisão judicial</h2><p>A oposição do São Paulo Futebol Clube conquistou neste domingo (29.nov.2026) a maioria das 100 vagas em disputa no Conselho Deliberativo para o triênio 2027-2029.</p><p>O resultado marca a 1ª etapa do processo eleitoral que definirá o sucessor do atual presidente do clube, Harry Massis.</p><p>O grupo oposicionista também venceu a eleição para o Conselho Social, com aproximadamente 60% dos votos, ante 40% da situação.</p><h2>Detalhes e consequências do caso</h2><p>A votação foi realizada das 8h às 17h, na sede social do clube, por meio de urnas eletrônicas. Cerca de 6.600 sócios estavam aptos a participar do pleito. Cada eleitor pôde votar em até 20 candidatos.</p><p>Os 100 novos conselheiros se juntarão aos 152 vitalícios, formando um colegiado de 252 integrantes. Caberá a eles eleger o próximo presidente do São Paulo na 1ª quinzena de dezembro.</p><p>Apesar da vitória da oposição neste domingo, o resultado não determina a eleição presidencial, já que os conselheiros vitalícios representam a maioria do colegiado.</p><p>O processo eleitoral do São Paulo é realizado de forma indireta. Os associados elegem os novos conselheiros, que, juntamente com os vitalícios, escolhem o presidente do clube.</p><p>A data da votação presidencial será definida pelo presidente do Conselho Deliberativo, Olten Ayres. O vencedor iniciará a transição com a atual gestão na 2ª metade de dezembro. A posse está prevista para o início de janeiro de 2027.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Eleitos se juntam aos 152 integrantes vitalícios do Conselho Deliberativo e definirão o novo presidente do clube em dezembro"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A oposição do São Paulo Futebol Clube conquistou neste domingo (29.nov.2026) a maioria das 100 vagas em disputa no Conselho Deliberativo para o triênio 2027-2029. O resultado marca a 1ª etapa do processo eleitoral que definirá o sucessor do atual presidente do clube, Harry Massis."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O grupo oposicionista também venceu a eleição para o Conselho Social, com aproximadamente 60% dos votos, ante 40% da situação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A votação foi realizada das 8h às 17h, na sede social do clube, por meio de urnas eletrônicas. Cerca de 6.600 sócios estavam aptos a participar do pleito. Cada eleitor pôde votar em até 20 candidatos."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Os 100 novos conselheiros se juntarão aos 152 vitalícios, formando um colegiado de 252 integrantes. Caberá a eles eleger o próximo presidente do São Paulo na 1ª quinzena de dezembro."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/07/Sao-Paulo-Camisa-1.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "c45c839f80a553fb",
-      "titulo": "SpaceX nega uso de Starlink por forças iranianas",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-tech/spacex-nega-uso-de-starlink-por-forcas-iranianas/",
-      "dataFonte": "2026-11-29T20:39:42.000Z",
-      "resumoFonte": "Empresa classificou reportagem do \"Washington Post\" como \"falsa\" e pediu retratação do jornal",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/spacex-x-comunicado.png",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "SpaceX nega uso de Starlink por forças iranianas",
-        "slug": "spacex-nega-uso-de-starlink-por-forcas-iranianas",
-        "categoria": "Economia",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/spacex-nega-uso-de-starlink-por-forcas-iranianas.jpg",
-        "resumo": "Empresa classificou reportagem do \"Washington Post\" como \"manifestamente falsa\" e pediu retratação do jornal.",
-        "conteudo": "<p>Empresa classificou reportagem do “Washington Post” como “falsa” e pediu retratação do jornal</p><h2>Dados e contexto do setor</h2><p>A SpaceX rejeitou neste domingo (29.nov.2026) as informações publicadas pelo jornal Washington Post de que forças iranianas usaram o serviço de internet via satélite Starlink em ataques contra tropas americanas após os Estados Unidos e Israel desencadearem ofensivas contra o Irã.</p><p>“Para ser claro, não temos nenhuma evidência interna nem do Pentágono de que o Starlink foi usado por forças iranianas. Porque isso nunca aconteceu” , afirmou a SpaceX em publicação na rede social X (ex-Twitter).</p><p>O Washington Post publicou no sábado (28.nov) que o CEO da SpaceX, Elon Musk, ficou furioso ao ser informado de 2 usos não autorizados do Starlink que sua equipe concluiu estarem relacionados às operações iranianas contra forças americanas.</p><h2>Impactos e informações adicionais</h2><p>As informações foram atribuídas a duas pessoas a par das discussões internas da empresa.</p><p>Segundo a reportagem, um relatório confidencial encaminhado ao secretário de Defesa dos Estados Unidos, Pete Hegseth, detalhou a utilização da tecnologia pelas forças iranianas.</p><p>Em comunicado à agência de notícias Reuters , o Departamento de Defesa dos EUA afirmou desconhecer o envio do documento ao gabinete do secretário. A SpaceX e o Ministério das Relações Exteriores do Irã não responderam aos pedidos de manifestação da agência.</p><p>A SpaceX disse ter alertado o Washington Post de que a história era falsa. No comunicado publicado no X, a empresa foi além e pediu retratação e pedido de desculpas ao jornal.</p><p>“Esta ‘reportagem’ é claramente falsa. Na mesma semana em que o Irã ameaça o Starlink, tendo anteriormente declarado a SpaceX e o Starlink como alvos militares, o Washington Post publica esta história grosseiramente imprecisa.</p><p>Dissemos ao Washington Post semanas atrás que sua história era falsa. Eles a publicaram assim mesmo de forma irresponsável. Os repórteres, editores e diretores do Washington Post deveriam se envergonhar.</p><p>Deveriam retratar a história e pedir desculpas à SpaceX e ao povo americano por tê-lo enganado” , diz a nota da empresa.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-tech/spacex-nega-uso-de-starlink-por-forcas-iranianas/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Empresa classificou reportagem do “Washington Post” como “falsa” e pediu retratação do jornal"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A SpaceX rejeitou neste domingo (29.nov.2026) as informações publicadas pelo jornal Washington Post de que forças iranianas usaram o serviço de internet via satélite Starlink em ataques contra tropas americanas após os Estados Unidos e Israel desencadearem ofensivas contra o Irã. A empresa classificou a reportagem como “falsa” ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Para ser claro, não temos nenhuma evidência interna nem do Pentágono de que o Starlink foi usado por forças iranianas. Porque isso nunca aconteceu” , afirmou a SpaceX em publicação na rede social X (ex-Twitter)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O Washington Post publicou no sábado (28.nov) que o CEO da SpaceX, Elon Musk, ficou furioso ao ser informado de 2 usos não autorizados do Starlink que sua equipe concluiu estarem relacionados às operações iranianas contra forças americanas. As informações foram atribuídas a duas pessoas a par das discussões internas da empresa."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo a reportagem, um relatório confidencial encaminhado ao secretário de Defesa dos Estados Unidos, Pete Hegseth, detalhou a utilização da tecnologia pelas forças iranianas."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/spacex-x-comunicado.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/spacex-nega-uso-de-starlink-por-forcas-iranianas.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1d1f58865843c93c",
-      "titulo": "Foguete sul-coreano SEBIT#2 decola de base no Maranhão",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-tech/foguete-sul-coreano-sebit2-decola-de-base-no-maranhao/",
-      "dataFonte": "2026-11-29T20:22:29.000Z",
-      "resumoFonte": "SEBIT#2 realiza 2º voo de teste depois de falha em agosto; missão em Alcântara (MA) busca validar ajustes de controle",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/Imagem-29-11-2026-as-17.03-1200x675.png",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "Foguete sul-coreano SEBIT#2 decola de base no Maranhão",
-        "slug": "foguete-sul-coreano-sebit-2-decola-de-base-no-maranhao",
-        "categoria": "Tecnologia",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/foguete-sul-coreano-sebit-2-decola-de-base-no-maranhao.jpg",
-        "resumo": "SEBIT#2 realiza 2º voo de teste depois de falha em agosto; missão em Alcântara (MA) busca validar ajustes de controle.",
-        "conteudo": "<p>SEBIT#2 realiza 2º voo de teste depois de falha em agosto; missão em Alcântara (MA) busca validar ajustes de controle</p><h2>Dados e contexto do setor</h2><p>A empresa privada sul-coreana Innospace lançou neste domingo (29.nov.2026) o foguete suborbital SEBIT#2 a partir do Centro Espacial de Alcântara, no Maranhão.</p><p>A decolagem da operação, chamada Supersonic Rider 2 , estava marcada para 14h30 (horário de Brasília) e resulta de um contrato comercial firmado por meio da Alada (Empresa de Projetos Aeroespaciais do Brasil S.A.).</p><p>O lançamento busca validar correções feitas pela fabricante no sistema do equipamento.</p><h2>Impactos e informações adicionais</h2><p>Na 1ª tentativa de teste do modelo, realizada em 19 de agosto de 2026, a FAB (Força Aérea Brasileira) interrompeu o voo 35 segundos depois da decolagem porque o foguete desviou da rota planejada e caiu em uma área de segurança no mar, sem deixar feridos.</p><p>Uma investigação interna da Innospace identificou falhas nas aletas de direção e a necessidade de ajustes no algoritmo de controle do veículo.</p><p>Com 8,7 metros de comprimento e 70 centímetros de diâmetro, o SEBIT#2 é um foguete suborbital.</p><p>Diferentemente dos modelos orbitais, esse equipamento não completa uma volta ao redor da Terra nem coloca satélites em órbita.</p><p>O veículo atinge até 100 quilômetros de altitude para realizar experimentos científicos e tecnológicos em ambiente de microgravidade –condição em que a força da gravidade é muito baixa, quase nula.</p><p>A companhia sul-coreana opera projetos na base maranhense desde 2023. Em março daquele ano, realizou o lançamento bem-sucedido do veículo de teste Hanbit-TLV.</p><p>Já em dezembro de 2025, o foguete orbital Hanbit-Nano explodiu 33 segundos depois de deixar o solo por causa de um vazamento de gases na câmara de combustão. A nova tentativa de lançamento desse modelo foi remarcada para o 1º semestre de 2027.</p><p>Inaugurado na década de 1980 na região metropolitana de São Luís, o Centro Espacial de Alcântara é considerado estratégico para o setor aeroespacial pela proximidade com a linha do Equador.</p><p>A localização geográfica exige menor gasto de combustível para impulsionar foguetes, reduz os custos operacionais das missões e oferece baixo tráfego aéreo no entorno da base.</p><p>A empresa privada sul-coreana Innospace lançou neste domingo (29.nov.2026) o foguete suborbital SEBIT#2 a partir do Centro Espacial de Alcântara, no Maranhão. A decolagem da operação, chamada</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-tech/foguete-sul-coreano-sebit2-decola-de-base-no-maranhao/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "SEBIT#2 realiza 2º voo de teste depois de falha em agosto; missão em Alcântara (MA) busca validar ajustes de controle"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A empresa privada sul-coreana Innospace lançou neste domingo (29.nov.2026) o foguete suborbital SEBIT#2 a partir do Centro Espacial de Alcântara, no Maranhão."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O lançamento busca validar correções feitas pela fabricante no sistema do equipamento. Na 1ª tentativa de teste do modelo, realizada em 19 de agosto de 2026, a FAB (Força Aérea Brasileira) interrompeu o voo 35 segundos depois da decolagem porque o foguete desviou da rota planejada e caiu em uma área de segurança no mar, sem deixar feridos."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Com 8,7 metros de comprimento e 70 centímetros de diâmetro, o SEBIT#2 é um foguete suborbital. Diferentemente dos modelos orbitais, esse equipamento não completa uma volta ao redor da Terra nem coloca satélites em órbita."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A companhia sul-coreana opera projetos na base maranhense desde 2023. Em março daquele ano, realizou o lançamento bem-sucedido do veículo de teste Hanbit-TLV."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/Imagem-29-11-2026-as-17.03-1200x675.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/foguete-sul-coreano-sebit-2-decola-de-base-no-maranhao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -558,6 +951,30 @@
       }
     },
     {
+      "id": "e357a986358ffcd4",
+      "titulo": "PT terá comando moderado na bancada da Câmara após dois líderes de alas à esquerda",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pt-tera-comando-moderado-na-bancada-da-camara-apos-dois-lideres-de-alas-a-esquerda.shtml",
+      "dataFonte": "2026-11-29T21:00:00.000Z",
+      "resumoFonte": "Após dois líderes consecutivos ligados às alas mais de esquerda do PT , a bancada do partido na Câmara dos Deputados deve ter um representante da corrente moderada no comando. Leia mais (11/29/2026 - 18h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/28/17958667926b0ac0a89d111_1795866792_3x2_xl.jpg",
+      "descobertaEm": "2026-11-29T21:18:17.857Z"
+    },
+    {
+      "id": "cacd3e08af52b191",
+      "titulo": "Bombeiros encontram corpo em lagoa de pedreira em Vitória",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/agora/bombeiros-encontram-corpo-em-lagoa-de-pedreira-em-vitoria-1126",
+      "dataFonte": "2026-11-29T22:06:08.000Z",
+      "resumoFonte": "Bombeiros fizeram buscas, neste domingo (29), e localizaram a vítima, que, segundo testemunhas, teria se afogado",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795988576287_template_radar_a_gazeta_1.jpg",
+      "descobertaEm": "2026-11-29T22:18:40.736Z"
+    },
+    {
       "id": "ff95544c68e8b14b",
       "titulo": "Eleições na Espanha: Sánchez liga para Feijóo e reconhece vitória do PP",
       "categoria": "Cidades",
@@ -613,6 +1030,66 @@
         ],
         "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Primeiro-ministro-espanhol-Pedro-Sanchez-pede-que-eleitores-a-sigam-exemplo-da-vitoria-de-Lula-no-Brasil.jpg?w=960&h=540&crop=1",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/eleicoes-na-espanha-sanchez-liga-para-feijoo-e-reconhece-vitoria-do-pp.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "db94de8e7d453c81",
+      "titulo": "Sérgio Janikian vence eleições e afasta ideia de SAF no Corinthians",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/brasil/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians/",
+      "dataFonte": "2026-11-29T21:37:05.000Z",
+      "resumoFonte": "O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28. Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel. + Leia mais…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Janikian.jpg.webp",
+      "descobertaEm": "2026-11-29T22:18:40.736Z",
+      "reportagem": {
+        "titulo": "Sérgio Janikian vence eleições e afasta ideia de SAF no Corinthians",
+        "slug": "sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians",
+        "categoria": "Esporte",
+        "data": "2026-11-29",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians.jpg",
+        "resumo": "Ele, que já foi diretor de futebol em 2015, assume um clube que tem uma dívida de cerca de R$ 3 bilhões",
+        "conteudo": "<p>O economista Sérgio Janikian, de 58 anos, foi eleito presidente do Corinthians para o período de 2027 a 2029, recebendo 971 dos 2.501 votos nas eleições realizadas em 28 de novembro de 2026.</p><h2>As informações principais do assunto</h2><p>Ele assume o clube em meio a quase R$ 3 bilhões em dívidas e descartou a transformação do futebol em Sociedade Anônima do Futebol (SAF), criticando o projeto SAFiel, que visava a profissionalização da gestão por meio da venda de ações a torcedores.</p><p>O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28.</p><p>Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel.</p><h2>Contexto e informações complementares</h2><p>A proposta da SAFiel era diferente da que norteia as SAFs tradicionais no futebol.</p><p>Neste caso, tal SAF seria formada por torcedores e empresários corintianos para profissionalizar a gestão do futebol do Corinthians e quitar suas dívidas por meio da venda de ações à própria torcida.</p><p>Não seria controlada por um único dono ou fundo estrangeiro, com o objetivo de pulverizar controle entre milhares de torcedores, seguindo o modelo do Bayern de Munique.</p><p>Janikian, porém, considera que o problema do Corinthians não está no formato associativo, mas na gestão e nas decisões de administrações anteriores. Ele ressaltou que parcerias só serão aceitas se preservarem a autonomia, o patrimônio e a identidade do clube.</p><p>Não é a primeira vez que Janikian assume um cargo na direção do clube. Janikian teve passagem pela diretoria de futebol do Corinthians em 2015, durante a gestão de Roberto de Andrade.</p><p>Sua atuação como dirigente durou três meses, mas foi marcada por algumas declarações intempestivas e contraditórias.</p><p>Nestas eleições, seu principal concorrente, Rozallah Santoro, recebeu 694 votos, uma diferença de 277 em relação ao vencedor.</p><p>José Augusto Mendes obteve 473 adesões, enquanto André Castro e Ilmar Schiavenato somaram 227 e 72, respectivamente. Outros 64 votos foram brancos (39) ou nulos (25).</p><p>A divulgação dos números foi feita pelo conselheiro Romeu Tuma Junior, responsável pela condução da Assembleia Geral de Associados.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/brasil/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O economista Sérgio Janikian, de 58 anos, foi eleito presidente do Corinthians para o período de 2027 a 2029, recebendo 971 dos 2.501 votos nas eleições realizadas em 28 de novembro de 2026."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O economista Sérgio Janikian, 58 anos, comandará o Corinthians de 2027 a 2029. O dirigente obteve 971 dos 2.501 votos nas eleições, neste sábado, 28. Ao assumir em um momento no qual o clube soma quase R$ 3 bilhões em dívidas, ele descartou transformar o futebol do clube em Sociedade Anônima do Futebol (SAF) e criticou o projeto SAFiel."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A proposta da SAFiel era diferente da que norteia as SAFs tradicionais no futebol. Neste caso, tal SAF seria formada por torcedores e empresários corintianos para profissionalizar a gestão do futebol do Corinthians e quitar suas dívidas por meio da venda de ações à própria torcida."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Não seria controlada por um único dono ou fundo estrangeiro, com o objetivo de pulverizar controle entre milhares de torcedores, seguindo o modelo do Bayern de Munique."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Janikian, porém, considera que o problema do Corinthians não está no formato associativo, mas na gestão e nas decisões de administrações anteriores. Ele ressaltou que parcerias só serão aceitas se preservarem a autonomia, o patrimônio e a identidade do clube."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Janikian.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/sergio-janikian-vence-eleicoes-e-afasta-ideia-de-saf-no-corinthians.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -769,462 +1246,6 @@
         ],
         "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/24/17955289366b0598e86fdfb_1795528936_3x2_rt.jpg",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/chapa-de-marcelo-portugal-gouvea-vence-eleicao-de-conselheiros-no-sao-paulo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e357a986358ffcd4",
-      "titulo": "PT terá comando moderado na bancada da Câmara após dois líderes de alas à esquerda",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pt-tera-comando-moderado-na-bancada-da-camara-apos-dois-lideres-de-alas-a-esquerda.shtml",
-      "dataFonte": "2026-11-29T21:00:00.000Z",
-      "resumoFonte": "Após dois líderes consecutivos ligados às alas mais de esquerda do PT , a bancada do partido na Câmara dos Deputados deve ter um representante da corrente moderada no comando. Leia mais (11/29/2026 - 18h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/28/17958667926b0ac0a89d111_1795866792_3x2_xl.jpg",
-      "descobertaEm": "2026-11-29T21:18:17.857Z"
-    },
-    {
-      "id": "5e8dc28a1c1e1b9d",
-      "titulo": "Com todas as urnas fechadas, projeção indica vitória do PP, de Feijóo, na Espanha",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/mundo/com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha/",
-      "dataFonte": "2026-11-29T20:25:36.000Z",
-      "resumoFonte": "Estimativa é de que a legenda de centro-direita conquiste de 129 a 134 cadeiras no Congresso espanhol",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/AFP__20261124__D8HT442__v1__MidRes__SpainPoliticsElectionGovernmentVote.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "Com todas as urnas fechadas, projeção indica vitória do PP, de Feijóo, na Espanha",
-        "slug": "com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha",
-        "categoria": "Política Nacional",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha.jpg",
-        "resumo": "Estimativa é de que a legenda de centro-direita conquiste de 129 a 134 cadeiras no Congresso espanhol",
-        "conteudo": "<p>A Espanha realizou neste domingo (29) as eleições parlamentares antecipadas que definirão o próximo primeiro-ministro do país .</p><h2>O contexto do cenário político</h2><p>Com todas as urnas encerradas, a projeção da emissora RTVE indica que o Partido Popular (PP) , de Alberto Núñez Feijóo , de centro-direita, conquistará de 129 a 134 das 350 cadeiras em disputa no Congresso .</p><p>A sondagem da emissora também mostra que o partido de extrema-direita Vox, liderado por Santiago Abascal, deve obter de 44 a 48 cadeiras . Estima-se também que o Partido Socialista Operário Espanhol (PSOE), do premiê Pedro Sánchez, conquiste de 119 a 124 assentos .</p><p>Para formar um governo com maioria absoluta, o partido precisa ter ao menos 176 cadeiras das 350 no Congresso . A expectativa é de que o PP e Vox formem aliança .</p><h2>Informações e repercussões do episódio</h2><p>Dessa forma, segundo a projeção, o bloco deve chegar de 173 a 182 assentos . Caso a estimativa se confirme, Feijóo pode se tornar o próximo premiê da Espanha.</p><p>No entanto, em 2023, nas últimas eleições, o PP venceu, mas não conseguiu formar maioria para o Congresso , o que levou o PSOE a continuar no poder. Sánchez lidera o governo espanhol desde 2018 , quando substituiu o direitista Mariano Rajoy Brey.</p><p>Ao contrário de 2023, em que Sánchez conseguiu formar maioria, o cenário em 2026 é diferente, já que o líder chega enfraquecido por vários escândalos e processos judiciais envolvendo pessoas em seu entorno, inclusive sua esposa, Begoña Gómez.</p><p>Ela foi investigada por suposta corrupção e tráfico de influência.</p><p>Líder conservador, de 65 anos, que se destaca por seu perfil pragmático , Feijóo quer um cenário diferente de 2023, quando sofreu um duro revés nas eleições ao não conseguir formar maioria no Congresso .</p><p>Depois de dominar por mais de uma década a política da região noroeste da Galícia, ele agora quer Moncloa.</p><p>“Estou pronto”, repete constantemente Feijóo. Inicialmente muito crítico em relação à legenda de Abascal, o líder do PP suavizou a sua posição e assegurou que respeitará o veredicto das urnas , o que deixa a porta aberta para um eventual acordo, já que sem ele, não deve conseguir, mais uma vez, formar um governo.</p><p>Uma mudança no governo espanhol, que passaria a ser de direita, pode afetar a relação com o Brasil .</p><p>Segundo especialistas ouvidos pela Jovem Pan , o impacto não teria tanta relação com o âmbito comercial, entretanto, estaria mais associado à diminuição do presidente Luiz Inácio Lula da Silva (PT) no cenário internacional .</p><p>O especialista cita como exemplo casos na Itália, com a ex-deputada Carla Zambelli, e nos Estados Unidos, nos quais os países não concordaram com as decisões brasileiras por considerarem arbitrárias.</p><p>Para Kai Enno Lehmann, professor associado do Instituto de Relações Internacionais da Universidade de São Paulo (USP), o Brasil não seria prioridade após a mudança de governo na Espanha .</p><p>Segundo o especialista, a União Europeia teria impacto mais imediato, já que os espanhóis devem priorizar mais assuntos internos.</p><p>A eleição foi antecipada por Sánchez em outubro . O pleito ocorre em um momento delicado da Espanha, que enfrentou, recentemente, a primeira greve geral em 14 anos .</p><p>Manifestantes cobraram medidas para conter o alto custo de vida e pediram soluções para a crise de moradia e para a alta da imigração no país , tendo Ceuta como foco principal.</p><p>Ao todo, mais de 70 mil pessoas entraram a nado ou a pé na cidade autônoma localizada no norte da África.</p><p>Diferente das eleições no Brasil, em que se vota em um candidato, na Espanha, a votação é em um partido. O país é regido por uma monarquia parlamentar . Dessa forma, a legenda que conquistar a maioria no Congresso aponta um representante para ser o presidente de governo .</p><p>Ou seja, há o rei Filipe VI, que exerce funções simbólicas e constitucionais . O Poder Executivo é composto pelo presidente do Governo (primeiro-ministro) e pelo Conselho de Ministros , sendo os responsáveis pela administração do país .</p><p>Estimativa é de que a legenda de centro-direita conquiste de 129 a 134 cadeiras no Congresso espanhol</p><p>Espanha encerra campanha eleitoral com Sánchez sob pressão da direita</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/mundo/com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Espanha realizou neste domingo (29) as eleições parlamentares antecipadas que definirão o próximo primeiro-ministro do país . Com todas as urnas encerradas, a projeção da emissora RTVE indica que o Partido Popular (PP) , de Alberto Núñez Feijóo , de centro-direita, conquistará de 129 a 134 das 350 cadeiras em disputa no Congresso ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A sondagem da emissora também mostra que o partido de extrema-direita Vox, liderado por Santiago Abascal, deve obter de 44 a 48 cadeiras . Estima-se também que o Partido Socialista Operário Espanhol (PSOE), do premiê Pedro Sánchez, conquiste de 119 a 124 assentos ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para formar um governo com maioria absoluta, o partido precisa ter ao menos 176 cadeiras das 350 no Congresso . A expectativa é de que o PP e Vox formem aliança . Dessa forma, segundo a projeção, o bloco deve chegar de 173 a 182 assentos . Caso a estimativa se confirme, Feijóo pode se tornar o próximo premiê da Espanha."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "No entanto, em 2023, nas últimas eleições, o PP venceu, mas não conseguiu formar maioria para o Congresso , o que levou o PSOE a continuar no poder. Sánchez lidera o governo espanhol desde 2018 , quando substituiu o direitista Mariano Rajoy Brey."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ao contrário de 2023, em que Sánchez conseguiu formar maioria, o cenário em 2026 é diferente, já que o líder chega enfraquecido por vários escândalos e processos judiciais envolvendo pessoas em seu entorno, inclusive sua esposa, Begoña Gómez. Ela foi investigada por suposta corrupção e tráfico de influência."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/AFP__20261124__D8HT442__v1__MidRes__SpainPoliticsElectionGovernmentVote.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "f843619995090464",
-      "titulo": "Senado pede ajuda ao Ministério da Justiça contra tráfico internacional de crianças",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/politica/senado-pede-ajuda-ao-ministerio-da-justica-contra-trafico-internacional-de-criancas/",
-      "dataFonte": "2026-11-29T20:19:27.000Z",
-      "resumoFonte": "Presidente da Comissão de Direitos Humanos suspeita que desaparecidos estão sendo levados para o exterior",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/Jose-Arthur-Edson-Davi-Agatha-Isabelly-e-Allan-Michael.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-11-29T20:18:35.521Z",
-      "reportagem": {
-        "titulo": "Senado pede ajuda ao Ministério da Justiça contra tráfico internacional de crianças",
-        "slug": "senado-pede-ajuda-ao-ministerio-da-justica-contra-trafico-internacional-de-criancas",
-        "categoria": "Política Nacional",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/senado-pede-ajuda-ao-ministerio-da-justica-contra-trafico-internacional-de-criancas.jpg",
-        "resumo": "Presidente da Comissão de Direitos Humanos suspeita que desaparecidos estão sendo levados para o exterior",
-        "conteudo": "<p>Há um contingente de 23.783 pessoas que desapareceram desde o início do ano. Desse total, 27% são menores de idade. Os dados constam no Sistema Nacional de Informações de Segurança Pública, do Ministério da Justiça .</p><h2>O contexto do cenário político</h2><p>A estatística preocupa a presidente da Comissão de Direitos Humanos (CDH) do Senado, Damares Alves (Republicanos-DF), que vem coordenando diligências nos estados para cobrar providências das autoridades em relação às investigações desses casos.</p><p>A parlamentar suspeita que parte dos menores desaparecidos são vítimas de tráfico internacional de crianças. “Não é brincadeira, não é conto de fadas, não é lenda urbana. O tráfico existe”, diz Damares Alves.</p><p>Prova disso, segundo ela, é que a polícia prendeu recentemente no Rio de Janeiro um neozelandês e uma chinesa suspeitos de integrar um esquema internacional de tráfico de recém-nascidos.</p><h2>Informações e repercussões do episódio</h2><p>Damares terá nos próximos dias um encontro com o ministro da Justiça Wellington César Lima e Silva, no qual vai pedir a federalização de crimes envolvendo suspeitas de tráfico de crianças.</p><p>Segundo a senadora, os nomes de crianças desaparecidas no Brasil estão sendo incluídos na lista da Interpol.</p><p>A CDH está realizando diligências para apurar casos no Rio, Pará e no Maranhão. Um deles envolve um menino que desapareceu no dia 4 de janeiro de 2024 na Praia da Barra da Tijuca. A senadora diz que há fortes indícios de que o garoto tenha sido retirado do Brasil.</p><p>O menino desapareceu no único trecho da praia que não era monitorado por câmeras de segurança. “Exatamente onde esse menino desaparece é onde as câmeras estavam quebradas e desligadas”, estranha a parlamentar.</p><p>“Não é coincidência”, ressalta. No momento do desaparecimento, relata a senadora, o garoto estava jogando bola com um grupo de estrangeiros.</p><p>A comissão também foi a Bacabal (MA) acompanhar as investigações sobre o desaparecimento dos irmãos ágatha Isabelly, de 6 anos, e Allan Michael, de 4 anos, ocorrido no início do ano numa comunidade quilombola. O caso é cercado de mistérios.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/politica/senado-pede-ajuda-ao-ministerio-da-justica-contra-trafico-internacional-de-criancas/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Há um contingente de 23.783 pessoas que desapareceram desde o início do ano. Desse total, 27% são menores de idade. Os dados constam no Sistema Nacional de Informações de Segurança Pública, do Ministério da Justiça ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A estatística preocupa a presidente da Comissão de Direitos Humanos (CDH) do Senado, Damares Alves (Republicanos-DF), que vem coordenando diligências nos estados para cobrar providências das autoridades em relação às investigações desses casos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A parlamentar suspeita que parte dos menores desaparecidos são vítimas de tráfico internacional de crianças. “Não é brincadeira, não é conto de fadas, não é lenda urbana. O tráfico existe”, diz Damares Alves."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Damares terá nos próximos dias um encontro com o ministro da Justiça Wellington César Lima e Silva, no qual vai pedir a federalização de crimes envolvendo suspeitas de tráfico de crianças. Segundo a senadora, os nomes de crianças desaparecidas no Brasil estão sendo incluídos na lista da Interpol."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A CDH está realizando diligências para apurar casos no Rio, Pará e no Maranhão. Um deles envolve um menino que desapareceu no dia 4 de janeiro de 2024 na Praia da Barra da Tijuca. A senadora diz que há fortes indícios de que o garoto tenha sido retirado do Brasil."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/Jose-Arthur-Edson-Davi-Agatha-Isabelly-e-Allan-Michael.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/senado-pede-ajuda-ao-ministerio-da-justica-contra-trafico-internacional-de-criancas.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b592a6aaf2be8f7c",
-      "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-      "dataFonte": "2026-11-29T20:24:00.000Z",
-      "resumoFonte": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente foi detectado na última quarta-feira…",
-      "imagem": "https://imagens.ebc.com.br/HuvZQYDQuS8MlSpvp-_8faNXSRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a8930.jpg?itok=4oG_1hbt",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
-        "slug": "pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-        "categoria": "Economia",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca.jpg",
-        "resumo": "Em comunicado, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação diz que senhas e dados biométricos não foram acessados.",
-        "conteudo": "<p>A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil.</p><h2>Dados e contexto do setor</h2><p>O incidente foi detectado na última quarta-feira (25) e levou à adoção de medidas de contenção e proteção dos sistemas da companhia.</p><p>Segundo a empresa, as informações acessadas incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão. A companhia afirma, no entanto, que não houve acesso a senhas, dados biométricos ou credenciais de autenticação dos usuários.</p><p>Em comunicado aos clientes, a Pluxee informou que identificou um acesso indevido a parte de sua infraestrutura tecnológica e acionou imediatamente os protocolos de segurança.</p><h2>Impactos e informações adicionais</h2><p>Como medida preventiva, a empresa cancelou cartões virtuais potencialmente afetados, reforçou o monitoramento dos sistemas e suspendeu temporariamente algumas operações em plataformas digitais parceiras.</p><p>A companhia afirma que os serviços já foram restabelecidos. “Não identificamos transações indevidas ou tentativas de fraude relacionadas ao ocorrido”, informou a empresa em comunicado emitido em seu site .</p><p>O cancelamento afetou apenas os cartões virtuais. Os saldos dos benefícios permanecem preservados, os créditos continuam sendo disponibilizados normalmente e os cartões físicos seguiram funcionando sem alterações.</p><p>Para voltar a fazer compras em ambientes digitais, os usuários precisam emitir um novo cartão virtual pelo aplicativo da empresa e atualizar as informações de pagamento nos serviços em que o cartão anterior estava cadastrado.</p><p>A empresa informou que a decisão serviu como uma medida de precaução e não significa necessariamente que todos os titulares atingidos tiveram seus dados comprometidos.</p><p>“O cancelamento do cartão virtual foi adotado como medida preventiva e de precaução e não significa, necessariamente, que os dados de seu titular tenham sido comprometidos”, afirmou a companhia no comunicado.</p><p>A Pluxee também informou ter comunicado o incidente à Autoridade Nacional de Proteção de Dados (ANPD) e orientou os usuários a redobrarem a atenção contra possíveis tentativas de golpe.</p><p>A recomendação é desconfiar de mensagens, e-mails e ligações suspeitas e evitar acessar links desconhecidos. “A Pluxee nunca solicita senhas ou códigos de segurança por mensagens ou ligações”, ressaltou a empresa.</p><p>Em caso de dúvidas, a companhia pede que os clientes entrem em contato pela central de atendimento (3003-5083), disponível 24 horas por dia, sete dias por semana. O número vale para todas as localidades do Brasil.</p><p>Meio Ambiente Matias Barbosa (MG) decreta situação de emergência e suspende aulas dom, 29/11/2026 - 19:20</p><p>Geral Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão dom, 29/11/2026 - 19:07</p><p>Internacional Mike Love, vocalista dos Beach Boys, morre aos 85 anos dom, 29/11/2026 - 18:52</p><p>Esportes Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão dom, 29/11/2026 - 18:28</p><p>Meio Ambiente Emissário Submarino de Ipanema é revitalizado após mais de 50 anos dom, 29/11/2026 - 18:11</p><p>Economia Pluxee cancela cartões virtuais após incidente de segurança dom, 29/11/2026 - 17:24</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-        "fontesAdicionais": [
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          },
-          {
-            "nome": "Ministério da Fazenda",
-            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo a empresa, as informações acessadas incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão. A companhia afirma, no entanto, que não houve acesso a senhas, dados biométricos ou credenciais de autenticação dos usuários."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em comunicado aos clientes, a Pluxee informou que identificou um acesso indevido a parte de sua infraestrutura tecnológica e acionou imediatamente os protocolos de segurança."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A companhia afirma que os serviços já foram restabelecidos. “Não identificamos transações indevidas ou tentativas de fraude relacionadas ao ocorrido”, informou a empresa em comunicado emitido em seu site ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O cancelamento afetou apenas os cartões virtuais. Os saldos dos benefícios permanecem preservados, os créditos continuam sendo disponibilizados normalmente e os cartões físicos seguiram funcionando sem alterações."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/HuvZQYDQuS8MlSpvp-_8faNXSRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a8930.jpg?itok=4oG_1hbt",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b0eaaf0ddbdd78a2",
-      "titulo": "Lula defende elevar investimentos no Brasil para mais de 20% do PIB",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/politica/lula-defende-elevar-investimentos-no-brasil-para-mais-de-20-do-pib/",
-      "dataFonte": "2026-11-29T20:10:55.000Z",
-      "resumoFonte": "Petista afirmou que, hoje, taxa gira em torno de 16,7% do PIB, o que classificou como 'muito pouco'",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/55680092375_13e8e634fe_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-11-29T20:18:35.521Z",
-      "reportagem": {
-        "titulo": "Lula defende elevar investimentos no Brasil para mais de 20% do PIB",
-        "slug": "lula-defende-elevar-investimentos-no-brasil-para-mais-de-20-do-pib",
-        "categoria": "Economia",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-defende-elevar-investimentos-no-brasil-para-mais-de-20-do-pib.jpg",
-        "resumo": "Petista afirmou que, hoje, taxa gira em torno de 16,7% do PIB, o que classificou como 'muito pouco'",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) defendeu neste domingo, 29, o aumento dos investimentos no Brasil para mais de 20% do Produto Interno Bruto (PIB) .</p><h2>Dados e contexto do setor</h2><p>Na Corrida e Caminhada do Ministério da Educação (MEC) , em Brasília , o petista afirmou que, hoje, a taxa gira em torno de 16,7% do PIB, o que classificou como “muito pouco”.</p><p>“Nós já tivemos 21% do PIB em 2010. Nós precisamos chegar até acima de 20% do PIB de investimento para que a gente tenha uma indústria digital crescente, uma indústria criativa, uma economia verde. E, sobretudo, uma indústria competitiva”, disse ele.</p><p>Além disso, Lula criticou a capacidade do Brasil de sustentar o crescimento econômico a longo prazo, apontando que “esse país parece que ele sobe um degrau e depois desce dois degraus”, e prometeu “transformar o Brasil no quarto mandato num país exportador de conhecimento, exportador de inteligência e não apenas exportador de commodities”.</p><h2>Impactos e informações adicionais</h2><p>O presidente voltou a reafirmar o compromisso de universalizar o Pé-de-Meia, programa de incentivo voltado a estudantes do ensino médio da rede pública que são beneficiários do Cadastro único para Programas Sociais (Cadúnico), e de criar o Pé-de-Meia Universitário, que prevê uma bolsa mensal de R$ 700 e o depósito de outros R$ 250 em uma poupança para estudantes de graduação inscritos no Cadúnico.</p><p>As iniciativas, segundo Lula, buscam assegurar condições para que “nenhum jovem desista de estudar por falta de dinheiro no orçamento”.</p><p>Com mais de sete mil inscritos, a caminhada marcou os 96 anos do MEC . Lula estava acompanhada da primeira-dama, Janja , e dos ministros Leonardo Barchini (Educação), Alexandre Padilha (Saúde), Gustavo Feliciano (Turismo), Frederico de Siqueira Filho (Comunicações), Tomé Franca (Portos e Aeroportos) e Paulo Henrique Cordeiro (Esporte).</p><p>Também marcaram presença os deputados federais André Janones (Rede-MG) e Paulo Pimenta (PT-RS) .</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/politica/lula-defende-elevar-investimentos-no-brasil-para-mais-de-20-do-pib/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) defendeu neste domingo, 29, o aumento dos investimentos no Brasil para mais de 20% do Produto Interno Bruto (PIB) . Na Corrida e Caminhada do Ministério da Educação (MEC) , em Brasília , o petista afirmou que, hoje, a taxa gira em torno de 16,7% do PIB, o que classificou como “muito pouco”."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Nós já tivemos 21% do PIB em 2010. Nós precisamos chegar até acima de 20% do PIB de investimento para que a gente tenha uma indústria digital crescente, uma indústria criativa, uma economia verde. E, sobretudo, uma indústria competitiva”, disse ele."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Além disso, Lula criticou a capacidade do Brasil de sustentar o crescimento econômico a longo prazo, apontando que “esse país parece que ele sobe um degrau e depois desce dois degraus”, e prometeu “transformar o Brasil no quarto mandato num país exportador de conhecimento, exportador de inteligência e não apenas exportador de commodities”."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O presidente voltou a reafirmar o compromisso de universalizar o Pé-de-Meia, programa de incentivo voltado a estudantes do ensino médio da rede pública que são beneficiários do Cadastro único para Programas Sociais (Cadúnico), e de criar o Pé-de-Meia Universitário, que prevê uma bolsa mensal de R$ 700 e o depósito de outros R$ 250 em uma poupança para estudantes de graduação inscritos no Cadúnico."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com mais de sete mil inscritos, a caminhada marcou os 96 anos do MEC . Lula estava acompanhada da primeira-dama, Janja , e dos ministros Leonardo Barchini (Educação), Alexandre Padilha (Saúde), Gustavo Feliciano (Turismo), Frederico de Siqueira Filho (Comunicações), Tomé Franca (Portos e Aeroportos) e Paulo Henrique Cordeiro (Esporte)."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/55680092375_13e8e634fe_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-defende-elevar-investimentos-no-brasil-para-mais-de-20-do-pib.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "8bb85202c7b267ef",
-      "titulo": "Opep+ pede segurança em rotas marítimas para estabilizar mercado",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-internacional/opep-pede-seguranca-em-rotas-maritimas-para-estabilizar-mercado/",
-      "dataFonte": "2026-11-29T20:05:30.000Z",
-      "resumoFonte": "Sete países do grupo afirmam em nota que ataques à infraestrutura e rotas prejudicam oferta global e aumentam pressões inflacionárias",
-      "imagem": "https://static.poder360.com.br/uploads/2026/10/shell-petroleo-1200x675.png",
-      "descobertaEm": "2026-11-29T20:18:35.521Z"
-    },
-    {
-      "id": "651af52d41579f3a",
-      "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
-      "dataFonte": "2026-11-29T20:00:00.000Z",
-      "resumoFonte": "Placa anunciando vaga de trabalho em Arlington, EUA 07/04/2023. REUTERS/Elizabeth Frantz/ File Photo \" data-image-caption=\" Placa anunciando vaga de trabalho em Arlington, EUA (Foto: Elizabeth Frantz/ Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/09/2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/09/2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg?fit=800%2C533&quality=70&strip=all",
-      "descobertaEm": "2026-11-29T20:18:35.521Z",
-      "reportagem": {
-        "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
-        "slug": "calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques",
-        "categoria": "Economia",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques.jpg",
-        "resumo": "Tudo o que o investidor precisa saber antes de operar na semana",
-        "conteudo": "<p>A semana que encerra o mês de novembro e dá início a dezembro, entre os dias 30 de novembro e 04 de dezembro dará destaque para a divulgação do PIB do 3º trimestre de 2026 aqui no Brasil.</p><h2>Dados e contexto do setor</h2><p>A projeção do Bradesco indica uma possível queda de 0,2% do PIB, reforçando o quadro de desaceleração da atividade, coerente com o efeito defasado dos juros restritivos e com a perda de ímpeto observada na indústria e nos serviços.</p><p>O Itaú estima, no lado da oferta, uma queda de 0,1% na indústria em relação ao trimestre anterior (+0,2% em relação ao ano anterior), crescimento de 0,4% no setor de serviços (+1,6% em relação ao ano anterior) e queda de 1,7% na agricultura (+2,0% em relação ao ano anterior).</p><p>Sobre a demanda, a expectativa é de que o consumo das famílias aumente 0,1% em relação ao trimestre anterior/semana (+0,5% em relação ao ano anterior), o consumo do governo permaneça estável (+1,6% em relação ao ano anterior) e o investimento cresça 1,1% em relação ao trimestre anterior/semana (+2,5% em relação ao ano anterior).</p><h2>Impactos e informações adicionais</h2><p>No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio</p><p>Do lado político, após a confirmação de Luiz Carlos Trabuco na chefia do Ministério da Fazenda, as atenções devem se voltar para as nomeações de outros ministros para o próximo mandato presidencial, com foco especial no Chefe da Casa Civil.</p><p>O andamento do ajuste fiscal também segue no radar, mas sem a mesma relevância de antes.</p><p>De acordo com o Itaú, a pressão por uma segunda rodada de medidas perdeu parte de sua urgência imediata após o anúncio de Trabuco, e a principal questão é se o governo avançará com novas propostas antes do final do ano ou se aguardará a posse do novo ministro.</p><p>A agenda doméstica inicia a semana com os dados do Caged referentes a outubro, que têm expectativa de geração de 100 mil empregos formais. Também estão programados o Indicador de Incerteza da Economia, da FGV, e o Relatório Focus, do Banco Central.</p><p>Na terça-feira, a programação inclui o IPC-S, da FGV, e o PMI da indústria de transformação, calculado pela S&amp;P Global.</p><p>O principal destaque fica para a quarta-feira, com o IPC da Fipe e, principalmente, o PIB do terceiro trimestre, divulgado pelo IBGE. A expectativa é de retração de 0,2% na comparação trimestral. O Banco Central também publica os dados semanais do fluxo cambial neste dia.</p><p>Já na quinta-feira, o IBGE apresenta a Pesquisa Industrial Mensal de outubro, com previsão de alta de 0,5% na comparação mensal. Também serão divulgados o PMI composto da S&amp;P Global e os dados da balança comercial de novembro, previstos para sexta-feira.</p><p>Nos Estados Unidos, a agenda de indicadores começa na terça-feira com as divulgações do PMI da indústria de transformação, pela S&amp;P Global, do índice ISM industrial e do relatório JOLTS, que apresenta o estoque de vagas em aberto referente a outubro.</p><p>Depois, na quinta-feira, a programação inclui os pedidos semanais de auxílio-desemprego e o PMI composto de novembro, da S&amp;P Global. Também será divulgado o índice ISM do setor de serviços.</p><p>Encerrando a semana, na sexta-feira, os destaques serão a taxa de desemprego de novembro e o índice de confiança da Universidade de Michigan, referente a dezembro.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A semana que encerra o mês de novembro e dá início a dezembro, entre os dias 30 de novembro e 04 de dezembro dará destaque para a divulgação do PIB do 3º trimestre de 2026 aqui no Brasil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A projeção do Bradesco indica uma possível queda de 0,2% do PIB, reforçando o quadro de desaceleração da atividade, coerente com o efeito defasado dos juros restritivos e com a perda de ímpeto observada na indústria e nos serviços."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Itaú estima, no lado da oferta, uma queda de 0,1% na indústria em relação ao trimestre anterior (+0,2% em relação ao ano anterior), crescimento de 0,4% no setor de serviços (+1,6% em relação ao ano anterior) e queda de 1,7% na agricultura (+2,0% em relação ao ano anterior)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Sobre a demanda, a expectativa é de que o consumo das famílias aumente 0,1% em relação ao trimestre anterior/semana (+0,5% em relação ao ano anterior), o consumo do governo permaneça estável (+1,6% em relação ao ano anterior) e o investimento cresça 1,1% em relação ao trimestre anterior/semana (+2,5% em relação ao ano anterior)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2024/09/2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg?fit=800%2C533&quality=70&strip=all",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fe079bc10f44ea64",
-      "titulo": "Loja é invadida na Serra; dona lamenta prejuízo de R$ 10 mil:",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/agora/loja-e-invadida-na-serra-dona-lamenta-prejuizo-de-r-10-mil-a-gente-luta-tanto-1126",
-      "dataFonte": "2026-11-29T20:39:52.000Z",
-      "resumoFonte": "Suspeitos levaram de biquíni a óculos de sol. Conseguiram entrar após forçarem a porta de ferro",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795983245944_template_radar_a_gazeta.jpg",
-      "descobertaEm": "2026-11-29T21:18:17.857Z"
-    },
-    {
-      "id": "f008e367f5a97cab",
-      "titulo": "Cachoeiro: dois acidentes deixam um morto e dois feridos no mesmo trecho da ES 482",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/a-gazeta/cachoeiro-dois-acidentes-deixam-um-morto-e-dois-feridos-no-mesmo-trecho-da-es-482-1126",
-      "dataFonte": "2026-11-29T20:13:24.000Z",
-      "resumoFonte": "Acidentes, em horários diferentes, ocorreram nas proximidades do trevo de acesso à localidade de Tijuca",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795982661164_template_radar_a_gazeta_4.jpg",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "Cachoeiro: dois acidentes deixam um morto e dois feridos no mesmo trecho da ES 482",
-        "slug": "cachoeiro-dois-acidentes-deixam-um-morto-e-dois-feridos-no-mesmo-trecho-da-es-482",
-        "categoria": "Cidades",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/cachoeiro-dois-acidentes-deixam-um-morto-e-dois-feridos-no-mesmo-trecho-da-es-482.jpg",
-        "resumo": "Acidentes, em horários diferentes, ocorreram nas proximidades do trevo de acesso à localidade de Tijuca",
-        "conteudo": "<p>Dois acidentes foram registrados na rodovia ES 482, em Cachoeiro de Itapemirim , no Sul do Espírito Santo, neste domingo (29). As ocorrências aconteceram nas proximidades do trevo de acesso à localidade de Tijuca.</p><h2>Dados e informações dos municípios</h2><p>Um motociclista morreu e dois pedestres ficaram feridos. As colisões ocorreram em horários diferentes e não têm relação entre si.</p><p>O acidente fatal envolveu uma motocicleta Honda CG vermelha e dois carros, um Chevrolet Vectra e um Honda Civic. O motociclista foi identificado como Davi Marcos Martins Souza, de 32 anos.</p><p>Em entrevista à repórter da TV Gazeta Marina Venturoli , a soldado Mariana Carletti, da Polícia Militar, explicou que o motociclista saiu de uma via na localidade de Tijuca e tentou acessar a ES 482.</p><h2>Contexto e diferenças locais</h2><p>“Segundo testemunhas, o motociclista entrou abruptamente na rodovia. O motorista de um dos veículos tentou frear, mas não conseguiu evitar a colisão. Inicialmente, a motocicleta bateu em um Chevrolet Vectra.</p><p>Com o impacto, o motociclista e a moto foram arremessados contra um Honda Civic”, contou.</p><p>O corpo de Davi foi encaminhado à Seção Regional de Medicina Legal (SML), da Polícia Científica, em Cachoeiro de Itapemirim.</p><p>A Polícia Civil informou, por meio de nota, que as circunstâncias do acidente serão apuradas pela Delegacia Especializada de Infrações Penais e Outras (Dipo) de Cachoeiro de Itapemirim.</p><p>Poucas horas antes, outro acidente foi registrado no mesmo trecho da ES 482. Dois homens, de 28 e 21 anos, caminhavam pelo acostamento da rodovia quando foram atropelados por um carro.</p><p>Segundo o relato das vítimas à Polícia Militar, o motorista não parou para prestar socorro e fugiu do local. Com o impacto, o homem de 28 anos foi arremessado a cerca de 100 metros e sofreu uma fratura na perna direita.</p><p>Ele foi socorrido e encaminhado à Santa Casa de Misericórdia de Cachoeiro. O outro pedestre também foi levado à unidade hospitalar, com lesões na coxa e no tornozelo esquerdo.</p><p>De acordo com a Polícia Militar, o veículo envolvido no atropelamento era um Ford Ka vermelho. Partes do farol e do retrovisor esquerdo ficaram no local e podem ajudar na identificação do automóvel.</p><p>Poucas horas antes, outro acidente foi registrado no mesmo trecho da ES 482. Dois homens, de 28 e 21 anos, caminhavam pelo acostamento da rodovia quando foram atropelados por um carro.</p><p>Segundo o relato das vítimas à Polícia Militar, o motorista não parou para prestar socorro e fugiu do local. Com o impacto, o homem de 28 anos foi arremessado a cerca de 100 metros e sofreu uma fratura na perna direita.</p><p>Ele foi socorrido e encaminhado à Santa Casa de Misericórdia de Cachoeiro. O outro pedestre também foi levado à unidade hospitalar, com lesões na coxa e no tornozelo esquerdo.</p><p>De acordo com a Polícia Militar, o veículo envolvido no atropelamento era um Ford Ka vermelho. Partes do farol e do retrovisor esquerdo ficaram no local e podem ajudar na identificação do automóvel.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/a-gazeta/cachoeiro-dois-acidentes-deixam-um-morto-e-dois-feridos-no-mesmo-trecho-da-es-482-1126",
-        "fontesAdicionais": [
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          },
-          {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Dois acidentes foram registrados na rodovia ES 482, em Cachoeiro de Itapemirim , no Sul do Espírito Santo, neste domingo (29). As ocorrências aconteceram nas proximidades do trevo de acesso à localidade de Tijuca. Um motociclista morreu e dois pedestres ficaram feridos. As colisões ocorreram em horários diferentes e não têm relação entre si."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O acidente fatal envolveu uma motocicleta Honda CG vermelha e dois carros, um Chevrolet Vectra e um Honda Civic. O motociclista foi identificado como Davi Marcos Martins Souza, de 32 anos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Segundo testemunhas, o motociclista entrou abruptamente na rodovia. O motorista de um dos veículos tentou frear, mas não conseguiu evitar a colisão. Inicialmente, a motocicleta bateu em um Chevrolet Vectra. Com o impacto, o motociclista e a moto foram arremessados contra um Honda Civic”, contou."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O corpo de Davi foi encaminhado à Seção Regional de Medicina Legal (SML), da Polícia Científica, em Cachoeiro de Itapemirim. A Polícia Civil informou, por meio de nota, que as circunstâncias do acidente serão apuradas pela Delegacia Especializada de Infrações Penais e Outras (Dipo) de Cachoeiro de Itapemirim."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Poucas horas antes, outro acidente foi registrado no mesmo trecho da ES 482. Dois homens, de 28 e 21 anos, caminhavam pelo acostamento da rodovia quando foram atropelados por um carro."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1795982661164_template_radar_a_gazeta_4.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/cachoeiro-dois-acidentes-deixam-um-morto-e-dois-feridos-no-mesmo-trecho-da-es-482.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "53066eb238c63f52",
-      "titulo": "Juiz manda perguntar a homem quem é Lula para avaliar capacidade mental",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/juiz-manda-perguntar-a-homem-quem-e-lula-para-avaliar-capacidade-mental",
-      "dataFonte": "2026-11-29T20:12:00.000Z",
-      "resumoFonte": "Magistrado do Espírito Santo elaborou questionário de 12 itens para avaliar a lucidez e a autonomia do homem em ação de interdição",
-      "imagem": "https://i.metroimg.com/kaV45LaYgkZl-eDmKtgjexBrbHwNT9aZIioSNZlW7DI/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/o-presidente-luiz-inacio-lula-da-silva-apaga-as-velas-do-bolo-e-se-emociona-durante-a-comemoracao-de-seu-aniversario-de-81-anos-no-palacio-da-alvorada-metropoles-6-scaled.jpeg",
-      "descobertaEm": "2026-11-29T20:18:35.521Z",
-      "reportagem": {
-        "titulo": "Juiz manda perguntar a homem quem é Lula para avaliar capacidade mental",
-        "slug": "juiz-manda-perguntar-a-homem-quem-e-lula-para-avaliar-capacidade-mental",
-        "categoria": "Cidades",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/juiz-manda-perguntar-a-homem-quem-e-lula-para-avaliar-capacidade-mental.jpg",
-        "resumo": "Magistrado do Espírito Santo elaborou questionário de 12 itens para avaliar a lucidez e a autonomia do homem em ação de interdição",
-        "conteudo": "<p>Um juiz do Espírito Santo determinou que um oficial de Justiça questione um homem diagnosticado com síndrome demencial se ele sabe o nome do presidente da República, Luiz Inácio Lula da Silva (PT) , como parte de uma avaliação de capacidade mental.</p><h2>O contexto da decisão judicial</h2><p>A determinação é do juiz Gideon Drescher, da 1ª Vara de Família, Órfãos e Sucessões de Linhares (ES), no âmbito de uma ação de interdição.</p><p>Além do nome de Lula, o homem deverá ser questionado se sabe quem é o prefeito do município, Lucas Scaramussa (Podemos), a data atual, o endereço onde mora, o nome dos pais e quantos filhos possui.</p><p>O oficial de Justiça também deverá avaliar se o homem aparenta estar lúcido, consegue se locomover, recebe os cuidados necessários e vive em acomodações adequadas.</p><h2>Contexto e diferenças locais</h2><p>Drescher justificou a diligência diante dos indícios de que o homem não teria condições de comparecer ao fórum. O magistrado afirmou ainda estar impossibilitado de se deslocar até o local onde ele se encontra em razão das atribuições da vara onde atua.</p><p>Ao analisar o caso, o juiz também concedeu a curatela provisória à autora da ação, que ficará responsável pela administração dos bens e recursos financeiros do homem.</p><p>O magistrado estabeleceu que movimentações financeiras superiores a R$ 5 mil mensais, assim como a venda de bens, dependerão de autorização judicial.</p><p>As respostas deverão ser registradas pelo oficial de Justiça e encaminhadas ao juízo para subsidiar a análise do pedido de interdição.</p><p>Perguntas dessa natureza são comuns em processos de interdição e buscam avaliar a memória, a lucidez e o grau de autonomia da pessoa para exercer atos da vida civil.</p><p>O questionário elaborado pelo magistrado reúne 12 itens sobre informações pessoais, conhecimentos gerais, condições de saúde e capacidade de realizar tarefas do cotidiano.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/colunas/manoela-alcantara/juiz-manda-perguntar-a-homem-quem-e-lula-para-avaliar-capacidade-mental",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um juiz do Espírito Santo determinou que um oficial de Justiça questione um homem diagnosticado com síndrome demencial se ele sabe o nome do presidente da República, Luiz Inácio Lula da Silva (PT) , como parte de uma avaliação de capacidade mental."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A determinação é do juiz Gideon Drescher, da 1ª Vara de Família, Órfãos e Sucessões de Linhares (ES), no âmbito de uma ação de interdição."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Além do nome de Lula, o homem deverá ser questionado se sabe quem é o prefeito do município, Lucas Scaramussa (Podemos), a data atual, o endereço onde mora, o nome dos pais e quantos filhos possui."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O oficial de Justiça também deverá avaliar se o homem aparenta estar lúcido, consegue se locomover, recebe os cuidados necessários e vive em acomodações adequadas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Drescher justificou a diligência diante dos indícios de que o homem não teria condições de comparecer ao fórum. O magistrado afirmou ainda estar impossibilitado de se deslocar até o local onde ele se encontra em razão das atribuições da vara onde atua."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/kaV45LaYgkZl-eDmKtgjexBrbHwNT9aZIioSNZlW7DI/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/o-presidente-luiz-inacio-lula-da-silva-apaga-as-velas-do-bolo-e-se-emociona-durante-a-comemoracao-de-seu-aniversario-de-81-anos-no-palacio-da-alvorada-metropoles-6-scaled.jpeg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/juiz-manda-perguntar-a-homem-quem-e-lula-para-avaliar-capacidade-mental.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1480,93 +1501,21 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "36362d85befd1e62",
-      "titulo": "Internacional x Red Bull Bragantino hoje: onde assistir ao vivo e escalações",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/internacional-x-red-bull-bragantino-hoje-escalacoes-29-11-2026/",
-      "dataFonte": "2026-11-29T21:01:50.000Z",
-      "resumoFonte": "Internacional x Red Bull Bragantino começa às 18h30 (de Brasília) neste domingo (29), no Beira-Rio, em Porto Alegre, pela 37ª rodada do Campeonato Brasileiro de 2026.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/internacional-x-bragantino-1492476.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-11-29T21:18:17.857Z",
-      "reportagem": {
-        "titulo": "Internacional x Red Bull Bragantino hoje: onde assistir ao vivo e escalações",
-        "slug": "internacional-x-red-bull-bragantino-hoje-onde-assistir-ao-vivo-e-escalacoes",
-        "categoria": "Esporte",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/internacional-x-red-bull-bragantino-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
-        "resumo": "Internacional x Red Bull Bragantino começa às 18h30 (de Brasília) neste domingo (29), no Beira-Rio, em Porto Alegre, pela 37ª rodada do Campeonato Brasileiro de 2026.",
-        "conteudo": "<p>Internacional x Red Bull Bragantino começa às 18h30 (de Brasília) neste domingo (29), no Beira-Rio, em Porto Alegre, pela 37ª rodada do Campeonato Brasileiro de 2026.</p><h2>As informações principais do assunto</h2><p>Quem quiser acompanhar o jogo pode assistir por Premiere (pay-per-view), SporTV (TV fechada) e Globoplay (streaming).</p><p>Internacional (3-4-2-1): Kauan; Bruno Gomes, G. Maripán, Juninho; B. Aguirre, R. Villagra, Thiago Maia, Matheus Bahia, Vitinho, Alan Patrick; J. Bezerra. Técnico: Eduardo Baptista.</p><p>São quatro mudanças em relação ao último jogo, derrota por 5 a 2 para o Vitória. Entram Maripán, Thiago Maia, Alan Patrick e Bezerra. Saem Mercado, Ronaldo, Carbonero e Alerrandro. A formação é a mesma, 3-4-2-1.</p><h2>Contexto e informações complementares</h2><p>Red Bull Bragantino (4-2-3-1): Tiago Volpi; Ryan Tavares, Alix, Gustavo Marques, Juninho Capixaba; Eric Ramires, Fabinho, Lucas Barbosa, Gustavinho, Fernando; I. Pitta. Técnico: Vagner Mancini.</p><p>São três mudanças em relação ao último jogo, vitória por 1 a 0 sobre o Vasco. Entram Gustavinho, Fernando e Pitta. Saem Wallace Yan, Mosquera e Eduardo Sasha. A formação é a mesma, 4-2-3-1.</p><p>O Internacional está em 18º lugar, com 38 pontos, dentro da zona de rebaixamento. No jogo anterior, o time perdeu para o Vitória por 5 a 2. A campanha recente na competição tem duas vitórias e três derrotas nos últimos cinco jogos.</p><p>Do outro lado, o Red Bull Bragantino entra em campo como 8º colocado, com 50 pontos, na zona de classificação para a Sul-Americana. O resultado mais recente foi uma vitória por 1 a 0 sobre o Vasco. Nas últimas cinco partidas pela competição, são três vitórias e duas derrotas.</p><p>Veja também o guia completo de Internacional x Red Bull Bragantino</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Botafogo x Bahia hoje: onde assistir ao vivo e escalações</p><p>Internacional x Bragantino: onde assistir ao vivo, horário e escalações</p><p>Partida entre Internacional e Bragantino é neste domingo (29), às 18h30, no Beira-Rio</p><p>Com gol de Neymar da Silva Santos Júnior, Santos derrota o Vitória por 3 a 2</p><p>Bayer Leverkusen vira sobre o Borussia Dortmund e vence por 2 a 1</p><p>Vitória x Santos hoje: onde assistir ao vivo e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/internacional-x-red-bull-bragantino-hoje-escalacoes-29-11-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Internacional x Red Bull Bragantino começa às 18h30 (de Brasília) neste domingo (29), no Beira-Rio, em Porto Alegre, pela 37ª rodada do Campeonato Brasileiro de 2026."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Quem quiser acompanhar o jogo pode assistir por Premiere (pay-per-view), SporTV (TV fechada) e Globoplay (streaming)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Internacional (3-4-2-1): Kauan; Bruno Gomes, G. Maripán, Juninho; B. Aguirre, R. Villagra, Thiago Maia, Matheus Bahia, Vitinho, Alan Patrick; J. Bezerra. Técnico: Eduardo Baptista."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "São quatro mudanças em relação ao último jogo, derrota por 5 a 2 para o Vitória. Entram Maripán, Thiago Maia, Alan Patrick e Bezerra. Saem Mercado, Ronaldo, Carbonero e Alerrandro. A formação é a mesma, 3-4-2-1."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Red Bull Bragantino (4-2-3-1): Tiago Volpi; Ryan Tavares, Alix, Gustavo Marques, Juninho Capixaba; Eric Ramires, Fabinho, Lucas Barbosa, Gustavinho, Fernando; I. Pitta. Técnico: Vagner Mancini."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/internacional-x-bragantino-1492476.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/internacional-x-red-bull-bragantino-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fc3fedc71cc43066",
-      "titulo": "Neymar faz dois, Santos bate Vitória e sonha com Libertadores",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-faz-dois-santos-bate-vitoria-e-sonha-com-libertadores/",
-      "dataFonte": "2026-11-29T21:01:48.000Z",
-      "resumoFonte": "Peixeu venceu por 3 a 2 neste domingo (29), no Barradão, em Salvador, e continua com chances de vaga na próxima edição do torneio continental",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/vitoria-santos-e1795982577285.jpg?w=1080&h=608&crop=1",
-      "descobertaEm": "2026-11-29T21:20:15.450Z"
     }
   ],
-  "reapuradoEm": "2026-11-29T22:49:12.592Z",
+  "reapuradoEm": "2026-11-29T23:49:19.884Z",
   "diagnosticoReapuracao": {
-    "produzidas": 23,
+    "produzidas": 22,
     "jaProntas": 0,
-    "incompletas": 10,
+    "incompletas": 11,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 23,
+    "geradas": 22,
     "reaproveitadas": 0,
-    "puladas": 10,
+    "puladas": 11,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-11-29T22:50:40.248Z"
+  "lapisEm": "2026-11-29T23:50:55.019Z"
 }
