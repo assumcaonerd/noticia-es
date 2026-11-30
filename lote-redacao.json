@@ -1,97 +1,884 @@
 {
-  "geradoEm": "2026-11-30T09:50:22.231Z",
+  "geradoEm": "2026-11-30T10:50:12.985Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 2,
-    "bloqueadasEditoriais": 5,
-    "semImagem": 2,
+    "bloqueadasEditoriais": 6,
+    "semImagem": 5,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 2,
-    "foraCategorias": 48
+    "foraCategorias": 37
   },
-  "quantidadeCandidatas": 21,
+  "quantidadeCandidatas": 28,
   "tentativasRecentes": {
-    "904bbf47641bcd3a": 1796032222231,
-    "4eabf0bddb539a9a": 1796032222231,
-    "51a6ab47f75a0ec8": 1796032222231,
-    "ea201b4399cbc1a3": 1796032222231,
-    "ba9b97875d3e5495": 1796032222231,
-    "3caedae17a2de487": 1796032222231,
-    "6b46a6cbff4c5cfe": 1796032222231,
-    "8d28eca47f545d6d": 1796032222231,
-    "619aa44da8ecae9c": 1796032222231,
-    "a7c0d2f2924fb6ce": 1796032222231,
-    "dbf32f744e55bab7": 1796032222231,
-    "c3d382afe882a789": 1796032222231,
-    "7b38cf55cb1e25e3": 1796032222231,
-    "9e7341a6acf5f5ad": 1796032222231,
-    "2416b1fb2acf35e4": 1796032222231,
-    "946475fcf7de3043": 1796032222231,
-    "182a79c2964f62ad": 1796032222231,
-    "8a320242e5093eed": 1796032222231,
-    "a3c2358fdb9e71eb": 1796032222231,
-    "5e3fdf49cb9a76cf": 1796032222231,
-    "f605b2e1f3282178": 1796032222231
+    "619aa44da8ecae9c": 1796035812985,
+    "dbf32f744e55bab7": 1796035812985,
+    "c3d382afe882a789": 1796035812985,
+    "7b38cf55cb1e25e3": 1796035812985,
+    "9e7341a6acf5f5ad": 1796035812985,
+    "2416b1fb2acf35e4": 1796035812985,
+    "946475fcf7de3043": 1796035812985,
+    "182a79c2964f62ad": 1796035812985,
+    "8a320242e5093eed": 1796035812985,
+    "5e3fdf49cb9a76cf": 1796035812985,
+    "72862db6f040f3f8": 1796035812985,
+    "1a5fded24312caaa": 1796035812985,
+    "4c5e6d1e4afb4d98": 1796035812985,
+    "85abc9b5a9367240": 1796035812985,
+    "b264c219182145b1": 1796035812985,
+    "20b3841705e5e8b0": 1796035812985,
+    "b8791fac75cbac9f": 1796035812985,
+    "9079abf6a8013947": 1796035812985,
+    "7728b5baa61d370c": 1796035812985,
+    "7d02afeb4f099e67": 1796035812985,
+    "3403a31296fc3173": 1796035812985,
+    "e1d51fcbdc5bc30b": 1796035812985,
+    "4da364faa3142485": 1796035812985,
+    "744a126da1742100": 1796035812985,
+    "491fd32c18e374f9": 1796035812985,
+    "103b35dd3f992ad6": 1796035812985,
+    "7dca3f7aecdc4ec6": 1796035812985,
+    "db7c90de2840e815": 1796035812985
   },
   "candidatas": [
     {
-      "id": "9e7341a6acf5f5ad",
-      "titulo": "Agenda de Lula: leia os compromissos do presidente 2ª feira",
+      "id": "72862db6f040f3f8",
+      "titulo": "Trump celebra vitória da direita na Espanha e volta a criticar Sánchez",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/trump-celebra-vitoria-da-direita-na-espanha-e-volta-a-criticar-sanchez/",
+      "dataFonte": "2026-11-30T10:12:59.000Z",
+      "resumoFonte": "PP de Alberto Núñez Feijóo venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox, de extrema direita",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/Design-sem-nome-2026-09-12T114156.683.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Trump celebra vitória da direita na Espanha e volta a criticar Sánchez",
+        "slug": "trump-celebra-vitoria-da-direita-na-espanha-e-volta-a-criticar-sanchez",
+        "categoria": "Política ES",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/trump-celebra-vitoria-da-direita-na-espanha-e-volta-a-criticar-sanchez.jpg",
+        "resumo": "PP de Alberto Núñez Feijóo venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox, de extrema direita",
+        "conteudo": "<p>O presidente dos Estados Unidos, Donald Trump , comemorou nesta segunda-feira (30) a vitória do Partido Popular (PP) nas eleições gerais da Espanha e voltou a atacar o primeiro-ministro Pedro Sánchez , com quem mantém desavenças públicas.</p><h2>O contexto do cenário político</h2><p>Em uma publicação na rede Truth Social, o republicano classificou a derrota de Sánchez como contundente e parabenizou o líder do PP, Alberto Núñez Feijóo.</p><p>“A Espanha tem a chance de voltar a ser grande. A liderança liberal de Sánchez, um DESASTRE, foi derrotada de forma contundente.</p><p>Parabéns a Alberto Núñez Feijóo, um conservador forte, por essa vitória tão expressiva e importante!” , afirmou Trump.</p><h2>Informações e repercussões do episódio</h2><p>Horas antes, em conversa com repórteres na Casa Branca, ele já havia celebrado o resultado e dito que Sánchez “mereceu perder” porque “fez um trabalho horrível”.</p><p>Liderado por Feijóo, o Partido Popular venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox .</p><p>Caso a aliança se concretize, a extrema direita voltará a integrar o governo nacional da Espanha pela primeira vez desde o fim da ditadura de Francisco Franco.</p><p>PP de Alberto Núñez Feijóo venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox, de extrema direita</p><p>Quem é Alberto Núñez Feijóo, que deve ser o próximo premiê da Espanha</p><p>Líder conservador, de 65 anos, se destaca por seu perfil pragmático</p><p>Surto de ebola deixa mais de 6 mil mortos na República Democrática do Congo</p><p>&#39;É uma noite triste para nosso país&#39;, diz Sánchez após derrota eleitoral na Espanha</p><p>Espanha: PP, UPN e Vox obtêm maioria no Congresso e abrem caminho para Feijóo ser premiê</p><p>Com todas as urnas fechadas, projeção indica vitória do PP, de Feijóo, na Espanha</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/trump-celebra-vitoria-da-direita-na-espanha-e-volta-a-criticar-sanchez/",
+        "fontesAdicionais": [
+          {
+            "nome": "Assembleia Legislativa do ES",
+            "url": "https://www.al.es.gov.br/"
+          },
+          {
+            "nome": "Governo do Estado do ES",
+            "url": "https://www.es.gov.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente dos Estados Unidos, Donald Trump , comemorou nesta segunda-feira (30) a vitória do Partido Popular (PP) nas eleições gerais da Espanha e voltou a atacar o primeiro-ministro Pedro Sánchez , com quem mantém desavenças públicas."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“A Espanha tem a chance de voltar a ser grande. A liderança liberal de Sánchez, um DESASTRE, foi derrotada de forma contundente. Parabéns a Alberto Núñez Feijóo, um conservador forte, por essa vitória tão expressiva e importante!” , afirmou Trump."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Liderado por Feijóo, o Partido Popular venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox . Caso a aliança se concretize, a extrema direita voltará a integrar o governo nacional da Espanha pela primeira vez desde o fim da ditadura de Francisco Franco."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "PP de Alberto Núñez Feijóo venceu a eleição de domingo (29) e pode formar um governo de coalizão com o Vox, de extrema direita"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Quem é Alberto Núñez Feijóo, que deve ser o próximo premiê da Espanha"
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/Design-sem-nome-2026-09-12T114156.683.png?w=1000&h=600&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/trump-celebra-vitoria-da-direita-na-espanha-e-volta-a-criticar-sanchez.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1a5fded24312caaa",
+      "titulo": "Políticos lamentam a morte de Eunício Oliveira, ex-presidente do Senado",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-2a-feira-3/",
-      "dataFonte": "2026-11-30T09:15:34.000Z",
-      "resumoFonte": "Presidente participa do Ato Brasil pela Igualdade Racial 2026, no Planalto, às 15h",
-      "imagem": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-scaled.png",
-      "descobertaEm": "2026-11-30T09:19:13.933Z"
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/politicos-lamentam-a-morte-de-eunicio-oliveira-ex-presidente-do-senado/",
+      "dataFonte": "2026-11-30T09:49:33.000Z",
+      "resumoFonte": "Políticos lamentaram, neste domingo, 29, a morte do deputado federal Eunício Oliveira (MDB-CE), aos 74 anos, em Brasília. Segundo seu gabinete, ele tratava uma leucemia e uma mielodisplasia havia meses. O governador do Ceará, Elmano de Freitas (PT), decretou três dias de luto oficial. “Sua contribuição para a vida institucional do nosso país faz…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-21.45.08-860x568.jpeg.webp",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Políticos lamentam a morte de Eunício Oliveira, ex-presidente do Senado",
+        "slug": "politicos-lamentam-a-morte-de-eunicio-oliveira-ex-presidente-do-senado",
+        "categoria": "Política Nacional",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/politicos-lamentam-a-morte-de-eunicio-oliveira-ex-presidente-do-senado.jpg",
+        "resumo": "Parlamentares de diferentes partidos destacaram a trajetória do deputado federal, que morreu aos 74 anos",
+        "conteudo": "<p>Neste domingo, 29, faleceu o deputado federal Eunício Oliveira (MDB-CE), aos 74 anos, em Brasília, após meses tratando leucemia e mielodisplasia.</p><h2>O contexto do cenário político</h2><p>O governador do Ceará, Elmano de Freitas (PT), e o presidente do Senado, Davi Alcolumbre (União-AP), decretaram três dias de luto oficial, destacando a importância de Eunício na política brasileira.</p><p>Políticos como o presidente da Câmara, Hugo Motta (Republicanos-PB), e o ministro José Guimarães (PT-CE) também lamentaram sua morte, ressaltando sua habilidade de diálogo e s</p><p>Políticos lamentaram, neste domingo, 29, a morte do deputado federal Eunício Oliveira (MDB-CE), aos 74 anos, em Brasília. Segundo seu gabinete, ele tratava uma leucemia e uma mielodisplasia havia meses.</p><h2>Informações e repercussões do episódio</h2><p>O governador do Ceará, Elmano de Freitas (PT), decretou três dias de luto oficial. “Sua contribuição para a vida institucional do nosso país faz parte da história política brasileira”, afirmou.</p><p>O presidente do Senado, Davi Alcolumbre (União-AP), que sucedeu Eunício no comando da Casa em 2019, afirmou que o parlamentar “honrou a confiança do povo cearense”.</p><p>Alcolumbre também decretou três dias de luto oficial no Senado e confirmou que o velório ocorrerá no Salão Negro do Congresso Nacional.</p><p>Já o presidente da Câmara , deputado Hugo Motta (Republicanos-PB), afirmou que Eunício “se destacou pela capacidade de diálogo e pela habilidade de construir acordos”.</p><p>Recebi com profundo pesar a notícia da morte do deputado federal Eunício Oliveira. Ex-presidente do Senado e ex-ministro das Comunicações, Eunício foi um dos grandes nomes da política brasileira.</p><p>Na Câmara dos Deputados, representou o Ceará por quatro mandatos e se destacou pela…</p><p>Camilo Santana (PT-CE) chamou Eunício de amigo e destacou a “relação de respeito mútuo, diálogo e trabalho a favor do Ceará e dos cearenses”.</p><p>O ministro das Relações Institucionais, José Guimarães (PT-CE), relembrou a trajetória de Eunício como deputado federal, ministro das Comunicações e senador.</p><p>“Eunício era um negociador habilidoso e conhecia os caminhos do diálogo e da formação de coalizões políticas como poucos”, afirmou Guimarães.</p><p>A senadora Damares Alves (PL-DF) manifestou pesar pela morte do parlamentar. “Que Deus os conforte e abençoe”, escreveu, em referência aos familiares.</p><p>O presidente da Central dos Sindicatos Brasileiros (CSB) e do Sindpd-SP, Antonio Neto, lembrou a convivência com Eunício no MDB e as divergências durante a votação da reforma trabalhista.</p><p>“Defendemos nossas posições com firmeza, no respeito que deve marcar a disputa democrática”, afirmou. “É com esse mesmo respeito que reconheço sua trajetória e os anos de serviço público dedicados ao Ceará e ao Brasil.”</p><p>Vamos encarar a realidade UM CORRUPTO DE MARCA MAIOR. MENOS UM.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/politicos-lamentam-a-morte-de-eunicio-oliveira-ex-presidente-do-senado/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Neste domingo, 29, faleceu o deputado federal Eunício Oliveira (MDB-CE), aos 74 anos, em Brasília, após meses tratando leucemia e mielodisplasia. O governador do Ceará, Elmano de Freitas (PT), e o presidente do Senado, Davi Alcolumbre (União-AP), decretaram três dias de luto oficial, destacando a importância de Eunício na política brasileira."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Políticos lamentaram, neste domingo, 29, a morte do deputado federal Eunício Oliveira (MDB-CE), aos 74 anos, em Brasília. Segundo seu gabinete, ele tratava uma leucemia e uma mielodisplasia havia meses."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O governador do Ceará, Elmano de Freitas (PT), decretou três dias de luto oficial. “Sua contribuição para a vida institucional do nosso país faz parte da história política brasileira”, afirmou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O presidente do Senado, Davi Alcolumbre (União-AP), que sucedeu Eunício no comando da Casa em 2019, afirmou que o parlamentar “honrou a confiança do povo cearense”. Alcolumbre também decretou três dias de luto oficial no Senado e confirmou que o velório ocorrerá no Salão Negro do Congresso Nacional."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Já o presidente da Câmara , deputado Hugo Motta (Republicanos-PB), afirmou que Eunício “se destacou pela capacidade de diálogo e pela habilidade de construir acordos”."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-21.45.08-860x568.jpeg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/politicos-lamentam-a-morte-de-eunicio-oliveira-ex-presidente-do-senado.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "2416b1fb2acf35e4",
-      "titulo": "Agenda da semana: Lula em cúpula do Mercosul e IBGE divulga PIB",
+      "id": "4c5e6d1e4afb4d98",
+      "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-governo/agenda-da-semana-lula-em-cupula-do-mercosul-e-ibge-divulga-pib/",
-      "dataFonte": "2026-11-30T09:08:51.000Z",
-      "resumoFonte": "Semana tem também divulgação dos dados do emprego formal e julgamento das contas da campanha de Lula e Alckmin",
-      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
-      "descobertaEm": "2026-11-30T09:19:13.933Z"
+      "fonteNome": "Agência Brasil - Economia",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+      "dataFonte": "2026-11-30T10:18:00.000Z",
+      "resumoFonte": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos anteriores. O pagamento será feito ao longo do dia. Ao todo, 223.793 contribuintes…",
+      "imagem": "https://imagens.ebc.com.br/Cd0Lt2OOjMnw-SPgMmH75to6CfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/24/_mg_6811.jpg?itok=VyatooZv",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+        "slug": "receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda.jpg",
+        "resumo": "Ao todo, 223.793 contribuintes recebem R$ 666,28 milhões. Desse total, R$ 382,97 milhões vão para contribuintes com prioridade legal no reembolso.",
+        "conteudo": "<p>Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos anteriores.</p><h2>Dados e contexto do setor</h2><p>O pagamento será feito ao longo do dia. Ao todo, 223.793 contribuintes recebem R$ 666,28 milhões. Desse total, R$ 382,97 milhões vão para contribuintes com prioridade legal no reembolso.</p><p>As restituições estão distribuídas da seguinte forma:</p><p>• 133.162 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix (prioridade não prevista por lei);</p><h2>Impactos e informações adicionais</h2><p>• 44.975 contribuintes de 60 a 79 anos (prioridade legal);</p><p>• 9.686 contribuintes cuja maior fonte de renda seja o magistério (prioridade legal);</p><p>• 9.642 contribuintes acima de 80 anos (prioridade legal);</p><p>• 4.948 contribuintes com deficiência física ou mental ou doença grave (prioridade legal).</p><p>Aberta desde o último dia 23, a consulta pode ser feita na página da Receita Federal na internet. Basta o contribuinte clicar em “Meu Imposto de Renda” e, em seguida, no botão “Consultar a Restituição”.</p><p>Também é possível fazer a consulta no aplicativo da Receita Federal para tablets e smartphones.</p><p>O pagamento será feito na conta ou na chave Pix do tipo CPF informada na declaração do Imposto de Renda.</p><p>Caso o contribuinte não esteja na lista, deverá entrar no Centro Virtual de Atendimento ao Contribuinte (e-CAC) e tirar o extrato da declaração.</p><p>Se verificar uma pendência, pode enviar uma declaração retificadora e esperar os próximos lotes da malha fina.</p><p>Se, por algum motivo, a restituição não for depositada na conta informada na declaração, como no caso de conta desativada, os valores ficarão disponíveis para resgate por até um ano no Banco do Brasil.</p><p>Nesse caso, o cidadão poderá agendar o crédito em qualquer conta bancária em seu nome, por meio do Portal BB ou ligando para a Central de Relacionamento do banco, nos telefones 4004-0001 (capitais), 0800-729-0001 (demais localidades) e 0800-729-0088 (telefone especial exclusivo para deficientes auditivos).</p><p>Caso o contribuinte não resgate o valor de sua restituição depois de um ano, deverá requerer o valor no Portal e-CAC .</p><p>Ao entrar na página, o cidadão deve acessando o menu “Declarações e Demonstrativos”, clicar em “Meu Imposto de Renda” e, em seguida, no campo &quot;Solicitar restituição não resgatada na rede bancária&quot;.</p><p>Economia Receita paga nesta segunda lote da malha fina do Imposto de Renda seg, 30/11/2026 - 07:18</p><p>Internacional Direita espanhola vence eleições e pode governar com extrema-direita dom, 29/11/2026 - 19:58</p><p>Meio Ambiente Matias Barbosa (MG) decreta situação de emergência e suspende aulas dom, 29/11/2026 - 19:20</p><p>Geral Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão dom, 29/11/2026 - 19:07</p>",
+        "fonteNome": "Agência Brasil - Economia",
+        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+        "fontesAdicionais": [
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          },
+          {
+            "nome": "Ministério da Fazenda",
+            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos anteriores."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O pagamento será feito ao longo do dia. Ao todo, 223.793 contribuintes recebem R$ 666,28 milhões. Desse total, R$ 382,97 milhões vão para contribuintes com prioridade legal no reembolso."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "As restituições estão distribuídas da seguinte forma:"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "• 133.162 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix (prioridade não prevista por lei);"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "• 44.975 contribuintes de 60 a 79 anos (prioridade legal);"
+          }
+        ],
+        "imagemOriginal": "https://imagens.ebc.com.br/Cd0Lt2OOjMnw-SPgMmH75to6CfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/24/_mg_6811.jpg?itok=VyatooZv",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "946475fcf7de3043",
-      "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 2ª feira",
-      "categoria": "Justiça",
+      "id": "85abc9b5a9367240",
+      "titulo": "O elogio que vem de longe à Ciclovia da 3ª Ponte: “Parece obra da Noruega”",
+      "categoria": "Cidades",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-2a-feira-2/",
-      "dataFonte": "2026-11-30T09:15:23.000Z",
-      "resumoFonte": "1ª Turma analisa recurso de Flávio Bolsonaro contra apreensão de passaporte; Moraes votou pela manutenção da restrição",
-      "imagem": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-03-scaled.jpg",
-      "descobertaEm": "2026-11-30T09:19:13.933Z"
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/colunas/leonel-ximenes/o-elogio-que-vem-de-longe-a-ciclovia-da-3-ponte-parece-obra-da-noruega-1126",
+      "dataFonte": "2026-11-30T06:15:00.000Z",
+      "resumoFonte": "“Uma das ciclovias suspensas mais impressionantes da América está no Espírito Santo”, afirma site internacional",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794510536986_2024_11_26_ciclovia_da_vida_2514906_article.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "O elogio que vem de longe à Ciclovia da 3ª Ponte: “Parece obra da Noruega”",
+        "slug": "o-elogio-que-vem-de-longe-a-ciclovia-da-3-ponte-parece-obra-da-noruega",
+        "categoria": "Cidades",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/o-elogio-que-vem-de-longe-a-ciclovia-da-3-ponte-parece-obra-da-noruega.jpg",
+        "resumo": "“Uma das ciclovias suspensas mais impressionantes da América está no Espírito Santo”, afirma site internacional",
+        "conteudo": "<p>Especializado em tecnologia, ciência e espaço, o site Xataka, fundado na Espanha há 20 anos e com operações no Brasil, México e EUA, publica nesta terça-feira (24) uma ampla reportagem sobre a Ciclovia da Vida da Terceira Ponte , que liga Vitória e Vila Velha.</p><h2>Dados e informações dos municípios</h2><p>Quer receber as notícias publicadas pela coluna em primeira mão pelo WhatsApp? Então clique aqui neste link</p><p>O longo título - “Parece obra da Noruega, mas fica no Brasil: com 70 metros de altura, 3,5 km e 3 mil toneladas de aço, uma das ciclovias suspensas mais impressionantes da América está no Espírito Santo” - já indica que ciclovia capixaba vem chamando a atenção do mundo pela ousadia da obra.</p><p>A matéria traz dados técnicos completos sobre a Ciclovia da Vida, cujo nome oficial é Detinha Son.</p><h2>Contexto e diferenças locais</h2><p>“A construção exigiu aproximadamente 3 mil toneladas de aço corten, material utilizado em estruturas expostas ao ambiente externo por sua resistência à corrosão atmosférica.</p><p>Segundo o governo do Espírito Santo , mais de 30 mil peças metálicas foram produzidas sob medida para a obra. O transporte do material até o Estado envolveu cerca de 160 carretas”, relata o site Xataka.</p><p>O portal lembra que as peças da estrutura da ciclovia foram projetadas para se encaixar nas laterais da ponte.</p><p>“A instalação ocorreu sobre a baía e precisou ser planejada para reduzir os impactos no tráfego de veículos, que continuou funcionando durante as intervenções”, destaca.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/colunas/leonel-ximenes/o-elogio-que-vem-de-longe-a-ciclovia-da-3-ponte-parece-obra-da-noruega-1126",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Especializado em tecnologia, ciência e espaço, o site Xataka, fundado na Espanha há 20 anos e com operações no Brasil, México e EUA, publica nesta terça-feira (24) uma ampla reportagem sobre a Ciclovia da Vida da Terceira Ponte , que liga Vitória e Vila Velha."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Quer receber as notícias publicadas pela coluna em primeira mão pelo WhatsApp? Então clique aqui neste link"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O longo título - “Parece obra da Noruega, mas fica no Brasil: com 70 metros de altura, 3,5 km e 3 mil toneladas de aço, uma das ciclovias suspensas mais impressionantes da América está no Espírito Santo” - já indica que ciclovia capixaba vem chamando a atenção do mundo pela ousadia da obra."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A matéria traz dados técnicos completos sobre a Ciclovia da Vida, cujo nome oficial é Detinha Son. “A construção exigiu aproximadamente 3 mil toneladas de aço corten, material utilizado em estruturas expostas ao ambiente externo por sua resistência à corrosão atmosférica."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O portal lembra que as peças da estrutura da ciclovia foram projetadas para se encaixar nas laterais da ponte. “A instalação ocorreu sobre a baía e precisou ser planejada para reduzir os impactos no tráfego de veículos, que continuou funcionando durante as intervenções”, destaca."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794510536986_2024_11_26_ciclovia_da_vida_2514906_article.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/o-elogio-que-vem-de-longe-a-ciclovia-da-3-ponte-parece-obra-da-noruega.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "a7c0d2f2924fb6ce",
-      "titulo": "De volta ao comando da Nvidia, Jensen Huang vai enfrentar pressão do Congresso dos EUA",
+      "id": "b264c219182145b1",
+      "titulo": "Preços de transporte por app disparam após paralisação de ônibus na Grande Vitória",
       "categoria": "Tecnologia",
       "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/precos-de-transporte-por-app-disparam-apos-paralisacao-de-onibus-na-grande-vitoria-1126",
+      "dataFonte": "2026-11-30T10:07:56.000Z",
+      "resumoFonte": "Na Grande Vitória, os valores encontrados chegaram a quase três vezes mais do que os praticados diriamente",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796032792421_thumb_fotos.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z"
+    },
+    {
+      "id": "20b3841705e5e8b0",
+      "titulo": "Carta a Lula, jornada de até 16 horas e possível troca: tudo o que se sabe sobre a prisão da campeã de futebol de areia na Rússia",
+      "categoria": "Esporte",
+      "radar": null,
       "fonteNome": "O Globo - Capa",
-      "urlFonte": "https://oglobo.globo.com/economia/noticia/2026/11/30/de-volta-ao-comando-da-nvidia-jensen-huang-vai-enfrentar-pressao-do-congresso-dos-eua.ghtml",
-      "dataFonte": "2026-11-30T03:00:01.312Z",
-      "resumoFonte": "Executivo terá de responder questionamentos sobre suspeitas de contrabando de chips para China, enquanto empresa enfrenta risco de novas restrições às exportações",
-      "imagem": "https://s2-oglobo.glbimg.com/9sipd6iI3u_6dEsLc05TmREg7Jc=/5000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/g/2/PlRlfdQI2J7KaAjjXCpA/trump-intel-assess-2.jpg",
-      "descobertaEm": "2026-11-30T06:20:41.475Z",
+      "urlFonte": "https://oglobo.globo.com/mundo/noticia/2026/11/30/carta-a-lula-jornada-de-ate-16-horas-e-possivel-troca-tudo-o-que-se-sabe-sobre-a-prisao-da-campea-de-futebol-de-areia-na-russia.ghtml",
+      "dataFonte": "2026-11-30T07:00:01.170Z",
+      "resumoFonte": "Letícia Villar foi detida em julho de 2025, ao cruzar a fronteira entre a Estônia e a Rússia, com cerca de seis gramas de haxixe; condenada a cinco anos e dois meses, ela relata dificuldades na prisão e pede ajuda para voltar ao Brasil",
+      "imagem": "https://s2-oglobo.glbimg.com/YSrBg-2YPU471zm8lQvH18p-Wpo=/768x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/3/5/YdPlb9TjAMWQBBtFOPQA/image-2026-11-27t110707.898.png",
+      "descobertaEm": "2026-11-30T10:22:26.669Z",
       "reportagem": {
-        "titulo": "De volta ao comando da Nvidia, Jensen Huang vai enfrentar pressão do Congresso dos EUA",
-        "slug": "de-volta-ao-comando-da-nvidia-jensen-huang-vai-enfrentar-pressao-do-congresso-dos-eua",
+        "titulo": "Carta a Lula, jornada de até 16 horas e possível troca: tudo o que se sabe sobre a prisão da campeã de futebol de areia na Rússia",
+        "slug": "carta-a-lula-jornada-de-ate-16-horas-e-possivel-troca-tudo-o-que-se-sabe-sobre-a-prisao-da",
+        "categoria": "Esporte",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/carta-a-lula-jornada-de-ate-16-horas-e-possivel-troca-tudo-o-que-se-sabe-sobre-a-prisao-da.jpg",
+        "resumo": "Letícia Villar foi detida em julho de 2025, ao cruzar a fronteira entre a Estônia e a Rússia, com cerca de seis gramas de haxixe; condenada a cinco anos e dois meses, ela relata dificuldades na prisão e pede ajuda para voltar ao Brasil",
+        "conteudo": "<p>A campeã brasileira de futebol de areia Letícia Villar está presa na Rússia desde 23 de julho de 2025, quando foi detida ao atravessar a fronteira entre a Estônia e o país.</p><h2>As informações principais do assunto</h2><p>Segundo as informações reunidas pela defesa, ela levava cerca de 6,2 gramas de haxixe. Em janeiro de 2026, foi condenada a cinco anos e dois meses de prisão.</p><p>Desde então, familiares e advogados tentam viabilizar seu retorno ao Brasil e denunciam as condições em que ela está detida.</p><p>Entenda: Presa na Rússia, brasileira campeã de futebol de areia vive impasse diplomático para ser extraditada Por que Letícia Villar foi presa na Rússia? Entenda o caso da campeã de futebol de areia</p><h2>Contexto e informações complementares</h2><p>Em carta enviada ao presidente Luiz Inácio Lula da Silva, datada de 5 de novembro e obtida pelo GLOBO, Letícia pede ajuda para deixar a prisão “o mais rápido possível”, por meio de “uma expulsão ou a extradição”.</p><p>No documento, ela descreve a rotina no cárcere e afirma: “Somos escravas disfarçadas de presidiárias”.</p><p>Letícia foi detida em 23 de julho de 2025, durante a travessia da fronteira entre a Estônia e a Rússia. O caso envolve a entrada no país com aproximadamente seis gramas de haxixe.</p><p>Em janeiro de 2026, ela foi condenada a cinco anos e dois meses de prisão por crimes relacionados a contrabando e drogas.</p><p>A brasileira foi transferida em agosto para a colônia penal IK-2, em Yavas, na região da Mordóvia, a cerca de 500 quilômetros a leste de Moscou.</p><p>Na carta, Letícia afirma estar presa desde julho de 2025 e diz que o período parece “uma eternidade”. Ela relata que não consegue manter contato com a família e escreve: “Aqui nem mesmo ligar ou escrever para minha família eu posso”.</p><p>Leia na íntegra: Campeã de futebol de areia presa na Rússia envia carta a Lula: &#39;Somos escravas disfarçadas de presidiárias&#39;</p><p>A brasileira também descreve as condições de trabalho na prisão e afirma: “Somos escravas disfarçadas de presidiárias, e até o salário é bem mínimo”.</p><p>Ao pedir ajuda para voltar ao país, diz que sonha em “vestir a amarelinha de novo, escutar o hino nacional, estar em campo, ter a bola nos pés”.</p><p>A carta foi entregue ao governo brasileiro por Marco Aurélio de Carvalho, do grupo Prerrogativas.</p><p>O advogado Rodrigo Sardenberg disse ao GLOBO que Letícia trabalha das 6h às 21h, principalmente ao ar livre.</p><p>Segundo ele, a brasileira tem autorização para acordar às 4h para treinar e costuma fazer exercícios no banheiro para não despertar as outras detentas.</p><p>No inverno, as temperaturas na região podem chegar a 40 graus Celsius negativos.</p><p>Uma petição organizada por familiares e amigos relata jornadas de trabalho de até 16 horas, frio extremo, isolamento e episódios de discriminação e violência. As denúncias são atribuídas aos organizadores da petição.</p><p>&#39;As condições de Letícia só pioraram&#39;, diz mãe de campeã de futebol de areia presa na Rússia Saiba mais: Presa na Rússia, campeã de futebol de areia trabalha até 16 horas por dia e treina no banheiro, dizem familiares</p><p>A mãe de Letícia, Joelma Villar, afirmou ao GLOBO que a filha precisa escolher entre comer e tomar banho, porque as instalações fecham às 22h. Segundo ela, a brasileira treina às 4h em um banheiro com mau cheiro.</p><p>Joelma disse temer que a filha não suporte as condições em que está presa.</p><p>A defesa também relatou dificuldades para manter contato com Letícia. A correspondência precisa ser escrita em russo, idioma que a brasileira e seus familiares não dominam.</p><p>De acordo com Sardenberg, as cartas são trocadas durante as visitas mensais de um advogado local. Uma visita consular era esperada, segundo informações repassadas anteriormente pela defesa.</p><p>Existe uma negociação para que ela volte ao Brasil?</p><p>A defesa afirma que há uma possibilidade de negociação envolvendo Letícia e outros dois brasileiros presos na Rússia. Segundo o advogado, as autoridades russas demonstraram interesse na extradição de Sergei Tcherkasov, cidadão russo preso no Brasil desde 2023.</p>",
+        "fonteNome": "O Globo - Capa",
+        "fonteUrl": "https://oglobo.globo.com/mundo/noticia/2026/11/30/carta-a-lula-jornada-de-ate-16-horas-e-possivel-troca-tudo-o-que-se-sabe-sobre-a-prisao-da-campea-de-futebol-de-areia-na-russia.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A campeã brasileira de futebol de areia Letícia Villar está presa na Rússia desde 23 de julho de 2025, quando foi detida ao atravessar a fronteira entre a Estônia e o país. Segundo as informações reunidas pela defesa, ela levava cerca de 6,2 gramas de haxixe. Em janeiro de 2026, foi condenada a cinco anos e dois meses de prisão."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Entenda: Presa na Rússia, brasileira campeã de futebol de areia vive impasse diplomático para ser extraditada Por que Letícia Villar foi presa na Rússia? Entenda o caso da campeã de futebol de areia"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em carta enviada ao presidente Luiz Inácio Lula da Silva, datada de 5 de novembro e obtida pelo GLOBO, Letícia pede ajuda para deixar a prisão “o mais rápido possível”, por meio de “uma expulsão ou a extradição”. No documento, ela descreve a rotina no cárcere e afirma: “Somos escravas disfarçadas de presidiárias”."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Letícia foi detida em 23 de julho de 2025, durante a travessia da fronteira entre a Estônia e a Rússia. O caso envolve a entrada no país com aproximadamente seis gramas de haxixe. Em janeiro de 2026, ela foi condenada a cinco anos e dois meses de prisão por crimes relacionados a contrabando e drogas."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A brasileira foi transferida em agosto para a colônia penal IK-2, em Yavas, na região da Mordóvia, a cerca de 500 quilômetros a leste de Moscou."
+          }
+        ],
+        "imagemOriginal": "https://s2-oglobo.glbimg.com/YSrBg-2YPU471zm8lQvH18p-Wpo=/768x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/3/5/YdPlb9TjAMWQBBtFOPQA/image-2026-11-27t110707.898.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/carta-a-lula-jornada-de-ate-16-horas-e-possivel-troca-tudo-o-que-se-sabe-sobre-a-prisao-da.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b8791fac75cbac9f",
+      "titulo": "Família de Moraes perde recurso em ação contra senador",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/juiz-mantem-resposta-de-senador-em-acao-movida-pela-familia-de-moraes/",
+      "dataFonte": "2026-11-30T10:10:02.000Z",
+      "resumoFonte": "O juiz Fabio de Souza Pimenta, da 32ª Vara Cível de São Paulo, negou o pedido da mulher e de dois filhos do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), para retirar do processo a resposta do senador Alessandro Vieira (MDB-SE) ao recurso da família. A ação cobra indenização por danos morais em razão de declarações do parlamentar…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/Viviane-e-Moraes.jpg.webp",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Família de Moraes perde recurso em ação contra senador",
+        "slug": "familia-de-moraes-perde-recurso-em-acao-contra-senador",
+        "categoria": "Justiça",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/familia-de-moraes-perde-recurso-em-acao-contra-senador.jpg",
+        "resumo": "Juiz nega pedido para retirar resposta de Alessandro Vieira (MDB-SE); ação cobra R$ 60 mil por fala que os ligou ao PCC",
+        "conteudo": "<p>O juiz Fabio de Souza Pimenta, da 32ª Vara Cível de São Paulo, negou o pedido da família do ministro Alexandre de Moraes para retirar do processo a resposta do senador Alessandro Vieira (MDB-SE) sobre uma ação de indenização por danos morais.</p><h2>O contexto da decisão judicial</h2><p>A família alega que Vieira os associou ao PCC em declarações feitas em março de 2026.</p><p>O magistrado decidiu que a questão da tempestividade da resposta deve ser analisada pelo Tribunal de Justiça de São Paulo, e o processo foi enviado para a Seção de Direito Privado do TJSP, on</p><p>O juiz Fabio de Souza Pimenta, da 32ª Vara Cível de São Paulo, negou o pedido da mulher e de dois filhos do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), para retirar do processo a resposta do senador Alessandro Vieira (MDB-SE) ao recurso da família.</p><h2>Detalhes e consequências do caso</h2><p>A ação cobra indenização por danos morais em razão de declarações do parlamentar que relacionaram o Primeiro Comando da Capital (PCC) aos parentes do ministro.</p><p>Viviane Barci de Moraes e os filhos, Giuliana e Alexandre, alegaram que a defesa de Vieira entregou a resposta ao recurso um dia depois do fim do prazo. Por isso, pediram a retirada do documento dos autos.</p><p>Representado pela Advocacia do Senado , Vieira atribuiu o atraso a uma falha na intimação dos advogados. A defesa sustentou ainda que, mesmo se o prazo tivesse sido perdido, a manifestação deveria continuar no processo.</p><p>O magistrado concluiu que cabe ao Tribunal de Justiça de São Paulo (TJSP), na segunda instância, decidir se a resposta foi apresentada a tempo e se deve ser considerada no julgamento.</p><p>Segundo ele, nos processos eletrônicos, uma peça fora do prazo não é excluída. A consequência é apenas a perda do direito de praticar o ato.</p><p>“A eventual intempestividade de peça processual não enseja o seu desentranhamento físico ou exclusão dos autos digitais, mas tão somente a preclusão do ato”, escreveu o juiz.</p><p>Pimenta também citou o artigo 1.010 do Código de Processo Civil . Pela regra, o primeiro grau não analisa a admissibilidade da apelação. “Desta forma, indefiro o pedido de desentranhamento”, concluiu.</p><p>Com a decisão, o processo foi enviado à Seção de Direito Privado do TJSP. O mérito do recurso ainda não foi julgado.</p><p>A família cobra R$ 60 mil de Vieira por declarações dadas pelo senador ao SBT News em 15 de março deste ano. Na época, ele era relator da CPI do Crime Organizado. Na entrevista, mencionou suspeitas de lavagem de dinheiro ao comentar as investigações sobre o Banco Master.</p><p>Os parentes do ministro afirmam que o senador os associou falsamente à facção e extrapolou os limites da imunidade parlamentar. Alegam também que nem eles nem o escritório de advocacia da família eram alvo de investigação.</p><p>Em primeira instância, a Justiça rejeitou o pedido de indenização. No recurso, apresentado em 24 de agosto, os advogados da família argumentam que a sentença errou ao tratar a fala como um “mal-entendido interpretativo”.</p><p>Para eles, Vieira estabeleceu ligação direta entre o PCC e os familiares de Moraes.</p><p>A sentença entendeu que o senador se referia a um fluxo de dinheiro entre o PCC, o Banco Master e o escritório. A defesa da família classifica essa leitura como uma “construção interpretativa benevolente”.</p><p>Segundo ela, o parlamentar também insinuou que os serviços jurídicos não foram prestados.</p><p>Os advogados recorrem ainda a uma manifestação da Procuradoria-Geral da República. De acordo com eles, o órgão apontou desvio de finalidade eleitoral, abuso de poder e atuação arbitrária de Vieira quando ele propôs o indiciamento de ministros do STF na CPI.</p><p>“O que se vislumbra é a necessária reforma da sentença apelada, a fim de que seja reconhecida a responsabilidade civil do Apelado pelas suas falas”, escreveu a defesa.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/juiz-mantem-resposta-de-senador-em-acao-movida-pela-familia-de-moraes/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O juiz Fabio de Souza Pimenta, da 32ª Vara Cível de São Paulo, negou o pedido da família do ministro Alexandre de Moraes para retirar do processo a resposta do senador Alessandro Vieira (MDB-SE) sobre uma ação de indenização por danos morais. A família alega que Vieira os associou ao PCC em declarações feitas em março de 2026."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O juiz Fabio de Souza Pimenta, da 32ª Vara Cível de São Paulo, negou o pedido da mulher e de dois filhos do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), para retirar do processo a resposta do senador Alessandro Vieira (MDB-SE) ao recurso da família."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A ação cobra indenização por danos morais em razão de declarações do parlamentar que relacionaram o Primeiro Comando da Capital (PCC) aos parentes do ministro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Viviane Barci de Moraes e os filhos, Giuliana e Alexandre, alegaram que a defesa de Vieira entregou a resposta ao recurso um dia depois do fim do prazo. Por isso, pediram a retirada do documento dos autos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Representado pela Advocacia do Senado , Vieira atribuiu o atraso a uma falha na intimação dos advogados. A defesa sustentou ainda que, mesmo se o prazo tivesse sido perdido, a manifestação deveria continuar no processo."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/Viviane-e-Moraes.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/familia-de-moraes-perde-recurso-em-acao-contra-senador.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "9079abf6a8013947",
+      "titulo": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "BBC Brasil",
+      "urlFonte": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+      "dataFonte": "2026-11-30T09:37:07.000Z",
+      "resumoFonte": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
+      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/d029/live/c4e7cf40-ea9c-11f1-afd5-2fe4f4796ecb.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Eleição na Espanha: as razões para a vitória da direita — e o que pode mudar se a direita radical entrar no governo",
+        "slug": "eleicao-na-espanha-as-razoes-para-a-vitoria-da-direita-e-o-que-pode-mudar-se-a-direita-rad",
+        "categoria": "Política ES",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/eleicao-na-espanha-as-razoes-para-a-vitoria-da-direita-e-o-que-pode-mudar-se-a-direita-rad.jpg",
+        "resumo": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
+        "conteudo": "<p>Após oito anos de governo socialista, a direita conquistou na Espanha a maioria que lhe permite formar governo .</p><h2>O contexto do cenário político</h2><p>Com mais de 99% dos votos apurados, o conservador Partido Popular (PP), liderado por Alberto Núñez Feijóo , obteve 32% dos votos e 132 cadeiras.</p><p>Já o Partido Socialista Operário Espanhol (PSOE), do presidente Pedro Sánchez, obteve 28% dos votos e 116 cadeiras, e o Vox, partido de extrema-direita liderado por Santiago Abascal, 16% e 52 cadeiras.</p><p>Sem maioria absoluta no Congresso, Feijóo precisará do apoio do Vox para governar.</p><h2>Informações e repercussões do episódio</h2><p>Na Espanha, o candidato indicado pelo rei precisa receber o voto de pelo menos 176 dos 350 deputados em uma primeira votação ou obter mais votos favoráveis do que contrários em uma segunda votação, realizada 48 horas depois.</p><p>Uma vez empossado, o presidente propõe ao rei os nomes de seus ministros.</p><p>Os dois presidentes anteriores do PP, José María Aznar (1996-2004) e Mariano Rajoy (2011-2018), governaram sempre sozinhos, mesmo quando a aritmética parlamentar os obrigou a negociar acordos com outros partidos.</p><p>Assim, Feijóo poderá ser o primeiro líder do PP a compartilhar o governo com uma legenda situada à sua direita.</p><p>Analisamos o que explica a derrota de Sánchez e o retorno da direita ao poder, além do que se pode esperar do governo que emerge dos resultados eleitorais deste domingo.</p><p>Em 2023, o PSOE de Sánchez já havia ficado em segundo lugar, com 31,7% dos votos e 121 cadeiras, frente aos 33,1% e 137 deputados conquistados pelo PP.</p><p>Mas os votos dos partidos à sua esquerda e dos nacionalistas bascos e catalães lhe permitiram continuar governando.</p><p>Para conseguir os sete votos do Junts, partido de orientação independentista, Sánchez aceitou uma anistia para os envolvidos na tentativa de independência da Catalunha em 2017.</p><p>Três anos depois, esse mesmo partido precipitou o fim da legislatura: em 2 de outubro impediu a aprovação de dois decretos sobre habitação e, três dias depois, Sánchez convocou eleições antecipadas.</p><p>Ao longo de toda a legislatura, o atual governo não conseguiu aprovar um orçamento.</p><p>Em junho, a Suprema Corte condenou José Luis Ábalos, ex-ministro dos Transportes e ex-número dois de Sánchez, a mais de 24 anos de prisão por desvio de recursos públicos e recebimento de comissões ilegais.</p><p>Ábalos foi braço direito de Sánchez, ministro de Fomento em seu primeiro governo e secretário de Organização do PSOE.</p>",
+        "fonteNome": "BBC Brasil",
+        "fonteUrl": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+        "fontesAdicionais": [
+          {
+            "nome": "Assembleia Legislativa do ES",
+            "url": "https://www.al.es.gov.br/"
+          },
+          {
+            "nome": "Governo do Estado do ES",
+            "url": "https://www.es.gov.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Após oito anos de governo socialista, a direita conquistou na Espanha a maioria que lhe permite formar governo ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Com mais de 99% dos votos apurados, o conservador Partido Popular (PP), liderado por Alberto Núñez Feijóo , obteve 32% dos votos e 132 cadeiras."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Já o Partido Socialista Operário Espanhol (PSOE), do presidente Pedro Sánchez, obteve 28% dos votos e 116 cadeiras, e o Vox, partido de extrema-direita liderado por Santiago Abascal, 16% e 52 cadeiras."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Sem maioria absoluta no Congresso, Feijóo precisará do apoio do Vox para governar."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na Espanha, o candidato indicado pelo rei precisa receber o voto de pelo menos 176 dos 350 deputados em uma primeira votação ou obter mais votos favoráveis do que contrários em uma segunda votação, realizada 48 horas depois."
+          }
+        ],
+        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/d029/live/c4e7cf40-ea9c-11f1-afd5-2fe4f4796ecb.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/eleicao-na-espanha-as-razoes-para-a-vitoria-da-direita-e-o-que-pode-mudar-se-a-direita-rad.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7728b5baa61d370c",
+      "titulo": "Lula avalia ir à promulgação da PEC da Segurança no Congresso",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
+      "dataFonte": "2026-11-30T10:00:00.000Z",
+      "resumoFonte": "O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional. A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato. Leia mais (11/30/2026 - 07h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/25/17956518166b0778e83c7bb_1795651816_3x2_rt.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Brasília Hoje: Lula avalia ir à promulgação da PEC da Segurança no Congresso",
+        "slug": "brasilia-hoje-lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso",
+        "categoria": "Política Nacional",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/brasilia-hoje-lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.jpg",
+        "resumo": "Petista deve repetir gesto que fez na aprovação do fim da 6x1, ainda na época da campanha eleitoral",
+        "conteudo": "<p>O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional. A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato.</p><h2>O contexto do cenário político</h2><p>Com a promulgação, Lula deve enviar a MP (medida provisória) que cria o ministério da Segurança Pública, ato condicionado por ele à aprovação da PEC pelo Congresso.</p><p>A PEC da Segurança é de autoria do governo federal, ainda da gestão do então ministro da Justiça, Ricardo Lewandowski.</p><p>A pauta, que propõe maior centralização do poder da União sobre as forças policiais, ganhou tração ao longo da campanha de Lula pela reeleição, com o mote de combater o crime organizado no país.</p><h2>Informações e repercussões do episódio</h2><p>O presidente do Senado, Davi Alcolumbre (União-AP), disse na quarta-feira (25) que definiria a data em reunião com parlamentares. Parte da escolha do calendário está atrelada à disponibilidade de agenda de Lula, segundo aliados.</p><p>A PEC foi aprovada pelo Congresso sem a emenda do senador Camilo Santana (PT) que propunha a redução da maioridade penal para 16 anos. A inclusão foi feita pelo ex-ministro sem combinar com a bancada petista e gerou atrito com os aliados.</p><p>De lá para cá, o PT reforçou manifestações com o posicionamento que historicamente adotou, de ser contrário à redução.</p><p>O partido está discutindo propostas alternativas , levando em conta, inclusive, proposições já existentes.</p><p>Uma delas é a do senador Fabiano Contarato (PT-ES), que prevê pena maior para menores infratores ao contrário de reduzir a idade mínima.</p><p>O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional.</p><p>A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato.</p><p>Com a promulgação, Lula deve enviar a MP (medida provisória) que cria o ministério da Segurança Pública, ato condicionado por ele à aprovação da PEC pelo Congresso.</p><p>A PEC da Segurança é de autoria do governo federal, ainda da gestão do então ministro da Justiça, Ricardo Lewandowski.</p><p>A pauta, que propõe maior centralização do poder da União sobre as forças policiais, ganhou tração ao longo da campanha de Lula pela reeleição, com o mote de combater o crime organizado no país.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional. A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Com a promulgação, Lula deve enviar a MP (medida provisória) que cria o ministério da Segurança Pública, ato condicionado por ele à aprovação da PEC pelo Congresso."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A PEC da Segurança é de autoria do governo federal, ainda da gestão do então ministro da Justiça, Ricardo Lewandowski. A pauta, que propõe maior centralização do poder da União sobre as forças policiais, ganhou tração ao longo da campanha de Lula pela reeleição, com o mote de combater o crime organizado no país."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O presidente do Senado, Davi Alcolumbre (União-AP), disse na quarta-feira (25) que definiria a data em reunião com parlamentares. Parte da escolha do calendário está atrelada à disponibilidade de agenda de Lula, segundo aliados."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A PEC foi aprovada pelo Congresso sem a emenda do senador Camilo Santana (PT) que propunha a redução da maioridade penal para 16 anos. A inclusão foi feita pelo ex-ministro sem combinar com a bancada petista e gerou atrito com os aliados."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/25/17956518166b0778e83c7bb_1795651816_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/brasilia-hoje-lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7d02afeb4f099e67",
+      "titulo": "Minidólar (WDOF27): ensaia recuperação, mas segue em canal de baixa; veja as regiões",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-30112026/",
+      "dataFonte": "2026-11-30T10:07:00.000Z",
+      "resumoFonte": "Gráfico de 15 minutos do minidólar (WDOF27): ativo permanece dentro de um canal de baixa, mas recupera as médias móveis curtas e se aproxima de uma importante região de resistência em confluência com a LTB. Fonte: Nelogica. Elaboração: Bruno Nadai. \"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Grafico-de-15-minutos-de-MINIDOLAR-27.11.2026.jpeg?fit=1600%2C806&quality=70&strip=all",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Minidólar (WDOF27): ensaia recuperação, mas segue em canal de baixa; veja as regiões",
+        "slug": "minidolar-wdof27-ensaia-recuperacao-mas-segue-em-canal-de-baixa-veja-as-regioes",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/minidolar-wdof27-ensaia-recuperacao-mas-segue-em-canal-de-baixa-veja-as-regioes.jpg",
+        "resumo": "Minidólar (WDOF27) reage após quatro quedas consecutivas. Confira os níveis que podem favorecer uma recuperação do ativo.",
+        "conteudo": "<p>O minidólar encerrou a última sessão em queda de 1,41%, aos 5.576,50 pontos , registrando mínima de 5.480 pontos e máxima de 5.591,50 pontos .</p><h2>Dados e contexto do setor</h2><p>Apesar da quarta desvalorização consecutiva, o ativo apresentou força compradora ao longo do pregão e voltou a negociar acima das médias móveis curtas, embora ainda permaneça dentro de um canal de baixa.</p><p>Nesta segunda-feira (30), os traders também devem ficar atentos com o último dia de negociação do WDOZ26 e a migração para o WDOF27 , com vencimento em janeiro de 2027.</p><p>Entre as principais referências técnicas, destaque para os suportes de 5.573 e 5.545 pontos , além das resistências de 5.596 e 5.630 pontos .</p><h2>Impactos e informações adicionais</h2><p>No cenário macroeconômico, o mercado cambial acompanha a divulgação do Boletim Focus, às 8h25, seguida pelos indicadores fiscais brasileiros, às 8h30, e pelos dados de emprego do Caged, às 14h30 .</p><p>Já no exterior, as atenções se voltam para a inflação alemã, o PIB canadense, o discurso de Christine Lagarde, presidente do BCE, e o PMI de Chicago, nos Estados Unidos.</p><p>No gráfico de 15 minutos , observo que o minidólar ainda permanece em tendência de baixa , negociando dentro de um canal descendente.</p><p>Entretanto, apesar do fechamento negativo, os candles compradores apresentaram maior deslocamento de preços ao longo da última sessão, evidenciando uma importante reação dos compradores durante o pregão.</p><p>Com esse movimento, o ativo voltou a negociar acima das médias móveis de 9 e 21 períodos . A primeira já apresenta inclinação positiva, enquanto a segunda encontra-se lateralizada.</p><p>Por outro lado, a média móvel de 200 períodos permanece inclinada para baixo, mantendo uma importante referência da estrutura baixista.</p><p>Para que o movimento comprador ganhe continuidade, considero fundamental a superação da resistência de 5.596 pontos , região de confluência com a linha de tendência de baixa (LTB) do canal.</p><p>Esse patamar merece atenção especial, pois poderá concentrar uma nova atuação dos vendedores.</p><p>Caso consiga superar essa barreira, o minidólar poderá buscar as resistências de 5.630 e 5.643 pontos , região relevante onde poderá ocorrer o fechamento do gap deixado no gráfico e uma nova atuação vendedora.</p><p>Com a continuidade da força compradora, os próximos objetivos estarão nos 5.682 e 5.715 pontos . Este último, anteriormente um suporte, poderá atuar como resistência pelo princípio da troca de polaridade.</p><p>Do lado vendedor, a continuidade da queda depende inicialmente da perda do suporte de 5.573 pontos , próximo ao fechamento da última sessão.</p><p>Na sequência, acompanho os 5.545 pontos , região de confluência entre suporte horizontal e as médias móveis de 9 e 21 períodos . A perda dessa faixa poderá levar o contrato aos 5.524 pontos .</p><p>Mais abaixo, os próximos suportes estão nos 5.500 e 5.490 pontos , região do último fundo relevante, cuja perda poderá intensificar o movimento vendedor em direção aos 5.467 pontos .</p><p>Assim, minha leitura ainda é de tendência de baixa, embora a reação compradora e a aproximação da LTB coloquem o canal descendente à prova.</p><p>Expert Trader XP 2027: segunda edição é anunciada durante a Casa Clear</p><p>Veja também o Day Trade hoje (30) , com os principais níveis técnicos do Ibovespa, mini-índice, minidólar e Bitcoin futuro, além das análises dos gráficos diários e dos destaques da agenda econômica.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-30112026/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O minidólar encerrou a última sessão em queda de 1,41%, aos 5.576,50 pontos , registrando mínima de 5.480 pontos e máxima de 5.591,50 pontos . Apesar da quarta desvalorização consecutiva, o ativo apresentou força compradora ao longo do pregão e voltou a negociar acima das médias móveis curtas, embora ainda permaneça dentro de um canal de baixa."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Nesta segunda-feira (30), os traders também devem ficar atentos com o último dia de negociação do WDOZ26 e a migração para o WDOF27 , com vencimento em janeiro de 2027. Entre as principais referências técnicas, destaque para os suportes de 5.573 e 5.545 pontos , além das resistências de 5.596 e 5.630 pontos ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "No cenário macroeconômico, o mercado cambial acompanha a divulgação do Boletim Focus, às 8h25, seguida pelos indicadores fiscais brasileiros, às 8h30, e pelos dados de emprego do Caged, às 14h30 ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "No gráfico de 15 minutos , observo que o minidólar ainda permanece em tendência de baixa , negociando dentro de um canal descendente. Entretanto, apesar do fechamento negativo, os candles compradores apresentaram maior deslocamento de preços ao longo da última sessão, evidenciando uma importante reação dos compradores durante o pregão."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Com esse movimento, o ativo voltou a negociar acima das médias móveis de 9 e 21 períodos . A primeira já apresenta inclinação positiva, enquanto a segunda encontra-se lateralizada. Por outro lado, a média móvel de 200 períodos permanece inclinada para baixo, mantendo uma importante referência da estrutura baixista."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Grafico-de-15-minutos-de-MINIDOLAR-27.11.2026.jpeg?fit=1600%2C806&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/minidolar-wdof27-ensaia-recuperacao-mas-segue-em-canal-de-baixa-veja-as-regioes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "3403a31296fc3173",
+      "titulo": "Mini-índice (WINZ26): após forte pressão vendedora, suporte ganha destaque hoje (30)",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-30112026/",
+      "dataFonte": "2026-11-30T10:05:00.000Z",
+      "resumoFonte": "Gráfico de 15 minutos do mini-índice (WINZ26): contrato preserva a tendência de alta, mas negocia abaixo das médias móveis de 9 e 21 períodos após forte pressão vendedora, sinalizando a possibilidade de continuidade da correção. Fonte: Nelogica. Elaboração: Bruno Nadai. \"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Grafico-de-15-minutos-de-MINI-INDICE-27.11.2026.jpeg?fit=1600%2C805&quality=70&strip=all",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Mini-índice (WINZ26): após forte pressão vendedora, suporte ganha destaque hoje (30)",
+        "slug": "mini-indice-winz26-apos-forte-pressao-vendedora-suporte-ganha-destaque-hoje-30",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/mini-indice-winz26-apos-forte-pressao-vendedora-suporte-ganha-destaque-hoje-30.jpg",
+        "resumo": "Confira a análise técnica do mini-índice (WINZ26), com os principais suportes, resistências e cenários para o day trade.",
+        "conteudo": "<p>Os contratos de mini-índice (WINZ26) , com vencimento em dezembro, encerraram a última sessão em queda de 0,76%, aos 177.600 pontos , registrando mínima de 177.050 pontos e máxima de 185.655 pontos .</p><h2>Dados e contexto do setor</h2><p>Apesar de preservar a estrutura de alta no gráfico de 15 minutos , o ativo enfrentou forte pressão vendedora e encerrou o pregão abaixo das médias móveis curtas.</p><p>Para os próximos movimentos, os traders devem acompanhar os suportes de 177.505 e 176.165 pontos , cuja perda poderá intensificar a correção.</p><p>Por outro lado, as primeiras resistências estão nos 179.080 e 180.300 pontos , regiões importantes para avaliar uma eventual retomada da força compradora.</p><h2>Impactos e informações adicionais</h2><p>Na agenda econômica desta segunda-feira (30), o mercado acompanha o Boletim Focus , às 8h25 , os indicadores fiscais de outubro, às 8h30, e os dados de emprego do Caged, às 14h30 .</p><p>No exterior, destaque para a inflação da Alemanha, o PIB do Canadá, o discurso da presidente do BCE e o PMI de Chicago, indicadores e eventos que poderão influenciar as expectativas para os juros e o desempenho dos mercados acionários.</p><p>No gráfico de 15 minutos , observo que o mini-índice ainda mantém sua tendência de alta , sustentada pela estrutura de topos e fundos ascendentes.</p><p>Entretanto, o predomínio vendedor na última sessão, evidenciado pelos candles de maior deslocamento de preços, fez o contrato encerrar o pregão abaixo das médias móveis de 9 e 21 períodos .</p><p>Além disso, ambas as médias curtas passaram a apresentar inclinação negativa, enquanto a média móvel de 200 períodos permanece inclinada para cima.</p><p>Essa configuração sinaliza a possibilidade de continuidade do movimento corretivo, embora a estrutura principal de alta ainda esteja preservada.</p><p>Para que o mini-índice volte a ganhar força compradora, considero necessária a superação das médias móveis curtas, permitindo uma aproximação da resistência de 179.080 pontos .</p><p>Caso consiga avançar e se manter acima dessa região, os próximos objetivos estarão nos 180.300 e 181.185 pontos , sendo este último um patamar de maior relevância técnica.</p><p>Em uma continuidade do movimento comprador, acompanho as resistências de 182.200 e 183.000 pontos . A superação dessas barreiras poderá abrir espaço para uma recuperação mais ampla, com objetivos nas regiões de 184.315 e 185.140 pontos .</p><p>Por outro lado, para dar continuidade à queda da sessão anterior, o mini-índice precisará perder inicialmente os suportes de 177.505 e 176.165 pontos .</p><p>Caso isso ocorra, a pressão vendedora poderá se intensificar, levando o contrato aos 174.695 pontos e, posteriormente, aos 173.330 pontos , região de fundo anterior onde poderá ocorrer uma nova atuação compradora.</p><p>Abaixo desse fundo, os próximos suportes estão nos 172.170 , 171.685 e 171.020 pontos .</p><p>Assim, embora minha leitura ainda seja de tendência de alta no intraday , a capacidade de recuperar as médias móveis curtas e preservar os suportes será importante para avaliar a continuidade dessa estrutura ou uma ampliação da correção.</p><p>Confira também o Day Trade hoje (30) , com o radar de suportes e resistências do Ibovespa, mini-índice, minidólar e Bitcoin futuro, além da agenda econômica e das principais tendências dos gráficos diários.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-30112026/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Os contratos de mini-índice (WINZ26) , com vencimento em dezembro, encerraram a última sessão em queda de 0,76%, aos 177.600 pontos , registrando mínima de 177.050 pontos e máxima de 185.655 pontos ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Para os próximos movimentos, os traders devem acompanhar os suportes de 177.505 e 176.165 pontos , cuja perda poderá intensificar a correção. Por outro lado, as primeiras resistências estão nos 179.080 e 180.300 pontos , regiões importantes para avaliar uma eventual retomada da força compradora."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Na agenda econômica desta segunda-feira (30), o mercado acompanha o Boletim Focus , às 8h25 , os indicadores fiscais de outubro, às 8h30, e os dados de emprego do Caged, às 14h30 ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "No gráfico de 15 minutos , observo que o mini-índice ainda mantém sua tendência de alta , sustentada pela estrutura de topos e fundos ascendentes. Entretanto, o predomínio vendedor na última sessão, evidenciado pelos candles de maior deslocamento de preços, fez o contrato encerrar o pregão abaixo das médias móveis de 9 e 21 períodos ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Além disso, ambas as médias curtas passaram a apresentar inclinação negativa, enquanto a média móvel de 200 períodos permanece inclinada para cima. Essa configuração sinaliza a possibilidade de continuidade do movimento corretivo, embora a estrutura principal de alta ainda esteja preservada."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Grafico-de-15-minutos-de-MINI-INDICE-27.11.2026.jpeg?fit=1600%2C805&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/mini-indice-winz26-apos-forte-pressao-vendedora-suporte-ganha-destaque-hoje-30.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "e1d51fcbdc5bc30b",
+      "titulo": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-30112026/",
+      "dataFonte": "2026-11-30T10:03:00.000Z",
+      "resumoFonte": "Ibovespa enfrenta pressão vendedora após testar resistências, enquanto minidólar aprofunda correção e Bitcoin futuro chega a uma região decisiva de suportes The post Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida appeared first on InfoMoney .",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/12/Daytrade-hoje.jpg?fit=1280%2C720&quality=70&strip=all",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida",
+        "slug": "day-trade-hoje-30-ibovespa-perde-forca-e-dolar-cai-pela-quarta-sessao-seguida",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/day-trade-hoje-30-ibovespa-perde-forca-e-dolar-cai-pela-quarta-sessao-seguida.jpg",
+        "resumo": "Confira a análise técnica de Ibovespa, minidólar e Bitcoin futuro, com suportes, resistências e agenda econômica do dia.",
+        "conteudo": "<p>O Ibovespa encerrou a última sessão em leve queda de 0,13%, aos 176.573 pontos , após enfrentar forte pressão vendedora em uma importante região de resistência.</p><h2>Dados e contexto do setor</h2><p>Já o minidólar recuou 1,41%, aos 5.576,50 pontos , registrando a quarta desvalorização consecutiva.</p><p>O Bitcoin futuro (BITFUT) caiu 1,25%, aos 338.700 pontos , mantendo sua tendência de baixa e pressionando suportes relevantes.</p><p>Para esta segunda-feira (30), as atenções se voltam principalmente ao cenário doméstico, com a divulgação do Boletim Focus, dos indicadores fiscais e dos dados de emprego do Caged .</p><h2>Impactos e informações adicionais</h2><p>No exterior, destaque para os números de inflação da Alemanha, o PIB do Canadá, o discurso da presidente do Banco Central Europeu (BCE), Christine Lagarde, e o PMI de Chicago, nos Estados Unidos.</p><p>O radar reúne as principais referências técnicas para acompanhar nesta segunda-feira (30), considerando os gráficos diários do Ibovespa e Bitcoin futuro e os gráficos de 15 minutos do mini-índice e minidólar .</p><p>A agenda econômica desta segunda-feira (30) concentra importantes indicadores no Brasil, começando pelo Boletim Focus, às 8h25 , seguido pelos dados fiscais de outubro, às 8h30, com destaque para o superávit orçamentário e a relação dívida bruta/PIB.</p><p>Além disso, às 14h30, será divulgado o Índice de Evolução de Emprego do Caged , que poderá influenciar as expectativas para a atividade econômica e os juros.</p><p>No exterior, os investidores acompanham a prévia da inflação da Alemanha, às 10h, e os indicadores do PIB do Canadá, às 10h30.</p><p>Na sequência, destaque para o discurso de Christine Lagarde, presidente do BCE, às 11h30, e para a divulgação do PMI de Chicago, nos Estados Unidos, às 11h45.</p><p>O Ibovespa encerrou a última sessão em queda de 0,13%, aos 176.573 pontos , após registrar mínima de 175.899 pontos e máxima de 183.626 pontos .</p><p>Apesar do avanço observado durante parte do pregão, o índice não conseguiu sustentar a valorização e permanece, na minha leitura do gráfico diário, em tendência neutra .</p><p>O principal destaque da sessão foi a superação temporária de resistências relevantes e da média móvel de 200 períodos .</p><p>Entretanto, a forte atuação dos vendedores fez o índice devolver os ganhos e encerrar o pregão no campo negativo, deixando um longo pavio superior no candle diário, sinalizando a pressão vendedora nessa região.</p><p>Apesar desse movimento, o Ibovespa ainda permanece acima de sua antiga linha de tendência de alta (LTA) e das médias móveis de 9 e 21 períodos , ambas inclinadas para cima.</p><p>Já a média de 200 períodos apresenta inclinação negativa, enquanto o IFR(14), em 52,27 pontos , encontra-se em região neutra.</p><p>Para que o movimento comprador volte a ganhar força, considero fundamental a superação das resistências de 178.340 e 182.840 pontos .</p><p>Essa faixa reúne importantes referências técnicas, incluindo a média móvel de 200 períodos e uma região de troca de polaridade . Além de superar essas barreiras, o índice precisará sustentar-se acima delas.</p><p>Caso isso ocorra, o Ibovespa poderá avançar em direção aos topos anteriores, localizados em 186.450, 189.550 e 192.600 pontos . Em uma extensão do movimento comprador, a resistência mais distante encontra-se nos 199.350 pontos .</p><p>Por outro lado, acompanho inicialmente o suporte de 173.250 pontos , região relevante após a forte atuação compradora observada no pregão anterior.</p><p>A perda desse patamar, associada à quebra da antiga LTA e das médias móveis curtas, poderá levar o índice aos 168.070 pontos e, posteriormente, ao importante suporte de 164.446 pontos .</p><p>Na minha avaliação, a perda dos 164.446 pontos poderá restabelecer a tendência de baixa no gráfico diário, com objetivos em 161.600 e 158.400 pontos , mirando, em uma extensão do movimento vendedor, os 153.500 pontos .</p><p>O minidólar encerrou a última sessão em queda de 1,41%, aos 5.576,50 pontos , após oscilar entre a mínima de 5.480 pontos e a máxima de 5.591,50 pontos .</p><p>Com a quarta desvalorização consecutiva, o ativo aprofunda o movimento corretivo, embora ainda preserve, na minha leitura do gráfico diário, a tendência principal de alta.</p><p>Vale destacar que esta segunda-feira (30) o WDOZ26, com vencimento em dezembro, terá seu último dia de negociação, enquanto as atenções dos traders se voltam para o WDOF27, com vencimento em janeiro de 2027.</p><p>Tecnicamente, observo que o ativo já negocia abaixo das médias móveis de 9 e 21 períodos . A primeira apresenta inclinação negativa, enquanto a segunda permanece inclinada para cima.</p><p>Já a média de 200 períodos encontra-se lateralizada , e o IFR(14) , em 48,82 pontos , sinaliza neutralidade.</p><p>Para que o minidólar volte a ganhar força compradora, acompanho inicialmente a resistência de 5.645 pontos , região de confluência com a média móvel de 21 períodos .</p><p>Caso consiga superar essa barreira, os próximos pontos estarão nos 5.740 e 5.817 pontos , sendo este último coincidente com a média de 9 períodos.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-30112026/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Ibovespa encerrou a última sessão em leve queda de 0,13%, aos 176.573 pontos , após enfrentar forte pressão vendedora em uma importante região de resistência. Já o minidólar recuou 1,41%, aos 5.576,50 pontos , registrando a quarta desvalorização consecutiva."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Para esta segunda-feira (30), as atenções se voltam principalmente ao cenário doméstico, com a divulgação do Boletim Focus, dos indicadores fiscais e dos dados de emprego do Caged ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O radar reúne as principais referências técnicas para acompanhar nesta segunda-feira (30), considerando os gráficos diários do Ibovespa e Bitcoin futuro e os gráficos de 15 minutos do mini-índice e minidólar ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A agenda econômica desta segunda-feira (30) concentra importantes indicadores no Brasil, começando pelo Boletim Focus, às 8h25 , seguido pelos dados fiscais de outubro, às 8h30, com destaque para o superávit orçamentário e a relação dívida bruta/PIB."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "No exterior, os investidores acompanham a prévia da inflação da Alemanha, às 10h, e os indicadores do PIB do Canadá, às 10h30. Na sequência, destaque para o discurso de Christine Lagarde, presidente do BCE, às 11h30, e para a divulgação do PMI de Chicago, nos Estados Unidos, às 11h45."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2024/12/Daytrade-hoje.jpg?fit=1280%2C720&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/day-trade-hoje-30-ibovespa-perde-forca-e-dolar-cai-pela-quarta-sessao-seguida.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4da364faa3142485",
+      "titulo": "Onde Investir 2027 começa em uma semana; veja convidados confirmados",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-convidados-programacao/",
+      "dataFonte": "2026-11-30T10:00:00.000Z",
+      "resumoFonte": "Evento gratuito do InfoMoney será realizado de 7 a 11 de dezembro, com debates sobre economia, Bolsa, renda fixa, dólar e alocação de investimentos; Gustavo Franco está entre os convidados The post Onde Investir 2027 começa em uma semana; veja convidados confirmados appeared first on InfoMoney .",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/iab-promo-1200x675-soimagem-oi27.png?fit=1200%2C675&quality=70&strip=all",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "Onde Investir 2027 começa em uma semana; veja convidados confirmados",
+        "slug": "onde-investir-2027-comeca-em-uma-semana-veja-convidados-confirmados",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/onde-investir-2027-comeca-em-uma-semana-veja-convidados-confirmados.jpg",
+        "resumo": "Onde Investir 2027 começa em 7 de dezembro, com Gustavo Franco e especialistas da XP, JPMorgan e Monte Bravo. Veja os convidados e a programação.",
+        "conteudo": "<p>Falta uma semana para o Onde Investir 2027 , evento anual do InfoMoney que reunirá especialistas para analisar as perspectivas da economia e as oportunidades nos mercados financeiros.</p><h2>Dados e contexto do setor</h2><p>Entre os convidados já confirmados estão Gustavo Franco, ex-presidente do Banco Central, além de executivos e profissionais de instituições como XP, JPMorgan Asset Management e Monte Bravo.</p><p>A programação começa na próxima segunda-feira (7) e segue até sexta-feira (11), com transmissões ao vivo pelo YouTube do InfoMoney .</p><p>Os painéis tratarão de temas como cenário macroeconômico, alocação de investimentos, renda fixa, Bolsa, dólar, mercado imobiliário e planejamento patrimonial.</p><h2>Impactos e informações adicionais</h2><p>Entre os destaques estão as análises sobre os rumos da economia brasileira em 2027, as estratégias para distribuir os investimentos entre diferentes classes de ativos e as alternativas para aproveitar o patamar elevado dos juros.</p><p>A agenda também prevê conversas sobre oportunidades na renda variável e os efeitos das mudanças no ambiente econômico sobre o mercado imobiliário.</p><p>O economista Gustavo Franco, um dos formuladores do Plano Real e ex-presidente do Banco Central, participa do painel de abertura na segunda-feira (7), às 19h15.</p><p>Ao lado de Caio Megale, economista-chefe da XP, fará uma análise do cenário econômico brasileiro para 2027 e dos caminhos para enfrentar os desafios do próximo ano.</p><p>O encontro ocorre em um momento de atenção à política fiscal, às perspectivas para a inflação e à trajetória dos juros. Essas variáveis influenciam as decisões do Banco Central e o comportamento dos ativos financeiros, além de afetarem as condições para o crescimento econômico.</p><p>Franco presidiu o Banco Central entre 1997 e 1999, durante o governo Fernando Henrique Cardoso. Economista formado pela PUC-Rio, com doutorado pela Universidade Harvard, também é sócio-fundador da Rio Bravo Investimentos e colunista do InfoMoney.</p><p>Leia mais sobre a participação de Gustavo Franco no Onde Investir 2027.</p><p>A agenda reúne outros profissionais em debates sobre diferentes segmentos do mercado financeiro.</p><p>Na terça-feira (8), às 19h15, Fernando Ferreira, estrategista-chefe da XP, participa de uma conversa sobre o cenário e as oportunidades na Bolsa, com foco em ações de crescimento, dividendos e investimentos em um ambiente de juros elevados.</p><p>Ferreira trabalhou por 16 anos no Bank of America Merrill Lynch, onde cobriu empresas dos setores de consumo, agronegócio, mineração e siderurgia, além de estratégia.</p><p>Sua última posição na instituição foi em Londres, com cobertura de Consumo e Bebidas na Europa.</p><p>Formado em Administração pela Fundação Getulio Vargas (FGV-SP), possui certificação CFA e foi reconhecido pela revista Institutional Investor entre os melhores analistas de ações do mundo em diferentes edições do ranking.</p><p>Na quarta-feira (9), às 18h30, Artur Wichmann, CIO da XP, estará entre os participantes do painel sobre a importância de diversificar a carteira de investimentos em mercados offshore.</p><p>Já na quinta-feira (10), às 19h15, Gabriel Campoy, da Private XP, participa de um debate sobre a preparação para o primeiro ajuste de contas da nova tributação mínima para alta renda e o planejamento financeiro em um ambiente de juros elevados.</p><p>Na sexta-feira (11), às 18h30, Bruno Gargiolli, responsável pelo setor imobiliário do XP Banco de Atacado, e Felipe Teatini, sócio da XP Asset, discutem fundos imobiliários, REITs, imóveis físicos, ações e ETFs do setor.</p><p>Gargiolli é engenheiro de produção pela Universidade Federal do Rio de Janeiro (UFRJ) e tem mais de dez anos de experiência no mercado financeiro.</p><p>Iniciou a carreira na Ágora e passou pelo Banco BBM, onde se tornou sócio, e pelo Banco Brasil Plural. Em 2019, ingressou no banco de investimento da XP, onde atua no mercado imobiliário.</p><p>Teatini, por sua vez, é sócio da XP Inc. e ingressou na XP Asset em 2018. Integra a equipe de gestão do FII XP Malls ( XPML11 ). Começou a carreira na SDA Gestão de Recursos e também trabalhou na Vinci Partners e na BRMalls Participações.</p><p>Na terça-feira (8), às 18h30, Rodrigo Sgavioli, head de Alocação da XP, e Marina Valentini, estrategista global de mercados da JPMorgan Asset Management, participam do painel “Alocação para 2027: onde estão as oportunidades e os riscos”.</p><p>A conversa terá como ponto de partida as perspectivas para os mercados brasileiro e global e as estratégias para distribuir os investimentos entre diferentes classes de ativos.</p><p>A forte reprecificação dos ativos domésticos após as eleições presidenciais e as incertezas sobre a trajetória dos juros no Brasil e no exterior tornam a diversificação um dos desafios para a construção de carteiras.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-convidados-programacao/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Falta uma semana para o Onde Investir 2027 , evento anual do InfoMoney que reunirá especialistas para analisar as perspectivas da economia e as oportunidades nos mercados financeiros."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A programação começa na próxima segunda-feira (7) e segue até sexta-feira (11), com transmissões ao vivo pelo YouTube do InfoMoney . Os painéis tratarão de temas como cenário macroeconômico, alocação de investimentos, renda fixa, Bolsa, dólar, mercado imobiliário e planejamento patrimonial."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Entre os destaques estão as análises sobre os rumos da economia brasileira em 2027, as estratégias para distribuir os investimentos entre diferentes classes de ativos e as alternativas para aproveitar o patamar elevado dos juros."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O economista Gustavo Franco, um dos formuladores do Plano Real e ex-presidente do Banco Central, participa do painel de abertura na segunda-feira (7), às 19h15. Ao lado de Caio Megale, economista-chefe da XP, fará uma análise do cenário econômico brasileiro para 2027 e dos caminhos para enfrentar os desafios do próximo ano."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O encontro ocorre em um momento de atenção à política fiscal, às perspectivas para a inflação e à trajetória dos juros. Essas variáveis influenciam as decisões do Banco Central e o comportamento dos ativos financeiros, além de afetarem as condições para o crescimento econômico."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/11/iab-promo-1200x675-soimagem-oi27.png?fit=1200%2C675&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/onde-investir-2027-comeca-em-uma-semana-veja-convidados-confirmados.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "744a126da1742100",
+      "titulo": "BTG confirma fundo de até R$ 1,5 bi para comprar consignados originados pelo BRB",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/btg-confirma-fundo-de-ate-r-15-bi-para-comprar-consignados-originados-pelo-brb/",
+      "dataFonte": "2026-11-30T09:48:11.000Z",
+      "resumoFonte": "BTG \" data-image-caption=\" BTG Pactual (Foto: Divulgação) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2022/08/btg-pactual.jpg?fit=1140%2C760&quality=70&strip=all\" />A instituição privada já adquiriu grande parte dos ativos do banco controlado pelo governo do Distrito Federal, incluindo mais de 50% da carteira de crédito…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2022/08/btg-pactual.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "BTG confirma fundo de até R$ 1,5 bi para comprar consignados originados pelo BRB",
+        "slug": "btg-confirma-fundo-de-ate-r-1-5-bi-para-comprar-consignados-originados-pelo-brb",
+        "categoria": "Economia",
+        "data": "2026-11-30",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/btg-confirma-fundo-de-ate-r-1-5-bi-para-comprar-consignados-originados-pelo-brb.jpg",
+        "resumo": "A instituição privada já adquiriu grande parte dos ativos do banco controlado pelo governo do Distrito Federal, incluindo mais de 50% da carteira de crédito imobiliário",
+        "conteudo": "<p>O BTG Pactual informou à B3 e à Comissão de Valores Mobiliários (CVM) que constituiu um fundo de investimento para a aquisição de créditos consignados originados pelo Banco de Brasília (BRB) junto a servidores públicos do Governo do Distrito Federal (GDF), em valor de até R$ 1,5 bilhão.</p><h2>Dados e contexto do setor</h2><p>O esclarecimento foi prestado em resposta a um ofício da B3 que solicitou explicações sobre notícia publicada pelo UOL .</p><p>No começo do mês, a Broadcast (sistema de notícias em tempo real do Grupo Estado) mostrou que o BTG avançava na compra de carteiras do BRB.</p><h2>Impactos e informações adicionais</h2><p>A instituição privada já adquiriu grande parte dos ativos do banco controlado pelo governo do Distrito Federal, incluindo mais de 50% da carteira de crédito imobiliário.</p><p>No documento, o BTG afirma que a operação contratada não prevê obrigação de adquirir a totalidade do estoque de consignados operados pelo BRB, nem contratos que venham a ser firmados no futuro.</p><p>Segundo o banco, o acordo prevê apenas um direito de preferência ao fundo para a compra de novos contratos originados pelo BRB, sem compromisso ou obrigação de aquisição.</p><p>O BTG também declarou que a compra de carteiras de crédito é uma atividade corriqueira, inserida no curso normal de seus negócios, e afirmou que a operação não configura ato ou fato relevante.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/btg-confirma-fundo-de-ate-r-15-bi-para-comprar-consignados-originados-pelo-brb/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O BTG Pactual informou à B3 e à Comissão de Valores Mobiliários (CVM) que constituiu um fundo de investimento para a aquisição de créditos consignados originados pelo Banco de Brasília (BRB) junto a servidores públicos do Governo do Distrito Federal (GDF), em valor de até R$ 1,5 bilhão."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O esclarecimento foi prestado em resposta a um ofício da B3 que solicitou explicações sobre notícia publicada pelo UOL . No começo do mês, a Broadcast (sistema de notícias em tempo real do Grupo Estado) mostrou que o BTG avançava na compra de carteiras do BRB."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "No documento, o BTG afirma que a operação contratada não prevê obrigação de adquirir a totalidade do estoque de consignados operados pelo BRB, nem contratos que venham a ser firmados no futuro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O BTG também declarou que a compra de carteiras de crédito é uma atividade corriqueira, inserida no curso normal de seus negócios, e afirmou que a operação não configura ato ou fato relevante."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O BTG também declarou que a compra de carteiras de crédito é uma atividade corriqueira, inserida no curso normal de seus negócios, e afirmou que a operação não configura ato ou fato relevante."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2022/08/btg-pactual.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/btg-confirma-fundo-de-ate-r-1-5-bi-para-comprar-consignados-originados-pelo-brb.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "491fd32c18e374f9",
+      "titulo": "Transcol: paralisação de rodoviários interrompe circulação de ônibus nesta segunda-feira - TribunaOnline - Espirito Santo",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/transcol-paralisacao-de-rodoviarios-interrompe-circulacao-de-onibus-nesta-seguna-feira/",
+      "dataFonte": "2026-11-30T09:47:20.000Z",
+      "resumoFonte": "Passageiros do Sistema Transcol foram pegos de surpresa na manhã desta segunda-feira (30) com uma paralisação de rodoviários que impediu que todos os ônibus",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/11/Layna-2026-11-30T064503.907.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z"
+    },
+    {
+      "id": "103b35dd3f992ad6",
+      "titulo": "Três morrem após carro de luxo bater contra barreira e pegar fogo na Raposo",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/sao-paulo/tres-morrem-apos-carro-de-luxo-bater-contra-barreira-e-pegar-fogo-na-raposo",
+      "dataFonte": "2026-11-30T09:45:10.000Z",
+      "resumoFonte": "Acidente envolvendo um Audi aconteceu durante a madrugada na Rodovia Raposo Tavares, na altura de Araçoiaba da Serra, interior de SP",
+      "imagem": "https://i.metroimg.com/gNJbc54ETwXAzXwncAy70tEcFujS3UCexGPA09Sz5WE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/acidente-raposo-3-2.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z"
+    },
+    {
+      "id": "7dca3f7aecdc4ec6",
+      "titulo": "BBAS3, ITUB4 em recuperação; PETR4, VALE3 pressionadas: o que esperar das ações?",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/bbas3-itub4-petr4-vale3-recuperacao-vista-ou-risco-de-novas-quedas/",
+      "dataFonte": "2026-11-30T10:13:51.000Z",
+      "resumoFonte": "Ações BBAS3, ITUB4, PETR4, VALE3 – Imagem gerada com uso de Inteligência Artificial (Bruno Nadai) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Acoes-BBAS3-ITUB4-PETR4-VALE3-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg?fit=1249%2C699&quality=70&strip=all\" />Ações do Banco do Brasil e do Itaú…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Acoes-BBAS3-ITUB4-PETR4-VALE3-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z",
+      "reportagem": {
+        "titulo": "BBAS3, ITUB4 em recuperação; PETR4, VALE3 pressionadas: o que esperar das ações?",
+        "slug": "bbas3-itub4-em-recuperacao-petr4-vale3-pressionadas-o-que-esperar-das-acoes",
         "categoria": "Tecnologia",
         "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/de-volta-ao-comando-da-nvidia-jensen-huang-vai-enfrentar-pressao-do-congresso-dos-eua.jpg",
-        "resumo": "Executivo terá de responder questionamentos sobre suspeitas de contrabando de chips para China, enquanto empresa enfrenta risco de novas restrições às exportações",
-        "conteudo": "<p>Após ser recebido calorosamente por muitos funcionários da Nvidia na semana passada, o CEO Jensen Huang, que voltou ao cargo, agora terá pela frente um público mais exigente: integrantes do Congresso preocupados com a espionagem chinesa e o contrabando de chips.</p><h2>Dados e contexto do setor</h2><p>Escândalo na Nvidia: outro romance envolve executivo e diretora de empresa investigada por contrabando de chips para a China, diz jornal De Steve Jobs na Apple a Huang na Nvidia: veja os CEOs que caíram e voltaram ao topo de grandes empresas</p><p>Huang e o diretor jurídico da Nvidia, Tim Teter, devem participar de três sessões de comissões importantes da Câmara e do Senado nos próximos dias, a partir de terça-feira.</p><p>Os parlamentares querem explicações sobre como os cobiçados chips da empresa estão chegando às mãos de chineses — em violação aos controles de exportação dos EUA — e se o próprio Huang foi alvo de uma operação de espionagem.</p><h2>Impactos e informações adicionais</h2><p>Este é um momento decisivo para a retomada da trajetória de Huang à frente da empresa, após seu afastamento de 11 dias por casos extraconjugais com várias mulheres, entre elas uma subordinada e outra investigada pelo governo americano por suspeita de ligações com uma agência de espionagem chinesa.</p><p>O conselho de administração decidiu reconduzi-lo após articulações do presidente Donald Trump, que afirmou que os Estados Unidos não encontraram provas de que o executivo tenha cometido qualquer ilegalidade.</p><p>Trump defendeu no domingo sua posição para que Huang fosse reconduzido ao cargo, mas afirmou que não quer que a China tenha acesso aos sofisticados chips Blackwell, da Nvidia.</p><p>— Quero que todos estejam preocupados. Eu estou preocupado. Eles estão preocupados.</p><p>Estamos todos preocupados — disse Trump a jornalistas ao retornar à Casa Branca, vindo de sua residência na Flórida. — Mas, ao mesmo tempo, precisamos proteger as pessoas que têm essas ideias extraordinárias.</p><p>Huang, de 63 anos, pediu desculpas aos funcionários durante uma reunião na última terça-feira. O encontro, no entanto, foi marcado por um longo pronunciamento, sem espaço para perguntas. As sessões desta semana, no entanto, deverão ser menos tolerantes.</p><p>— A Nvidia não terá uma segunda chance com Huang de volta ao comando — afirmou Simon Leopold, diretor-gerente da Raymond James.</p><p>Segundo ele, ainda há dúvidas sobre a cultura corporativa da empresa e se o conselho de administração agiu com verdadeira independência.</p><p>Em relatório, o analista também destacou que o episódio expôs a falta de um plano de sucessão na Nvidia.</p><p>Parlamentares dos dois partidos não devem deixar o caso para trás tão cedo, mesmo após as audiências.</p><p>Dave McCormick, senador republicano da Pensilvânia e integrante da Comissão de Bancos do Senado, afirmou que as garantias de Trump ao conselho da Nvidia não significam, de forma alguma, que o caso esteja encerrado.</p><p>— Tenho as mesmas perguntas, seja Jensen CEO ou não — disse McCormick, cuja comissão receberá Huang para uma audiência pública na quinta-feira, em entrevista à Bloomberg Television. — Número um: alguma lei foi violada?</p><p>Após retorno de CEO da Nvidia ao cargo, Trump publica meme do executivo com sutiã nas mãos</p><p>Antes dessa audiência, Huang será ouvido por parlamentares de três comissões da Câmara em uma reunião a portas fechadas na terça-feira.</p><p>Teter, principal responsável pelo departamento jurídico da Nvidia, participará de uma reunião semelhante, também fechada ao público, na quarta-feira.</p><p>Várias investigações continuam em andamento, incluindo apurações do Departamento de Justiça dos Estados Unidos e do próprio conselho de administração da Nvidia.</p><p>Além da conduta pessoal de Huang, a questão mais ampla é como a China pode ter conseguido acesso aos chips avançados da Nvidia, utilizados no desenvolvimento e na operação de modelos de inteligência artificial.</p><p>Huang admitiu ter traído a esposa com Alice Huang, ex-executiva da Megaspeed International, empresa cliente da Nvidia que está sob investigação nos Estados Unidos.</p><p>A companhia, sediada em Singapura, foi incluída na lista de restrições comerciais dos EUA na semana passada em meio a preocupações de que esteja facilitando a transferência ilegal de chips da Nvidia para a China.</p><p>Durante as sessões em Washington, Huang terá de lidar com um tipo de questionamento ao qual raramente foi submetido — e cujas consequências vão muito além das comissões do Congresso.</p><p>Qualquer novo abalo em sua credibilidade representa um risco para sua posição como principal garoto-propaganda e defensor da tecnologia no setor de semicondutores.</p><p>Alice Huang: Amante tinha contato com funcionário da inteligência chinesa durante relacionamento com CEO da Nvidia, diz jornal</p>",
-        "fonteNome": "O Globo - Capa",
-        "fonteUrl": "https://oglobo.globo.com/economia/noticia/2026/11/30/de-volta-ao-comando-da-nvidia-jensen-huang-vai-enfrentar-pressao-do-congresso-dos-eua.ghtml",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bbas3-itub4-em-recuperacao-petr4-vale3-pressionadas-o-que-esperar-das-acoes.jpg",
+        "resumo": "BBAS3 e ITUB4 ensaiam recuperação, enquanto PETR4 e VALE3 seguem pressionadas. Confira os possíveis próximos movimentos.",
+        "conteudo": "<p>As ações de Banco do Brasil ( BBAS3 ), Itaú Unibanco ( ITUB4 ), Petrobras ( PETR4 ) e Vale ( VALE3 ) apresentam movimentos distintos na Bolsa brasileira.</p><h2>Dados e contexto do setor</h2><p>Enquanto os papéis dos bancos começam a sinalizar uma recuperação, as ações da petroleira e da mineradora permanecem pressionadas, levantando uma dúvida entre os investidores: quais desses ativos apresentam condições para ampliar os ganhos e quais ainda podem sofrer novas quedas?</p><p>Na análise dos gráficos diários, Banco do Brasil e Itaú Unibanco recuperaram as médias móveis de curto prazo, sinalizando uma melhora na estrutura gráfica.</p><p>Por outro lado, Petrobras e Vale permanecem abaixo das principais médias móveis, com o Índice de Força Relativa (IFR) próximo da região de sobrevenda, condição que mantém no radar a possibilidade de repiques técnicos.</p><h2>Impactos e informações adicionais</h2><p>Entretanto, os sinais de recuperação ainda precisam ser confirmados, enquanto a perda de suportes relevantes poderá intensificar a pressão vendedora.</p><p>A seguir, confira os suportes que precisam ser preservados, as resistências que podem dificultar uma retomada e os sinais técnicos para avaliar os próximos movimentos de BBAS3 , ITUB4 , PETR4 e VALE3 .</p><p>As ações do Banco do Brasil (BBAS3) encerraram a última sessão cotadas a R$ 16,86 , acumulando queda de 21,28% em 2026 . Apesar do desempenho negativo no ano, o papel registra valorização de 2,61% em novembro , refletindo a tentativa de recuperação observada nos últimos pregões.</p><p>Na minha leitura do gráfico diário, observo que o ativo permanece em tendência de baixa no curto prazo .</p><p>Entretanto, após formar fundo na região dos R$ 14,02 , iniciou um movimento de recuperação em direção a importantes resistências, onde encontrou forte pressão vendedora no último pregão.</p><p>Apesar disso, o papel encerrou a sessão acima dos dois últimos fundos, condição que poderá favorecer uma recuperação corretiva mais ampla.</p><p>Atualmente, o ativo negocia pelo segundo pregão consecutivo acima das médias móveis de 9 e 21 períodos . A primeira apresenta inclinação positiva, enquanto a segunda permanece horizontalizada.</p><p>Já a média móvel de 200 períodos segue inclinada para baixo , e o IFR(14), em 48,54 pontos , encontra-se em território neutro.</p><p>Na minha avaliação, essa configuração favorece a possibilidade de ampliação da recuperação, embora ainda não confirme uma reversão de tendência.</p><p>Para dar continuidade ao movimento comprador, considero fundamental a superação, acompanhada de fechamento, das resistências em R$ 17,75 e R$ 18,31 .</p><p>Acima desses patamares, o ativo poderá buscar a importante faixa de troca de polaridade entre R$ 18,76 e R$ 19,52 , onde poderá encontrar novamente forte pressão vendedora.</p><p>Caso consiga superar essa região, o próximo objetivo estará nos R$ 20,79 , o que representaria um potencial de valorização de 23,31% em relação ao último fechamento.</p><p>Por outro lado, a permanência abaixo dos R$ 16,91 poderá favorecer um teste do suporte em R$ 16,08 , região de fundo que apresenta confluência com a média móvel de 21 períodos e poderá atrair compradores.</p><p>Caso esse patamar seja perdido, o ativo poderá buscar R$ 14,90 e R$ 14,02 . A perda desse último fundo poderá intensificar a pressão vendedora, abrindo espaço para testes em R$ 13,21 e R$ 12,87 .</p><p>Por ora, sigo cauteloso diante da tendência de baixa, embora a recuperação das médias móveis e a manutenção dos últimos fundos mantenham no radar a possibilidade de um movimento corretivo de alta mais amplo.</p><p>As ações do Itaú Unibanco (ITUB4) encerraram a última sessão cotadas a R$ 42,45 , acumulando valorização de 10,97% em 2026 . Somente em novembro, o papel registra alta de 10,49% , refletindo a recuperação observada após o movimento de correção dos últimos meses.</p><p>Na minha leitura do gráfico diário, observo que o ativo começa a sinalizar a retomada da tendência de alta no curto prazo , com a formação de topos e fundos ascendentes.</p><p>Entretanto, na última sessão, encontrou forte pressão vendedora na faixa de resistência entre R$ 43,12 e R$ 44,57 , encerrando o pregão próximo da média móvel de 200 períodos , região onde os compradores poderão voltar a atuar.</p><p>Atualmente, o papel negocia acima das médias móveis de 9 e 21 períodos , ambas com inclinação positiva, enquanto a média móvel de 200 períodos permanece horizontalizada .</p><p>Já o IFR(14), em 53,23 pontos , encontra-se em território neutro. Na minha avaliação, essa configuração técnica favorece a continuidade da recuperação, desde que o ativo consiga sustentar a estrutura ascendente e superar as resistências imediatas.</p><p>Para dar continuidade ao movimento comprador, considero fundamental a manutenção dos preços acima das médias móveis de curto prazo e a superação, acompanhada de fechamento, das resistências em R$ 43,12, R$ 43,81 e R$ 44,57 .</p><p>Acima dessas faixas, o ativo poderá buscar R$ 46,20 e R$ 47,41 . A superação desses patamares poderá intensificar a força compradora, abrindo espaço para testes em R$ 48,79 e R$ 49,41 , além da máxima histórica de R$ 50,83 , o que representaria um potencial de valorização de 19,74% em relação ao último fechamento.</p><p>Por outro lado, a perda dos suportes em R$ 41,41 e R$ 40,65 poderá enfraquecer a estrutura de alta em formação, abrindo espaço para testes em R$ 39,27 e R$ 38,32 , com objetivos mais distantes em R$ 37,31 e R$ 36,77 .</p><p>Por ora, sigo atento à capacidade do ativo de sustentar a negociação acima das médias móveis de curto prazo e superar a faixa de resistência imediata, movimento que poderá fortalecer a perspectiva de retomada da máxima histórica.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/bbas3-itub4-petr4-vale3-recuperacao-vista-ou-risco-de-novas-quedas/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -106,42 +893,54 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Após ser recebido calorosamente por muitos funcionários da Nvidia na semana passada, o CEO Jensen Huang, que voltou ao cargo, agora terá pela frente um público mais exigente: integrantes do Congresso preocupados com a espionagem chinesa e o contrabando de chips."
+            "resposta": "As ações de Banco do Brasil ( BBAS3 ), Itaú Unibanco ( ITUB4 ), Petrobras ( PETR4 ) e Vale ( VALE3 ) apresentam movimentos distintos na Bolsa brasileira."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Escândalo na Nvidia: outro romance envolve executivo e diretora de empresa investigada por contrabando de chips para a China, diz jornal De Steve Jobs na Apple a Huang na Nvidia: veja os CEOs que caíram e voltaram ao topo de grandes empresas"
+            "resposta": "Na análise dos gráficos diários, Banco do Brasil e Itaú Unibanco recuperaram as médias móveis de curto prazo, sinalizando uma melhora na estrutura gráfica."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Huang e o diretor jurídico da Nvidia, Tim Teter, devem participar de três sessões de comissões importantes da Câmara e do Senado nos próximos dias, a partir de terça-feira."
+            "resposta": "Entretanto, os sinais de recuperação ainda precisam ser confirmados, enquanto a perda de suportes relevantes poderá intensificar a pressão vendedora."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Este é um momento decisivo para a retomada da trajetória de Huang à frente da empresa, após seu afastamento de 11 dias por casos extraconjugais com várias mulheres, entre elas uma subordinada e outra investigada pelo governo americano por suspeita de ligações com uma agência de espionagem chinesa."
+            "resposta": "A seguir, confira os suportes que precisam ser preservados, as resistências que podem dificultar uma retomada e os sinais técnicos para avaliar os próximos movimentos de BBAS3 , ITUB4 , PETR4 e VALE3 ."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Trump defendeu no domingo sua posição para que Huang fosse reconduzido ao cargo, mas afirmou que não quer que a China tenha acesso aos sofisticados chips Blackwell, da Nvidia."
+            "resposta": "As ações do Banco do Brasil (BBAS3) encerraram a última sessão cotadas a R$ 16,86 , acumulando queda de 21,28% em 2026 . Apesar do desempenho negativo no ano, o papel registra valorização de 2,61% em novembro , refletindo a tentativa de recuperação observada nos últimos pregões."
           }
         ],
-        "imagemOriginal": "https://s2-oglobo.glbimg.com/9sipd6iI3u_6dEsLc05TmREg7Jc=/5000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/g/2/PlRlfdQI2J7KaAjjXCpA/trump-intel-assess-2.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/de-volta-ao-comando-da-nvidia-jensen-huang-vai-enfrentar-pressao-do-congresso-dos-eua.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Acoes-BBAS3-ITUB4-PETR4-VALE3-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bbas3-itub4-em-recuperacao-petr4-vale3-pressionadas-o-que-esperar-das-acoes.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "3caedae17a2de487",
-      "titulo": "Confira os melhores momentos dos jogos deste domingo (29/11) do Brasileirão",
-      "categoria": "Esporte",
+      "id": "db7c90de2840e815",
+      "titulo": "Lei da Dosimetria e eleições no RJ são destaques da agenda do STF nesta semana",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-dos-jogos-deste-domingo-29-11-do-brasileirao",
-      "dataFonte": "2026-11-30T03:53:33.000Z",
-      "resumoFonte": "A 37ª rodada do Campeonato Brasileiro movimentou as partes de cima e de baixo da tabela, com seis jogos",
-      "imagem": "https://i.metroimg.com/GV8_Ssk8YQm2niyVPoWqLqLB3Jzur9hqR-ldkizx3NI/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/corinthians-gremio-vitoria-3x1-1.jpg",
-      "descobertaEm": "2026-11-30T04:18:21.791Z"
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/no-ponto/lei-da-dosimetria-e-eleicoes-no-rj-sao-destaques-da-agenda-do-stf-nesta-semana/",
+      "dataFonte": "2026-11-30T10:03:30.000Z",
+      "resumoFonte": "O Supremo Tribunal Federal (STF) começa a julgar, na sexta-feira 4, a constitucionalidade da Lei da Dosimetria, que permite a redução das penas dos condenados pelo 8 de janeiro de 2023 e pode beneficiar o ex-presidente Jair Bolsonaro (PL). O julgamento vai ocorrer no plenário virtual da Corte, com previsão de término em 15 de dezembro. Relator do…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Jair_Bolsonaro_2022.jpg/800px-Jair_Bolsonaro_2022.jpg",
+      "descobertaEm": "2026-11-30T10:19:42.567Z"
+    },
+    {
+      "id": "9e7341a6acf5f5ad",
+      "titulo": "Agenda de Lula: leia os compromissos do presidente 2ª feira",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-2a-feira-3/",
+      "dataFonte": "2026-11-30T09:15:34.000Z",
+      "resumoFonte": "Presidente participa do Ato Brasil pela Igualdade Racial 2026, no Planalto, às 15h",
+      "imagem": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-scaled.png",
+      "descobertaEm": "2026-11-30T09:19:13.933Z"
     },
     {
       "id": "182a79c2964f62ad",
@@ -165,367 +964,19 @@
       "dataFonte": "2026-11-30T08:20:29.000Z",
       "resumoFonte": "Projeto fala em espaços para atender pessoas idosas quando familiares ou responsáveis não puderem acompanhá-las",
       "imagem": "https://static.poder360.com.br/uploads/2026/02/idosos-unsplash.jpg",
-      "descobertaEm": "2026-11-30T08:20:15.864Z",
-      "reportagem": {
-        "titulo": "Comissão aprova centros de acolhimento temporário para idosos",
-        "slug": "comissao-aprova-centros-de-acolhimento-temporario-para-idosos",
-        "categoria": "Política Nacional",
-        "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/comissao-aprova-centros-de-acolhimento-temporario-para-idosos.jpg",
-        "resumo": "Projeto fala em espaços para atender pessoas idosas quando familiares ou responsáveis não puderem acompanhá-las.",
-        "conteudo": "<p>Projeto fala em espaços para atender pessoas idosas quando familiares ou responsáveis não puderem acompanhá-las</p><h2>O contexto do cenário político</h2><p>A Comissão de Defesa dos Direitos da Pessoa Idosa aprovou na 4ª feira (24.nov.2026) o projeto de lei 1762 de 2026, do deputado David Soares (Podemos-SP), que determina a oferta de centros de acolhimento de curta permanência para pessoas idosas durante períodos em que familiares ou responsáveis não possam estar presentes.</p><p>O texto altera a Política Nacional do Idoso para incluir, entre as competências do poder público na área de promoção e assistência social, o fomento e a criação desses espaços.</p><p>A proposta também modifica o Estatuto da Pessoa Idosa. De acordo com a regra, os municípios, em parceria com os Estados e a União, deverão ofertar centros de acolhimento de curta permanência para:</p><h2>Informações e repercussões do episódio</h2><p>David Soares afirmou que o isolamento social acelera o declínio cognitivo e o surgimento de quadros depressivos na 3ª idade.</p><p>Segundo o deputado e autor do projeto, os centros oferecem suporte profissional, interação social, atividades motoras e oficinas de memória, preservando a autonomia e trazendo tranquilidade às famílias.</p><p>O relator, deputado Alexandre Lindenmeyer (PT-RS), declarou que o texto toca em temas sensíveis e urgentes, como o suporte às famílias que cuidam de pessoas idosas e a proteção integral do próprio idoso.</p><p>“A proposta preserva a dignidade da pessoa idosa ao garantir um ambiente propício à convivência social, lazer e manutenção da saúde física e mental, além de salvaguardar as famílias que necessitam de suporte pontual sem a necessidade de o idoso romper os vínculos domiciliares definitivamente” , disse o relator.</p><p>A proposta ainda será analisada, em caráter conclusivo , pela Comissão de Constituição e Justiça e de Cidadania. Para virar lei, o texto precisa ser aprovado pela Câmara e pelo Senado.</p><p>Este texto foi originalmente publicado pela Agência Câmara , em 19 de novembro de 2026. O conteúdo é livre para republicação, citada a fonte, e foi adaptado para o padrão do Poder360.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/comissao-aprova-centros-de-acolhimento-temporario-para-idosos/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Projeto fala em espaços para atender pessoas idosas quando familiares ou responsáveis não puderem acompanhá-las"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Comissão de Defesa dos Direitos da Pessoa Idosa aprovou na 4ª feira (24.nov.2026) o projeto de lei 1762 de 2026, do deputado David Soares (Podemos-SP), que determina a oferta de centros de acolhimento de curta permanência para pessoas idosas durante períodos em que familiares ou responsáveis não possam estar presentes."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O texto altera a Política Nacional do Idoso para incluir, entre as competências do poder público na área de promoção e assistência social, o fomento e a criação desses espaços."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A proposta também modifica o Estatuto da Pessoa Idosa. De acordo com a regra, os municípios, em parceria com os Estados e a União, deverão ofertar centros de acolhimento de curta permanência para:"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "David Soares afirmou que o isolamento social acelera o declínio cognitivo e o surgimento de quadros depressivos na 3ª idade. Segundo o deputado e autor do projeto, os centros oferecem suporte profissional, interação social, atividades motoras e oficinas de memória, preservando a autonomia e trazendo tranquilidade às famílias."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/02/idosos-unsplash.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/comissao-aprova-centros-de-acolhimento-temporario-para-idosos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "descobertaEm": "2026-11-30T08:20:15.864Z"
     },
     {
-      "id": "a3c2358fdb9e71eb",
-      "titulo": "Armor vê dólar com piso em R$ 5,40 e espera Trabuco negociador e “socialista”",
+      "id": "2416b1fb2acf35e4",
+      "titulo": "Agenda da semana: Lula em cúpula do Mercosul e IBGE divulga PIB",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/onde-investir/armor-dolar-piso-r-540-trabuco-negociador-e-socialista/",
-      "dataFonte": "2026-11-30T09:00:00.000Z",
-      "resumoFonte": "Alfredo Menezes – GainCast episódio 262 \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/09/Alfredo-Menezes-GainCast-episodio-262.jpeg?fit=1280%2C794&quality=70&strip=all\" />Ex-diretor de tesouraria do Bradesco, onde trabalhou com Trabuco, Alfredo Menezes diz que o futuro ministro vai poupar o social e que \"a grande melhora…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Alfredo-Menezes-GainCast-episodio-262.jpeg?fit=1280%2C794&quality=70&strip=all",
-      "descobertaEm": "2026-11-30T09:19:13.933Z",
-      "reportagem": {
-        "titulo": "Armor vê dólar com piso em R$ 5,40 e espera Trabuco negociador e \"socialista\"",
-        "slug": "armor-ve-dolar-com-piso-em-r-5-40-e-espera-trabuco-negociador-e-socialista",
-        "categoria": "Economia",
-        "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/armor-ve-dolar-com-piso-em-r-5-40-e-espera-trabuco-negociador-e-socialista.jpg",
-        "resumo": "Ex-diretor de tesouraria do Bradesco, onde trabalhou com Trabuco, Alfredo Menezes diz que o futuro ministro vai poupar o social e que \"a grande melhora já foi\"",
-        "conteudo": "<p>A escolha de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027 deve facilitar a negociação de medidas fiscais com a Câmara e o Senado.</p><h2>Dados e contexto do setor</h2><p>A avaliação é de Alfredo Menezes, fundador da Armor Capital, que trabalhou com Trabuco por anos no banco e o descreve como perspicaz, grande conhecedor de previdência e muito habilidoso com pessoas.</p><p>Menezes lembra que Trabuco comandou a Bradesco Seguros e Previdência e defende uma reforma previdenciária, já que a previdência é um dos principais problemas das contas públicas brasileiras.</p><p>“Mas o perfil dele é mais socialista, ele vai sempre poupar os programas sociais e evitar tentar fazer o ajuste fiscal pelo andar de baixo”, afirma.</p><h2>Impactos e informações adicionais</h2><p>Apesar desse perfil, mais compatível com as linhas gerais do PT, o gestor acredita que Trabuco terá de lidar com a oposição de grupos mais radicais do partido . “Ele vai enfrentar alguma pressão”, diz.</p><p>Para Menezes, a reação positiva dos ativos se explica porque Trabuco conhece a economia, o mercado e o funcionamento dele como financiador da dívida pública.</p><p>Na visão do gestor, porém, os preços já se ajustaram ao anúncio, e o foco passa a ser a composição da equipe econômica e a disposição do próprio presidente de tomar medidas duras . “A grande melhora já foi”, diz.</p><p>“Agora vamos ficar na expectativa de saber quem vai ser a equipe e ver as próximas declarações do Trabuco.”</p><p>Nos juros, ele avalia que o mercado já fez um ajuste relativamente bom. Os contratos de DI (Depósito Interfinanceiro) para janeiro de 2028 deixaram de precificar qualquer alta , e as taxas devem ficar perto dos níveis atuais.</p><p>“Parece que o mercado está dando um voto de confiança e vamos ver o dia a dia”, acrescenta.</p><p>No câmbio, a expectativa é de estabilidade depois que o dólar recuou 4% nesta sexta-feira (27), para R$ 5,51 .</p><p>Menezes vê o piso da moeda americana em R$ 5,40, porque outras moedas também se desvalorizaram bastante no exterior.</p><p>É o caso de emergentes como o peso mexicano e até do euro, que era cotado a US$ 1,12 há algumas semanas e agora está em US$ 1,09. “O dólar se fortaleceu perante o mundo como um todo”, diz.</p><p>O gestor estima que cerca de 60% da alta do dólar até R$ 6,00 tenha vindo de fatores domésticos e 40% de causas externas.</p><p>Com a indicação de Trabuco e a redução das incertezas sobre a economia, a fatia atribuída aos fatores locais teria caído para 20% a 30%. “E essas causas externas não sumiram”, afirma.</p><p>“Não consigo enxergar a moeda voltando a R$ 5,10, até porque tem uma piora externa.”</p><p>Na Bolsa, que chegou a subir e perdeu força ao longo desta sexta-feira após a confirmação de Trabuco, Menezes vê um ajuste. Na quinta-feira, o Ibovespa havia avançado mais de 6% em meio aos rumores que antecederam o anúncio. “Foi o mercado que mais andou”, lembra.</p><p>Também pesaram os dados de crédito divulgados pelo Banco Central, que mostraram aumento da inadimplência e desaceleração no ritmo de concessões, sinal de uma economia mais fraca em 2027.</p><p>“Isso derrubou a Bolsa e também ajudou a derrubar os juros”, explica. O gestor cita ainda a queda do petróleo, que prejudicou as ações da Petrobras (PETR4) , e o recuo do dólar, que afeta exportadoras de commodities como a Vale ( VALE3 ).</p><p>Mesmo com a indicação de Trabuco, Menezes não vê um cenário muito favorável para o Brasil e para os mercados locais em 2027.</p><p>“A economia brasileira vai desacelerar, estou preocupado com a inadimplência das famílias, que está subindo, não consigo ficar muito otimista com cenário”, diz.</p><p>Por isso, o fundo multimercado da Armor mantém a maior parte do risco, 60%, no mercado externo. Os 40% restantes ficam em ativos locais, mas apenas via opções e em operações de curtíssimo prazo, intraday .</p><p>“Optamos por não dormir com grandes posições de Brasil e ficar no curto prazo até termos um cenário melhor”, afirma.</p><p>Segundo Menezes, o fundo aproveitou a melhora do mercado na quinta e na sexta-feira para zerar as posições que carregava no Brasil.</p><p>“Acho que o potencial de ganho daqui para frente ficou baixo, então reduzimos o risco do fundo, até porque este ano está sendo difícil para o setor de multimercados como um todo e é saudável realizar um pouco de lucro”, diz.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/onde-investir/armor-dolar-piso-r-540-trabuco-negociador-e-socialista/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A escolha de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027 deve facilitar a negociação de medidas fiscais com a Câmara e o Senado."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Menezes lembra que Trabuco comandou a Bradesco Seguros e Previdência e defende uma reforma previdenciária, já que a previdência é um dos principais problemas das contas públicas brasileiras. “Mas o perfil dele é mais socialista, ele vai sempre poupar os programas sociais e evitar tentar fazer o ajuste fiscal pelo andar de baixo”, afirma."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Apesar desse perfil, mais compatível com as linhas gerais do PT, o gestor acredita que Trabuco terá de lidar com a oposição de grupos mais radicais do partido . “Ele vai enfrentar alguma pressão”, diz."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Para Menezes, a reação positiva dos ativos se explica porque Trabuco conhece a economia, o mercado e o funcionamento dele como financiador da dívida pública. Na visão do gestor, porém, os preços já se ajustaram ao anúncio, e o foco passa a ser a composição da equipe econômica e a disposição do próprio presidente de tomar medidas duras ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Nos juros, ele avalia que o mercado já fez um ajuste relativamente bom. Os contratos de DI (Depósito Interfinanceiro) para janeiro de 2028 deixaram de precificar qualquer alta , e as taxas devem ficar perto dos níveis atuais. “Parece que o mercado está dando um voto de confiança e vamos ver o dia a dia”, acrescenta."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Alfredo-Menezes-GainCast-episodio-262.jpeg?fit=1280%2C794&quality=70&strip=all",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/armor-ve-dolar-com-piso-em-r-5-40-e-espera-trabuco-negociador-e-socialista.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5e3fdf49cb9a76cf",
-      "titulo": "Brasil usa novo conselho para elevar pressão sobre UE por frango e mel",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/agro/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel/",
-      "dataFonte": "2026-11-30T08:00:06.000Z",
-      "resumoFonte": "Governo brasileiro coloca na pauta de Conselho de Comércio UE-Mercosul, que se reúne pela primeira vez nesta semana, a suspensão de exportações ao mercado europeu pelo uso de antimicrobianos",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM370QR-BASEIMAGE.jpg?w=800&h=517&crop=1",
-      "descobertaEm": "2026-11-30T09:19:13.933Z",
-      "reportagem": {
-        "titulo": "Brasil usa novo conselho para elevar pressão sobre UE por frango e mel",
-        "slug": "brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel",
-        "categoria": "Justiça",
-        "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel.jpg",
-        "resumo": "Governo brasileiro coloca na pauta de Conselho de Comércio UE-Mercosul, que se reúne pela primeira vez nesta semana, a suspensão de exportações ao mercado europeu pelo uso de antimicrobianos",
-        "conteudo": "<p>O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu.</p><h2>O contexto da decisão judicial</h2><p>O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3).</p><p>O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente. A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro.</p><p>Segundo relatos feitos à CNN , o governo Lula recebeu a informação de que ainda há divisões entre países-membros do bloco sobre a reinclusão do Brasil na lista de exportadores.</p><h2>Detalhes e consequências do caso</h2><p>O Scopaff se reúne, em caráter ordinário, apenas duas vezes por ano. O setor privado teme que, caso não haja uma deliberação agora, o assunto fique para maio de 2027 e deixe as vendas brasileiras congeladas por mais seis meses.</p><p>Na última reunião, em novembro, não houve decisão. O comitê marcou, então, um encontro extraordinário em dezembro -- o que seria, no entendimento de diversos executivos do mercado, a última janela para a retomada dos embarques de carne de frango e mel à UE nos próximos meses.</p><p>Na sexta-feira (27) da semana passada, o secretário de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária, Augusto Billi , conduziu uma reunião com os adidos agrícolas e comerciais dos países-membros da UE em Brasília e pediu celeridade na deliberação do Scopaff.</p><p>As exportações de produtos de origem animal ao mercado europeu estão suspensas desde 3 de setembro , após Bruxelas ter considerado que o Brasil descumpriu as normas do bloco sobre o uso de antimicrobianos.</p><p>No fim de agosto, autoridades sanitárias europeias realizaram uma auditoria na cadeia avícola e de mel brasileira para verificar os controles adotados sobre os antimicrobianos.</p><p>O relatório publicado pela Direção-Geral de Saúde e Segurança dos Alimentos considerou satisfatória a qualidade do sistema adotado no Brasil. No entanto, o relatório ainda precisa ser avaliado pelo Scopaff e validado pela Comissão Europeia.</p><p>Bandeiras da União Europeia na sede da Comissão Europeia em Bruxelas</p><p>O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu.</p><p>O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3).</p><p>O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente.</p><p>A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/agro/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente. A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo relatos feitos à CNN , o governo Lula recebeu a informação de que ainda há divisões entre países-membros do bloco sobre a reinclusão do Brasil na lista de exportadores."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O Scopaff se reúne, em caráter ordinário, apenas duas vezes por ano. O setor privado teme que, caso não haja uma deliberação agora, o assunto fique para maio de 2027 e deixe as vendas brasileiras congeladas por mais seis meses."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM370QR-BASEIMAGE.jpg?w=800&h=517&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "f605b2e1f3282178",
-      "titulo": "Denúncia contra Marcel van Hattem põe imunidade parlamentar à prova",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Correio Braziliense - Política",
-      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/11/7546307-denuncia-contra-marcel-van-hattem-poe-imunidade-parlamentar-a-prova.html",
-      "dataFonte": "2026-11-30T06:00:00.000Z",
-      "resumoFonte": "A denúncia contra o deputado federal Marcel van Hattem no STF reacende o debate dos limites da liberdade de expressão. Especialistas divergem sobre a proteção constitucional a congressistas",
-      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/12/03/360x240/1_imagem-do-whatsapp-de-2025-12-03-a-s--19-48-57-7da2928b-61682948.jpg",
-      "descobertaEm": "2026-11-30T09:19:13.933Z",
-      "reportagem": {
-        "titulo": "Denúncia contra Marcel van Hattem põe imunidade parlamentar à prova",
-        "slug": "denuncia-contra-marcel-van-hattem-poe-imunidade-parlamentar-a-prova",
-        "categoria": "Justiça",
-        "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/denuncia-contra-marcel-van-hattem-poe-imunidade-parlamentar-a-prova.jpg",
-        "resumo": "A denúncia contra o deputado federal Marcel van Hattem no STF reacende o debate dos limites da liberdade de expressão. Especialistas divergem sobre a proteção constitucional a congressistas",
-        "conteudo": "<p>A denúncia apresentada pela Procuradoria-Geral da República contra o deputado federal e senador eleito Marcel van Hattem (Novo-RS) reacendeu o debate sobre os limites da imunidade parlamentar e o alcance da liberdade de expressão no exercício do mandato.</p><h2>O contexto da decisão judicial</h2><p>Prevista no artigo 53 da Constituição Federal, a garantia estabelece que deputados e senadores são invioláveis, civil e penalmente, por opiniões, palavras e votos.</p><p>A controvérsia está em definir até que ponto essa proteção alcança manifestações feitas por parlamentares, especialmente quando envolvem acusações contra autoridades públicas.</p><p>O caso de Van Hattem chegou ao Supremo Tribunal Federal (STF) depois que a PGR apresentou denúncia por calúnia e injúria em razão de declarações feitas contra o delegado da Polícia Federal Fábio Alvarez Shor, entre agosto e dezembro de 2024.</p><h2>Detalhes e consequências do caso</h2><p>O policial atuou em investigações envolvendo o ex-presidente Jair Bolsonaro e aliados.</p><p>Em pronunciamentos na Câmara e em manifestações públicas, o deputado questionou a atuação do delegado e o acusou de produzir relatórios fraudulentos.</p><p>Fique por dentro das notícias que importam para você!</p><p>Saiba Mais Política Bolsonaro apresenta melhora na UTI e volta a se alimentar via oral Política Encontro entre Lula e Valdemar reacende embate entre PT e PL Política Fachin diz que não cabe a ele indicar nomes a Lula para vaga aberta no STF Política Edinho diz que PT vai dialogar com partidos, mas descarta anistia a golpistas Política Padilha sobre seguir no Ministério da Saúde: &#39;Quem decide é o presidente&#39; Política Lula participa de corrida do MEC em Brasília e anuncia Pé-de-Meia universitário</p><p>Em uma das ocasiões, durante discurso na tribuna da Câmara, Van Hattem exibiu uma fotografia do policial e afirmou que ele teria elaborado relatórios &quot;absolutamente fraudulentos contra pessoas inocentes&quot;.</p><p>Para a PGR, as declarações ultrapassaram os limites da crítica política e configuraram crimes contra a honra.</p><p>A defesa, por sua vez, sustenta que as manifestações estão protegidas pela imunidade material prevista na Constituição.</p><p>O julgamento começou no plenário virtual da Primeira Turma do STF. Flávio Dino, relator do caso, votou pelo recebimento da denúncia, e Alexandre de Moraes acompanhou o entendimento.</p><p>O ministro Cristiano Zanin pediu destaque, retirando a análise do ambiente virtual e levando a discussão para uma sessão presencial, ainda sem data definida.</p><p>O recebimento da denúncia, caso confirmado pela maioria, permitirá o início da ação penal, mas não representa condenação antecipada do parlamentar.</p><p>A discussão também mobilizou integrantes do Congresso, entidades empresariais e representantes de diferentes setores.</p><p>Em manifestações realizadas no Rio Grande do Sul, apoiadores defenderam a preservação das prerrogativas parlamentares.</p><p>O levantamento da assessoria de Van Hattem, encaminhado ao Correio, apontou cerca de 150 participantes em atos na capital gaúcha.</p><p>Oito entidades empresariais divulgaram uma nota conjunta em defesa das garantias do Legislativo. Farsul e Fecomércio-RS também se manifestaram.</p><p>Em Brasília, o presidente do Senado, Davi Alcolumbre (União-AP), autorizou a Advocacia da Casa a tomar providências para ingressar no processo como amicus curiae, instrumento que permite a participação de terceiros interessados em um julgamento, com apresentação de argumentos.</p><p>A iniciativa foi articulada pelo senador Rogério Marinho (PL-RN). Na Câmara, o presidente Hugo Motta (Republicanos-PB) afirmou que a Procuradoria da Casa já havia se manifestado no processo em defesa da livre expressão na tribuna.</p><p>A interpretação da imunidade parlamentar divide especialistas e integrantes do Legislativo.</p><p>Para a deputada Maria do Rosário (PT-RS), integrante do Conselho de ética e Decoro Parlamentar da Câmara, a garantia constitucional não pode ser utilizada como proteção para a prática de crimes, contravenções ou danos morais.</p><p>Em entrevista ao Correio , a parlamentar afirmou que a imunidade não representa uma autorização irrestrita para manifestações.</p><p>Na avaliação dela, os congressistas têm o direito de fazer críticas e questionar autoridades, mas não dispõem de uma liberdade diferenciada da dos demais cidadãos para cometer ilícitos.</p><p>&quot;A imunidade não existe para a prática criminosa. Toda ofensa, todo dano moral que praticar, assim como outras contravenções e crimes, não está coberto pela imunidade parlamentar&quot;, afirmou.</p><p>Maria do Rosário argumentou que a jurisprudência brasileira não reconhece uma proteção absoluta e que o exercício do mandato não afasta a possibilidade de responsabilização por declarações que ultrapassem os limites constitucionais.</p><p>Van Hattem apresenta uma interpretação diferente. Ao Correio , o deputado afirmou que a mobilização em torno do caso demonstra que a discussão ultrapassou o ambiente político e passou a envolver setores da sociedade interessados na preservação das prerrogativas do Legislativo.</p><p>&quot;Demonstra que o assunto &#39;furou a bolha&#39; e está mobilizando os brasileiros que querem parlamentares que os representem sem medo de serem perseguidos por ninguém. é uma vitória da Constituição&quot;, afirmou.</p><p>Para ele, a responsabilização judicial por declarações feitas no exercício do mandato representa uma ameaça à liberdade de atuação dos representantes eleitos.</p><p>&quot;Eu sou a vítima da vez e o fim da linha, porque chegaram à tribuna. Eles foram fatiando o artigo 53 da Constituição até chegar na tribuna&quot;, declarou em reunião com a Frente Parlamentar pelo Livre Mercado.</p><p>O deputado também afirmou que a discussão pode alcançar vereadores, que dependem da liberdade de expressão para fiscalizar autoridades e questionar decisões nas câmaras municipais.</p><p>Ao comentar os efeitos que atribui ao enfraquecimento da garantia constitucional, disse que parlamentares poderiam deixar de realizar manifestações e eventos por receio de censura, processos ou prisões.</p><p>&quot;Se nós não tivermos a garantia dessa imunidade, nós não podemos mais fazer nem eventos como esse aqui. Nós não podemos ir ver sobre o medo de sermos censurados, perseguidos, processados e até mesmo presos.&quot;</p><p>O professor de direito constitucional eleitoral da Pontifícia Universidade Católica de São Paulo (PUC-SP) Roberto Beijato Júnior avalia que as declarações de Van Hattem estavam diretamente relacionadas ao exercício do mandato e, por isso, deveriam estar protegidas pela imunidade material.</p><p>Para o especialista, a garantia constitucional é ampla quando existe pertinência entre a manifestação e a atividade parlamentar. &quot;Ela não é absoluta quando não tem pertinência com o exercício do mandato.</p><p>Quando há pertinência com o exercício do mandato, ela é absoluta&quot;, argumentou.</p><p>Na avaliação de Beijato, o fato de o deputado ter feito declarações na tribuna da Câmara reforça a aplicação da imunidade material.</p><p>O professor também questiona a atuação do Supremo no caso e aponta uma possível contradição entre a interpretação adotada atualmente pela Corte e posicionamentos anteriores de ministros sobre o alcance da proteção constitucional.</p><p>Saiba Mais Cidades DF Em vídeo, Celina agradece orações e celebra Dia do Evangélico no DF; veja Cidades DF Mulher sofre tentativa de feminicídio em Samambaia; DF soma 3 casos em 48 horas Cidades DF Motociclista sem CNH e alcoolizado se envolve em sinistro com morte no DF Cidades DF Ameaça de bomba no Hospital de Brazlândia mobiliza PMDF e Bope Cidades DF Remo Brasília organiza Remada de Natal para arrecadar presentes para crianças Cidades DF Previsão do tempo: feriado prolongado será de calor e céu aberto no DF</p><p>Com experiência em assessoria de comunicação, televisão e rádio. Atua na cobertura do Congresso Nacional, acompanhando os bastidores do poder, as negociações políticas e os principais temas da agenda legislativa brasileira.</p>",
-        "fonteNome": "Correio Braziliense - Política",
-        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/11/7546307-denuncia-contra-marcel-van-hattem-poe-imunidade-parlamentar-a-prova.html",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A denúncia apresentada pela Procuradoria-Geral da República contra o deputado federal e senador eleito Marcel van Hattem (Novo-RS) reacendeu o debate sobre os limites da imunidade parlamentar e o alcance da liberdade de expressão no exercício do mandato."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O caso de Van Hattem chegou ao Supremo Tribunal Federal (STF) depois que a PGR apresentou denúncia por calúnia e injúria em razão de declarações feitas contra o delegado da Polícia Federal Fábio Alvarez Shor, entre agosto e dezembro de 2024. O policial atuou em investigações envolvendo o ex-presidente Jair Bolsonaro e aliados."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Fique por dentro das notícias que importam para você!"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Saiba Mais Política Bolsonaro apresenta melhora na UTI e volta a se alimentar via oral Política Encontro entre Lula e Valdemar reacende embate entre PT e PL Política Fachin diz que não cabe a ele indicar nomes a Lula para vaga aberta no STF Política Edinho diz que PT vai dialogar com partidos, mas descarta anistia a golpistas Política Padilha sobre seguir no Ministério da Saúde: 'Quem decide é o presidente' Política Lula participa de corrida do MEC em Brasília e anuncia Pé-de-Meia universitário"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em uma das ocasiões, durante discurso na tribuna da Câmara, Van Hattem exibiu uma fotografia do policial e afirmou que ele teria elaborado relatórios \"absolutamente fraudulentos contra pessoas inocentes\". Para a PGR, as declarações ultrapassaram os limites da crítica política e configuraram crimes contra a honra."
-          }
-        ],
-        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/12/03/360x240/1_imagem-do-whatsapp-de-2025-12-03-a-s--19-48-57-7da2928b-61682948.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/denuncia-contra-marcel-van-hattem-poe-imunidade-parlamentar-a-prova.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "904bbf47641bcd3a",
-      "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos/",
-      "dataFonte": "2026-11-30T01:10:22.000Z",
-      "resumoFonte": "O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) morreu neste domingo, 29, aos 74 anos. A informação foi confirmada pela Revista Oeste por fontes ligadas ao MDB e a familiares do político. A morte teria ocorrido em Brasília. Oliveira presidiu o Senado Federal e o Congresso Nacional entre 2017 e 2019, durante o governo do…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/32943337530_0e5ae5177a_k-910x568.jpg.webp",
-      "descobertaEm": "2026-11-30T01:18:36.200Z",
-      "reportagem": {
-        "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
-        "slug": "morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
-        "categoria": "Política Nacional",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos.jpg",
-        "resumo": "A informação foi confirmada pela Revista Oeste por fontes ligadas ao MDB e a familiares do político",
-        "conteudo": "<p>O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) faleceu no dia 29 de novembro de 2026, aos 74 anos, em Brasília, conforme confirmado por fontes do MDB e familiares.</p><h2>O contexto do cenário político</h2><p>Oliveira presidiu o Senado e o Congresso Nacional entre 2017 e 2019, durante o governo de Michel Temer, e foi ministro das Comunicações de janeiro de 2004 a julho de 2005 no governo de Luiz Inácio Lula da Silva.</p><p>O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) morreu neste domingo, 29, aos 74 anos. A informação foi confirmada pela Revista Oeste por fontes ligadas ao MDB e a familiares do político. A morte teria ocorrido em Brasília.</p><p>Oliveira presidiu o Senado Federal e o Congresso Nacional entre 2017 e 2019, durante o governo do ex-presidente Michel Temer (MDB).</p><h2>Informações e repercussões do episódio</h2><p>O parlamentar também comandou o Ministério das Comunicações entre janeiro de 2004 e julho de 2005, durante o primeiro mandato do presidente Luiz Inácio Lula da Silva (PT).</p><p>Natural de Lavras da Mangabeira, no interior do Ceará, Eunício Lopes de Oliveira nasceu em 30 de setembro de 1952. Empresário e agropecuarista, formou-se em Administração de Empresas e Ciência Política.</p><p>Em 1998, elegeu-se deputado federal pela primeira vez. Conquistou outros dois mandatos consecutivos, em 2002 e 2006.</p><p>Em 2010, elegeu-se senador pelo Ceará, com cerca de 2,6 milhões de votos. Durante o mandato, presidiu a Comissão de Constituição e Justiça (CCJ) e exerceu a liderança do então PMDB no Senado.</p><p>Em fevereiro de 2017, assumiu a presidência do Senado e do Congresso Nacional, em sucessão a Renan Calheiros (MDB-AL). No período, chegou a exercer interinamente a Presidência da República.</p><p>Em 2018, disputou a reeleição ao Senado, mas não conseguiu renovar o mandato. Quatro anos depois, em 2022, voltou a se eleger deputado federal pelo Ceará.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) faleceu no dia 29 de novembro de 2026, aos 74 anos, em Brasília, conforme confirmado por fontes do MDB e familiares."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) morreu neste domingo, 29, aos 74 anos. A informação foi confirmada pela Revista Oeste por fontes ligadas ao MDB e a familiares do político. A morte teria ocorrido em Brasília."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Oliveira presidiu o Senado Federal e o Congresso Nacional entre 2017 e 2019, durante o governo do ex-presidente Michel Temer (MDB)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O parlamentar também comandou o Ministério das Comunicações entre janeiro de 2004 e julho de 2005, durante o primeiro mandato do presidente Luiz Inácio Lula da Silva (PT)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Natural de Lavras da Mangabeira, no interior do Ceará, Eunício Lopes de Oliveira nasceu em 30 de setembro de 1952. Empresário e agropecuarista, formou-se em Administração de Empresas e Ciência Política."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/32943337530_0e5ae5177a_k-910x568.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "51a6ab47f75a0ec8",
-      "titulo": "Janones lamenta derrota de Sánchez na Espanha",
-      "categoria": "Política Nacional",
-      "radar": null,
       "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/",
-      "dataFonte": "2026-11-30T01:33:12.000Z",
-      "resumoFonte": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/sanchez-janones-lula-1200x675.png",
-      "descobertaEm": "2026-11-30T01:59:09.775Z",
-      "reportagem": {
-        "titulo": "Janones lamenta derrota de Sánchez na Espanha",
-        "slug": "janones-lamenta-derrota-de-sanchez-na-espanha",
-        "categoria": "Política Nacional",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/janones-lamenta-derrota-de-sanchez-na-espanha.jpg",
-        "resumo": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento.",
-        "conteudo": "<p>Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)</p><h2>O contexto do cenário político</h2><p>O deputado federal André Janones (Rede-MG) lamentou a derrota do primeiro-ministro espanhol Pedro Sánchez (Psoe, centro-esquerda) nas eleições parlamentares deste domingo (29.nov.2026).</p><p>Em uma nota publicada em suas redes sociais, Janones agradeceu Sánchez e elogiou sua “grandeza para reconhecer as derrotas” .</p><p>Janones também ratificou o apoio ao espanhol, afirmando que “estar ao lado de alguém apenas quando a vitória é certa é conveniência, não convicção. As eleições passam, os governos mudam, mas o compromisso com a democracia continua” .</p><h2>Informações e repercussões do episódio</h2><p>O deputado e o presidente Luiz Inácio Lula da Silva (PT) declararam anteriormente apoio à reeleição de Sánchez.</p><p>Janones inclusive acompanhou Lula em uma viagem à Espanha , na qual o presidente brasileiro encontrou o espanhol em Madri.</p><p>Na ocasião, afirmou que desejava a vitória de Sánchez e do Psoe (Partido Socialista Operário Espanhol), mas negou participação direta na campanha.</p><p>Já Lula havia afirmado que o premiê era a pessoa indicada para “defender a democracia na Europa” .</p><p>Sánchez reconheceu sua derrota em discurso neste domingo (29.nov). O premiê lamentou o resultado e afirmou que é dever da esquerda entender que “o bloco progressista não foi forte o suficiente para superar a soma da direita e da extrema direita” , mas que sabe estar “do lado certo da história” .</p><p>Estavam em jogo as 350 cadeiras da Câmara Baixa e 208 das 266 cadeiras do Senado. Como o sistema espanhol é parlamentarista, os eleitores não escolhem o primeiro-ministro diretamente.</p><p>Uma vez eleito o Parlamento, o chefe de governo precisará obter o apoio de pelo menos 176 deputados da Câmara Baixa na 1ª votação (ou maioria simples na 2ª) para assumir o cargo.</p><p>Com a direita tendo maioria absoluta, Sánchez deve deixar o cargo e dar lugar a Alberto Núñez Feijóo (Partido Popular, centro-direita).</p><p>O deputado federal André Janones (Rede-MG) lamentou a</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O deputado federal André Janones (Rede-MG) lamentou a derrota do primeiro-ministro espanhol Pedro Sánchez (Psoe, centro-esquerda) nas eleições parlamentares deste domingo (29.nov.2026). Em uma nota publicada em suas redes sociais, Janones agradeceu Sánchez e elogiou sua “grandeza para reconhecer as derrotas” ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Janones também ratificou o apoio ao espanhol, afirmando que “estar ao lado de alguém apenas quando a vitória é certa é conveniência, não convicção. As eleições passam, os governos mudam, mas o compromisso com a democracia continua” ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O deputado e o presidente Luiz Inácio Lula da Silva (PT) declararam anteriormente apoio à reeleição de Sánchez. Janones inclusive acompanhou Lula em uma viagem à Espanha , na qual o presidente brasileiro encontrou o espanhol em Madri."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Já Lula havia afirmado que o premiê era a pessoa indicada para “defender a democracia na Europa” ."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/sanchez-janones-lula-1200x675.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/janones-lamenta-derrota-de-sanchez-na-espanha.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ea201b4399cbc1a3",
-      "titulo": "Políticos lamentam a morte de Eunício Oliveira",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/",
-      "dataFonte": "2026-11-30T01:26:38.000Z",
-      "resumoFonte": "Deputado morreu aos 74 anos neste domingo (29.nov) depois de \"longo tratamento contra leucemia e mielodisplasia\". Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/eunicio-oliveira-mdb-davi-alcolumbre-1200x675.jpg",
-      "descobertaEm": "2026-11-30T01:59:09.775Z"
+      "urlFonte": "https://www.poder360.com.br/poder-governo/agenda-da-semana-lula-em-cupula-do-mercosul-e-ibge-divulga-pib/",
+      "dataFonte": "2026-11-30T09:08:51.000Z",
+      "resumoFonte": "Semana tem também divulgação dos dados do emprego formal e julgamento das contas da campanha de Lula e Alckmin",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2026-11-30T09:19:13.933Z"
     },
     {
       "id": "7b38cf55cb1e25e3",
@@ -600,181 +1051,73 @@
       "descobertaEm": "2026-11-30T06:18:32.377Z"
     },
     {
-      "id": "ba9b97875d3e5495",
-      "titulo": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
-      "categoria": "Economia",
+      "id": "946475fcf7de3043",
+      "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 2ª feira",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
-      "dataFonte": "2026-11-30T03:30:01.000Z",
-      "resumoFonte": "Convidado: Thomas Traumann, comentarista da GloboNews e colunista do jornal O Globo. O podcast O Assunto é produzido por: Luiz Felipe Silva, Luiz Gabriel Franco, Juliene Moretti, Stéphanie Nascimento, Marco Antônio Martins e Thomé Granemann. Na apresentação: Natuza Nery. O que você precisa saber: Lula defende ajuste fiscal e diz que para 'país…",
-      "imagem": "https://s2-g1.glbimg.com/4hjrSv9Z_x6zlaaAd8n2_RcmKUw=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg",
-      "descobertaEm": "2026-11-30T04:18:21.791Z",
-      "reportagem": {
-        "titulo": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
-        "slug": "luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-185",
-        "categoria": "Economia",
-        "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-185.jpg",
-        "resumo": "O que as ideias de Trabuco sinalizam para a política econômica de Lula 4 e a relação do governo com o mercado financeiro e a esquerda.",
-        "conteudo": "<p>Atual presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco é, há pelo menos duas décadas, uma das vozes mais importantes da economia brasileira.</p><h2>Dados e contexto do setor</h2><p>Neste período, ele participou do debate público para encontrar soluções durante a crise econômica global de 2008 e a turbulência doméstica brasileira de 2016 e para analisar os esforços pelas reformas previdenciária (2019) e tributária (2023) – nos últimos anos, também indicou o que pensa sobre as políticas fiscal e monetária do terceiro mandato de Lula.</p><p>As ideias apresentadas por Trabuco indicam o que está no horizonte para a política econômica em Lula 4 – e quais serão as tensões do governo com o mercado financeiro e com alas mais à esquerda.</p><h2>Impactos e informações adicionais</h2><p>Neste episódio, Natuza Nery recebe Thomas Traumann para fazer um mergulho no que disse e escreveu Trabuco nestes últimos anos.</p><p>O jornalista, que é autor do livro &quot;O pior emprego do mundo&quot;, sobre ministros da Fazenda, coloca uma lupa sobre as ideias do banqueiro e projeta como será a relação dele com Lula, com o PT, com o Congresso e com a Faria Lima.</p><p>Convidado: Thomas Traumann, comentarista da GloboNews e colunista do jornal O Globo.</p><p>O podcast O Assunto é produzido por: Luiz Felipe Silva, Luiz Gabriel Franco, Juliene Moretti, Stéphanie Nascimento, Marco Antônio Martins e Thomé Granemann. Na apresentação: Natuza Nery.</p>",
-        "fonteNome": "g1 - Política",
-        "fonteUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Atual presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco é, há pelo menos duas décadas, uma das vozes mais importantes da economia brasileira."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Neste episódio, Natuza Nery recebe Thomas Traumann para fazer um mergulho no que disse e escreveu Trabuco nestes últimos anos. O jornalista, que é autor do livro \"O pior emprego do mundo\", sobre ministros da Fazenda, coloca uma lupa sobre as ideias do banqueiro e projeta como será a relação dele com Lula, com o PT, com o Congresso e com a Faria Lima."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Convidado: Thomas Traumann, comentarista da GloboNews e colunista do jornal O Globo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O podcast O Assunto é produzido por: Luiz Felipe Silva, Luiz Gabriel Franco, Juliene Moretti, Stéphanie Nascimento, Marco Antônio Martins e Thomé Granemann. Na apresentação: Natuza Nery."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O podcast O Assunto é produzido por: Luiz Felipe Silva, Luiz Gabriel Franco, Juliene Moretti, Stéphanie Nascimento, Marco Antônio Martins e Thomé Granemann. Na apresentação: Natuza Nery."
-          }
-        ],
-        "imagemOriginal": "https://s2-g1.glbimg.com/4hjrSv9Z_x6zlaaAd8n2_RcmKUw=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-185.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-2a-feira-2/",
+      "dataFonte": "2026-11-30T09:15:23.000Z",
+      "resumoFonte": "1ª Turma analisa recurso de Flávio Bolsonaro contra apreensão de passaporte; Moraes votou pela manutenção da restrição",
+      "imagem": "https://static.poder360.com.br/uploads/2026/07/capas-posts-agenda-Lula-eleicoes-ministros-STF-STJ-indicadores-site-Poder360-03-scaled.jpg",
+      "descobertaEm": "2026-11-30T09:19:13.933Z"
     },
     {
-      "id": "6b46a6cbff4c5cfe",
-      "titulo": "Crime se alastra na economia",
-      "categoria": "Economia",
+      "id": "5e3fdf49cb9a76cf",
+      "titulo": "Brasil usa novo conselho para elevar pressão sobre UE por frango e mel",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "O Globo - Capa",
-      "urlFonte": "https://oglobo.globo.com/opiniao/irapua-santana/coluna/2026/11/crime-se-alastra-na-economia.ghtml",
-      "dataFonte": "2026-11-30T03:04:00.476Z",
-      "resumoFonte": "Grupos criminosos vêm diversificando fontes de receita e ingressando em mercados como combustíveis, bebidas, tabaco e ouro",
-      "imagem": "https://s2-oglobo.glbimg.com/4DdGyLpCBrzBi1GI13DByQy4byE=/1260x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/s/z/Xb1C6fQqqIXolzQPXowQ/99948256-ri-rio-de-janeiro-rj-22-07-2022-promocao-nos-precos-de-combustiveis-no-rio-gasolina-1-.jpg",
-      "descobertaEm": "2026-11-30T04:20:18.237Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/agro/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel/",
+      "dataFonte": "2026-11-30T08:00:06.000Z",
+      "resumoFonte": "Governo brasileiro coloca na pauta de Conselho de Comércio UE-Mercosul, que se reúne pela primeira vez nesta semana, a suspensão de exportações ao mercado europeu pelo uso de antimicrobianos",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM370QR-BASEIMAGE.jpg?w=800&h=517&crop=1",
+      "descobertaEm": "2026-11-30T09:19:13.933Z",
       "reportagem": {
-        "titulo": "Crime se alastra na economia",
-        "slug": "crime-se-alastra-na-economia",
-        "categoria": "Economia",
+        "titulo": "Brasil usa novo conselho para elevar pressão sobre UE por frango e mel",
+        "slug": "brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel",
+        "categoria": "Justiça",
         "data": "2026-11-30",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/crime-se-alastra-na-economia.jpg",
-        "resumo": "Grupos criminosos vêm diversificando fontes de receita e ingressando em mercados como combustíveis, bebidas, tabaco e ouro",
-        "conteudo": "<p>Um relatório publicado neste mês pelo Diálogo Interamericano, de autoria de Carlos Góes e outros pesquisadores, dimensionou os custos econômicos da criminalidade no Brasil entre 1996 e 2025.</p><h2>Dados e contexto do setor</h2><p>Ao longo dessas três décadas, o país acumulou aproximadamente R$ 10 trilhões em gastos e perdas associados ao crime.</p><p>A gente precisa crescer&#39;: Em discurso, Lula descarta corte de benefícios sociais, mas afirma que &#39;não dá para gastar dinheiro à toa&#39;</p><p>Esse estudo é interessante porque traz informações contraintuitivas, como o fato de, embora o custo anual ter praticamente dobrado em termos reais, de R$ 220,5 bilhões para R$ 439,5 bilhões, sua participação no Produto Interno Bruto ter diminuído de 4,7% para 3,5%.</p><h2>Impactos e informações adicionais</h2><p>Próximos passos: Como será a transição na Fazenda com Trabuco, que vai ter autonomia para montar equipe</p><p>Verifica-se também que, enquanto os homicídios e diferentes modalidades de roubo diminuíram, os registros de estelionato cresceram 430% entre 2018 e 2025, mostrando que a criminalidade, hoje, não pode ser compreendida exclusivamente a partir dos indicadores tradicionais de violência.</p><p>Mas não é só. O problema se torna ainda mais complexo quando consideramos a crescente participação do crime organizado em atividades econômicas formalmente constituídas, à medida que os grupos criminosos vêm diversificando suas fontes de receita e ingressando em mercados como combustíveis, bebidas, tabaco e ouro.</p><p>Para ter uma ideia, somente nesses quatro setores, a receita anual estimada das atividades criminosas chegou a R$ 146,8 bilhões em 2023.</p><p>Para além de todas as implicações mais diretas, existe uma dimensão concorrencial do problema: empresas que cumprem suas obrigações tributárias, trabalhistas e regulatórias precisam competir com agentes que podem financiar suas operações com recursos ilícitos, usar empresas de fachada ou reduzir artificialmente seus custos mediante fraudes.</p><p>É preciso observar, porém, que há no Brasil 30,6 milhões de empregadores e trabalhadores por conta própria e que, para 70,4% dos empreendedores, o negócio representa sua principal fonte de renda.</p><p>Também é importante ressaltar que essa parcela é composta por 61,8% de negros, com renda média de R$ 2.832.</p><p>São milhões de pessoas que dependem diretamente do próprio trabalho para sustentar suas famílias. O relatório mostra, porém, um ponto ainda mais preocupante: os efeitos secundários da transformação da criminalidade no país.</p><p>Se imaginarmos um jovem morador de favela que decide transformar uma boa ideia em fonte de renda, veremos que, além de dificuldades como falta de capital inicial e exigências burocráticas para formalizar seu negócio, ele ainda precisará enfrentar cobranças impostas por organizações criminosas e ameaças à própria segurança.</p><p>Apesar de haver uma melhora nos indicadores mais alarmantes da violência, existe uma dimensão para a qual poucos olham com a devida atenção, mas que atinge milhões de outras formas, comprometendo oportunidades de trabalho e renda, asfixiando cidadania e dignidade e aplicando-lhes as penas perpétuas da exclusão e da pobreza.</p>",
-        "fonteNome": "O Globo - Capa",
-        "fonteUrl": "https://oglobo.globo.com/opiniao/irapua-santana/coluna/2026/11/crime-se-alastra-na-economia.ghtml",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel.jpg",
+        "resumo": "Governo brasileiro coloca na pauta de Conselho de Comércio UE-Mercosul, que se reúne pela primeira vez nesta semana, a suspensão de exportações ao mercado europeu pelo uso de antimicrobianos",
+        "conteudo": "<p>O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu.</p><h2>O contexto da decisão judicial</h2><p>O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3).</p><p>O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente. A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro.</p><p>Segundo relatos feitos à CNN , o governo Lula recebeu a informação de que ainda há divisões entre países-membros do bloco sobre a reinclusão do Brasil na lista de exportadores.</p><h2>Detalhes e consequências do caso</h2><p>O Scopaff se reúne, em caráter ordinário, apenas duas vezes por ano. O setor privado teme que, caso não haja uma deliberação agora, o assunto fique para maio de 2027 e deixe as vendas brasileiras congeladas por mais seis meses.</p><p>Na última reunião, em novembro, não houve decisão. O comitê marcou, então, um encontro extraordinário em dezembro -- o que seria, no entendimento de diversos executivos do mercado, a última janela para a retomada dos embarques de carne de frango e mel à UE nos próximos meses.</p><p>Na sexta-feira (27) da semana passada, o secretário de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária, Augusto Billi , conduziu uma reunião com os adidos agrícolas e comerciais dos países-membros da UE em Brasília e pediu celeridade na deliberação do Scopaff.</p><p>As exportações de produtos de origem animal ao mercado europeu estão suspensas desde 3 de setembro , após Bruxelas ter considerado que o Brasil descumpriu as normas do bloco sobre o uso de antimicrobianos.</p><p>No fim de agosto, autoridades sanitárias europeias realizaram uma auditoria na cadeia avícola e de mel brasileira para verificar os controles adotados sobre os antimicrobianos.</p><p>O relatório publicado pela Direção-Geral de Saúde e Segurança dos Alimentos considerou satisfatória a qualidade do sistema adotado no Brasil. No entanto, o relatório ainda precisa ser avaliado pelo Scopaff e validado pela Comissão Europeia.</p><p>Bandeiras da União Europeia na sede da Comissão Europeia em Bruxelas</p><p>O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu.</p><p>O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3).</p><p>O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente.</p><p>A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/agro/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
           },
           {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Um relatório publicado neste mês pelo Diálogo Interamericano, de autoria de Carlos Góes e outros pesquisadores, dimensionou os custos econômicos da criminalidade no Brasil entre 1996 e 2025. Ao longo dessas três décadas, o país acumulou aproximadamente R$ 10 trilhões em gastos e perdas associados ao crime."
+            "resposta": "O governo do presidente Luiz Inácio Lula da Silva (PT) usará o primeiro encontro do novo Conselho de Comércio Mercosul-União Europeia , que ocorre nesta semana em Montevidéu, para aumentar a pressão por uma decisão favorável de Bruxelas à reinclusão do Brasil na lista de países aptos a exportar carne de frango e mel ao mercado europeu."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A gente precisa crescer': Em discurso, Lula descarta corte de benefícios sociais, mas afirma que 'não dá para gastar dinheiro à toa'"
+            "resposta": "O conselho foi criado no âmbito do acordo de livre comércio entre os dois blocos, que entrou em vigência provisória em maio, e se reunirá pela primeira vez na quinta-feira (3)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Esse estudo é interessante porque traz informações contraintuitivas, como o fato de, embora o custo anual ter praticamente dobrado em termos reais, de R$ 220,5 bilhões para R$ 439,5 bilhões, sua participação no Produto Interno Bruto ter diminuído de 4,7% para 3,5%."
+            "resposta": "O comissário europeu de Comércio, Maros Sefcovic , deverá participar pessoalmente. A intenção do Itamaraty é fazer novas gestões para que o Scopaff (Comitê Permanente de Plantas, Animais, Alimentos e Rações da UE) decida sobre o tema nos próximos dias 7 e 8 de dezembro."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Próximos passos: Como será a transição na Fazenda com Trabuco, que vai ter autonomia para montar equipe"
+            "resposta": "Segundo relatos feitos à CNN , o governo Lula recebeu a informação de que ainda há divisões entre países-membros do bloco sobre a reinclusão do Brasil na lista de exportadores."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Verifica-se também que, enquanto os homicídios e diferentes modalidades de roubo diminuíram, os registros de estelionato cresceram 430% entre 2018 e 2025, mostrando que a criminalidade, hoje, não pode ser compreendida exclusivamente a partir dos indicadores tradicionais de violência."
+            "resposta": "O Scopaff se reúne, em caráter ordinário, apenas duas vezes por ano. O setor privado teme que, caso não haja uma deliberação agora, o assunto fique para maio de 2027 e deixe as vendas brasileiras congeladas por mais seis meses."
           }
         ],
-        "imagemOriginal": "https://s2-oglobo.glbimg.com/4DdGyLpCBrzBi1GI13DByQy4byE=/1260x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/s/z/Xb1C6fQqqIXolzQPXowQ/99948256-ri-rio-de-janeiro-rj-22-07-2022-promocao-nos-precos-de-combustiveis-no-rio-gasolina-1-.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/crime-se-alastra-na-economia.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "4eabf0bddb539a9a",
-      "titulo": "Veja como fica a briga contra o rebaixamento na última rodada do Brasileiro",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "UOL Notícias",
-      "urlFonte": "https://www1.folha.uol.com.br/esporte/2026/11/veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro.shtml",
-      "dataFonte": "2026-11-30T01:55:00.000Z",
-      "resumoFonte": "",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/29/17959962786b0cba76554b3_1795996278_3x2_rt.jpg",
-      "descobertaEm": "2026-11-30T01:59:09.775Z",
-      "reportagem": {
-        "titulo": "Veja como fica a briga contra o rebaixamento na última rodada do Brasileiro",
-        "slug": "veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro",
-        "categoria": "Esporte",
-        "data": "2026-11-29",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro.jpg",
-        "resumo": "Com vitória por 3 a 1 sobre o Grêmio, Corinthians só cai com combinação inédita de resultados",
-        "conteudo": "<p>Os mesmos cinco clubes ( Corinthians , Mirassol, Botafogo , Internacional e Grêmio ) brigam para fugir das duas últimas vagas do rebaixamento para a segunda divisão do Brasileiro de 2027 restando uma rodada.</p><h2>As informações principais do assunto</h2><p>O que mudou agora é que o Corinthians é quem está praticamente assegurado na Série A graças ao saldo de gols.</p><p>Pelo regulamento, caso haja empate no número de pontos, o critério de desempate na ordem decrescente é: número de vitórias, saldo de gols, gols pró, confronto direto (no caso de empate entre dois times), número de cartões vermelhos, número de cartões amarelos.</p><p>Há uma chance de os cinco terminarem o campeonato com 44 pontos. Caso isso ocorra, todos teriam 11 vitórias e o desempate seria no saldo de gols.</p><h2>Contexto e informações complementares</h2><p>Remo e Chapecoense já estão confirmados na Série B de 2027</p><p>A última rodada será toda na próxima quarta-feira (2) e no mesmo horário: às 21h30.</p><p>Se perder por dois gols: tem que torcer para tropeços do Inter e do Botafogo</p><p>Se perder por um gol e ficar atrás do Grêmio no número de cartões vermelhos, vai ter que torcer para tropeços do Inter e do Botafogo. Se ficar à frente do Grêmio no critério de desempate, terá que torcer por tropeço ou do Inter ou do Botafogo.</p><p>Se empatar ou perder: tem que torcer por tropeços de Inter e Grêmio</p><p>Se ganhar: vai precisar por tropeço do Botafogo e torcer para o Grêmio ganhar por no máximo um gol a mais (exemplo: se o Inter vencer por 1 a 0, o Grêmio pode ganhar no máximo por 2 a 0).</p><p>A outra opção é golear e ver o Corinthians também ser goleado a ponto de ficar com saldo de gols pior.</p><p>Vitória por dois gols de diferença: e ainda torcer por tropeço do Botafogo e do Inter (para não depender da briga pelo saldo de gols com o rival gaúcho)</p><p>Se ganhar por um gol e ficar à frente do Mirassol no número de cartões vermelhos, terá que torcer por tropeço do Botafogo OU do Inter (para não depender da briga pelo saldo de gols com o rival gaúcho).</p><p>Se chegar aos 44 pontos e perder no critério de desempate para o Mirassol terá que torcer por tropeços de Botafogo E Inter.</p><p>Se empatar ou perder: vai jogar a Segunda Divisão de 2027 e estará fora da Libertadores do ano que vem (vaga que conseguiu via Copa do Brasil, mas que só poderá utilizar se permanecer na Série A).</p><p>Veja abaixo a combinação remota de resultados que o Corinthians precisa para ser rebaixado. No caso de o Mirassol empatar, considerar, obviamente, apenas os resultados de Botafogo e Inter:</p><p>Os mesmos cinco clubes ( Corinthians , Mirassol, Botafogo , Internacional e Grêmio ) brigam para fugir das duas últimas vagas do rebaixamento para a segunda divisão do Brasileiro de 2027 restando uma rodada.</p><p>O que mudou agora é que o Corinthians é quem está praticamente assegurado na Série A graças ao saldo de gols.</p><p>Pelo regulamento, caso haja empate no número de pontos, o critério de desempate na ordem decrescente é: número de vitórias, saldo de gols, gols pró, confronto direto (no caso de empate entre dois times), número de cartões vermelhos, número de cartões amarelos.</p>",
-        "fonteNome": "UOL Notícias",
-        "fonteUrl": "https://www1.folha.uol.com.br/esporte/2026/11/veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Os mesmos cinco clubes ( Corinthians , Mirassol, Botafogo , Internacional e Grêmio ) brigam para fugir das duas últimas vagas do rebaixamento para a segunda divisão do Brasileiro de 2027 restando uma rodada."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O que mudou agora é que o Corinthians é quem está praticamente assegurado na Série A graças ao saldo de gols."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Pelo regulamento, caso haja empate no número de pontos, o critério de desempate na ordem decrescente é: número de vitórias, saldo de gols, gols pró, confronto direto (no caso de empate entre dois times), número de cartões vermelhos, número de cartões amarelos."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Há uma chance de os cinco terminarem o campeonato com 44 pontos. Caso isso ocorra, todos teriam 11 vitórias e o desempate seria no saldo de gols."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Remo e Chapecoense já estão confirmados na Série B de 2027"
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/29/17959962786b0cba76554b3_1795996278_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM370QR-BASEIMAGE.jpg?w=800&h=517&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/brasil-usa-novo-conselho-para-elevar-pressao-sobre-ue-por-frango-e-mel.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -898,33 +1241,21 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "8d28eca47f545d6d",
-      "titulo": "Nome de Dino para o STF, ministra do TSE será homenageada por Hugo Motta",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/milena-teixeira/nome-de-dino-para-o-stf-ministra-do-tse-sera-homenageada-por-hugo-motta",
-      "dataFonte": "2026-11-30T05:00:52.000Z",
-      "resumoFonte": "Estela foi sugerida por Flávio Dino a Lula e tem apoio de integrantes do Centrão para ocupar a vaga deixada por Barroso",
-      "imagem": "https://i.metroimg.com/JmhIEk_8z3Fs3lSCLPwQ9D412w4twUbMEKw4I6roQD8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2024/10/02084506/Estela-Aranha.jpg",
-      "descobertaEm": "2026-11-30T05:18:27.632Z"
     }
   ],
-  "reapuradoEm": "2026-11-30T09:50:32.610Z",
+  "reapuradoEm": "2026-11-30T10:50:22.983Z",
   "diagnosticoReapuracao": {
-    "produzidas": 13,
+    "produzidas": 18,
     "jaProntas": 0,
-    "incompletas": 8,
+    "incompletas": 10,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 13,
+    "geradas": 18,
     "reaproveitadas": 0,
-    "puladas": 8,
+    "puladas": 10,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-11-30T09:51:35.012Z"
+  "lapisEm": "2026-11-30T10:51:50.574Z"
 }
