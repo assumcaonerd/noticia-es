@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T03:18:48.086Z",
+  "atualizadoEm": "2026-11-30T04:18:21.791Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
   "novasPautas": 61,
   "pautasPendentes": 80,
@@ -198,9 +198,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 3,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -374,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-11-30T03:21:30.145Z",
+    "atualizadoEm": "2026-11-30T04:20:42.269Z",
     "novas": 4,
     "fontes": [
       {
@@ -435,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-11-30T03:21:32.459Z",
+    "atualizadoEm": "2026-11-30T04:20:43.842Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-11-30T03:21:33.530Z",
+    "atualizadoEm": "2026-11-30T04:20:44.752Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-11-30T03:21:44.104Z",
+    "atualizadoEm": "2026-11-30T04:20:55.297Z",
     "novas": 0,
     "fontes": [
       {
