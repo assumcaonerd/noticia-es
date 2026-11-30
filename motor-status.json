@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T06:18:32.377Z",
+  "atualizadoEm": "2026-11-30T07:19:39.253Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 60,
+  "novasPautas": 59,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -210,11 +210,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -314,7 +312,7 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 3,
+      "encontrados": 5,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
@@ -374,7 +372,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-11-30T06:21:13.890Z",
+    "atualizadoEm": "2026-11-30T07:23:06.431Z",
     "novas": 4,
     "fontes": [
       {
@@ -435,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-11-30T06:21:15.857Z",
+    "atualizadoEm": "2026-11-30T07:23:08.728Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +449,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-11-30T06:21:16.862Z",
+    "atualizadoEm": "2026-11-30T07:23:09.785Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-11-30T06:21:27.421Z",
+    "atualizadoEm": "2026-11-30T07:23:20.344Z",
     "novas": 0,
     "fontes": [
       {
