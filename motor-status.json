@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-02T13:19:06.440Z",
+  "atualizadoEm": "2026-12-02T14:19:46.690Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 71,
+  "novasPautas": 79,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -199,7 +199,7 @@
     {
       "fonte": "Século Diário",
       "ok": true,
-      "encontrados": 3,
+      "encontrados": 4,
       "capa": true,
       "rota": "https://www.seculodiario.com.br/",
       "fallback": false
@@ -212,11 +212,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -290,7 +288,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -323,7 +321,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 8,
+      "encontrados": 11,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -351,7 +349,7 @@
     {
       "fonte": "BBC Brasil",
       "ok": true,
-      "encontrados": 22,
+      "encontrados": 21,
       "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
       "fallback": false
     },
@@ -376,8 +374,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-02T13:21:52.170Z",
-    "novas": 5,
+    "atualizadoEm": "2026-12-02T14:23:01.628Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -437,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-02T13:21:54.411Z",
+    "atualizadoEm": "2026-12-02T14:23:04.122Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,14 +451,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-02T13:21:55.504Z",
+    "atualizadoEm": "2026-12-02T14:23:05.362Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-02T13:22:06.084Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-02T14:23:15.915Z",
+    "novas": 1,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
