@@ -1,59 +1,135 @@
 {
-  "geradoEm": "2026-12-02T05:49:55.732Z",
+  "geradoEm": "2026-12-02T06:49:32.243Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 1,
-    "semImagem": 2,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 2,
-    "foraCategorias": 56
+    "duplicadasSemanticas": 1,
+    "foraCategorias": 54
   },
-  "quantidadeCandidatas": 19,
+  "quantidadeCandidatas": 23,
   "tentativasRecentes": {
-    "0172d5e521339a7b": 1796190595732,
-    "c98214d777ec0f4c": 1796190595732,
-    "8023a11b7a8862df": 1796190595732,
-    "2b6161b501d7bc17": 1796190595732,
-    "a43cf9256c7964a7": 1796190595732,
-    "7335cbe21c28f5eb": 1796190595732,
-    "a7199598d6f0244f": 1796190595732,
-    "0960810e5745cf90": 1796190595732,
-    "4ed8804348516631": 1796190595732,
-    "a730cbc7c110c6f2": 1796190595732,
-    "499b72168fc10a58": 1796190595732,
-    "270c0f45a9b7352c": 1796190595732,
-    "5d250cd98ed1ad76": 1796190595732,
-    "2f4c93aa82f109a3": 1796190595732,
-    "4c1d25b9161e917f": 1796190595732,
-    "7e2ff1307feaad90": 1796190595732,
-    "38a1a8a679debaa6": 1796190595732,
-    "2c857f3440c2826e": 1796190595732,
-    "55781e3050db9b2d": 1796190595732
+    "8023a11b7a8862df": 1796194172243,
+    "2b6161b501d7bc17": 1796194172243,
+    "a43cf9256c7964a7": 1796194172243,
+    "7335cbe21c28f5eb": 1796194172243,
+    "a7199598d6f0244f": 1796194172243,
+    "0960810e5745cf90": 1796194172243,
+    "4ed8804348516631": 1796194172243,
+    "a730cbc7c110c6f2": 1796194172243,
+    "499b72168fc10a58": 1796194172243,
+    "270c0f45a9b7352c": 1796194172243,
+    "5d250cd98ed1ad76": 1796194172243,
+    "2f4c93aa82f109a3": 1796194172243,
+    "4c1d25b9161e917f": 1796194172243,
+    "7e2ff1307feaad90": 1796194172243,
+    "38a1a8a679debaa6": 1796194172243,
+    "2c857f3440c2826e": 1796194172243,
+    "55781e3050db9b2d": 1796194172243,
+    "7dba74b72e02813e": 1796194172243,
+    "9f4b4d0037f79aae": 1796194172243,
+    "41744e4c51e71030": 1796194172243,
+    "8fc852fd83dba15b": 1796194172243,
+    "8fa16ed465d033fa": 1796194172243,
+    "6df6e172a53a3ff0": 1796194172243
   },
   "candidatas": [
     {
-      "id": "2c857f3440c2826e",
-      "titulo": "Secretário de Economia após reunião: \"Orçamento exauriu em novembro\"",
+      "id": "7dba74b72e02813e",
+      "titulo": "Preso em SP, Karl Marx é réu por homicídio no CE e espera júri há 15 anos",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/sao-paulo/preso-em-sp-karl-marx-e-reu-por-homicidio-no-ce-e-espera-juri-ha-15-anos",
+      "dataFonte": "2026-12-02T05:20:11.000Z",
+      "resumoFonte": "Acusado de atirar contra policiais no Guarujá, ele conseguiu autorização da Justiça, em 2017, para morar em SP enquanto aguardava julgamento",
+      "imagem": "https://i.metroimg.com/GefnACDaXOcZ8stwS6pgGhITozxcZoK7kFUaiK66KlU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/karlmarx-policiais-tiros.jpg",
+      "descobertaEm": "2026-12-02T06:18:57.715Z"
+    },
+    {
+      "id": "9f4b4d0037f79aae",
+      "titulo": "Temor do Planalto: Iphan garante Praça dos 3 Poderes pronta antes da posse",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/distrito-federal/temor-do-planalto-iphan-garante-praca-dos-3-poderes-pronta-antes-da-posse",
+      "dataFonte": "2026-12-02T05:31:05.000Z",
+      "resumoFonte": "Praça é o local onde público deverá ficar para ouvir primeiro pronunciamento de Lula. Obras devem ser finalizadas em dezembro deste ano",
+      "imagem": "https://i.metroimg.com/WWWJFo64FDAtyMkm06qlaKaJS2dn1XeJfYxxDUISKT8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/obras-3-poderes.jpg",
+      "descobertaEm": "2026-12-02T06:18:57.715Z",
+      "reportagem": {
+        "titulo": "Temor do Planalto: Iphan garante Praça dos 3 Poderes pronta antes da posse",
+        "slug": "temor-do-planalto-iphan-garante-praca-dos-3-poderes-pronta-antes-da-posse",
+        "categoria": "Política Nacional",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/temor-do-planalto-iphan-garante-praca-dos-3-poderes-pronta-antes-da-posse.jpg",
+        "resumo": "Praça é o local onde público deverá ficar para ouvir primeiro pronunciamento de Lula. Obras devem ser finalizadas em dezembro deste ano",
+        "conteudo": "<p>Há pouco mais de um mês para a posse do presidente reeleito Luiz Inácio Lula da Silva (PT), a reforma da Praça dos Três Poderes ainda não está pronta.</p><h2>O contexto do cenário político</h2><p>A Praça tem papel central na cerimônia por ser o local onde o público vai esperar para ouvir o primeiro pronunciamento de Lula após garantir a permanência da faixa presidencial.</p><p>O Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) afirmou que ainda este mês de dezembro a obra no cartão postal estará concluída.</p><p>O órgão, no entanto, não informou uma data exata, apenas que ainda estão “dentro do prazo estipulado no início do projeto”. As intervenções começaram em novembro de 2025.</p><h2>Informações e repercussões do episódio</h2><p>“A reabertura da Praça dos Três Poderes está prevista para dezembro de 2026, ou seja, dentro do prazo estipulado no início do projeto.</p><p>Deste modo, a Praça dos Três Poderes estará disponível para a montagem e realização da cerimônia de posse presidencial”, informou o Iphan, em nota.</p><p>Até a última quinta-feira de novembro (26/11), apenas um pequeno trecho da praça, em frente ao Palácio do Planalto, já tinha tido a reforma do piso de pedras portuguesas concluída.</p><p>O restante do espaço, na extremidade oposta, em frente ao Supremo Tribunal Federal (STF), ainda está em obras.</p><p>Segundo o Iphan, a revitalização é responsabilidade do Instituto Pedra, que é também quem deve cumprir o cronograma.</p><p>Ao Iphan, cabe o “acompanhamento técnico e a fiscalização das intervenções relacionadas ao patrimônio cultural protegido, de acordo com suas atribuições institucionais”.</p><p>A obra aonda tem tem o apoio do GDF e do Ministério da Cultura (MinC). A restauração custou R$ 27,3 milhões e foi viabilizada através da Lei Rouanet, com recursos da Petrobras e do Banco Nacional de Desenvolvimento Econômico e Social (BNDES).</p><p>Planalto chegou a manifestar temor de obra não ficar pronta até a posse</p><p>Iphan garante que reforma está pronta antes da posse de Lula</p><p>Fachada do Palácio do Planalto com Congresso Nacional atrás</p><p>Viaturas estacionadas em pedras portuguesas na Praça dos Três Poderes</p><p>Piso da Praça dos Três Poderes está desgastado há anos por uso contínuo do local como estacionamento de carros oficiais, diz secretário de Cultura do DF</p><p>Secretaria libera obra de recuperação da Praça dos Três Poderes</p><p>Em 2022, Lula assumiu pela 3ª vez a Presidência da República e tornou-se o 39º Presidente do Brasil</p><p>Cacique Raoni na posse do presidente Lula, em 2023</p><p>Quer ficar ligado em tudo o que rola no quadradinho? Siga o perfil do Metrópoles DF no Instagram .</p><p>Situação das obras: a reforma da Praça dos Três Poderes ainda não foi finalizada e ocorre desde novembro de 2025; Prazo de conclusão: o Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) prevê a entrega do espaço para dezembro de 2026, a tempo da posse presidencial; Custos e execução: a revitalização custou R$ 27,3 milhões, é executada pelo Instituto Pedra e conta com recursos da Petrobras e do BNDES via Lei Rouanet.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/distrito-federal/temor-do-planalto-iphan-garante-praca-dos-3-poderes-pronta-antes-da-posse",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Há pouco mais de um mês para a posse do presidente reeleito Luiz Inácio Lula da Silva (PT), a reforma da Praça dos Três Poderes ainda não está pronta. A Praça tem papel central na cerimônia por ser o local onde o público vai esperar para ouvir o primeiro pronunciamento de Lula após garantir a permanência da faixa presidencial."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) afirmou que ainda este mês de dezembro a obra no cartão postal estará concluída. O órgão, no entanto, não informou uma data exata, apenas que ainda estão “dentro do prazo estipulado no início do projeto”. As intervenções começaram em novembro de 2025."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“A reabertura da Praça dos Três Poderes está prevista para dezembro de 2026, ou seja, dentro do prazo estipulado no início do projeto. Deste modo, a Praça dos Três Poderes estará disponível para a montagem e realização da cerimônia de posse presidencial”, informou o Iphan, em nota."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Até a última quinta-feira de novembro (26/11), apenas um pequeno trecho da praça, em frente ao Palácio do Planalto, já tinha tido a reforma do piso de pedras portuguesas concluída. O restante do espaço, na extremidade oposta, em frente ao Supremo Tribunal Federal (STF), ainda está em obras."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Segundo o Iphan, a revitalização é responsabilidade do Instituto Pedra, que é também quem deve cumprir o cronograma. Ao Iphan, cabe o “acompanhamento técnico e a fiscalização das intervenções relacionadas ao patrimônio cultural protegido, de acordo com suas atribuições institucionais”."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/WWWJFo64FDAtyMkm06qlaKaJS2dn1XeJfYxxDUISKT8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/obras-3-poderes.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/temor-do-planalto-iphan-garante-praca-dos-3-poderes-pronta-antes-da-posse.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "41744e4c51e71030",
+      "titulo": "Gestão Duílio beneficiou em R$ 1 milhão empresa investigada em caso do PCC",
       "categoria": "Economia",
       "radar": null,
       "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/distrito-federal/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
-      "dataFonte": "2026-12-02T05:00:44.000Z",
-      "resumoFonte": "De acordo com Valdivino de Oliveira, ele disse aos deputados que assumiu a Secretaria de Economia com “problemas para enfrentar”",
-      "imagem": "https://i.metroimg.com/59S5ck-RMDdc8q93ygJtwMsunYxvI4MkusBKW1LwZ34/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/valdivino-de-oliveira-2.jpg",
-      "descobertaEm": "2026-12-02T05:18:46.013Z",
+      "urlFonte": "https://www.metropoles.com/colunas/rogerio-pagnan/gestao-duilio-beneficiou-em-r-1-milhao-empresa-investigada-em-caso-do-pcc",
+      "dataFonte": "2026-12-02T05:53:49.000Z",
+      "resumoFonte": "Segundo o MP, gestão de Duílio reduziu de R$ 3 milhões para R$ 2 milhões anuais de contrato; Procurado, ex-presidente não foi localizado",
+      "imagem": "https://i.metroimg.com/r_9F4Ch9fY3TFR2a-lYhbSlabw2yDkbrroVpzqqjU0w/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2023/11/10205145/duilio-dorival-cuca-corinthians.jpg",
+      "descobertaEm": "2026-12-02T06:18:57.715Z",
       "reportagem": {
-        "titulo": "Secretário de Economia após reunião: \"Orçamento exauriu em novembro\"",
-        "slug": "secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
+        "titulo": "Gestão Duílio beneficiou em R$ 1 milhão empresa investigada em caso do PCC",
+        "slug": "gestao-duilio-beneficiou-em-r-1-milhao-empresa-investigada-em-caso-do-pcc",
         "categoria": "Economia",
         "data": "2026-12-02",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro.jpg",
-        "resumo": "De acordo com Valdivino de Oliveira, ele disse aos deputados que assumiu a Secretaria de Economia com “problemas para enfrentar”",
-        "conteudo": "<p>Depois da reunião com os deputados da Câmara Legislativa do Distrito Federal (CLDF), o secretário de Economia, Valdivino de Oliveira, revelou que o orçamento do GDF, no mês de novembro, “exauriu”. Ou seja, foi totalmente gasto.</p><h2>Dados e contexto do setor</h2><p>“Mostramos (aos deputados) as dificuldades de enfrentar um ano eleitoral. Pegamos a economia, já no mês de abril, com alguns problemas para enfrentar. Nosso orçamento exauriu em novembro” , afirmou.</p><p>Valdivino avaliou o encontro com os parlamentares como positivo. “Mostramos aos deputados a filosofia de encerramento do exercício fiscal. Precisamos ter um encerramento com saúde fiscal, cumprindo todos os compromissos com a Lei de Responsabilidade Fiscal ”, pontuou.</p><p>A reunião na CLDF durou quase três horas. Na saída, ao ser questionado pelos jornalistas presentes, o secretário foi categórico ao afirmar que várias secretarias “não têm orçamento”.</p><h2>Impactos e informações adicionais</h2><p>A fala ocorreu quando o gestor foi questionado sobre quanto cada área precisaria para se recompor ainda em 2026.</p><p>“Temos ainda carência de cerca de R$ 120 milhões em Passe Livre Estudantil, pelo menos R$ 40 milhões na saúde, R$ 30 milhões na zeladoria da cidade e R$ 15 milhões nos programas sociais.</p><p>Várias secretarias hoje não têm mais orçamento e precisam viver mais o mês de dezembro”, calculou.</p><p>Segundo Valdivino, a maior preocupação do GDF, atualmente, é fechar o ano no azul.</p><p>“Queremos encerrar o exercício com uma poupança corrente que permita ter um Capag (capacidade de pagamento) A ou B no próximo ano, que permita cumprir a Constituição no artigo 167-A, e que permita terminar o exercício com o superávit fiscal e não com o déficit fiscal, como era a projeção do início do ano ”, ressaltou.</p><p>Quer ficar ligado em tudo o que rola no quadradinho? Siga o perfil do Metrópoles DF no Instagram .</p><p>Situação orçamentária: o secretário de Economia, Valdivino de Oliveira, afirmou que o orçamento do Distrito Federal foi totalmente gasto em novembro; Déficit em pastas: o gestor citou carências de R$ 120 milhões no passe livre estudantil, R$ 40 milhões na saúde, R$ 30 milhões na zeladoria e R$ 15 milhões em programas sociais; Meta fiscal: o GDF busca encerrar o exercício com superávit fiscal e cumprir a Lei de Responsabilidade Fiscal.</p>",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/gestao-duilio-beneficiou-em-r-1-milhao-empresa-investigada-em-caso-do-pcc.jpg",
+        "resumo": "Segundo o MP, gestão de Duílio reduziu de R$ 3 milhões para R$ 2 milhões anuais de contrato; Procurado, ex-presidente não foi localizado",
+        "conteudo": "<p>Já no fim do mandato, em novembro de 2023, a gestão do ex-presidente do Corinthians Duílio Monteiro Alves beneficiou a BPC Promoção e Eventos Ltda. ao reduzir de R$ 3 milhões para R$ 2 milhões o valor anual de um contrato firmado com a empresa, segundo documentos do Ministério Público de São Paulo (MPSP).</p><h2>Dados e contexto do setor</h2><p>Conforme a coluna revelou nesta terça (1º/12), a empresa é investigada pela Polícia Civil em um desdobramento das operações Falso Mercúrio e Falsa Las Vegas, que apuram um suposto esquema de exploração de jogos de azar e lavagem de dinheiro envolvendo o Primeiro Comando da Capital (PCC).</p><p>A redução de cerca de 33% no valor anual do contrato, formalizada por meio de um aditivo da gestão de Duílio, é um dos pontos questionados pelo MPSP na ação civil pública em que os promotores pedem a intervenção judicial no clube.</p><p>Segundo os promotores, o Corinthians não disponibilizou uma cópia desse aditivo durante o inquérito civil que antecedeu a ação.</p><h2>Impactos e informações adicionais</h2><p>O contrato original foi firmado em 22 de novembro de 2022, quando a empresa, sediada em Osasco, na Grande São Paulo, tinha menos de dois meses de existência e capital social de R$ 50 mil.</p><p>A negociação envolveu o Corinthians e o Arena Fundo de Investimento Imobiliário (FII) e previa a exploração comercial, por cinco anos, de um espaço localizado no oitavo andar do setor oeste da Neo Química Arena, denominado Business Lounge.</p><p>Pelas condições originais, a BPC deveria pagar ao fundo imobiliário R$ 3 milhões por ano, divididos em parcelas trimestrais de R$ 750 mil, além de um percentual de 10% sobre o faturamento líquido.</p><p>Procurado pela coluna na segunda-feira (30/11) e ontem (1/12), Duílio não foi localizado. Os questionamentos foram encaminhados ao advogado Lucas Knupp, mas, até a publicação desse texto, o ex-presidente ainda não havia se manifestado.</p><p>A redução do valor anual do contrato foi identificada em uma auditoria realizada pela Ernst &amp; Young (EY), cujas conclusões foram incorporadas à ação civil pública apresentada pelo Ministério Público em 23 de novembro deste ano.</p><p>Os auditores também apontaram a falta da devida verificação prévia da empresa antes da contratação, procedimento conhecido como due diligence , que consiste em avaliar a situação financeira, jurídica e reputacional de uma empresa para identificar possíveis riscos.</p><p>Além disso, não foram identificados boletins de medição que demonstrassem a composição dos valores devidos pela BPC ao Corinthians referentes ao percentual do faturamento obtido com eventos realizados no espaço identificado na ação como Camarote Brahma.</p><p>“Embora não haja prova da ocorrência de crime, as observações em questão da EY sugerem fragilidades nos processos de governança, transparência, compliance e fiscalização contratual”, afirmaram os promotores Luiz Ambra Neto e Silvio Antonio Marques.</p><p>No tópico dedicado à BPC, o Ministério Público destacou a celebração de aditivos contratuais “às vésperas do encerramento da gestão de Duilio Monteiro Alves”, com alterações que, segundo os promotores, “reduziram as vantagens econômicas inicialmente asseguradas ao CORINTHIANS e ampliaram benefícios ao contratado”.</p><p>O MP ressaltou ainda a relevância do momento em que as alterações foram promovidas, imediatamente antes da transição de gestão do clube. Conforme os promotores, isso aconteceu na véspera da eleição que consagrou Augusto Melo, em 25 de novembro de 2023.</p><p>A relação comercial com a BPC foi mantida pela atual administração do Corinthians. Segundo o Ministério Público, em julho deste ano foi firmado um novo ajuste entre as partes.</p><p>O novo contrato prevê, de acordo com a ação civil pública, o pagamento mensal de R$ 19,5 mil pela cessão do espaço, acrescido de uma taxa de R$ 9,1 mil referente aos custos de operação, manutenção e conservação.</p>",
         "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/distrito-federal/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
+        "fonteUrl": "https://www.metropoles.com/colunas/rogerio-pagnan/gestao-duilio-beneficiou-em-r-1-milhao-empresa-investigada-em-caso-do-pcc",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -68,27 +144,147 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Depois da reunião com os deputados da Câmara Legislativa do Distrito Federal (CLDF), o secretário de Economia, Valdivino de Oliveira, revelou que o orçamento do GDF, no mês de novembro, “exauriu”. Ou seja, foi totalmente gasto."
+            "resposta": "Já no fim do mandato, em novembro de 2023, a gestão do ex-presidente do Corinthians Duílio Monteiro Alves beneficiou a BPC Promoção e Eventos Ltda. ao reduzir de R$ 3 milhões para R$ 2 milhões o valor anual de um contrato firmado com a empresa, segundo documentos do Ministério Público de São Paulo (MPSP)."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Mostramos (aos deputados) as dificuldades de enfrentar um ano eleitoral. Pegamos a economia, já no mês de abril, com alguns problemas para enfrentar. Nosso orçamento exauriu em novembro” , afirmou."
+            "resposta": "Conforme a coluna revelou nesta terça (1º/12), a empresa é investigada pela Polícia Civil em um desdobramento das operações Falso Mercúrio e Falsa Las Vegas, que apuram um suposto esquema de exploração de jogos de azar e lavagem de dinheiro envolvendo o Primeiro Comando da Capital (PCC)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Valdivino avaliou o encontro com os parlamentares como positivo. “Mostramos aos deputados a filosofia de encerramento do exercício fiscal. Precisamos ter um encerramento com saúde fiscal, cumprindo todos os compromissos com a Lei de Responsabilidade Fiscal ”, pontuou."
+            "resposta": "A redução de cerca de 33% no valor anual do contrato, formalizada por meio de um aditivo da gestão de Duílio, é um dos pontos questionados pelo MPSP na ação civil pública em que os promotores pedem a intervenção judicial no clube."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A reunião na CLDF durou quase três horas. Na saída, ao ser questionado pelos jornalistas presentes, o secretário foi categórico ao afirmar que várias secretarias “não têm orçamento”."
+            "resposta": "Segundo os promotores, o Corinthians não disponibilizou uma cópia desse aditivo durante o inquérito civil que antecedeu a ação."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A fala ocorreu quando o gestor foi questionado sobre quanto cada área precisaria para se recompor ainda em 2026."
+            "resposta": "O contrato original foi firmado em 22 de novembro de 2022, quando a empresa, sediada em Osasco, na Grande São Paulo, tinha menos de dois meses de existência e capital social de R$ 50 mil."
           }
         ],
-        "imagemOriginal": "https://i.metroimg.com/59S5ck-RMDdc8q93ygJtwMsunYxvI4MkusBKW1LwZ34/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/valdivino-de-oliveira-2.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro.jpg",
+        "imagemOriginal": "https://i.metroimg.com/r_9F4Ch9fY3TFR2a-lYhbSlabw2yDkbrroVpzqqjU0w/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2023/11/10205145/duilio-dorival-cuca-corinthians.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/gestao-duilio-beneficiou-em-r-1-milhao-empresa-investigada-em-caso-do-pcc.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "8fc852fd83dba15b",
+      "titulo": "Moraes determina devolução de passaporte da filha de Eustáquio",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio/",
+      "dataFonte": "2026-12-02T06:11:43.000Z",
+      "resumoFonte": "Ministro também suspendeu restrições à ex-mulher do jornalista depois de arquivar inquérito a pedido da PGR",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/Alexandre-de-Moraes-1200x675.jpg",
+      "descobertaEm": "2026-12-02T06:18:57.715Z",
+      "reportagem": {
+        "titulo": "Moraes determina devolução de passaporte da filha de Eustáquio",
+        "slug": "moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio",
+        "categoria": "Justiça",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio.jpg",
+        "resumo": "Ministro também suspendeu restrições à ex-mulher do jornalista depois de arquivar inquérito a pedido da PGR.",
+        "conteudo": "<p>Ministro também suspendeu restrições à ex-mulher do jornalista depois de arquivar inquérito a pedido da PGR</p><h2>O contexto da decisão judicial</h2><p>O ministro Alexandre de Moraes , do Supremo Tribunal Federal, determinou que a Polícia Federal devolva o passaporte de Mariana Eustáquio, filha do jornalista Oswaldo Eustáquio .</p><p>A decisão, que está sob sigilo e à qual o Poder360 teve acesso, foi assinada em 17 de novembro de 2026.</p><p>Em nota (leia a íntegra abaixo), os advogados de Eustáquio declararam que o caso “ constitui uma grave violação dos direitos humanos e será tratado como tal pelas cortes internacionais”.</p><h2>Detalhes e consequências do caso</h2><p>Segundo eles, “ a devolução do passaporte não exime a responsabilidade internacional decorrente das medidas impostas a uma adolescente menor de idade”.</p><p>Moraes também retirou as restrições aos passaportes de Sandra Mara Volf Pedro, ex-mulher do jornalista, e de Ednardo D’Ávila Mello Raposo. Moraes autorizou ainda a restituição dos bens apreendidos com Raposo.</p><p>A decisão foi tomada depois de o ministro acolher uma manifestação da Procuradoria Geral da República pelo arquivamento do inquérito que investigava suspeitas de obstrução de investigação de organização criminosa e incitação ao crime .</p><p>Os documentos haviam sido apreendidos em uma operação da PF em agosto de 2024. À época, os investigadores suspeitavam que Eustáquio utilizava a filha e a ex-mulher para promover investidas contra policiais federais e integrantes do Supremo.</p><p>Moraes estabeleceu um prazo de 90 dias para a retirada dos itens apreendidos. Caso não sejam recolhidos, deverão ser destruídos.</p><p>Oswaldo Eustáquio vive na Espanha e tem 2 mandados de prisão em aberto expedidos por Moraes.</p><p>Ele também é investigado em outro procedimento relacionado aos atos de 8 de Janeiro por suspeitas de ameaça, corrupção de menores e tentativa de abolição do Estado Democrático de Direito. Ele nega as acusações.</p><p>“O caso de Mariana Eustáquio constitui uma grave violação dos direitos humanos e será tratado como tal pelas cortes internacionais.</p><p>A devolução do passaporte não exime a responsabilidade internacional decorrente das medidas impostas a uma adolescente menor de idade.</p><p>Desde 2023, seu passaporte e suas contas estão bloqueados, assim como seus valores, embora ela não seja sequer alvo de investigação da Polícia Federal.</p><p>A medida foi unilateralmente determinada pelo ministro, apesar de a Procuradoria-Geral da República ter discordado em 2023.</p><p>Agora, já foi pedido para liberar os valores bloqueados desde 2023, incluindo a previdência privada de Mariana, herdada de seu avô, e extinguir a prisão temporária decretada em nome de Oswaldo Eustáquio, uma vez que o processo nº 12404 foi arquivado.”</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Ministro também suspendeu restrições à ex-mulher do jornalista depois de arquivar inquérito a pedido da PGR"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O ministro Alexandre de Moraes , do Supremo Tribunal Federal, determinou que a Polícia Federal devolva o passaporte de Mariana Eustáquio, filha do jornalista Oswaldo Eustáquio . A decisão, que está sob sigilo e à qual o Poder360 teve acesso, foi assinada em 17 de novembro de 2026."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em nota (leia a íntegra abaixo), os advogados de Eustáquio declararam que o caso “ constitui uma grave violação dos direitos humanos e será tratado como tal pelas cortes internacionais”. Segundo eles, “ a devolução do passaporte não exime a responsabilidade internacional decorrente das medidas impostas a uma adolescente menor de idade”."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Moraes também retirou as restrições aos passaportes de Sandra Mara Volf Pedro, ex-mulher do jornalista, e de Ednardo D’Ávila Mello Raposo. Moraes autorizou ainda a restituição dos bens apreendidos com Raposo."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A decisão foi tomada depois de o ministro acolher uma manifestação da Procuradoria Geral da República pelo arquivamento do inquérito que investigava suspeitas de obstrução de investigação de organização criminosa e incitação ao crime ."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/Alexandre-de-Moraes-1200x675.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a7199598d6f0244f",
+      "titulo": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento/",
+      "dataFonte": "2026-12-02T01:54:16.000Z",
+      "resumoFonte": "Jensen Huang prestou esclarecimentos a portas fechadas com comitês da Câmara dos Representantes dos Estados Unidos nesta terça-feira (1°)",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307194904.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-02T02:19:49.639Z",
+      "reportagem": {
+        "titulo": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
+        "slug": "ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento",
+        "categoria": "Tecnologia",
+        "data": "2026-12-01",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento.jpg",
+        "resumo": "Jensen Huang prestou esclarecimentos a portas fechadas com comitês da Câmara dos Representantes dos Estados Unidos nesta terça-feira (1°)",
+        "conteudo": "<p>O CEO da Nvidia, Jensen Huang, deixou o Capitólio após mais de 11 horas de depoimento a portas fechadas com os comitês da Câmara dos Representantes dos EUA.</p><h2>Dados e contexto do setor</h2><p>Huang está sob investigação do Congresso devido a um relacionamento extraconjugal com uma mulher suspeita, pelas autoridades dos EUA, de ter vínculos com agências de inteligência chinesas.</p><p>Espera-se que os parlamentares prestem esclarecimentos à imprensa em breve sobre a conversa, realizada a portas fechadas — cuja transcrição completa deve ser divulgada nos próximos dias.</p><p>Até o momento, os legisladores não deram detalhes sobre o teor da discussão .</p><h2>Impactos e informações adicionais</h2><p>Em suas declarações iniciais, obtidas pela CNN , Huang afirmou não acreditar que a mulher, Alice Huang, fosse uma agente da inteligência chinesa, e garantiu que não compartilhou com ela nenhuma informação sensível.</p><p>Ele também ressaltou que sua empresa cumpriu todas as leis aplicáveis ​​e não vendeu chips a clientes que, segundo a companhia, poderiam contrabandeá-los para a China .</p><p>O depoimento de Huang a legisladores americanos foi apenas o começo de uma longa investigação, disse o deputado Gregory Meeks, membro sênior do Comitê de Relações Exteriores da Câmara, a repórteres na terça-feira.</p><p>(Com informações de Sarah Ferris, da CNN , e da Reuters)</p><p>O CEO da Nvidia, Jensen Huang (à direita), chega ao Capitólio para entrevistas a portas fechadas com a Comissão de Relações Exteriores da Câmara dos Representantes e o Comitê Seleto sobre a China, em 1º de dezembro de 2026, em Washington, D.C.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O CEO da Nvidia, Jensen Huang, deixou o Capitólio após mais de 11 horas de depoimento a portas fechadas com os comitês da Câmara dos Representantes dos EUA."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Huang está sob investigação do Congresso devido a um relacionamento extraconjugal com uma mulher suspeita, pelas autoridades dos EUA, de ter vínculos com agências de inteligência chinesas."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Espera-se que os parlamentares prestem esclarecimentos à imprensa em breve sobre a conversa, realizada a portas fechadas — cuja transcrição completa deve ser divulgada nos próximos dias."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Até o momento, os legisladores não deram detalhes sobre o teor da discussão ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Em suas declarações iniciais, obtidas pela CNN , Huang afirmou não acreditar que a mulher, Alice Huang, fosse uma agente da inteligência chinesa, e garantiu que não compartilhou com ela nenhuma informação sensível."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307194904.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -154,6 +350,126 @@
       }
     },
     {
+      "id": "8fa16ed465d033fa",
+      "titulo": "Trabuco agradou aos pares? Veja como outros banqueiros reagiram ao primeiro discurso do futuro ministro",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "O Globo - Capa",
+      "urlFonte": "https://oglobo.globo.com/economia/noticia/2026/12/02/trabuco-agradou-aos-pares-veja-como-outro-banqueiros-reagiram-ao-primeiro-discurso-do-futuro-ministro.ghtml",
+      "dataFonte": "2026-12-02T03:00:00.603Z",
+      "resumoFonte": "Futuro ministro da Fazenda defende responsabilidade fiscal como condição para o crescimento sustentável, acena ao Congresso e reforça compromisso com o cumprimento das metas fiscais",
+      "imagem": "https://s2-oglobo.glbimg.com/70XGMs3v2xfnxIssYpwTNDWvqAw=/5568x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/A/f/C8m7hWSHSRve50w8GAxw/117094601-data-01-12-2026-editoria-financas-reporter-alvaro-campos-setor-mercado-financeiro-local-s.jpg",
+      "descobertaEm": "2026-12-02T06:20:35.492Z",
+      "reportagem": {
+        "titulo": "Trabuco agradou aos pares? Veja como outros banqueiros reagiram ao primeiro discurso do futuro ministro",
+        "slug": "trabuco-agradou-aos-pares-veja-como-outros-banqueiros-reagiram-ao-primeiro-discurso-do-fut",
+        "categoria": "Política Nacional",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/trabuco-agradou-aos-pares-veja-como-outros-banqueiros-reagiram-ao-primeiro-discurso-do-fut.jpg",
+        "resumo": "Futuro ministro da Fazenda defende responsabilidade fiscal como condição para o crescimento sustentável, acena ao Congresso e reforça compromisso com o cumprimento das metas fiscais",
+        "conteudo": "<p>Em seu primeiro discurso após ter sido anunciado como futuro ministro da Fazenda, Luiz Carlos Trabuco afirmou ontem que é possível retomar o crescimento da economia recuperando a harmonia entre as políticas fiscal e monetária.</p><h2>O contexto do cenário político</h2><p>Conheça a trajetória do banqueiro: Luiz Carlos Trabuco vai comandar a Fazenda em 2027 Responsabilidade fiscal: Leia na íntegra o primeiro discurso de Luiz Trabuco após aceitar Ministério da Fazenda</p><p>Em almoço com altos executivos de instituições financeiras do país na Federação Brasileira dos Bancos (Febraban), o presidente do Conselho de Administração do Bradesco, escolhido pelo presidente Lula para liderar a equipe econômica de seu quarto mandato, afirmou que a responsabilidade fiscal não é “escolha de ocasião” e que está comprometido com o cumprimento da meta fiscal e com a contenção do crescimento dos gastos.</p><p>— Temos base sólida e robusta. Nossos compromissos são claros: cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública — afirmou. — Responsabilidade fiscal não é uma escolha de ocasião, é uma condição para o país ter um crescimento sustentável.</p><h2>Informações e repercussões do episódio</h2><p>Os outros banqueiros diante da mesa farta da Febraban gostaram do que ouviram? Opiniões colhidas pelo GLOBO nos bastidores do evento indicam que sim.</p><p>Perfil: Trabuco, o ‘filósofo banqueiro’ que agora será ministro da Fazenda. Entenda o apelido</p><p>Trabuco discursou no final do evento, ao lado do atual titular da Fazenda, Dario Durigan, em clima muito amigável.</p><p>Entre os banqueiros consultados pelo GLOBO, a opinião foi unânime de a fala de Trabuco confirmou a avaliação geral de que sua chegada ao governo traz certo alívio em relação à preocupação dos analistas sobre as contas públicas e o endividamento do país.</p><p>Todos avaliam que Trabuco reúne as condições para conduzir as medidas necessárias e fazê-las avançar no Congresso, contando com o apoio do presidente Lula.</p><p>Míriam Leitão: O que o mercado ouviu e o que não ouviu no primeiro discurso de Trabuco na Fazenda</p><p>O CEO do Itaú e presidente do Conselho Diretor da Febraban, Milton Maluhy, disse que a chegada de Trabuco ao ministério é muito bem-vinda e que ele sabe a importância de indicar bons nomes para a diretoria do Banco Central.</p><p>O CEO do Itaú disse que é importante ter um arcabouço fiscal para reduzir o crescimento da dívida, mas que é crucial ter como meta a busca do grau de investimento.</p><p>Com isso, o país conseguirá reduzir juros, atrairá mais investimento, e pode crescer com qualidade, com produtividade, geração de emprego e riqueza.</p><p>Ele disse que também é importante discutir reformas administrativas, com olhar de longo prazo.</p><p>— Agora temos essa oportunidade, e espero que Trabuco seja capaz de liderar esse movimento — afirmou Maluhy.</p><p>Como antecipou o colunista do GLOBO Thomas Traumann, na conversa que Lula e Trabuco tiveram para selar o convite, o futuro ministro disse que seu plano é obter até o fim do mandato o grau de investimento, selo de bom pagador que é referência de investidores.</p><p>Em conversa informal com O GLOBO, outro banqueiro disse esperar que certamente Trabuco vai buscar medidas que estanquem o crescimento da dívida, em todas as frente possíveis, buscando a estabilização do endividamento e proporcionando a queda dos juros.</p><p>Outros presentes também gostaram do tom do primeiro discurso de Trabuco como futuro ministro, mostrando disposição para assumir o cargo público, mas sem fazer promessas que &quot;poderiam queimar a largada&quot;.</p><p>Uma preocupação é com a economia no próximo ano, já que todas as estimativas apontam para um crescimento de 0,5%, com viés de baixa. Eles também destacaram a fala de Galípolo sinalizando que o modelo de crescimento pela oferta de crédito está esgotado.</p>",
+        "fonteNome": "O Globo - Capa",
+        "fonteUrl": "https://oglobo.globo.com/economia/noticia/2026/12/02/trabuco-agradou-aos-pares-veja-como-outro-banqueiros-reagiram-ao-primeiro-discurso-do-futuro-ministro.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Em seu primeiro discurso após ter sido anunciado como futuro ministro da Fazenda, Luiz Carlos Trabuco afirmou ontem que é possível retomar o crescimento da economia recuperando a harmonia entre as políticas fiscal e monetária."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Conheça a trajetória do banqueiro: Luiz Carlos Trabuco vai comandar a Fazenda em 2027 Responsabilidade fiscal: Leia na íntegra o primeiro discurso de Luiz Trabuco após aceitar Ministério da Fazenda"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em almoço com altos executivos de instituições financeiras do país na Federação Brasileira dos Bancos (Febraban), o presidente do Conselho de Administração do Bradesco, escolhido pelo presidente Lula para liderar a equipe econômica de seu quarto mandato, afirmou que a responsabilidade fiscal não é “escolha de ocasião” e que está comprometido com o cumprimento da meta fiscal e com a contenção do crescimento dos gastos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "— Temos base sólida e robusta. Nossos compromissos são claros: cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública — afirmou. — Responsabilidade fiscal não é uma escolha de ocasião, é uma condição para o país ter um crescimento sustentável."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Os outros banqueiros diante da mesa farta da Febraban gostaram do que ouviram? Opiniões colhidas pelo GLOBO nos bastidores do evento indicam que sim."
+          }
+        ],
+        "imagemOriginal": "https://s2-oglobo.glbimg.com/70XGMs3v2xfnxIssYpwTNDWvqAw=/5568x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/A/f/C8m7hWSHSRve50w8GAxw/117094601-data-01-12-2026-editoria-financas-reporter-alvaro-campos-setor-mercado-financeiro-local-s.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/trabuco-agradou-aos-pares-veja-como-outros-banqueiros-reagiram-ao-primeiro-discurso-do-fut.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "6df6e172a53a3ff0",
+      "titulo": "Diretor da Anvisa responde a processo de violência doméstica e é proibido de se aproximar de mulher",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml",
+      "dataFonte": "2026-12-02T06:00:01.000Z",
+      "resumoFonte": "Daniel Pereira durante reunião da diretoria colegiada da Anvisa Reprodução/Anvisa Alvo de denúncias devido a sua atuação como diretor da Agência Nacional de Vigilância Sanitária (Anvisa), Daniel Meirelles Fernandes Pereira também responde a um processo no Tribunal de Justiça do Distrito Federal por suspeita de agressão a uma mulher com quem se…",
+      "imagem": "https://s2-g1.glbimg.com/Vx7kmx1bxhTGRUFHbeW1Qe7m6-Q=/1080x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/61bmfzQ7y0AXaTpGCdqw/foto-daniel-pereira.png",
+      "descobertaEm": "2026-12-02T06:18:57.715Z",
+      "reportagem": {
+        "titulo": "Diretor da Anvisa responde a processo de violência doméstica e é proibido de se aproximar de mulher",
+        "slug": "diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-",
+        "categoria": "Justiça",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-.jpg",
+        "resumo": "Daniel Pereira também é alvo de denúncias sobre um suposto esquema montado na agência para liberar a importação e a manipulação de insumos de canetas emagrecedoras.",
+        "conteudo": "<p>Alvo de denúncias devido a sua atuação como diretor da Agência Nacional de Vigilância Sanitária (Anvisa), Daniel Meirelles Fernandes Pereira também responde a um processo no Tribunal de Justiça do Distrito Federal por suspeita de agressão a uma mulher com quem se relacionou.</p><h2>O contexto da decisão judicial</h2><p>Em 11 de novembro, o 2º Juizado de Violência Doméstica e Familiar contra a Mulher de Brasília atendeu a um pedido da vítima e proibiu Pereira de se aproximar dela a menos de 200 metros.</p><p>As medidas protetivas ainda proíbem o diretor da Anvisa de fazer contato com a mulher, &quot;por qualquer meio de comunicação, inclusive por intermédio das redes sociais (Facebook, WhatsApp, SMS e similares)&quot;.</p><p>Como o g1 revelou, a Polícia Federal (PF) e a Anvisa investigam denúncias de que Daniel Pereira esteja favorecendo algumas empresas e prejudicando outras em processos administrativos para importação e manipulação de insumos de canetas emagrecedoras, sobretudo a tirzepatida.</p><h2>Detalhes e consequências do caso</h2><p>As suspeitas contra Pereira partiram de uma denúncia interna, feita por um servidor de carreira da Anvisa em abril deste ano, e de uma denúncia anônima, apresentada à PF em julho, que resultou na abertura de uma investigação policial sigilosa.</p><p>Questionado pela reportagem, Daniel Pereira disse que o processo no DF por suposta violência doméstica &quot;é uma questão íntima e pessoal&quot; que não tem qualquer relação com sua atuação na Anvisa. Ele não quis comentar o caso em detalhes.</p><p>Segundo o relato da mulher, ao qual o g1 teve acesso, ela conheceu Pereira em 2024 e teve &quot;um curto relacionamento&quot; com ele até descobrir, no final daquele ano, que ele era casado.</p><p>Em abril de 2025, eles teriam retomado o relacionamento, enquanto Pereira prometia terminar o casamento — o que não ocorreu.</p><p>A reportagem decidiu preservar o nome da vítima. E ela não quis dar entrevista.</p><p>&quot;Desde o princípio da união, o autor passou a externar perfil controlador e violento, agredindo-a fisicamente por meio de beliscões e empurrões sempre que ela expressava opiniões divergentes ou em episódios motivados por ciúmes infundados&quot;, diz descrição da polícia, com base no relato feito pela mulher.</p><p>Em janeiro deste ano, ainda segundo o relato dela, Pereira pediu que ela assinasse um &quot;termo de acordo&quot; declarando &quot;a inexistência de qualquer vínculo amoroso prévio entre ambos&quot;.</p><p>&quot;Diante de sua recusa em subscrever o documento, o autor passou a ameaçá-la, asseverando que, em razão de sua influência e articulação junto a figuras do meio político, atuaria diretamente para exonerar a declarante de seu cargo de nomeação política&quot;.</p><p>Ela trabalha em um cargo comissionado em uma empresa estatal.</p><p>&quot;Em tom intimidador, [Pereira] afirmou ainda que, caso [ela] formalizasse qualquer representação contra ele, contrataria terceiros para monitorá-la e persegui-la.&quot;</p><p>Em outubro passado, de acordo com a mulher, Pereira foi ao apartamento dela a pretexto de conversar. Ela disse que o expulsou e colocou os pertences dele para fora, mas ele se recusou a sair.</p><p>&quot;Ao tentar deixar o recinto em busca de socorro, a comunicante foi agarrada com violência pelo braço e puxada de volta para o interior da residência, conduta que lhe produziu lesões corporais&quot;.</p>",
+        "fonteNome": "g1 - Política",
+        "fonteUrl": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Alvo de denúncias devido a sua atuação como diretor da Agência Nacional de Vigilância Sanitária (Anvisa), Daniel Meirelles Fernandes Pereira também responde a um processo no Tribunal de Justiça do Distrito Federal por suspeita de agressão a uma mulher com quem se relacionou."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em 11 de novembro, o 2º Juizado de Violência Doméstica e Familiar contra a Mulher de Brasília atendeu a um pedido da vítima e proibiu Pereira de se aproximar dela a menos de 200 metros."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "As medidas protetivas ainda proíbem o diretor da Anvisa de fazer contato com a mulher, \"por qualquer meio de comunicação, inclusive por intermédio das redes sociais (Facebook, WhatsApp, SMS e similares)\"."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Como o g1 revelou, a Polícia Federal (PF) e a Anvisa investigam denúncias de que Daniel Pereira esteja favorecendo algumas empresas e prejudicando outras em processos administrativos para importação e manipulação de insumos de canetas emagrecedoras, sobretudo a tirzepatida."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As suspeitas contra Pereira partiram de uma denúncia interna, feita por um servidor de carreira da Anvisa em abril deste ano, e de uma denúncia anônima, apresentada à PF em julho, que resultou na abertura de uma investigação policial sigilosa."
+          }
+        ],
+        "imagemOriginal": "https://s2-g1.glbimg.com/Vx7kmx1bxhTGRUFHbeW1Qe7m6-Q=/1080x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/61bmfzQ7y0AXaTpGCdqw/foto-daniel-pereira.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "499b72168fc10a58",
       "titulo": "Imposto do pecado: 58% das emendas à MP pedem redução de taxa sobre produtos que fazem mal à saúde ou ao meio ambiente",
       "categoria": "Política Nacional",
@@ -163,78 +479,6 @@
       "dataFonte": "2026-12-02T03:00:02.000Z",
       "resumoFonte": "O que é o 'imposto do pecado' e como ele vai funcionar? A medida provisória (MP) do Imposto Seletivo, também conhecido como 'imposto do pecado', ainda nem começou a ser discutida no Congresso Nacional, mas já conta com 177 emendas apresentadas. Dessas, ao menos 58% buscam isentar ou diminuir o imposto de produtos como bebidas alcoólicas e…",
       "imagem": "https://s2-g1.glbimg.com/JNG5UMcjt_UUXVwSR_quT6SakCo=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/N/9ppLTARkaLKP2AlUcZlw/globo-canal-4-20261105-2000-frame-109311.jpeg",
-      "descobertaEm": "2026-12-02T03:19:54.504Z"
-    },
-    {
-      "id": "a7199598d6f0244f",
-      "titulo": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento/",
-      "dataFonte": "2026-12-02T01:54:16.000Z",
-      "resumoFonte": "Jensen Huang prestou esclarecimentos a portas fechadas com comitês da Câmara dos Representantes dos Estados Unidos nesta terça-feira (1°)",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307194904.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-02T02:19:49.639Z",
-      "reportagem": {
-        "titulo": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
-        "slug": "ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento",
-        "categoria": "Tecnologia",
-        "data": "2026-12-01",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento.jpg",
-        "resumo": "Jensen Huang prestou esclarecimentos a portas fechadas com comitês da Câmara dos Representantes dos Estados Unidos nesta terça-feira (1°)",
-        "conteudo": "<p>O CEO da Nvidia, Jensen Huang, deixou o Capitólio após mais de 11 horas de depoimento a portas fechadas com os comitês da Câmara dos Representantes dos EUA.</p><h2>Dados e contexto do setor</h2><p>Huang está sob investigação do Congresso devido a um relacionamento extraconjugal com uma mulher suspeita, pelas autoridades dos EUA, de ter vínculos com agências de inteligência chinesas.</p><p>Espera-se que os parlamentares prestem esclarecimentos à imprensa em breve sobre a conversa, realizada a portas fechadas — cuja transcrição completa deve ser divulgada nos próximos dias.</p><p>Até o momento, os legisladores não deram detalhes sobre o teor da discussão .</p><h2>Impactos e informações adicionais</h2><p>Em suas declarações iniciais, obtidas pela CNN , Huang afirmou não acreditar que a mulher, Alice Huang, fosse uma agente da inteligência chinesa, e garantiu que não compartilhou com ela nenhuma informação sensível.</p><p>Ele também ressaltou que sua empresa cumpriu todas as leis aplicáveis ​​e não vendeu chips a clientes que, segundo a companhia, poderiam contrabandeá-los para a China .</p><p>O depoimento de Huang a legisladores americanos foi apenas o começo de uma longa investigação, disse o deputado Gregory Meeks, membro sênior do Comitê de Relações Exteriores da Câmara, a repórteres na terça-feira.</p><p>(Com informações de Sarah Ferris, da CNN , e da Reuters)</p><p>O CEO da Nvidia, Jensen Huang (à direita), chega ao Capitólio para entrevistas a portas fechadas com a Comissão de Relações Exteriores da Câmara dos Representantes e o Comitê Seleto sobre a China, em 1º de dezembro de 2026, em Washington, D.C.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O CEO da Nvidia, Jensen Huang, deixou o Capitólio após mais de 11 horas de depoimento a portas fechadas com os comitês da Câmara dos Representantes dos EUA."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Huang está sob investigação do Congresso devido a um relacionamento extraconjugal com uma mulher suspeita, pelas autoridades dos EUA, de ter vínculos com agências de inteligência chinesas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Espera-se que os parlamentares prestem esclarecimentos à imprensa em breve sobre a conversa, realizada a portas fechadas — cuja transcrição completa deve ser divulgada nos próximos dias."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Até o momento, os legisladores não deram detalhes sobre o teor da discussão ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em suas declarações iniciais, obtidas pela CNN , Huang afirmou não acreditar que a mulher, Alice Huang, fosse uma agente da inteligência chinesa, e garantiu que não compartilhou com ela nenhuma informação sensível."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307194904.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/ceo-da-nvidia-deixa-congresso-dos-eua-apos-mais-de-11-horas-de-depoimento.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "2f4c93aa82f109a3",
-      "titulo": "Justiça nega quase 79 mil medidas protetivas em dez meses e supera recorde de 2025",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/02/medidas-protetivas-no-brasil.ghtml",
-      "dataFonte": "2026-12-02T03:00:01.000Z",
-      "resumoFonte": "Justiça do RS - medida protetiva Reprodução A Justiça brasileira negou 78.940 medidas protetivas de janeiro a outubro de 2026, segundo dados do Conselho Nacional de Justiça (CNJ). Em dez meses, foram 3.360 negativas a mais do que em todo o ano de 2025. Até então, as 75.580 negativas registradas no ano passado representavam o maior número da série…",
-      "imagem": "https://s2-g1.glbimg.com/cixhgBtKBKyYlaM5EEF73pU6xG0=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/p/x/pBUe0hTEuAlIDkifdkhQ/whatsapp-image-2023-04-20-at-19.46.57.jpeg",
       "descobertaEm": "2026-12-02T03:19:54.504Z"
     },
     {
@@ -308,6 +552,66 @@
       "resumoFonte": "Informação foi confirmada pela empresa na rede social",
       "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796172026241_whatsapp_image_2026_12_01_at_21.jpeg",
       "descobertaEm": "2026-12-02T01:19:29.747Z"
+    },
+    {
+      "id": "2c857f3440c2826e",
+      "titulo": "Secretário de Economia após reunião: \"Orçamento exauriu em novembro\"",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/distrito-federal/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
+      "dataFonte": "2026-12-02T05:00:44.000Z",
+      "resumoFonte": "De acordo com Valdivino de Oliveira, ele disse aos deputados que assumiu a Secretaria de Economia com “problemas para enfrentar”",
+      "imagem": "https://i.metroimg.com/59S5ck-RMDdc8q93ygJtwMsunYxvI4MkusBKW1LwZ34/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/valdivino-de-oliveira-2.jpg",
+      "descobertaEm": "2026-12-02T05:18:46.013Z",
+      "reportagem": {
+        "titulo": "Secretário de Economia após reunião: \"Orçamento exauriu em novembro\"",
+        "slug": "secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
+        "categoria": "Economia",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro.jpg",
+        "resumo": "De acordo com Valdivino de Oliveira, ele disse aos deputados que assumiu a Secretaria de Economia com “problemas para enfrentar”",
+        "conteudo": "<p>Depois da reunião com os deputados da Câmara Legislativa do Distrito Federal (CLDF), o secretário de Economia, Valdivino de Oliveira, revelou que o orçamento do GDF, no mês de novembro, “exauriu”. Ou seja, foi totalmente gasto.</p><h2>Dados e contexto do setor</h2><p>“Mostramos (aos deputados) as dificuldades de enfrentar um ano eleitoral. Pegamos a economia, já no mês de abril, com alguns problemas para enfrentar. Nosso orçamento exauriu em novembro” , afirmou.</p><p>Valdivino avaliou o encontro com os parlamentares como positivo. “Mostramos aos deputados a filosofia de encerramento do exercício fiscal. Precisamos ter um encerramento com saúde fiscal, cumprindo todos os compromissos com a Lei de Responsabilidade Fiscal ”, pontuou.</p><p>A reunião na CLDF durou quase três horas. Na saída, ao ser questionado pelos jornalistas presentes, o secretário foi categórico ao afirmar que várias secretarias “não têm orçamento”.</p><h2>Impactos e informações adicionais</h2><p>A fala ocorreu quando o gestor foi questionado sobre quanto cada área precisaria para se recompor ainda em 2026.</p><p>“Temos ainda carência de cerca de R$ 120 milhões em Passe Livre Estudantil, pelo menos R$ 40 milhões na saúde, R$ 30 milhões na zeladoria da cidade e R$ 15 milhões nos programas sociais.</p><p>Várias secretarias hoje não têm mais orçamento e precisam viver mais o mês de dezembro”, calculou.</p><p>Segundo Valdivino, a maior preocupação do GDF, atualmente, é fechar o ano no azul.</p><p>“Queremos encerrar o exercício com uma poupança corrente que permita ter um Capag (capacidade de pagamento) A ou B no próximo ano, que permita cumprir a Constituição no artigo 167-A, e que permita terminar o exercício com o superávit fiscal e não com o déficit fiscal, como era a projeção do início do ano ”, ressaltou.</p><p>Quer ficar ligado em tudo o que rola no quadradinho? Siga o perfil do Metrópoles DF no Instagram .</p><p>Situação orçamentária: o secretário de Economia, Valdivino de Oliveira, afirmou que o orçamento do Distrito Federal foi totalmente gasto em novembro; Déficit em pastas: o gestor citou carências de R$ 120 milhões no passe livre estudantil, R$ 40 milhões na saúde, R$ 30 milhões na zeladoria e R$ 15 milhões em programas sociais; Meta fiscal: o GDF busca encerrar o exercício com superávit fiscal e cumprir a Lei de Responsabilidade Fiscal.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/distrito-federal/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Depois da reunião com os deputados da Câmara Legislativa do Distrito Federal (CLDF), o secretário de Economia, Valdivino de Oliveira, revelou que o orçamento do GDF, no mês de novembro, “exauriu”. Ou seja, foi totalmente gasto."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“Mostramos (aos deputados) as dificuldades de enfrentar um ano eleitoral. Pegamos a economia, já no mês de abril, com alguns problemas para enfrentar. Nosso orçamento exauriu em novembro” , afirmou."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Valdivino avaliou o encontro com os parlamentares como positivo. “Mostramos aos deputados a filosofia de encerramento do exercício fiscal. Precisamos ter um encerramento com saúde fiscal, cumprindo todos os compromissos com a Lei de Responsabilidade Fiscal ”, pontuou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A reunião na CLDF durou quase três horas. Na saída, ao ser questionado pelos jornalistas presentes, o secretário foi categórico ao afirmar que várias secretarias “não têm orçamento”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A fala ocorreu quando o gestor foi questionado sobre quanto cada área precisaria para se recompor ainda em 2026."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/59S5ck-RMDdc8q93ygJtwMsunYxvI4MkusBKW1LwZ34/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/valdivino-de-oliveira-2.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/secretario-de-economia-apos-reuniao-orcamento-exauriu-em-novembro.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "270c0f45a9b7352c",
@@ -502,28 +806,16 @@
       }
     },
     {
-      "id": "0172d5e521339a7b",
-      "titulo": "Libertadores: Abel Ferreira prevê gol do título no intervalo da final",
-      "categoria": "Esporte",
+      "id": "2f4c93aa82f109a3",
+      "titulo": "Justiça nega quase 79 mil medidas protetivas em dez meses e supera recorde de 2025",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/libertadores-abel-ferreira-preve-gol-do-titulo-no-intervalo-da-final",
-      "dataFonte": "2026-12-02T00:13:02.000Z",
-      "resumoFonte": "Com o título, o Palmeiras igualou o Flamengo como os maiores vencedores da Libertadores, com quatro taças",
-      "imagem": "https://i.metroimg.com/Bw-31IASgPXC0e5Yw8ySbJuRtdNNfZHp2TE-kML_y_g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/abel-ferreira-palmeiras-libertadores.jpg",
-      "descobertaEm": "2026-12-02T00:18:48.776Z"
-    },
-    {
-      "id": "c98214d777ec0f4c",
-      "titulo": "Cruzeiro tentará a oitava vitória seguida contra o Internacional",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/cruzeiro-tentara-a-oitava-vitoria-seguida-contra-o-internacional",
-      "dataFonte": "2026-12-02T00:05:00.000Z",
-      "resumoFonte": "Em entrevista à TV Cruzeiro, Artur Jorge revelou que vai em busca da vitória contra o Internacional na última rodada do Brasileirão 2026",
-      "imagem": "https://i.metroimg.com/0pm78o31Df5FJ1KltuvhGTIAUfLqhVfq7-F2qAbRqm8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/artur-jorge-cruzeiro-1.jpg",
-      "descobertaEm": "2026-12-02T00:18:48.776Z"
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/02/medidas-protetivas-no-brasil.ghtml",
+      "dataFonte": "2026-12-02T03:00:01.000Z",
+      "resumoFonte": "Justiça do RS - medida protetiva Reprodução A Justiça brasileira negou 78.940 medidas protetivas de janeiro a outubro de 2026, segundo dados do Conselho Nacional de Justiça (CNJ). Em dez meses, foram 3.360 negativas a mais do que em todo o ano de 2025. Até então, as 75.580 negativas registradas no ano passado representavam o maior número da série…",
+      "imagem": "https://s2-g1.glbimg.com/cixhgBtKBKyYlaM5EEF73pU6xG0=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/p/x/pBUe0hTEuAlIDkifdkhQ/whatsapp-image-2023-04-20-at-19.46.57.jpeg",
+      "descobertaEm": "2026-12-02T03:19:54.504Z"
     },
     {
       "id": "4c1d25b9161e917f",
@@ -790,19 +1082,19 @@
       }
     }
   ],
-  "reapuradoEm": "2026-12-02T05:50:04.005Z",
+  "reapuradoEm": "2026-12-02T06:49:45.082Z",
   "diagnosticoReapuracao": {
-    "produzidas": 11,
+    "produzidas": 16,
     "jaProntas": 0,
-    "incompletas": 8,
+    "incompletas": 7,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 11,
+    "geradas": 16,
     "reaproveitadas": 0,
-    "puladas": 8,
+    "puladas": 7,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-02T05:50:46.899Z"
+  "lapisEm": "2026-12-02T06:50:49.171Z"
 }
