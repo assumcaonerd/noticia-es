@@ -1,117 +1,264 @@
 {
-  "geradoEm": "2026-12-03T06:49:12.023Z",
+  "geradoEm": "2026-12-03T07:49:17.976Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
-    "totalPendentes": 79,
+    "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 2,
     "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 2,
-    "foraCategorias": 32
+    "duplicadasSemanticas": 1,
+    "foraCategorias": 31
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "5752d77a4905beca": 1796277199270,
-    "1c11f57deecea93c": 1796280552023,
-    "52b98b3f7dcdd1e7": 1796280552023,
-    "d68c9555fdd55ac9": 1796280552023,
-    "cf9c981c02dc45fc": 1796280552023,
-    "561f0d588a90cd73": 1796280552023,
-    "717a3e866c1b36a3": 1796280552023,
-    "fb1a4f0b53830fd4": 1796280552023,
-    "465cab51f1932082": 1796280552023,
-    "9aa1b31e49756125": 1796280552023,
-    "9b0df29e94984e6d": 1796280552023,
-    "2df3279208eee366": 1796280552023,
-    "cad9ce98d32ba511": 1796280552023,
-    "c65aaf0229c27055": 1796280552023,
-    "2fa44ee461853093": 1796280552023,
-    "f30cbad5ef771124": 1796280552023,
-    "907d1f3111a7f0e0": 1796280552023,
-    "47637e187df35f23": 1796280552023,
-    "495bf9b75cd8b3a7": 1796280552023,
-    "64dccefed9644ff7": 1796280552023,
-    "d0c0dbc70f23b7d7": 1796280552023,
-    "1a0a424af3ce6123": 1796280552023,
-    "b4c842430e4f8841": 1796277199270,
-    "334261eac95a0b3a": 1796277199270,
-    "f4d7db1007486fcc": 1796277199270,
-    "a07a970a57ddac94": 1796277199270,
-    "6e9b156499d6c2c4": 1796277199270,
-    "60ded6d9f2f84217": 1796277199270,
-    "8ba2f4b156df2ea6": 1796277199270,
-    "8af0e18cf76ed92e": 1796280552023,
-    "0d4a6e998ceaa827": 1796280552023,
-    "58d6367a9dcab835": 1796280552023,
-    "e09b6f553b36c70f": 1796280552023,
-    "ffd2d21c90c7adad": 1796280552023,
-    "8a5e99b0943e871d": 1796280552023,
-    "df785d7527a9dd9e": 1796280552023,
-    "046789464f31defa": 1796280552023,
-    "a6247da54f9d2f61": 1796280552023,
-    "0c3fed32b02f5fc0": 1796277199270,
-    "244b02592febe284": 1796280552023,
-    "49df0060c77f874e": 1796280552023,
-    "5cdbc7121561a2f4": 1796280552023
+    "52b98b3f7dcdd1e7": 1796284157976,
+    "d68c9555fdd55ac9": 1796280565568,
+    "561f0d588a90cd73": 1796280565568,
+    "717a3e866c1b36a3": 1796284157976,
+    "fb1a4f0b53830fd4": 1796284157976,
+    "9aa1b31e49756125": 1796284157976,
+    "9b0df29e94984e6d": 1796284157976,
+    "2df3279208eee366": 1796284157976,
+    "cad9ce98d32ba511": 1796284157976,
+    "c65aaf0229c27055": 1796284157976,
+    "2fa44ee461853093": 1796280565568,
+    "f30cbad5ef771124": 1796280565568,
+    "907d1f3111a7f0e0": 1796280565568,
+    "47637e187df35f23": 1796280565568,
+    "495bf9b75cd8b3a7": 1796280565568,
+    "64dccefed9644ff7": 1796280565568,
+    "d0c0dbc70f23b7d7": 1796280565568,
+    "1a0a424af3ce6123": 1796280565568,
+    "b4c842430e4f8841": 1796284157976,
+    "334261eac95a0b3a": 1796284157976,
+    "f4d7db1007486fcc": 1796284157976,
+    "a07a970a57ddac94": 1796284157976,
+    "6e9b156499d6c2c4": 1796284157976,
+    "60ded6d9f2f84217": 1796284157976,
+    "8ba2f4b156df2ea6": 1796284157976,
+    "8af0e18cf76ed92e": 1796284157976,
+    "0d4a6e998ceaa827": 1796284157976,
+    "58d6367a9dcab835": 1796284157976,
+    "e09b6f553b36c70f": 1796284157976,
+    "ffd2d21c90c7adad": 1796284157976,
+    "8a5e99b0943e871d": 1796284157976,
+    "df785d7527a9dd9e": 1796284157976,
+    "046789464f31defa": 1796280565568,
+    "a6247da54f9d2f61": 1796284157976,
+    "0c3fed32b02f5fc0": 1796284157976,
+    "49df0060c77f874e": 1796284157976,
+    "5cdbc7121561a2f4": 1796280565568,
+    "382424410d9e3b31": 1796284157976,
+    "089d7a4dcd8624d0": 1796284157976,
+    "a7bf070a4dc4f090": 1796284157976,
+    "d4b503e92152ec92": 1796284157976,
+    "62cb6f2bb5ff6f9e": 1796284157976,
+    "72079be3bf5de799": 1796284157976,
+    "7eb9b1dbf8303843": 1796284157976,
+    "f09f934c45612071": 1796284157976
   },
   "candidatas": [
     {
-      "id": "244b02592febe284",
-      "titulo": "Dobro a aposta: Pazolini se afastará do bolsonarismo. Aliás, já está a fazê-lo...",
-      "categoria": "Política ES",
+      "id": "382424410d9e3b31",
+      "titulo": "Com Lula e Alckmin, Congresso promulga PEC que muda regras da segurança",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "A Gazeta - Política",
-      "urlFonte": "https://www.agazeta.com.br/colunas/vitor-vogas/dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo-1226",
-      "dataFonte": "2026-12-03T06:00:00.000Z",
-      "resumoFonte": "Ou: por que Paulo Freire não há de ser expulso com um lança-chamas da Sedu durante o governo do ex-prefeito de Vitória no ES",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796258176392_pazolini_e_paulo_freire.jpg",
-      "descobertaEm": "2026-12-03T06:25:08.383Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca",
+      "dataFonte": "2026-12-03T07:00:08.000Z",
+      "resumoFonte": "Texto amplia a participação do governo federal na segurança pública e prevê maior integração entre as polícias de todo o país",
+      "imagem": "https://i.metroimg.com/PcHdGWxrprRu2CaEN2qzTB-4D1bfmzOcRuW8DCpdgRg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/design-sem-nome-2026-10-01t102144-114-1.png",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
       "reportagem": {
-        "titulo": "Dobro a aposta: Pazolini se afastará do bolsonarismo. Aliás, já está a fazê-lo...",
-        "slug": "dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo",
-        "categoria": "Política ES",
+        "titulo": "Com Lula e Alckmin, Congresso promulga PEC que muda regras da segurança",
+        "slug": "com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca",
+        "categoria": "Política Nacional",
         "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo.jpg",
-        "resumo": "Ou: por que Paulo Freire não há de ser expulso com um lança-chamas da Sedu durante o governo do ex-prefeito de Vitória no ES",
-        "conteudo": "<p>No dia 1º de agosto de 2018, a duas semanas do início oficial da campanha daquele ano, falando a empresários na cidade de Vitória, o então deputado federal Jair Bolsonaro anunciou sua prioridade para a educação brasileira: “[Vamos] entrar com um lança-chamas no MEC pra expulsar o Paulo Freire lá de dentro!”.</p><h2>O contexto do cenário político</h2><p>O patrono da educação nacional, até hoje um dos intelectuais mais citados em artigos acadêmicas no mundo inteiro, não foi expurgado do MEC.</p><p>Está dentro das escolas e das mentes dos educadores que o estudam, indispensavelmente, nos cursos de Pedagogia.</p><p>Em fevereiro de 2023, com o barulho de um lança-confetes, o então prefeito Lorenzo Pazolini inaugurou, no bairro Inhanguetá, periferia de Vitória, a escola municipal de ensino fundamental que leva o nome de Paulo Freire, hoje uma unidade de ensino em tempo integral.</p><h2>Informações e repercussões do episódio</h2><p>A poucos quilômetros dali, se você entra no belo pátio do Sesi de Jardim da Penha, considerado uma escola de referência na rede do serviço da indústria, depara com dois dizeres enormes nas paredes internas.</p><p>São citações de Freire. A escola é mantida pela Findes, entidade que até 2024 foi presidida pela hoje prefeita Cris Samorini, sucessora e aliada de Pazolini.</p><p>Na última terça-feira (1º), o governador eleito anunciou sua secretária estadual de Educação. Será Juliana Rohsner.</p><p>Pedagoga e doutoranda em Psicologia pela Ufes, a “educadora nota 10” foi secretária de Educação de Vitória nos últimos seis anos, desde que Pazolini chegou à prefeitura (na verdade, já na transição, no fim de 2020).</p><p>Não conheço bem o bastante as ideias de Juliana para a Sedu. Espero vir a conhecê-las.</p><p>Mas duvido, duvido muito, que ela concorde com a ideia estapafúrdia de que Paulo Freire “deveria ser expulso com um lança-chamas da educação brasileira”. Entrego meu cargo de colunista se eu estiver errado aqui.</p><p>Não há nada em seu currículo, e na educação de Vitória, que grite “antifreireana”. Ao contrário.</p><p>Além de gestora escolar e “formadora de professores”, a futura secretária de Educação foi alfabetizadora e professora “chão de fábrica”, dentro da sala de aula, na Educação de Jovens e Adultos (EJA).</p><p>Freire começou a se destacar, no início dos anos 1960, justamente pelo método que criou visando à alfabetização de adultos de baixíssima renda, uma revolução pedagógica a seu tempo.</p><p>Quem conhece minimamente a rede de educação pública de Vitória (infantil e municipal) sabe que ali estão presentes algumas das premissas fundamentais do pensamento pedagógico de Freire.</p><p>Entre elas, a importância atribuída ao diálogo entre educadores e educandos nas práticas educacionais, o entendimento de que a construção do conhecimento é uma obra compartilhada, a valorização das experiências e saberes que os próprios estudantes aportam de suas vidas para a escola, o repúdio a uma concepção de educação chamada por Freire de “bancária”, na qual os alunos não seriam mais que “depositários” do conhecimento concentrado no professor e por ele transferido (como se o processo de ensino e aprendizagem se resumisse a “transferências” ou “depósitos” de saber do educador aos educandos).</p><p>Não há rechaço ao pensamento crítico, pedra angular do pensamento freireano, tão temido e ferozmente combatido pelo bolsonarismo, mas estímulo a seu desenvolvimento.</p><p>O mesmo vale para a Sedu e seu currículo, ao longo das últimas décadas e, indiscutivelmente, durante o governo Casagrande. Aliás, vale para quase todas as redes de ensino básico no Brasil.</p><p>É difícil, bem difícil, encontrar um professor, pedagogo ou real pesquisador da educação que faça coro a essa ojeriza ao pensamento crítico, vendo fantasmas embaixo da cama, muito menos que queira expurgar as ideias de Freire da nossa educação.</p><p>Mas Paulo Freire não é o tema central desta coluna. Então por que estou falando tanto dele?</p><p>É que, segundo minha percepção, ao escalar Juliana Rohsner para comandar a educação em seu governo, Pazolini dá mais um sinal claro, muito claro, reluzente, no sentido de que tenciona fazer um governo muito pouco (ou nem um pouco) “bolsonarista” no sentido estrito.</p><p>Sinaliza fortemente que, uma vez empossado, afastar-se-á do bolsonarismo – atenção: não do PL, a quem deve muito politicamente... mas do bolsonarismo.</p><p>Aqui, por “bolsonarismo”, estou denominando a ideologia de extrema-direita, radical em muitos aspectos (a exemplo do supracitado), que no Brasil, nos últimos anos, ganhou forma e corpo em Jair Bolsonaro e sua família.</p><p>Em Bolsonaro tal visão de mundo encontrou sua melhor expressão e vocalização, daí o termo “bolsonarismo”, que se confunde com a extrema-direita brasileira atual e para muitos, equivocadamente, passou até a ser tomado por sinônimo de “direita” (uma distorção conceitual empregada pelo próprio bolsonarismo).</p><p>Ora, assim que acabou a eleição, Pazolini acolheu publicamente o resultado da disputa presidencial, diferentemente do próprio Flávio Bolsonaro (PL), seu candidato ao Planalto.</p><p>Questionado por esta coluna, o governador eleito não endossou o discurso de “perseguição política” de Flávio, evitou o assunto “fuga” e tornou a enfatizar seu respeito à vontade popular manifestada por meio das urnas.</p><p>Não comprou o barulho dos bolsonaristas, procurando manter distância da polêmica e da grita pós-eleitoral.</p><p>Na última sexta-feira (27), durante o Pedra Azul Summit 2026 da Rede Gazeta, diante de uma plateia formada principalmente por grandes empresários, Pazolini fez um breve discurso.</p><p>Logo na primeira frase, fez questão de pregar a união: “Qual é o nosso desafio a partir de agora? Primeiro, é unir o Espírito Santo. O processo eleitoral terminou com a proclamação do resultado [...].</p><p>A partir dali, não existem vencedores nem vencidos. O que nós temos que pensar é em políticas públicas, melhoria de vida para os capixabas e, principalmente, melhoria do ambiente de negócios do nosso estado”.</p><p>Três dias depois, em um post no Instagram, citou Gerson Camata como referência a ser seguida por ele como governador. Ora, por que Camata? Por sua incomparável capacidade de agregar e pacificar.</p><p>E voltou a conclamar à união o povo e a classe política capixaba: “Acabou a eleição, começou a gestão. Como Camata, que uniu o Espírito Santo: o processo eleitoral se encerrou em 25 de outubro.</p><p>Agora é hora de pacificar e unir para ter um Estado forte”.</p><p>Ora, “pacificação”, “união” e diálogo com quem pensa diferente são a antítese de Bolsonaro e do pensamento bolsonarista. O governo Bolsonaro (2019-2022) foi tudo, menos pacificador.</p><p>O bolsonarismo sempre se alimentou da controvérsia, do conflito, do embate ruidoso (e raivoso), do confronto direto com adversários e, não raro, da agressão no lugar do debate de ideias.</p><p>Durante os quatro anos de Bolsonaro no poder, dia sim, dia não, o país acordava com a nova polêmica ou crise gerada por uma declaração do presidente, um post saído do gabinete do ódio, um tweet da lavra de Carlos Bolsonaro ou de algum ministro, quando não do próprio mandatário.</p><p>Em abril de 2019, o então ministro da Educação, Abraham Weintraub, declarou que cortaria verbas de três universidades federais por promoverem “balbúrdia”.</p><p>No mesmo mês, Bolsonaro tuitou que o MEC estudava “descentralizar investimentos “em faculdades de filosofia e sociologia (humanas)”. Foi um eufemismo para cortar .</p><p>“O objetivo”, segundo ele, era “focar em áreas que gerem retorno imediato ao contribuinte, como: veterinária, engenharia e medicina”.</p><p>Segundo essa concepção mais que utilitária da educação superior, o ensino de humanidades não era prioritário, por não dar “retorno imediato”.</p>",
-        "fonteNome": "A Gazeta - Política",
-        "fonteUrl": "https://www.agazeta.com.br/colunas/vitor-vogas/dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo-1226",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca.jpg",
+        "resumo": "Texto amplia a participação do governo federal na segurança pública e prevê maior integração entre as polícias de todo o país",
+        "conteudo": "<p>O Congresso promulgará nesta quinta-feira (3/12) a Proposta de Emenda à Constituição (PEC) da Segurança Pública , principal aposta do governo Lula contra o crime organizado.</p><h2>O contexto do cenário político</h2><p>O texto amplia a participação da União no combate a facções e milícias e estabelece mecanismos para parcerias entre forças de todo o país.</p><p>Após a cerimônia, marcada para as 10h no plenário do Senado, a proposta passará a fazer parte da Constituição.</p><p>A sessão será comandada por Davi Alcolumbre (União-AP), que preside a Casa e o Congresso, e deve contar com a presença do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin (PSB).</p><h2>Informações e repercussões do episódio</h2><p>Alckmin chegará à sessão como o escolhido para comandar o futuro Ministério da Segurança Pública, que será criado no quarto mandato de Lula. O petista havia condicionado a criação da pasta à aprovação da PEC.</p><p>Reeleito em outubro, Lula defendia uma participação maior do governo federal no combate a facções e milícias. O argumento do presidente é que esses grupos atuam em diferentes estados e precisam ser enfrentados com ações conjuntas das polícias.</p><p>A proposta foi enviada ao Congresso pelo próprio Palácio do Planalto, mas sofreu mudanças durante as negociações. A versão original dava, por exemplo, ao governo federal a definição da política nacional de segurança.</p><p>Os parlamentares preservaram o poder de estados e municípios de estabelecer suas próprias políticas e planos.</p><p>A PEC também mantém os governadores no comando das polícias estaduais, como já prevê a Constituição.</p><p>A redução da maioridade penal ficou de fora da discussão, em um acordo com lideranças partidárias. Parlamentares decidiram analisar o tema de forma separada. Uma comissão especial da Câmara deverá votar na próxima semana uma proposta para reduzir a maioridade para 16 anos.</p><p>Promulgação da PEC: o Congresso promulgará em 3 de dezembro a PEC da Segurança Pública, proposta que amplia a participação da União no combate ao crime organizado; Mudanças constitucionais: o texto inclui o Sistema Único de Segurança Pública na Constituição, permite a atuação conjunta de polícias e amplia as competências da Polícia Federal e da Polícia Rodoviária Federal; Novas medidas: a PEC estabelece punições mais rígidas para facções e define o repasse de recursos federais.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/brasil/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca",
         "fontesAdicionais": [
           {
-            "nome": "Assembleia Legislativa do ES",
-            "url": "https://www.al.es.gov.br/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "Governo do Estado do ES",
-            "url": "https://www.es.gov.br/"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "No dia 1º de agosto de 2018, a duas semanas do início oficial da campanha daquele ano, falando a empresários na cidade de Vitória, o então deputado federal Jair Bolsonaro anunciou sua prioridade para a educação brasileira: “[Vamos] entrar com um lança-chamas no MEC pra expulsar o Paulo Freire lá de dentro!”."
+            "resposta": "O Congresso promulgará nesta quinta-feira (3/12) a Proposta de Emenda à Constituição (PEC) da Segurança Pública , principal aposta do governo Lula contra o crime organizado. O texto amplia a participação da União no combate a facções e milícias e estabelece mecanismos para parcerias entre forças de todo o país."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em fevereiro de 2023, com o barulho de um lança-confetes, o então prefeito Lorenzo Pazolini inaugurou, no bairro Inhanguetá, periferia de Vitória, a escola municipal de ensino fundamental que leva o nome de Paulo Freire, hoje uma unidade de ensino em tempo integral."
+            "resposta": "Após a cerimônia, marcada para as 10h no plenário do Senado, a proposta passará a fazer parte da Constituição. A sessão será comandada por Davi Alcolumbre (União-AP), que preside a Casa e o Congresso, e deve contar com a presença do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin (PSB)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A poucos quilômetros dali, se você entra no belo pátio do Sesi de Jardim da Penha, considerado uma escola de referência na rede do serviço da indústria, depara com dois dizeres enormes nas paredes internas. São citações de Freire."
+            "resposta": "Alckmin chegará à sessão como o escolhido para comandar o futuro Ministério da Segurança Pública, que será criado no quarto mandato de Lula. O petista havia condicionado a criação da pasta à aprovação da PEC."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Na última terça-feira (1º), o governador eleito anunciou sua secretária estadual de Educação. Será Juliana Rohsner. Pedagoga e doutoranda em Psicologia pela Ufes, a “educadora nota 10” foi secretária de Educação de Vitória nos últimos seis anos, desde que Pazolini chegou à prefeitura (na verdade, já na transição, no fim de 2020)."
+            "resposta": "Reeleito em outubro, Lula defendia uma participação maior do governo federal no combate a facções e milícias. O argumento do presidente é que esses grupos atuam em diferentes estados e precisam ser enfrentados com ações conjuntas das polícias."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Não conheço bem o bastante as ideias de Juliana para a Sedu. Espero vir a conhecê-las. Mas duvido, duvido muito, que ela concorde com a ideia estapafúrdia de que Paulo Freire “deveria ser expulso com um lança-chamas da educação brasileira”. Entrego meu cargo de colunista se eu estiver errado aqui."
+            "resposta": "A proposta foi enviada ao Congresso pelo próprio Palácio do Planalto, mas sofreu mudanças durante as negociações. A versão original dava, por exemplo, ao governo federal a definição da política nacional de segurança. Os parlamentares preservaram o poder de estados e municípios de estabelecer suas próprias políticas e planos."
           }
         ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796258176392_pazolini_e_paulo_freire.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo.jpg",
+        "imagemOriginal": "https://i.metroimg.com/PcHdGWxrprRu2CaEN2qzTB-4D1bfmzOcRuW8DCpdgRg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/design-sem-nome-2026-10-01t102144-114-1.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "089d7a4dcd8624d0",
+      "titulo": "Com pressão de juros, PIB do Brasil está entre piores de emergentes",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-pressao-de-juros-pib-do-brasil-esta-entre-piores-de-emergentes/",
+      "dataFonte": "2026-12-03T07:00:23.000Z",
+      "resumoFonte": "Atividade caiu 0,4% no terceiro trimestre; política monetária restritiva se soma a fatores como preços do petróleo e fatores pontuais",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/ChatGPT-Image-24-de-mar.-de-2026-19_08_54.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
+      "reportagem": {
+        "titulo": "Com pressão de juros, PIB do Brasil está entre piores de emergentes",
+        "slug": "com-pressao-de-juros-pib-do-brasil-esta-entre-piores-de-emergentes",
+        "categoria": "Economia",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/com-pressao-de-juros-pib-do-brasil-esta-entre-piores-de-emergentes.jpg",
+        "resumo": "Atividade caiu 0,4% no terceiro trimestre; política monetária restritiva se soma a fatores como preços do petróleo e fatores pontuais",
+        "conteudo": "<p>O Brasil registrou um dos piores desempenhos econômicos no terceiro trimestre em comparação com pares emergentes e economias mais avançadas.</p><h2>Dados e contexto do setor</h2><p>O PIB (Produto Interno Bruto) no período teve retração de 0,4%, segundo dados do IBGE (Instituto Brasileiro de Geografia e Estatística) publicados nesta quarta-feira (2).</p><p>O desempenho está aquém do México, que mostrou avanço de 0,9% no mesmo corte temporal. Já a África do Sul registrou um avanço de 0,4%, enquanto a Coreia do Sul subiu 3,4%.</p><p>Entre outras economias desenvolvidas, os Estados Unidos e a China também apresentaram crescimento expressivo, de 1,1% e 1,2%, respectivamente.</p><h2>Impactos e informações adicionais</h2><p>Analistas ouvidos pelo CNN Money destacam a pressão dos juros na desaceleração das atividades. Mas a política restritiva do BC (Banco Central) não é o único motivo. Somam-se ao cenário questões como a variação do preço do Petróleo e fatores pontuais, como a Copa do Mundo.</p><p>O economista-chefe do Banco Pine, Cristiano Oliveira, avaliou que a diferença entre os resultados também reflete fatores externos e particularidades regionais.</p><p>O especialista cita o encarecimento dos derivados de petróleo em decorrência da guerra, que elevou custos de insumos e investimentos, além de eventos específicos, como a Copa do Mundo, que podem influenciar a atividade industrial e o consumo.</p><p>Oliveira ressalta, porém, que o desaquecimento brasileiro também está relacionado ao aperto monetário. A política de juros elevados tem contribuído para desacelerar a atividade econômica.</p><p>Na avaliação de Arnaldo Lima, a retração brasileira reflete principalmente os efeitos defasados da política monetária restritiva, com a Selic em 13,75% ao ano, além do elevado endividamento das famílias e da retração dos investimentos.</p><p>O economista destaca que EUA e China contam com motores de crescimento diferentes.</p><p>Enquanto a economia norte-americana é impulsionada pela resiliência do consumo e pelos investimentos em infraestrutura tecnológica, especialmente em inteligência artificial, a chinesa tem encontrado sustentação na indústria de alta tecnologia e nas exportações.</p><p>Já o México pode se beneficiar da integração comercial com os EUA e da resiliência da demanda norte-americana.</p><p>&quot;Há um risco concreto de o Brasil continuar crescendo abaixo de seus pares internacionais em 2027, especialmente se não houver maior coordenação entre as políticas fiscal e monetária, redução dos prêmios de risco e melhora do cenário externo&quot;, afirma Lima.</p><p>O economista também destaca que a desaceleração ocorre em meio à deterioração das perspectivas inflacionárias, o que restringe o espaço para novos cortes na Selic.</p><p>&quot;A ausência de uma agenda crível de consolidação fiscal e a desancoragem das expectativas de inflação aumentam o custo da desinflação em termos de atividade econômica&quot;, explica.</p><p>A perda de dinamismo da economia brasileira também aparece nas perspectivas dos investidores para o próximo ano.</p><p>Estrategistas do JPMorgan reduziram a recomendação das ações brasileiras de overweight para neutra no portfólio de mercados emergentes, segundo relatório divulgado nesta quarta-feira (2).</p><p>O banco avalia que a América Latina pode ter desempenho inferior ao dos demais mercados emergentes em 2027.</p><p>Entre os fatores de risco estão a possibilidade de um Fed (Federal Reserve, banco central dos Estados Unidos) mais restritivo e de fortalecimento do dólar, combinação que tende a pressionar os ativos da região.</p><p>Para o Brasil, os estrategistas destacaram as perspectivas limitadas de crescimento dos lucros das empresas, com projeções de expansão em um dígito, o que justificaria múltiplos de preço sobre lucro abaixo da média.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-pressao-de-juros-pib-do-brasil-esta-entre-piores-de-emergentes/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Brasil registrou um dos piores desempenhos econômicos no terceiro trimestre em comparação com pares emergentes e economias mais avançadas. O PIB (Produto Interno Bruto) no período teve retração de 0,4%, segundo dados do IBGE (Instituto Brasileiro de Geografia e Estatística) publicados nesta quarta-feira (2)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O desempenho está aquém do México, que mostrou avanço de 0,9% no mesmo corte temporal. Já a África do Sul registrou um avanço de 0,4%, enquanto a Coreia do Sul subiu 3,4%."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Entre outras economias desenvolvidas, os Estados Unidos e a China também apresentaram crescimento expressivo, de 1,1% e 1,2%, respectivamente."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Analistas ouvidos pelo CNN Money destacam a pressão dos juros na desaceleração das atividades. Mas a política restritiva do BC (Banco Central) não é o único motivo. Somam-se ao cenário questões como a variação do preço do Petróleo e fatores pontuais, como a Copa do Mundo."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O economista-chefe do Banco Pine, Cristiano Oliveira, avaliou que a diferença entre os resultados também reflete fatores externos e particularidades regionais."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/ChatGPT-Image-24-de-mar.-de-2026-19_08_54.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/com-pressao-de-juros-pib-do-brasil-esta-entre-piores-de-emergentes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a7bf070a4dc4f090",
+      "titulo": "Justiça condena Google a pagar R$ 2 mi por falsos médicos no YouTube",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/justica-condena-google-a-pagar-r-2-mi-por-falsos-medicos-no-youtube/",
+      "dataFonte": "2026-12-03T06:54:02.000Z",
+      "resumoFonte": "Canais usavam personagens de inteligência artificial para divulgar curas sem comprovação científica a idosos",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/predio-da-Google-1200x675.jpg",
+      "descobertaEm": "2026-12-03T07:18:22.283Z"
+    },
+    {
+      "id": "d4b503e92152ec92",
+      "titulo": "Confira os melhores momentos da última rodada do Campeonato Brasileiro",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-da-ultima-rodada-do-campeonato-brasileiro",
+      "dataFonte": "2026-12-03T06:37:13.000Z",
+      "resumoFonte": "O Campeonato Brasileiro terminou nessa quarta-feira (2/12), com os 10 jogos disputados de maneira simultânea",
+      "imagem": "https://i.metroimg.com/7v4rppntYRaugSyBmQPhHXwAJe8i8USnZRKJAj86q1M/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/santos-botafogo-campeonato-brasileiro.jpg",
+      "descobertaEm": "2026-12-03T07:18:22.283Z"
+    },
+    {
+      "id": "a6247da54f9d2f61",
+      "titulo": "Chris Martin, vocalista do Coldplay, faz show beneficente hoje em Belém",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/pop/musica/chris-martin-vocalista-do-coldplay-se-apresenta-em-show-beneficente-hoje/",
+      "dataFonte": "2026-12-03T05:11:23.000Z",
+      "resumoFonte": "Evento em apoio às comunidades quilombolas da Amazônia acontece às 21h, no Theatro da Paz; cantor dá ao público a oportunidade de escolher uma música",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/10/GettyImages-1422686634-e1717517978949.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T05:20:43.125Z",
+      "reportagem": {
+        "titulo": "Chris Martin, vocalista do Coldplay, faz show beneficente hoje em Belém",
+        "slug": "chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem",
+        "categoria": "Cultura",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem.jpg",
+        "resumo": "Evento em apoio às comunidades quilombolas da Amazônia acontece às 21h, no Theatro da Paz; cantor dá ao público a oportunidade de escolher uma música",
+        "conteudo": "<p>O vocalista do Coldplay, Chris Martin, se apresenta nesta quinta-feira (3) no Theatro da Paz, em Belém. O show é beneficente e busca apoiar comunidades quilombolas da Amazônia.</p><h2>As informações principais do assunto</h2><p>Nas redes sociais, Martin deu ao público que vai ao evento a oportunidade de escolher uma música para o repertório.</p><p>&quot;Escreva uma carta contando por que gostaria de ouvir essa canção. Depois, coloque a carta em um envelope fechado, escreva o nome da música e o seu nome na frente, e leve com você para o show&quot;, orientou o vocalista da banda britânica.</p><p>&quot;Obrigado por comprar os ingressos e apoiar o Amazônia Quilombolas&quot;, agradeceu Martin.</p><h2>Contexto e informações complementares</h2><p>A apresentação está marcada para as 21h e também contará com uma participação especial da Amazônia Jazz Band.</p><p>A venda de ingressos começou às 16h desta quarta-feira (2), exclusivamente na bilheteria do teatro. Os valores são de R$ 200 (inteira) e R$ 100 (meia-entrada), com limite de duas entradas por pessoa.</p><p>Segundo o governador do Pará, Helder Barbalho (MDB-PA), a apresentação tem incentivo da secretaria de Cultura do estado. &quot;Chris Martin, seja muito bem-vindo, mais uma vez.</p><p>Você já tocou no Mangueirão , nosso palco do futebol paraense, e agora vai conhecer o palco da nossa cultura, o nosso Theatro da Paz&quot;, afirmou.</p><p>Em novembro do ano passado, Martin cantou ao lado de Seu Jorge no palco do Global Citizen Festival , um festival de música e ativismo realizado no estádio Mangueirão, com foco na proteção da Amazônia e de seus povos.</p><p>O britânico cantou um dos maiores sucessos do artista brasileiro: &quot;Amiga da Minha Mulher&quot;.</p><p>Chris Martin, do Coldplay, é visto ao andar pelas ruas de Belém</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/pop/musica/chris-martin-vocalista-do-coldplay-se-apresenta-em-show-beneficente-hoje/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O vocalista do Coldplay, Chris Martin, se apresenta nesta quinta-feira (3) no Theatro da Paz, em Belém. O show é beneficente e busca apoiar comunidades quilombolas da Amazônia."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Nas redes sociais, Martin deu ao público que vai ao evento a oportunidade de escolher uma música para o repertório."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"Escreva uma carta contando por que gostaria de ouvir essa canção. Depois, coloque a carta em um envelope fechado, escreva o nome da música e o seu nome na frente, e leve com você para o show\", orientou o vocalista da banda britânica."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Obrigado por comprar os ingressos e apoiar o Amazônia Quilombolas\", agradeceu Martin."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A apresentação está marcada para as 21h e também contará com uma participação especial da Amazônia Jazz Band."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/10/GettyImages-1422686634-e1717517978949.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -177,110 +324,206 @@
       }
     },
     {
-      "id": "df785d7527a9dd9e",
-      "titulo": "Renato Gaúcho se emociona após salvar o Grêmio do rebaixamento",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/renato-gaucho-se-emociona-apos-salvar-o-gremio-do-rebaixamento",
-      "dataFonte": "2026-12-03T03:36:49.000Z",
-      "resumoFonte": "O Grêmio garantiu a permanência na Série A do Campeonato Brasileiro nesta quarta-feira (2/12), após vencer o Mirassol por 1 x 0, na Arena",
-      "imagem": "https://i.metroimg.com/zV24Kx4f8y9YeZZ7HoWmgmSP7pSnEQjY4fwxT91FFFw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/renato-gaucho-gremio.jpg",
-      "descobertaEm": "2026-12-03T04:18:20.111Z"
-    },
-    {
-      "id": "465cab51f1932082",
-      "titulo": "Congresso promulga PEC da Segurança nesta quinta; Alckmin cuidará da área em novo ministério de Lula",
+      "id": "62cb6f2bb5ff6f9e",
+      "titulo": "Políticos em reguladoras afastam investimentos, diz ex-presidente da Anac",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
-      "dataFonte": "2026-12-03T03:00:00.000Z",
-      "resumoFonte": "O Congresso Nacional vai promulgar a Proposta de Emenda à Constituição (PEC) da Segurança Pública nesta quinta-feira (3). O presidente do Senado Federal, Davi Alcolumbre (União Brasil-AP), definiu a data de promulgação um dia após o presidente da República, Luiz Inácio Lula da Silva (PT), anunciar que seu vice, Geraldo Alckmin, vai chefiar o futuro…",
-      "imagem": "https://s2-g1.glbimg.com/FUmcdDnveKDxMYPGQpiS7Mn45v4=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/m/fUf7DLQtmw4dEtsJpI8g/55636397098-e58745195c-k.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "a6247da54f9d2f61",
-      "titulo": "Chris Martin, vocalista do Coldplay, faz show beneficente hoje em Belém",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/pop/musica/chris-martin-vocalista-do-coldplay-se-apresenta-em-show-beneficente-hoje/",
-      "dataFonte": "2026-12-03T05:11:23.000Z",
-      "resumoFonte": "Evento em apoio às comunidades quilombolas da Amazônia acontece às 21h, no Theatro da Paz; cantor dá ao público a oportunidade de escolher uma música",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/10/GettyImages-1422686634-e1717517978949.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T05:20:43.125Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/politicos-em-reguladoras-afastam-investimentos-diz-ex-presidente-da-anac/",
+      "dataFonte": "2026-12-03T06:57:06.000Z",
+      "resumoFonte": "Senado adia votação de projeto que flexibiliza indicações a agências reguladoras; em entrevista ao WW, Marcelo Guaranys alerta para riscos à credibilidade e aos investimentos",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/plenario_do_senado.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
       "reportagem": {
-        "titulo": "Chris Martin, vocalista do Coldplay, faz show beneficente hoje em Belém",
-        "slug": "chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem",
-        "categoria": "Cultura",
+        "titulo": "Políticos em reguladoras afastam investimentos, diz ex-presidente da Anac",
+        "slug": "politicos-em-reguladoras-afastam-investimentos-diz-ex-presidente-da-anac",
+        "categoria": "Política Nacional",
         "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem.jpg",
-        "resumo": "Evento em apoio às comunidades quilombolas da Amazônia acontece às 21h, no Theatro da Paz; cantor dá ao público a oportunidade de escolher uma música",
-        "conteudo": "<p>O vocalista do Coldplay, Chris Martin, se apresenta nesta quinta-feira (3) no Theatro da Paz, em Belém. O show é beneficente e busca apoiar comunidades quilombolas da Amazônia.</p><h2>As informações principais do assunto</h2><p>Nas redes sociais, Martin deu ao público que vai ao evento a oportunidade de escolher uma música para o repertório.</p><p>&quot;Escreva uma carta contando por que gostaria de ouvir essa canção. Depois, coloque a carta em um envelope fechado, escreva o nome da música e o seu nome na frente, e leve com você para o show&quot;, orientou o vocalista da banda britânica.</p><p>&quot;Obrigado por comprar os ingressos e apoiar o Amazônia Quilombolas&quot;, agradeceu Martin.</p><h2>Contexto e informações complementares</h2><p>A apresentação está marcada para as 21h e também contará com uma participação especial da Amazônia Jazz Band.</p><p>A venda de ingressos começou às 16h desta quarta-feira (2), exclusivamente na bilheteria do teatro. Os valores são de R$ 200 (inteira) e R$ 100 (meia-entrada), com limite de duas entradas por pessoa.</p><p>Segundo o governador do Pará, Helder Barbalho (MDB-PA), a apresentação tem incentivo da secretaria de Cultura do estado. &quot;Chris Martin, seja muito bem-vindo, mais uma vez.</p><p>Você já tocou no Mangueirão , nosso palco do futebol paraense, e agora vai conhecer o palco da nossa cultura, o nosso Theatro da Paz&quot;, afirmou.</p><p>Em novembro do ano passado, Martin cantou ao lado de Seu Jorge no palco do Global Citizen Festival , um festival de música e ativismo realizado no estádio Mangueirão, com foco na proteção da Amazônia e de seus povos.</p><p>O britânico cantou um dos maiores sucessos do artista brasileiro: &quot;Amiga da Minha Mulher&quot;.</p><p>Chris Martin, do Coldplay, é visto ao andar pelas ruas de Belém</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/pop/musica/chris-martin-vocalista-do-coldplay-se-apresenta-em-show-beneficente-hoje/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/politicos-em-reguladoras-afastam-investimentos-diz-ex-presidente-da-anac.jpg",
+        "resumo": "Senado adia votação de projeto que flexibiliza indicações a agências reguladoras; em entrevista ao WW, Marcelo Guaranys alerta para riscos à credibilidade e aos investimentos",
+        "conteudo": "<p>O Senado adiou para quinta-feira (3) a votação do projeto que flexibiliza as regras para indicações às diretorias de agências reguladoras.</p><h2>O contexto do cenário político</h2><p>A medida gerou críticas de especialistas, que alertam para possíveis impactos negativos sobre a credibilidade desses órgãos e sobre o ambiente de negócios no país.</p><p>Em entrevista ao WW desta quarta-feira (2), Marcelo Guaranys , sócio do Demarest Advogados e ex-presidente da Agência Nacional de Aviação Civil (Anac), avaliou que a proposta representa um retrocesso em relação às boas práticas de governança.</p><p>&quot;É uma questão econômica. As agências reguladoras foram criadas para dar estabilidade para as regras em setores que requerem grande volume de investimento, que demora muito tempo para você pegar o retorno&quot;, afirmou.</p><h2>Informações e repercussões do episódio</h2><p>Segundo ele, é fundamental que os investidores tenham a garantia de que as normas serão administradas por profissionais técnicos , sem interferência de critérios políticos.</p><p>O especialista ressaltou que a sinalização de uma maior presença de políticos nas agências , em detrimento de quadros técnicos, compromete diretamente a confiança do mercado. &quot;Isso atrapalha a credibilidade e afasta investimentos&quot;, declarou Guaranys.</p><p>Ele acrescentou que, diante desse cenário, os investidores tendem a ser mais cautelosos antes de alocar recursos no país. &quot;Essa medida para estar um pouco na contra-mão disso&quot;, ressaltou.</p><p>A avaliação foi compartilhada pela analista de Economia Thais Herédia, que classificou a proposta como completamente contrária às boas práticas .</p><p>Herédia argumentou que a discussão em torno da Lei das Estatais surgiu em um contexto de pós-Lava Jato, e que há quem defenda a flexibilização sob o argumento de que as regras anteriores foram excessivamente rígidas e chegaram a criminalizar a atividade política.</p><p>No entanto, ela ponderou que o problema reside na forma como o Brasil funciona na prática , usando como exemplo a questão das emendas parlamentares.</p><p>&quot;O Brasil não consegue rastrear, não consegue ter transparência, não consegue saber de onde sai o dinheiro e para onde vai o dinheiro&quot;, afirmou.</p><p>Para a analista, a política não dedicou tempo suficiente para compreender o real papel das agências reguladoras , preferindo enxergá-las como &quot;cabide de emprego&quot; e espaço para distribuição de cargos.</p><p>Herédia também criticou a comparação feita pelo senador Jaques Wagner (PT-BA) , que chamou a medida de &quot;um 13 de maio, dia da libertação&quot;. &quot;Isso é uma ofensa aos escravizados , como se houvesse qualquer dimensão parecida.&quot;</p><p>Políticos em agências reguladoras afastam investimentos, diz ex-presidente da Anac | WW</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/politicos-em-reguladoras-afastam-investimentos-diz-ex-presidente-da-anac/",
         "fontesAdicionais": [
           {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O vocalista do Coldplay, Chris Martin, se apresenta nesta quinta-feira (3) no Theatro da Paz, em Belém. O show é beneficente e busca apoiar comunidades quilombolas da Amazônia."
+            "resposta": "O Senado adiou para quinta-feira (3) a votação do projeto que flexibiliza as regras para indicações às diretorias de agências reguladoras. A medida gerou críticas de especialistas, que alertam para possíveis impactos negativos sobre a credibilidade desses órgãos e sobre o ambiente de negócios no país."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Nas redes sociais, Martin deu ao público que vai ao evento a oportunidade de escolher uma música para o repertório."
+            "resposta": "Em entrevista ao WW desta quarta-feira (2), Marcelo Guaranys , sócio do Demarest Advogados e ex-presidente da Agência Nacional de Aviação Civil (Anac), avaliou que a proposta representa um retrocesso em relação às boas práticas de governança."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"Escreva uma carta contando por que gostaria de ouvir essa canção. Depois, coloque a carta em um envelope fechado, escreva o nome da música e o seu nome na frente, e leve com você para o show\", orientou o vocalista da banda britânica."
+            "resposta": "\"É uma questão econômica. As agências reguladoras foram criadas para dar estabilidade para as regras em setores que requerem grande volume de investimento, que demora muito tempo para você pegar o retorno\", afirmou."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "\"Obrigado por comprar os ingressos e apoiar o Amazônia Quilombolas\", agradeceu Martin."
+            "resposta": "Segundo ele, é fundamental que os investidores tenham a garantia de que as normas serão administradas por profissionais técnicos , sem interferência de critérios políticos."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A apresentação está marcada para as 21h e também contará com uma participação especial da Amazônia Jazz Band."
+            "resposta": "O especialista ressaltou que a sinalização de uma maior presença de políticos nas agências , em detrimento de quadros técnicos, compromete diretamente a confiança do mercado. \"Isso atrapalha a credibilidade e afasta investimentos\", declarou Guaranys."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/10/GettyImages-1422686634-e1717517978949.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/chris-martin-vocalista-do-coldplay-faz-show-beneficente-hoje-em-belem.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/plenario_do_senado.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/politicos-em-reguladoras-afastam-investimentos-diz-ex-presidente-da-anac.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "717a3e866c1b36a3",
-      "titulo": "Prazo para entrega da justificativa de falta no primeiro turno das eleições se encerra nesta quinta (3)",
+      "id": "72079be3bf5de799",
+      "titulo": "Com Lula, Congresso promulga PEC da Segurança Pública nesta quinta-feira",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira/",
+      "dataFonte": "2026-12-03T06:45:35.000Z",
+      "resumoFonte": "Presidente e vice, Geraldo Alckmin, que será ministro da Segurança Pública, irão à cerimônia legislativa; petista havia condicionado criação da pasta à aprovação definitiva da proposta pelo Parlamento",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/senado-federal_c79b93.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
+      "reportagem": {
+        "titulo": "Com Lula, Congresso promulga PEC da Segurança Pública nesta quinta-feira",
+        "slug": "com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira",
+        "categoria": "Política Nacional",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira.jpg",
+        "resumo": "Presidente e vice, Geraldo Alckmin, que será ministro da Segurança Pública, irão à cerimônia legislativa; petista havia condicionado criação da pasta à aprovação definitiva da proposta pelo Parlamento",
+        "conteudo": "<p>O Congresso Nacional realiza, na manhã desta quinta-feira (3), uma sessão voltada à promulgação da PEC (Proposta de Emenda à Constituição) da Segurança Pública. O presidente Luiz Inácio Lula da Silva (PT) e o vice-presidente Geraldo Alckmin (PSB) participam da cerimônia.</p><h2>O contexto do cenário político</h2><p>Alckmin vai comandar o novo Ministério da Segurança Pública . Ele foi anunciado pelo Palácio do Planalto ao posto na última segunda-feira (30). Lula havia condicionado a criação da pasta à aprovação definitiva da PEC pelo Legislativo.</p><p>O novo ministério deve absorver áreas hoje ligadas à Justiça, como a PF (Polícia Federal), a PRF (Polícia Rodoviária Federal), a Polícia Penal Federal e a Força Nacional. Segundo o governo, o foco será a atuação coordenada contra o crime organizado, as facções e as milícias.</p><p>O texto insere na Constituição o Susp (Sistema Único de Segurança Pública) e prevê a integração entre União, estados, Distrito Federal e municípios, com forças-tarefa, compartilhamento de informações e financiamento contínuo para o setor.</p><h2>Detalhes e consequências do caso</h2><p>A promulgação da PEC ocorre após um relatório do TCU (Tribunal de Contas da União) classificar a coordenação e a efetividade da Política Nacional de Segurança Pública e Defesa Social como um dos gargalos mais sensíveis do Estado brasileiro .</p><p>O relatório aponta que a atuação federal na área sofre com a falta de avaliação sistemática de resultados, falhas na articulação entre a União e os governos estaduais e demora na integração de dados policiais em todo o país.</p><p>De acordo com os auditores do tribunal, o Sinesp (Sistema Nacional de Informações de Segurança Pública) ainda não recebe os boletins de ocorrência de diversos estados, o que prejudica o enfrentamento às facções criminosas e impede o governo federal de saber, com precisão, quantos homicídios são efetivamente solucionados pelas polícias.</p><p>O cenário apresentado pelo TCU dimensiona o tamanho do desafio que Alckmin assumirá na Esplanada dos Ministérios no próximo ano.</p><p>O desequilíbrio federativo e financeiro é outro ponto mencionado na análise de riscos do TCU.</p><p>Com base no Anuário Brasileiro de Segurança Pública de 2026, o tribunal afirma que os gastos públicos dos três níveis de governo na área somaram R$ 163,1 bilhões em 2025, ano em que o Brasil registrou 40.775 mortes violentas intencionais, o equivalente a 19,1 mortes por 100 mil habitantes.</p><p>Desse montante financeiro, a União respondeu por cerca de R$ 18,1 bilhões, ou 9,42% da despesa pública total do setor, enquanto os estados arcaram com 83,17% dos custos.</p><p>Para o TCU, o baixo peso relativo das transferências federais frente aos orçamentos estaduais limita o poder da União de induzir políticas locais, problema agravado por entraves na execução e na prestação de contas do Fundo Nacional de Segurança Pública.</p><p>Segundo os auditores, essas dificuldades resultam em retenção de verbas ou em repasses fragmentados que não se convertem no fortalecimento das investigações nem na proteção de territórios com altos índices de violência.</p><p>O relatório alerta ainda que a capacidade financeira estimada das redes criminosas no país, calculada em R$ 348 bilhões ao ano, supera em 2,4 vezes todo o investimento público feito em segurança.</p><p>O tribunal ressalta, ainda, a falta de sintonia entre Brasília e os estados na estruturação dos comitês internos para debater a segurança pública.</p><p>O TCU apontou que a câmara técnica responsável por acompanhar o plano nacional só foi designada em outubro de 2025, quase quatro anos após sua criação, realizando sua primeira reunião apenas em janeiro de 2026.</p><p>Além disso, oficinas de revisão do plano reuniram 42 participantes, todos vinculados ao governo federal, sem representação estadual.</p><p>Para reverter esse quadro, o plenário do TCU determinou que o Ministério da Justiça e Segurança Pública revise as “metas mal formuladas” em conjunto com os estados e o Distrito Federal, definindo prazos objetivos e realizando avaliações anuais de desempenho.</p><p>Plenário do Senado Federal durante sessão deliberativa ordinária</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Congresso Nacional realiza, na manhã desta quinta-feira (3), uma sessão voltada à promulgação da PEC (Proposta de Emenda à Constituição) da Segurança Pública. O presidente Luiz Inácio Lula da Silva (PT) e o vice-presidente Geraldo Alckmin (PSB) participam da cerimônia."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Alckmin vai comandar o novo Ministério da Segurança Pública . Ele foi anunciado pelo Palácio do Planalto ao posto na última segunda-feira (30). Lula havia condicionado a criação da pasta à aprovação definitiva da PEC pelo Legislativo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O novo ministério deve absorver áreas hoje ligadas à Justiça, como a PF (Polícia Federal), a PRF (Polícia Rodoviária Federal), a Polícia Penal Federal e a Força Nacional. Segundo o governo, o foco será a atuação coordenada contra o crime organizado, as facções e as milícias."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O texto insere na Constituição o Susp (Sistema Único de Segurança Pública) e prevê a integração entre União, estados, Distrito Federal e municípios, com forças-tarefa, compartilhamento de informações e financiamento contínuo para o setor."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A promulgação da PEC ocorre após um relatório do TCU (Tribunal de Contas da União) classificar a coordenação e a efetividade da Política Nacional de Segurança Pública e Defesa Social como um dos gargalos mais sensíveis do Estado brasileiro ."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/senado-federal_c79b93.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7eb9b1dbf8303843",
+      "titulo": "Medidas fiscais: governo espera aprovar PEC neste ano",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Correio Braziliense - Política",
+      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7548323-medidas-fiscais-governo-espera-aprovar-pec-neste-ano.html",
+      "dataFonte": "2026-12-03T03:55:00.000Z",
+      "resumoFonte": "Trabuco inicia transição no Ministério da Fazenda, e atual titular da pasta, Dario Durigan, diz que expectativa é de ver apreciada pelo Congresso, ainda em 2026, a proposta com ações para equilibrar as contas públicas e controlar a dívida",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_afp--20261202--d9bd6c8--v1--midres--brazileconomybanking-68354791.jpg",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
+      "reportagem": {
+        "titulo": "Medidas fiscais: governo espera aprovar PEC neste ano",
+        "slug": "medidas-fiscais-governo-espera-aprovar-pec-neste-ano",
+        "categoria": "Política Nacional",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/medidas-fiscais-governo-espera-aprovar-pec-neste-ano.jpg",
+        "resumo": "Trabuco inicia transição no Ministério da Fazenda, e atual titular da pasta, Dario Durigan, diz que expectativa é de ver apreciada pelo Congresso, ainda em 2026, a proposta com ações para equilibrar as contas públicas e controlar a dívida",
+        "conteudo": "<p>As próximas medidas para a agenda fiscal do quarto mandato foram discutidas, nessa quarta-feira, no Palácio do Planalto, pelo presidente Luiz Inácio Lula da Silva com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e com o atual titular da pasta, Dario Durigan.</p><h2>O contexto do cenário político</h2><p>A expectativa é de que ações para equilibrar as contas públicas e controlar a dívida sejam apresentadas ainda este mês ao Congresso por meio de uma proposta de emenda à Constituição (PEC).</p><p>Trabuco também esteve na Fazenda para iniciar a transição, em um encontro com Durigan que começou com um almoço.</p><p>Antes da reunião entre os dois, em conversa com jornalistas, o atual titular da pasta afirmou que todas as medidas que forem anunciadas nos próximo dias passarão necessariamente pelo aval do sucessor, que toma posse apenas em janeiro.</p><h2>Informações e repercussões do episódio</h2><p>Fique por dentro das notícias que importam para você!</p><p>&quot;Todas as decisões daqui da Fazenda, de agora até o fim do ano, serão compartilhadas entre mim e o próprio ministro Trabuco.</p><p>A PEC não é uma PEC para este ano, é uma PEC para os próximos anos. é justo e natural que o futuro ministro Trabuco participe&quot;, argumentou Durigan, na portaria do ministério.</p><p>Antes do almoço com Trabuco, ele ainda teve uma reunião com o presidente do Senado, Davi Alcolumbre (União-AP), para discutir as possíveis novas medidas que podem ser apresentadas.</p><p>Segundo o ministro da Fazenda, a nova proposta pode ser apresentada ainda hoje, a depender da aprovação do presidente da República.</p><p>&quot;Como não tem decisão final do presidente, a gente ainda vai conversar com ele, provavelmente entre hoje (essa quarta-feira) e amanhã (esta quinta-feira), para que essa decisão seja encaminhada ao Congresso a tempo de ter uma deliberação este ano&quot;, disse.</p><p>As medidas de ajuste fiscal ocorrem em meio a uma desaceleração da economia brasileira, impulsionada pela política monetária restritiva adotada pelo Banco Central para controlar a inflação.</p><p>Como o efeito dos juros é defasado, a atividade econômica sente os efeitos dos meses em que a taxa Selic atingiu o maior percentual (15% ao ano) em mais de duas décadas.</p><p>Nessa quarta-feira, o Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou o resultado do Produto Interno Bruto (PIB) do terceiro trimestre, que registrou uma queda de 0,4% &amp;mdash; o primeiro resultado negativo desde 2021.</p><p>Na base governista, há quem discorde das ações de Lula e do ministro do Planejamento e Orçamento (MPO), Bruno Moretti, de ajuste fiscal, que foram aprovadas e sancionadas como lei complementar no mês passado.</p><p>O deputado federal Lindbergh Farias (PT-RJ), por exemplo, voltou a criticar essa política, em vídeo publicado nas redes sociais.</p><p>O parlamentar defendeu a adoção de um plano nacional de desenvolvimento, com ampliação dos investimentos públicos, para evitar que a economia entre em recessão.</p><p>Para Lindbergh, o resultado da atividade econômica divulgado nessa quarta-feira reforça a necessidade de rever a condução da política econômica. O petista argumentou que, diante da desaceleração, o governo não deveria priorizar medidas de contenção de gastos.</p><p>&quot;Não é hora de ter ajuste fiscal, é hora de ter um plano de desenvolvimento nacional, é hora de fazer política fiscal anticíclica&quot;, enfatizou. Também defendeu que os investimentos sejam retirados das regras fiscais.</p><p>&quot;Não vamos brincar com fogo&quot;, alertou. Na avaliação do deputado, a queda dos investimentos e do consumo das famílias já indicava um enfraquecimento da atividade econômica.</p><p>Para o analista econômico Felipe Sant&#39;Anna, especialista da Axia Investing, Trabuco terá que tomar cuidado com um possível &quot;fogo amigo&quot; dentro do próprio governo. &quot;Ele não tem por que se desgastar.</p><p>Então, de fato, se existir uma pressão, ele, com muito menos dificuldade, talvez, do que o (Joaquim) Levy, do que o próprio (Henrique) Meirelles, ele entrega o cargo&quot;, acredita.</p><p>Sant&#39;Anna lembra que o presidente deu &quot;carta branca&quot; para Trabuco atuar na Fazenda, mas se diz cético com os limites que esse cheque em branco teria no futuro, após o que ele chama de &quot;lua de mel&quot; com o mercado financeiro.</p><p>&quot;Enquanto estiver em lua de mel, vivendo de &#39;amores&#39;, tudo está bem. O mercado vai reagir positivamente.</p><p>Agora, se o livro não for o que está na capa, aí a gente já teve uma experiência da semana passada: é dólar acima de R$ 6, é bolsa em queda livre e fuga de capital estrangeiro.&quot;</p><p>Já o professor de economia Benito Salomão, da Universidade Federal de Uberlândia (UFU), não vê com Trabuco nenhum sinal de mudança na política econômica do governo Lula 4 em relação ao que foi o terceiro mandato, apesar das novas sinalizações ao mercado.</p><p>Como o próprio futuro ministro já destacou, devem ser mantidas as políticas sociais e as regras fiscais aprovadas em 2023.</p><p>&quot;Acredito que não vai ser um crescimento (de despesas) muito forte, mas também não vai ser um teto rígido como o antigo teto de gastos públicos&quot;, ressalta Salomão.</p><p>Saiba Mais Política Polêmica sobre nomeações em agências reguladoras adia votação no Senado Política Senado aprova PEC que amplia autonomia do DF na segurança pública Política Lula e Alckmin devem participar da promulgação da PEC da Segurança Política Dino determina prisão de dois investigados por desvio de emendas da saúde no RS Política Senado aprova restrição a ultraprocessados nas cantinas escolares</p><p>Repórter especializado em Economia no Correio Braziliense desde 2024, acompanha o cenário macroeconômico de Brasília e o mercado financeiro. Apaixonado por livros e boas histórias.</p>",
+        "fonteNome": "Correio Braziliense - Política",
+        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7548323-medidas-fiscais-governo-espera-aprovar-pec-neste-ano.html",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "As próximas medidas para a agenda fiscal do quarto mandato foram discutidas, nessa quarta-feira, no Palácio do Planalto, pelo presidente Luiz Inácio Lula da Silva com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e com o atual titular da pasta, Dario Durigan."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Trabuco também esteve na Fazenda para iniciar a transição, em um encontro com Durigan que começou com um almoço. Antes da reunião entre os dois, em conversa com jornalistas, o atual titular da pasta afirmou que todas as medidas que forem anunciadas nos próximo dias passarão necessariamente pelo aval do sucessor, que toma posse apenas em janeiro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Fique por dentro das notícias que importam para você!"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Todas as decisões daqui da Fazenda, de agora até o fim do ano, serão compartilhadas entre mim e o próprio ministro Trabuco. A PEC não é uma PEC para este ano, é uma PEC para os próximos anos. é justo e natural que o futuro ministro Trabuco participe\", argumentou Durigan, na portaria do ministério."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Antes do almoço com Trabuco, ele ainda teve uma reunião com o presidente do Senado, Davi Alcolumbre (União-AP), para discutir as possíveis novas medidas que podem ser apresentadas."
+          }
+        ],
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_afp--20261202--d9bd6c8--v1--midres--brazileconomybanking-68354791.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/medidas-fiscais-governo-espera-aprovar-pec-neste-ano.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f09f934c45612071",
+      "titulo": "Advogado da Nvidia contradiz CEO em depoimento no Congresso dos EUA",
       "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "CBN - Política",
-      "urlFonte": "https://cbn.globo.com/politica/noticia/2026/12/03/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nesta-quinta-3.ghtml",
-      "dataFonte": "2026-12-03T03:00:01.024Z",
-      "resumoFonte": "Procedimento obrigatório pode ser realizado pelo celular via aplicativo e-Título e deve estar acompanhado de documentos que comprovem o motivo da ausência",
-      "imagem": "https://s2-cbn.glbimg.com/guWToBpPcClab2gdeOLN-qhM6OA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/P/o/eOa8cdTaWxyQvxAYZHwg/img-1368df.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua/",
+      "dataFonte": "2026-12-03T06:52:56.000Z",
+      "resumoFonte": "Parlamentares apontam divergências sobre o caso extraconjugal do CEO e questionam controles da empresa para evitar o envio ilegal de chips à China",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-02T140541Z_1_LOP278002122026RP1_RTRMADP_BASEIMAGE-960X540_NVIDIA-CEO-LAWYER-ARRIVAL.jpg?w=960&h=540&crop=1",
+      "descobertaEm": "2026-12-03T07:18:22.283Z",
       "reportagem": {
-        "titulo": "Prazo para entrega da justificativa de falta no primeiro turno das eleições se encerra nesta quinta (3)",
-        "slug": "prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes",
+        "titulo": "Advogado da Nvidia contradiz CEO em depoimento no Congresso dos EUA",
+        "slug": "advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua",
         "categoria": "Tecnologia",
         "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes.jpg",
-        "resumo": "Procedimento obrigatório pode ser realizado pelo celular via aplicativo e-Título e deve estar acompanhado de documentos que comprovem o motivo da ausência",
-        "conteudo": "<p>Os eleitores que não compareceram às urnas eletrônicas no primeiro turno das eleições deste ano, realizado no dia 04 de outubro, terão até esta quinta-feira (3) para efetuar a justificativa da ausência .</p><h2>Dados e contexto do setor</h2><p>Esse é um procedimento obrigatório para todos os brasileiros aptos a votar — que compreende o grupo de pessoas alfabetizadas maiores de 18 e menores de 70 anos —, e não efetuá-lo dentro do prazo estabelecido coloca o eleitor em débito com a Justiça Eleitoral.</p><p>A justificativa pode ser efetuada pelo aplicativo e-Título (disponível para celulares Android e iOS), pelo Autoatendimento Eleitoral – Título Net (serviço que pode ser acessado nos sites da Justiça Eleitoral) ou presencialmente em qualquer cartório eleitoral, respeitando o prazo estabelecido.</p><p>Após a votação, o eleitor deverá anexar ao requerimento de justificativa documentos que comprovem o motivo da ausência.</p><h2>Detalhes e consequências do caso</h2><p>Segundo o Tribunal Superior Eleitoral (TSE), a documentação será analisada pela autoridade judiciária da zona eleitoral responsável pelo título.</p><p>Se o pedido for aceito, a justificativa será registrada no histórico do título eleitoral. Caso contrário, o eleitor deverá pagar multa estipulada no valor de R$ 3,51 por turno em que não compareceu .</p><p>A obrigatoriedade da justificativa não se aplica aos grupos cujo voto é facultativo — analfabetos, jovens entre 16 e 17 anos e pessoas acima dos 70 anos.</p><p>Além deles, pessoas com direitos políticos suspensos ou cuja deficiência impeça o exercício do voto também não precisam justificar a ausência nas eleições.</p><p>Título pode ser cancelado em caso de irregularidade</p><p>Caso o eleitor não compareça ao seu local de votação em qualquer um dos turnos e não apresente a justificativa, essa ausência ficará registrada na Justiça Eleitoral, gerando a necessidade de pagamento da multa eleitoral.</p><p>O TSE assegura que os eleitores podem justificar as suas faltas quantas vezes forem preciso. Porém, a ausência em três eleições seguidas sem a apresentação de justificativas ou sem o pagamento das multas pode resultar no cancelamento do título de eleitor .</p><p>No primeiro turno deste ano, 33,4 milhões de brasileiros deixaram de comparecer às urnas, o equivalente a 21,08% do eleitorado.</p><p>Entre os brasileiros que vivem no exterior, o índice de abstenção também foi expressivo: dos 916.534 eleitores aptos a votar, 574.345 não exerceram o direito ao voto, o que corresponde a 62,67% do total.</p><p>O TSE ainda assegura que o eleitor tem até 60 dias após cada turno para justificar a ausência, uma vez que a Justiça Eleitoral considera cada etapa da votação um pleito independente.</p><p>Assim, quem deixou de comparecer ao primeiro e ao segundo turnos deste ano deverá apresentar duas justificativas, uma para cada ausência.</p><p>O prazo para regularizar a situação em relação ao segundo turno termina no dia 8 de janeiro .</p><p>Câmara pode votar projeto do mercado das big techs nesta semana</p><p>Justiça penhora R$ 1,5 milhão da OAS ao espólio de Marisa Letícia após venda de tríplex</p><p>Ex-primeira-dama do Paraguai é acusada de enriquecimento ilícito e lavagem de dinheiro em caso do Ueno Bank</p><p>Alcolumbre diz ter feito acordo com Lula para deixar indicação ao STF para 2027</p><p>Vista coletiva adia votação de maioridade penal a partir dos 16 anos</p>",
-        "fonteNome": "CBN - Política",
-        "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/03/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nesta-quinta-3.ghtml",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua.jpg",
+        "resumo": "Parlamentares apontam divergências sobre o caso extraconjugal do CEO e questionam controles da empresa para evitar o envio ilegal de chips à China",
+        "conteudo": "<p>Os parlamentares republicanos que questionaram a portas fechadas o diretor jurídico da Nvidia, Tim Teter, na quarta-feira (2), disseram que ele foi direto em suas respostas — em forte contraste com o depoimento do CEO da empresa, Jensen Huang, que compareceu ao Congresso um dia antes.</p><h2>Dados e contexto do setor</h2><p>O presidente do Comitê de Relações Exteriores da Câmara, Brian Mast, e o presidente do Comitê Seleto sobre a China da Câmara, John Moolenaar, saíram da entrevista com Teter, que durou mais de nove horas, afirmando que as respostas dele contradisseram &quot;absolutamente&quot; as declarações de Huang de que não tinha conhecimento de determinados acontecimentos.</p><p>&quot;Há vários pontos em que considero muito claro que a resposta &#39;não sei&#39; ou &#39;não me lembro&#39; não deveria ter sido dada pelo CEO da empresa&quot;, disse Mast.</p><p>As respostas mais detalhadas de Teter, no entanto, ainda deixaram os parlamentares preocupados com a aparente falta de percepção da empresa sobre os riscos à segurança nacional decorrentes do contrabando de chips para a China.</p><h2>Impactos e informações adicionais</h2><p>Mast afirmou que o depoimento de Teter mostrou que a empresa não tinha clareza sobre quem eram, de fato, seus clientes e demonstrava uma &quot;falta de compreensão&quot; sobre os perigos representados pela inteligência chinesa.</p><p>&quot;Ele descreveu os procedimentos como verificações rigorosas&quot;, disse Mast. &quot;Mas acho que saio de hoje com a conclusão de que foi o oposto de rigoroso — provavelmente eram verificações suficientes para uma empresa de videogames que fabrica chips, não para uma companhia que vende chips capazes de afetar a segurança nacional.&quot;</p><p>As entrevistas reservadas desta semana são apenas o início de uma onda de escrutínio no Congresso dos EUA sobre a Nvidia e Huang, após o afastamento e a recondução do executivo ao cargo de CEO em meio à repercussão de seu relacionamento extraconjugal com uma empresária suspeita de ter ligações com a inteligência chinesa.</p><p>Teter negou ter conhecimento prévio do caso de Huang com Alice Huang, executiva da Megaspeed, empresa sediada em Singapura que está sob investigação por suposto contrabando de chips avançados da Nvidia para companhias ligadas ao governo chinês.</p><p>&quot;Ele afirmou que não sabia, que leu sobre o caso e só então tomou conhecimento&quot;, disse Moolenaar a jornalistas.</p><p>É preciso haver &quot;uma conciliação&quot;, afirmou Moolenaar, &quot;entre a versão de Jensen Huang sobre quando soube da Megaspeed e o que Tim Teter nos contou&quot;.</p><p>O deputado Gregory Meeks , principal representante democrata no Comitê de Relações Exteriores da Câmara e que participou da entrevista transcrita de quarta-feira, também apontou divergências entre os dois depoimentos.</p><p>Segundo ele, Huang afirmou que Teter era responsável pela área de conformidade da empresa, mas Teter disse que não era esse o caso.</p><p>&quot;O que concluí de tudo isso é que, na verdade, não havia ninguém no comando da área de conformidade&quot;, disse Meeks.</p><p>Teter, que ocupa há muitos anos o cargo de diretor jurídico da Nvidia , mantém um perfil público discreto, em contraste com Huang.</p><p>No entanto, a CNN informou que ele tem sido o principal interlocutor da Nvidia junto ao Departamento de Comércio, enquanto a empresa busca influenciar as políticas de controle de exportações dos EUA e a venda de seus chips avançados de inteligência artificial para a China.</p><p>Na terça-feira (1°), após o depoimento reservado de Huang, os presidentes dos comitês de Relações Exteriores e sobre a China disseram estar profundamente insatisfeitos com as respostas do executivo e preocupados com os riscos à segurança nacional decorrentes de sua liderança.</p><p>Entre os pontos levantados estava a admissão de Huang de que deixou seus dispositivos pessoais sem supervisão com a empresária com quem mantinha o relacionamento extraconjugal.</p><p>Em comunicado, a Nvidia afirmou que &quot;o depoimento de Teter ao Congresso hoje complementa o extenso depoimento de Jensen ontem e reflete nosso compromisso mais amplo com uma parceria sólida entre a indústria e o governo para promover a liderança tecnológica e a segurança nacional dos Estados Unidos&quot;.</p><p>&quot;Ao longo do dia, Tim respondeu às perguntas específicas do comitê sobre o programa de conformidade e os processos de diligência prévia da Nvidia, além de destacar novas medidas que estamos implementando para reforçar ainda mais nossas salvaguardas de segurança nacional&quot;, declarou a empresa.</p><p>Nas declarações iniciais preparadas para a entrevista de terça-feira e obtidas pela CNN , o CEO da Nvidia afirmou não acreditar que a mulher com quem mantinha o relacionamento fosse uma agente da inteligência chinesa e disse que não compartilhou informações confidenciais com ela.</p><p>Huang também declarou que sua empresa cumpriu todas as leis aplicáveis e não vendeu chips a clientes que acreditava que os contrabandeariam para a China.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -295,244 +538,52 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Os eleitores que não compareceram às urnas eletrônicas no primeiro turno das eleições deste ano, realizado no dia 04 de outubro, terão até esta quinta-feira (3) para efetuar a justificativa da ausência ."
+            "resposta": "Os parlamentares republicanos que questionaram a portas fechadas o diretor jurídico da Nvidia, Tim Teter, na quarta-feira (2), disseram que ele foi direto em suas respostas — em forte contraste com o depoimento do CEO da empresa, Jensen Huang, que compareceu ao Congresso um dia antes."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A justificativa pode ser efetuada pelo aplicativo e-Título (disponível para celulares Android e iOS), pelo Autoatendimento Eleitoral – Título Net (serviço que pode ser acessado nos sites da Justiça Eleitoral) ou presencialmente em qualquer cartório eleitoral, respeitando o prazo estabelecido."
+            "resposta": "O presidente do Comitê de Relações Exteriores da Câmara, Brian Mast, e o presidente do Comitê Seleto sobre a China da Câmara, John Moolenaar, saíram da entrevista com Teter, que durou mais de nove horas, afirmando que as respostas dele contradisseram \"absolutamente\" as declarações de Huang de que não tinha conhecimento de determinados acontecimentos."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Após a votação, o eleitor deverá anexar ao requerimento de justificativa documentos que comprovem o motivo da ausência. Segundo o Tribunal Superior Eleitoral (TSE), a documentação será analisada pela autoridade judiciária da zona eleitoral responsável pelo título. Se o pedido for aceito, a justificativa será registrada no histórico do título eleitoral."
+            "resposta": "\"Há vários pontos em que considero muito claro que a resposta 'não sei' ou 'não me lembro' não deveria ter sido dada pelo CEO da empresa\", disse Mast."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A obrigatoriedade da justificativa não se aplica aos grupos cujo voto é facultativo — analfabetos, jovens entre 16 e 17 anos e pessoas acima dos 70 anos. Além deles, pessoas com direitos políticos suspensos ou cuja deficiência impeça o exercício do voto também não precisam justificar a ausência nas eleições."
+            "resposta": "As respostas mais detalhadas de Teter, no entanto, ainda deixaram os parlamentares preocupados com a aparente falta de percepção da empresa sobre os riscos à segurança nacional decorrentes do contrabando de chips para a China."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Título pode ser cancelado em caso de irregularidade"
+            "resposta": "\"Ele descreveu os procedimentos como verificações rigorosas\", disse Mast. \"Mas acho que saio de hoje com a conclusão de que foi o oposto de rigoroso — provavelmente eram verificações suficientes para uma empresa de videogames que fabrica chips, não para uma companhia que vende chips capazes de afetar a segurança nacional.\""
           }
         ],
-        "imagemOriginal": "https://s2-cbn.glbimg.com/guWToBpPcClab2gdeOLN-qhM6OA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/P/o/eOa8cdTaWxyQvxAYZHwg/img-1368df.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-02T140541Z_1_LOP278002122026RP1_RTRMADP_BASEIMAGE-960X540_NVIDIA-CEO-LAWYER-ARRIVAL.jpg?w=960&h=540&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "5cdbc7121561a2f4",
-      "titulo": "Sem nome para o STF, Lula pausa o jogo",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "O Globo - Capa",
-      "urlFonte": "https://oglobo.globo.com/opiniao/julia-duailibi/coluna/2026/12/sem-nome-para-o-stf-lula-pausa-o-jogo.ghtml",
-      "dataFonte": "2026-12-03T03:05:00.361Z",
-      "resumoFonte": "Alcolumbre e petista testam limites um do outro, após presidente do Senado vencer na indicação de Messias",
-      "imagem": "https://s2-oglobo.glbimg.com/Nm5OnhgwrXMV3xsMiKYsT0nsAc4=/1291x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/R/Z/kK4KPwTvmlNHX2nhXbhQ/whatsapp-image-2026-09-07-at-09.52.46.jpeg",
-      "descobertaEm": "2026-12-03T06:27:24.796Z",
-      "reportagem": {
-        "titulo": "Sem nome para o STF, Lula pausa o jogo",
-        "slug": "sem-nome-para-o-stf-lula-pausa-o-jogo",
-        "categoria": "Justiça",
-        "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/sem-nome-para-o-stf-lula-pausa-o-jogo.jpg",
-        "resumo": "Alcolumbre e petista testam limites um do outro, após presidente do Senado vencer na indicação de Messias",
-        "conteudo": "<p>No segundo round da disputa sobre quem é o dono da indicação para o Supremo, Lula recuou e deixou Alcolumbre pagar para ver.</p><h2>O contexto da decisão judicial</h2><p>Diante da tentativa do presidente do Senado de empurrar, goela abaixo, outra indicação sua, Lula pegou a bola, colocou debaixo do braço e disse que, daquele jeito, não jogava mais.</p><p>Alcolumbre se viu sozinho em campo, aí sobrou para ele dizer que, não só concordava com a postergação da partida, como a ideia, na verdade, era dele.</p><p>Fabio Graner: Nova proposta de ajuste fiscal reduz emendas e despesas obrigatórias; veja o que está em debate</p><h2>Detalhes e consequências do caso</h2><p>O jogo está pausado, mas pode ser retomado ainda em 2026. Lula e Alcolumbre testam os limites um do outro, depois de o presidente do Senado ter se saído vitorioso no primeiro round , ao derrotar o presidente na indicação de Jorge Messias.</p><p>Hoje Lula não tem um nome para chamar de seu. Percebeu que corria risco de contaminar outras discussões prioritárias, como o ajuste fiscal, com embates em indicações terceirizadas para o STF.</p><p>Supremo: Veto de Alcolumbre, impasse no STF e busca por mulher: os motivos que levaram Lula a adiar indicação à Corte para 2027</p><p>Deixar a escolha para o ano que vem, no entanto, é um movimento arriscado para Lula e Alcolumbre.</p><p>Com um Senado muito mais hostil em 2027, e com a possibilidade de a oposição eleger o presidente da Casa, a aprovação de qualquer pauta governista se torna uma incógnita.</p><p>A janela de oportunidade para Alcolumbre emplacar um nome para o STF também era agora.</p><p>Em 2027, mesmo que consiga continuar na presidência, o plenário do Senado será muito refratário a qualquer nome que tenha o endosso dele e do ministro Alexandre de Moraes , dupla que derrotou Messias.</p><p>Os dois são amigos e atuaram juntos na indicação de Rodrigo Pacheco e, agora, de Luis Felipe Salomão , presidente do STJ .</p><p>Lula não tinha vetos pessoais a Salomão, que cumpre os requisitos constitucionais de notável saber jurídico e reputação ilibada, além de contar com o entusiasmo de Camilo Santana , futuro ministro da Casa Civil.</p><p>O Planalto sabia que Salomão anabolizaria a influência de Moraes no STF, no ano em que já estará fortalecida com a presidência da Casa no segundo semestre.</p><p>Lula até topou ceder, desde que houvesse convergência entre STF e Senado. Não houve. O STF rachou, com Gilmar Mendes e Flávio Dino defendendo o desembargador Ney Bello.</p><p>O racha e informações que chegaram ao gabinete presidencial sobre atuação de parentes na advocacia fizeram o presidente desistir de comprar uma briga por nomes que não eram dele.</p><p>O plano perfeito para Lula era reeditar o critério usado na indicação de Cristiano Zanin e Flávio Dino: proximidade e confiança, qualidades que o levaram a escolher Jorge Messias.</p><p>Nenhum dos nomes postos hoje, inclusive os de mulheres, atende a esse critério pessoal. A depender do cenário no Senado no ano que vem, Lula voltará a insistir com Messias.</p><p>O fato de ter sido derrotado pela dobradinha Alcolumbre-Moraes e de ter tido o apoio de André Mendonça , incensado pela oposição, se tornou um cartão de visitas num colégio eleitoral formado por senadores que veem Moraes como arqui-inimigo.</p><p>Até lá, Lula pretende construir a indicação de uma mulher. Quer ter confiança num dos vários nomes indicados. Hoje, por mais que setores da esquerda e a primeira-dama demandem, ele não vê em ninguém um nome de segurança.</p><p>Não quer repetir o que considera erros em indicações do passado, quando nomeou ministros que depois não votaram de acordo com seus interesses nas questões criminais da Lava-Jato.</p>",
-        "fonteNome": "O Globo - Capa",
-        "fonteUrl": "https://oglobo.globo.com/opiniao/julia-duailibi/coluna/2026/12/sem-nome-para-o-stf-lula-pausa-o-jogo.ghtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "No segundo round da disputa sobre quem é o dono da indicação para o Supremo, Lula recuou e deixou Alcolumbre pagar para ver. Diante da tentativa do presidente do Senado de empurrar, goela abaixo, outra indicação sua, Lula pegou a bola, colocou debaixo do braço e disse que, daquele jeito, não jogava mais."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Fabio Graner: Nova proposta de ajuste fiscal reduz emendas e despesas obrigatórias; veja o que está em debate"
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O jogo está pausado, mas pode ser retomado ainda em 2026. Lula e Alcolumbre testam os limites um do outro, depois de o presidente do Senado ter se saído vitorioso no primeiro round , ao derrotar o presidente na indicação de Jorge Messias. Hoje Lula não tem um nome para chamar de seu."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Supremo: Veto de Alcolumbre, impasse no STF e busca por mulher: os motivos que levaram Lula a adiar indicação à Corte para 2027"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Deixar a escolha para o ano que vem, no entanto, é um movimento arriscado para Lula e Alcolumbre. Com um Senado muito mais hostil em 2027, e com a possibilidade de a oposição eleger o presidente da Casa, a aprovação de qualquer pauta governista se torna uma incógnita. A janela de oportunidade para Alcolumbre emplacar um nome para o STF também era agora."
-          }
-        ],
-        "imagemOriginal": "https://s2-oglobo.glbimg.com/Nm5OnhgwrXMV3xsMiKYsT0nsAc4=/1291x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/R/Z/kK4KPwTvmlNHX2nhXbhQ/whatsapp-image-2026-09-07-at-09.52.46.jpeg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/sem-nome-para-o-stf-lula-pausa-o-jogo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "cad9ce98d32ba511",
-      "titulo": "Série B: em ritmo de \"arerê\", veja memes de rivais à Botafogo e Inter",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/serie-b-em-ritmo-de-arere-veja-memes-de-rivais-a-botafogo-e-inter",
-      "dataFonte": "2026-12-03T03:16:50.000Z",
-      "resumoFonte": "Queda de Botafogo e Internacional na última rodada do Brasileirão movimentou a web com piadas, provocações e mais. Confira",
-      "imagem": "https://i.metroimg.com/3jHLL0Js9LGlwVJq_q8coPUDPMEaX2HmbmynmPnfhRA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/botafogo-serie-b-scaled.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "c65aaf0229c27055",
-      "titulo": "Pedro e Viveros terminam empatados na artilharia do Brasileirão 2026",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/pedro-e-viveros-terminam-empatados-na-artilharia-do-brasileirao-2026/",
-      "dataFonte": "2026-12-03T03:13:32.000Z",
-      "resumoFonte": "Atacante do Flamengo e colombiano do Athletico-PR marcaram 21 gols cada na competição; Gabigol ficou na terceira posição",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/pedro-viveros-brasileirao.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T03:20:21.663Z"
-    },
-    {
-      "id": "2fa44ee461853093",
-      "titulo": "Cruzeiro e São Paulo homenageiam Palhinha na última rodada do Brasileirão",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/cruzeiro-e-sao-paulo-homenageiam-palhinha-na-ultima-rodada-do-brasileirao",
-      "dataFonte": "2026-12-03T03:10:33.000Z",
-      "resumoFonte": "Ex-jogador morreu nesta quarta-feira (2/12), aos 58 anos; clubes fizeram homenagens antes de entrar em campo pela rodada final",
-      "imagem": "https://i.metroimg.com/qZbX20RlHZNyJ2sPNYlQTeElrszB3vkmwIXMSfFFul4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/palhinha-sao-paulo-homensagem.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "f30cbad5ef771124",
-      "titulo": "Sobrevivente da tragédia do Ninho, Dyogo Alves entra em campo pelo Flamengo",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/sobrevivente-da-tragedia-do-ninho-dyogo-alves-entra-em-campo-pelo-flamengo",
-      "dataFonte": "2026-12-03T03:10:03.000Z",
-      "resumoFonte": "O goleiro substituiu Rossi no segundo tempo do empate em 0 x 0 contra a Chapecoense e estreou profissionalmente no Brasileirão",
-      "imagem": "https://i.metroimg.com/TiJ9_YKP2b47z7mdR3juovnUGWdGRjWNkkPQJ1G2KkU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-02-at-23-16-22-1.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "907d1f3111a7f0e0",
-      "titulo": "Bragantino vence o Fluminense em casa pela ultima rodada do Brasileirão",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/bragantino-vence-o-fluminense-em-casa-pela-ultima-rodada-do-brasileirao",
-      "dataFonte": "2026-12-03T03:10:03.000Z",
-      "resumoFonte": "O Massa Bruta venceu o Fluminense por 2 x 1, no Estádio Cícero de Souza Marques, em Bragança Paulista, pela última rodada do Brasileirão",
-      "imagem": "https://i.metroimg.com/4svmpD23gUpycURCG5gbEgisGWXHTtBwiyh_kwJ2p-g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/red-bull-bragantino-x-fluminense.jpg",
-      "descobertaEm": "2026-12-03T03:18:14.868Z",
-      "reportagem": {
-        "titulo": "Bragantino vence o Fluminense em casa pela ultima rodada do Brasileirão",
-        "slug": "bragantino-vence-o-fluminense-em-casa-pela-ultima-rodada-do-brasileirao",
-        "categoria": "Esporte",
-        "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/bragantino-vence-o-fluminense-em-casa-pela-ultima-rodada-do-brasileirao.jpg",
-        "resumo": "O Massa Bruta venceu o Fluminense por 2 x 1, no Estádio Cícero de Souza Marques, em Bragança Paulista, pela última rodada do Brasileirão",
-        "conteudo": "<p>Vitória do Massa Bruta. O Red Bull Bragantino recebeu o Fluminense , nesta quarta-feira (2/12), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela última rodada do Campeonato Brasileiro .</p><h2>As informações principais do assunto</h2><p>Os donos da casa venceram por 2 x 1. Lucas Barbosa e Juninho Capixaba marcaram os gols da vitória, enquanto Hércules anotou o gol do Tricolor das Laranjeiras.</p><p>Com o resultado, o Bragantino fica na 8ª colocação com 53 pontos conquistados na competição e vaga garantida na Copa Sul-Americana. O Fluminense, por sua vez, encerra o torneio no 4º lugar com 63 pontos e a classificação direta para a fase de grupos da Copa Libertadores.</p><h2>Contexto e informações complementares</h2><p>Com 11 minutos da segunda etapa, o Massa Bruta conseguiu um escanteio. Wallace Yan cobrou para Juninho Capixaba na entrada da área. O lateral finalizou forte e marcou um golaço para abrir o placar no Cícero de Souza Marques.</p><p>Dez minutos depois, Isidro Pitta desviou para o camisa 30 no lado esquerdo do campo ofensivo. Ele avançou em velocidade, levou até a linha de fundo e tocou para a área.</p><p>Lucas Barbosa tentou de carrinho, a bola bateu em Freytes, voltou no atacante e ultrapassou a linha do gol para ampliar o marcador.</p><p>Resultado da partida: o Red Bull Bragantino venceu o Fluminense por 2 x 1 em 2 de dezembro, no Estádio Cícero de Souza Marques; Gols do confronto: Juninho Capixaba e Lucas Barbosa marcaram para o Bragantino, enquanto Hércules fez o gol do Fluminense; Classificação final: o Bragantino terminou em 8º lugar com 53 pontos, e o Fluminense ficou em 4º lugar com 63 pontos, garantindo vaga na Copa Libertadores.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/bragantino-vence-o-fluminense-em-casa-pela-ultima-rodada-do-brasileirao",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Vitória do Massa Bruta. O Red Bull Bragantino recebeu o Fluminense , nesta quarta-feira (2/12), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela última rodada do Campeonato Brasileiro . Os donos da casa venceram por 2 x 1. Lucas Barbosa e Juninho Capixaba marcaram os gols da vitória, enquanto Hércules anotou o gol do Tricolor das Laranjeiras."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Com o resultado, o Bragantino fica na 8ª colocação com 53 pontos conquistados na competição e vaga garantida na Copa Sul-Americana. O Fluminense, por sua vez, encerra o torneio no 4º lugar com 63 pontos e a classificação direta para a fase de grupos da Copa Libertadores."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Com 11 minutos da segunda etapa, o Massa Bruta conseguiu um escanteio. Wallace Yan cobrou para Juninho Capixaba na entrada da área. O lateral finalizou forte e marcou um golaço para abrir o placar no Cícero de Souza Marques."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Dez minutos depois, Isidro Pitta desviou para o camisa 30 no lado esquerdo do campo ofensivo. Ele avançou em velocidade, levou até a linha de fundo e tocou para a área. Lucas Barbosa tentou de carrinho, a bola bateu em Freytes, voltou no atacante e ultrapassou a linha do gol para ampliar o marcador."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Resultado da partida: o Red Bull Bragantino venceu o Fluminense por 2 x 1 em 2 de dezembro, no Estádio Cícero de Souza Marques; Gols do confronto: Juninho Capixaba e Lucas Barbosa marcaram para o Bragantino, enquanto Hércules fez o gol do Fluminense; Classificação final: o Bragantino terminou em 8º lugar com 53 pontos, e o Fluminense ficou em 4º lugar com 63 pontos, garantindo vaga na Copa Libertadores."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/4svmpD23gUpycURCG5gbEgisGWXHTtBwiyh_kwJ2p-g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/red-bull-bragantino-x-fluminense.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/bragantino-vence-o-fluminense-em-casa-pela-ultima-rodada-do-brasileirao.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "47637e187df35f23",
-      "titulo": "Vasco vence o Vitória por 3 a 0",
+      "id": "b4c842430e4f8841",
+      "titulo": "Bahia vence o Atlético-MG por 2 a 1",
       "categoria": "Esporte",
       "radar": null,
       "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/vasco-vence-o-vitoria-por-3-a-0-02-12-2026/",
-      "dataFonte": "2026-12-03T03:08:43.000Z",
-      "resumoFonte": "Sem sofrer gols, o Vasco derrotou o Vitória por 3 a 0 na quarta-feira (2), em São Januário, no Rio de Janeiro, pela 38ª rodada do Brasileirão.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/vasco-x-vitoria-1492489.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "d68c9555fdd55ac9",
-      "titulo": "Treinador do Botafogo, Tite chora no banco após terceiro gol do Santos",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/treinador-do-botafogo-tite-chora-no-banco-apos-terceiro-gol-do-santos",
-      "dataFonte": "2026-12-03T01:50:32.000Z",
-      "resumoFonte": "Com apenas 26 minutos de jogo, o Santos já vencia por 3 x 0 após Everton Cebolinha anotar um hat-trick nesta quarta (2/12), na Vila Belmiro",
-      "imagem": "https://i.metroimg.com/6qfifGWhuuoxlt5TSfA3YZdBShRMYHmX0wbNDPvbATQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/tite-santos-x-botafogo-2.jpg",
-      "descobertaEm": "2026-12-03T02:19:02.262Z"
-    },
-    {
-      "id": "561f0d588a90cd73",
-      "titulo": "Copa do Mundo Feminina de 2027 bate recorde de venda de ingressos",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos/",
-      "dataFonte": "2026-12-03T01:31:25.000Z",
-      "resumoFonte": "Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume",
-      "imagem": "https://static.poder360.com.br/uploads/2025/10/estadio-maracana-2.png",
-      "descobertaEm": "2026-12-03T02:19:02.262Z",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/bahia-vence-o-atletico-mg-por-2-a-1-02-12-2026/",
+      "dataFonte": "2026-12-03T03:02:42.000Z",
+      "resumoFonte": "Na quarta-feira (2), na Arena Fonte Nova, em Salvador, o Bahia levou a melhor sobre o Atlético-MG e venceu por 2 a 1, pela 38ª rodada do Brasileirão.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bahia-x-atletico-mg-1492481.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z",
       "reportagem": {
-        "titulo": "Copa do Mundo Feminina de 2027 bate recorde de venda de ingressos",
-        "slug": "copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos",
+        "titulo": "Bahia vence o Atlético-MG por 2 a 1",
+        "slug": "bahia-vence-o-atletico-mg-por-2-a-1",
         "categoria": "Esporte",
-        "data": "2026-12-02",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos.jpg",
-        "resumo": "Torneio no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume.",
-        "conteudo": "<p>Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume</p><h2>As informações principais do assunto</h2><p>A Fifa (Federação Internacional de Futebol) anunciou, nesta 4ª feira (2.dez.2026), que a Copa do Mundo Feminina de 2027 , que será realizada no Brasil, bateu o recorde de venda de ingressos da competição.</p><p>Foram comercializadas 518.333 entradas em 8 horas para torcedores de 99 países.</p><p>O volume de vendas superou a marca registrada na edição de 2023, realizada na Austrália e na Nova Zelândia, que levou 53 dias para atingir o mesmo patamar.</p><h2>Contexto e informações complementares</h2><p>São Paulo, Rio de Janeiro, Brasília e Belo Horizonte lideraram as compras entre as cidades-sede. Além do Brasil, os países com maior procura por ingressos foram Estados Unidos, México, França e Inglaterra.</p><p>Os pacotes que dão acesso aos 3 jogos da seleção brasileira na fase de grupos se esgotaram em 90 minutos, na 3ª feira (1º.dez).</p><p>Os preços partiam de US$ 36 (cerca de R$ 205) para acompanhar as partidas do Brasil no Rio de Janeiro, em São Paulo e em Brasília.</p><p>A Fifa disponibilizou 3 modalidades de pacotes para a competição:</p><p>A 1ª etapa de comercialização dos ingressos segue até 8 de dezembro. A próxima será aberta depois do sorteio dos grupos e da definição do calendário de partidas. Outras duas fases de vendas estão previstas.</p><p>O Maracanã, no Rio de Janeiro, receberá a abertura e a final da competição.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos/",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bahia-vence-o-atletico-mg-por-2-a-1.jpg",
+        "resumo": "Na quarta-feira (2), na Arena Fonte Nova, em Salvador, o Bahia levou a melhor sobre o Atlético-MG e venceu por 2 a 1, pela 38ª rodada do Brasileirão.",
+        "conteudo": "<p>Na quarta-feira (2), na Arena Fonte Nova, em Salvador, o Bahia levou a melhor sobre o Atlético-MG e venceu por 2 a 1, pela 38ª rodada do Brasileirão.</p><h2>As informações principais do assunto</h2><p>O Bahia abriu o placar aos 2 minutos do primeiro tempo, com Mateo Naín Sanabria. Renan Lodi deixou tudo igual aos 34.</p><p>Aos 29 minutos do segundo tempo, Kanu desempatou para o Bahia, após assistência de Éverton Ribeiro: 2 a 1. Aos 45, o VAR anulou um gol de Cauã Soares, do Atlético-MG.</p><p>Com o resultado, o Bahia chega a 60 pontos. O Atlético-MG fica com 52 pontos. O Atlético-MG está há 11 jogos sem vencer.</p><h2>Contexto e informações complementares</h2><p>O número de finalizações foi parecido: 14 do Atlético-MG e 12 do Bahia. Na direção do gol, o Atlético-MG acertou 4, e o Bahia, 2.</p><p>Jogos do dia, tabelas e estatísticas dos principais campeonatos estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Bahia x Atlético-MG hoje: onde assistir ao vivo e escalações</p><p>Bahia x Atlético-MG: onde assistir ao vivo, horário e escalações</p><p>Partida acontece nesta quarta-feira (2), às 21h30, na Arena Fonte Nova, em Salvador, pela 38ª rodada do Campeonato Brasileiro de 2026</p><p>Palmeiras evita derrota para o Coritiba nos minutos finais</p><p>Grêmio vence o Mirassol com gol de Gustavo Martins</p><p>Cruzeiro vira nos minutos finais e vence o Internacional por 3 a 2</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/bahia-vence-o-atletico-mg-por-2-a-1-02-12-2026/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -547,52 +598,268 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume"
+            "resposta": "Na quarta-feira (2), na Arena Fonte Nova, em Salvador, o Bahia levou a melhor sobre o Atlético-MG e venceu por 2 a 1, pela 38ª rodada do Brasileirão."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Fifa (Federação Internacional de Futebol) anunciou, nesta 4ª feira (2.dez.2026), que a Copa do Mundo Feminina de 2027 , que será realizada no Brasil, bateu o recorde de venda de ingressos da competição. Foram comercializadas 518.333 entradas em 8 horas para torcedores de 99 países."
+            "resposta": "O Bahia abriu o placar aos 2 minutos do primeiro tempo, com Mateo Naín Sanabria. Renan Lodi deixou tudo igual aos 34."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O volume de vendas superou a marca registrada na edição de 2023, realizada na Austrália e na Nova Zelândia, que levou 53 dias para atingir o mesmo patamar."
+            "resposta": "Aos 29 minutos do segundo tempo, Kanu desempatou para o Bahia, após assistência de Éverton Ribeiro: 2 a 1. Aos 45, o VAR anulou um gol de Cauã Soares, do Atlético-MG."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "São Paulo, Rio de Janeiro, Brasília e Belo Horizonte lideraram as compras entre as cidades-sede. Além do Brasil, os países com maior procura por ingressos foram Estados Unidos, México, França e Inglaterra."
+            "resposta": "Com o resultado, o Bahia chega a 60 pontos. O Atlético-MG fica com 52 pontos. O Atlético-MG está há 11 jogos sem vencer."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Os pacotes que dão acesso aos 3 jogos da seleção brasileira na fase de grupos se esgotaram em 90 minutos, na 3ª feira (1º.dez)."
+            "resposta": "O número de finalizações foi parecido: 14 do Atlético-MG e 12 do Bahia. Na direção do gol, o Atlético-MG acertou 4, e o Bahia, 2."
           }
         ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2025/10/estadio-maracana-2.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bahia-x-atletico-mg-1492481.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bahia-vence-o-atletico-mg-por-2-a-1.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "046789464f31defa",
-      "titulo": "Campeonato Brasileiro: notícias sobre jogos e times",
+      "id": "334261eac95a0b3a",
+      "titulo": "Corinthians vence Remo no Brasileirão e garante vaga na Sul-Americana",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana/",
+      "dataFonte": "2026-12-03T03:00:00.000Z",
+      "resumoFonte": "Timão garantiu vaga na Copa Sul-Americana de 2027 ao marcar três vezes na etapa final no Mangueirão, com Matheus Bidu, Yuri Alberto e Kaio César",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_bidu_corinthians-e1796266440731.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z",
+      "reportagem": {
+        "titulo": "Corinthians vence Remo no Brasileirão e garante vaga na Sul-Americana",
+        "slug": "corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana",
+        "categoria": "Esporte",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana.jpg",
+        "resumo": "Timão garantiu vaga na Copa Sul-Americana de 2027 ao marcar três vezes na etapa final no Mangueirão, com Matheus Bidu, Yuri Alberto e Kaio César",
+        "conteudo": "<p>O Corinthians venceu o Remo por 3 a 0 na noite desta quarta-feira (2), no Mangueirão, em Belém (PA).</p><h2>As informações principais do assunto</h2><p>O resultado pela última rodada do Campeonato Brasileiro da Série A garantiu a classificação do Timão para a Copa Sul-Americana de 2027.</p><p>Os gols da vitória corintiana foram marcados por Matheus Bidu, Yuri Alberto e Kaio César , todos no segundo tempo de jogo.</p><p>Com o triunfo, o Corinthians encerrou o Brasileirão na 13ª posição, somando 47 pontos. Já o Remo, que já estava rebaixado , terminou o torneio na 19ª colocação, com 33 pontos.</p><h2>Contexto e informações complementares</h2><p>Apesar do domínio da posse de bola, o Corinthians teve dificuldades para criar chances claras de gol na primeira etapa. A defesa do Remo se mostrou bem postada, frustrando as tentativas dos visitantes.</p><p>As melhores oportunidades corintianas vieram com Matheus Bidu e Kaio César, que exigiram defesas do goleiro Marcelo Rangel. O Remo, por sua vez, apostava em contra-ataques com Jajá, mas sem sucesso.</p><p>O panorama do jogo mudou no segundo tempo. Aos 23 minutos, em cobrança de escanteio, Yuri Alberto desviou de cabeça e Matheus Bidu completou para abrir o placar para o Corinthians.</p><p>Cinco minutos depois, aos 28, Yuri Alberto ampliou. Rodrigo Garro conduziu a bola pelo meio e serviu o camisa 9, que marcou seu 11º gol na temporada.</p><p>Para selar a goleada, já nos acréscimos, Kaio César recebeu assistência precisa de Vitinho e deu números finais ao confronto.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>• Foto: FERNANDO TORRES/AGIF - AGÊNCIA DE FOTOGRAFIA/AGIF - AGÊNCIA DE FOTOGRAFIA/ESTADÃO CONTEÚDO</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/brasileirao/corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Corinthians venceu o Remo por 3 a 0 na noite desta quarta-feira (2), no Mangueirão, em Belém (PA)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O resultado pela última rodada do Campeonato Brasileiro da Série A garantiu a classificação do Timão para a Copa Sul-Americana de 2027."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Os gols da vitória corintiana foram marcados por Matheus Bidu, Yuri Alberto e Kaio César , todos no segundo tempo de jogo."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Com o triunfo, o Corinthians encerrou o Brasileirão na 13ª posição, somando 47 pontos. Já o Remo, que já estava rebaixado , terminou o torneio na 19ª colocação, com 33 pontos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Apesar do domínio da posse de bola, o Corinthians teve dificuldades para criar chances claras de gol na primeira etapa. A defesa do Remo se mostrou bem postada, frustrando as tentativas dos visitantes."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_bidu_corinthians-e1796266440731.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f4d7db1007486fcc",
+      "titulo": "Flamengo empata com a Chapecoense em jogo da taça do Brasileirão",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/flamengo-empata-com-a-chapecoense-em-jogo-da-taca-do-brasileirao/",
+      "dataFonte": "2026-12-03T02:43:31.000Z",
+      "resumoFonte": "Partida marcou a despedida do técnico Leonardo Jardim do comando da equipe carioca; português conquistou o Campeonato Brasileiro deste ano com o Rubro-Negro",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Fla.jpeg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z",
+      "reportagem": {
+        "titulo": "Flamengo empata com a Chapecoense em jogo da taça do Brasileirão",
+        "slug": "flamengo-empata-com-a-chapecoense-em-jogo-da-taca-do-brasileirao",
+        "categoria": "Esporte",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/flamengo-empata-com-a-chapecoense-em-jogo-da-taca-do-brasileirao.jpg",
+        "resumo": "Partida marcou a despedida do técnico Leonardo Jardim do comando da equipe carioca; português conquistou o Campeonato Brasileiro deste ano com o Rubro-Negro",
+        "conteudo": "<p>O Flamengo só empatou com a Chapecoense na última rodada da Série A do Campeonato Brasileiro, na noite desta quarta-feira (2), no Maracanã, por 0 a 0 .</p><h2>As informações principais do assunto</h2><p>A partida marcou a despedida do técnico Leonardo Jardim do comando rubro-negro.</p><p>A equipe carioca encerrou a competição com 82 pontos conquistados, sua segunda melhor campanha em toda a história. A melhor foi em 2019 quando o Fla terminou com 90 pontos no torneio.</p><p>Em campo, a partida teve ritmo de treino. O Flamengo teve domínio na maior parte do jogo, mas sem ritmo não conseguia acertar o gol da Chapecoense.</p><h2>Contexto e informações complementares</h2><p>A limitada equipe visitante assustou algumas vezes com chutes de fora da área, mas também não chegou perto de marcar.</p><p>Querendo o gol para se isolar na artilharia, Pedro teve duas boas chances. Carrascal e Samuel Lino também chegaram perto de tirar o zero do marcador. Mesmo assim, o jogo ficou empatado e a festa aconteceu de qualquer forma.</p><p>A partida marcou a despedida e Leonardo Jardim como técnico do Rubro-Negro . O português chegou ao clube em março - após demissão de Filipe Luís - e conquistou o Campeonato Carioca, logo na estreia, além do título do Brasileirão.</p><p>Ao todo, no comando do Rubro-Negro, jardim teve somente quatro derrotas em 49 jogos. Ele venceu 31 jogos e empatou outros 14. Sua equipe marcou 91 gols e sofreu somente 37.</p><p>Com Jardim, o Flamengo foi eliminado na semifinal da Copa Libertadores e na quinta fase da Copa do Brasil .</p><p>Com 21 gols marcados, Pedro terminou pela primeira vez na carreira como goleador máximo da Série A do Brasileirão.</p><p>Ele chegou ao jogo empatado com Kevin Viveiros, do Athletico-PR, mas o colombiano não entrou em campo. Mesmo assim, o camisa 9 não conseguiu balançar as redes.</p><p>Rebaixada com muitas rodadas de antecedência, o time catarinense terminou o Brasileirão na lanterna com apenas 25 pontos.</p><p>Em 38 jogos disputados, venceu cinco, empatou dez e foi derrotado 23 vezes. A Chape marcou 37 gols e sofreu 74.</p><p>Flamengo disputou a última rodada do Brasileirão nesta quarta (2)</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/brasileirao/flamengo-empata-com-a-chapecoense-em-jogo-da-taca-do-brasileirao/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Flamengo só empatou com a Chapecoense na última rodada da Série A do Campeonato Brasileiro, na noite desta quarta-feira (2), no Maracanã, por 0 a 0 ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A partida marcou a despedida do técnico Leonardo Jardim do comando rubro-negro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A equipe carioca encerrou a competição com 82 pontos conquistados, sua segunda melhor campanha em toda a história. A melhor foi em 2019 quando o Fla terminou com 90 pontos no torneio."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em campo, a partida teve ritmo de treino. O Flamengo teve domínio na maior parte do jogo, mas sem ritmo não conseguia acertar o gol da Chapecoense."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A limitada equipe visitante assustou algumas vezes com chutes de fora da área, mas também não chegou perto de marcar."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Fla.jpeg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/flamengo-empata-com-a-chapecoense-em-jogo-da-taca-do-brasileirao.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a07a970a57ddac94",
+      "titulo": "Brasileirão: veja quais times conquistaram vaga na Libertadores 2027",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/brasileirao-veja-quais-times-conquistaram-vaga-na-libertadores-2027/",
+      "dataFonte": "2026-12-03T02:36:11.000Z",
+      "resumoFonte": "Disputa por vagas na competição continental foi um dos principais destaques da última rodada do Brasileirão, disputada nesta quarta-feira (2)",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Libertadores-e1792757089760.jpeg?w=1080&h=608&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z"
+    },
+    {
+      "id": "6e9b156499d6c2c4",
+      "titulo": "Veja como ficou a tabela final do Campeonato Brasileiro 2026",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-como-ficou-a-tabela-final-do-campeonato-brasileiro-2026/",
+      "dataFonte": "2026-12-03T02:34:18.000Z",
+      "resumoFonte": "Com Flamengo campeão e gigantes rebaixados, Série A teve emoção do início ao fim, em temporada marcada por mudança no calendário imposta pela CBF",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/taca-brasileirao.webp?w=660&h=371&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z"
+    },
+    {
+      "id": "60ded6d9f2f84217",
+      "titulo": "Grêmio vence o Mirassol, escapa da Série B e garante vaga na Libertadores",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores/",
+      "dataFonte": "2026-12-03T02:31:50.000Z",
+      "resumoFonte": "Tricolor Gaúcho começou nervoso, mas conseguiu marcar o gol no segundo tempo que garantiu sua permanência na Série A em 2027",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/gremio-mirassol-brasileiro-e1796264648145.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:20:21.663Z",
+      "reportagem": {
+        "titulo": "Grêmio vence o Mirassol, escapa da Série B e garante vaga na Libertadores",
+        "slug": "gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores",
+        "categoria": "Esporte",
+        "data": "2026-12-02",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores.jpg",
+        "resumo": "Tricolor Gaúcho começou nervoso, mas conseguiu marcar o gol no segundo tempo que garantiu sua permanência na Série A em 2027",
+        "conteudo": "<p>O Grêmio escapou do rebaixamento ao vencer o Mirassol por 1 a 0 nesta quarta-feira (2), pela última rodada do Brasileirão.</p><h2>As informações principais do assunto</h2><p>Jogando na Arena do Grêmio, em Porto Alegre, o Tricolor Gaúcho garantiu a permanência na elite com gol de Gustavo Martins e ainda contribuiu para o rebaixamento de seu maior rival, o Internacional.</p><p>Além disso, o Grêmio também garantiu uma vaga na Libertadores , competição que não poderia disputar caso fosse rebaixado.</p><p>Precisando vencer para escapar do rebaixamento, o Grêmio tentou pressionar o Mirassol desde o início, mas encontrou dificuldades para construir jogadas ofensivas durante o primeiro tempo.</p><h2>Contexto e informações complementares</h2><p>As poucas oportunidades criadas aumentaram a apreensão da torcida, que chegou a comemorar cartões amarelos, já que esse era um dos critérios de desempate considerados na disputa contra a equipe paulista.</p><p>Tudo mudou no segundo tempo, principalmente quando Renato Gaúcho substituiu seu capitão, Kannemann, e colocou Gustavo Martins em campo. O zagueiro acabou sendo decisivo. Aos 22 minutos, Marlon cobrou uma falta para o Grêmio e levantou a bola na área.</p><p>Gustavo Martins subiu mais alto que os adversários e cabeceou para o fundo das redes.</p><p>Após o gol, a torcida gremista explodiu de alegria e também comemorou o gol do Cruzeiro que rebaixou o Internacional. No embalo da festa, torcedores lançaram sinalizadores no gramado.</p><p>Renato Gaúcho demonstrou irritação e foi até a beira da arquibancada , próximo à Geral, para tentar conter os gremistas.</p><p>Grêmio ganhou do Mirassol e escapou de jogar a segunda divisão do futebol brasileiro em 2027</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/brasileirao/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Grêmio escapou do rebaixamento ao vencer o Mirassol por 1 a 0 nesta quarta-feira (2), pela última rodada do Brasileirão."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Jogando na Arena do Grêmio, em Porto Alegre, o Tricolor Gaúcho garantiu a permanência na elite com gol de Gustavo Martins e ainda contribuiu para o rebaixamento de seu maior rival, o Internacional."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Além disso, o Grêmio também garantiu uma vaga na Libertadores , competição que não poderia disputar caso fosse rebaixado."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Precisando vencer para escapar do rebaixamento, o Grêmio tentou pressionar o Mirassol desde o início, mas encontrou dificuldades para construir jogadas ofensivas durante o primeiro tempo."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As poucas oportunidades criadas aumentaram a apreensão da torcida, que chegou a comemorar cartões amarelos, já que esse era um dos critérios de desempate considerados na disputa contra a equipe paulista."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/gremio-mirassol-brasileiro-e1796264648145.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "8ba2f4b156df2ea6",
+      "titulo": "Internacional sofre virada do Cruzeiro e é rebaixado no Brasileirão",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/internacional-sofre-virada-do-cruzeiro-e-e-rebaixado-no-brasileirao/",
+      "dataFonte": "2026-12-03T02:31:46.000Z",
+      "resumoFonte": "Colorado sofreu a virada do Cruzeiro no Mineirão e viu o Grêmio vencer o Mirassol, escapar do rebaixamento e deixar o rival na Série B",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/rojas-cruzeiro-inter-e1796265813636.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:18:14.868Z"
+    },
+    {
+      "id": "0c3fed32b02f5fc0",
+      "titulo": "Campeonato Brasileiro: jogos, resultados e classificação",
       "categoria": "Esporte",
       "radar": null,
       "fonteNome": "Folha de S.Paulo - Capa",
-      "urlFonte": "https://www1.folha.uol.com.br/esporte/campeonato-brasileiro/",
+      "urlFonte": "https://www1.folha.uol.com.br/esporte/campeonato-brasileiro/tabela-e-classificacao/",
       "dataFonte": "2026-12-03T01:18:00.000Z",
-      "resumoFonte": "Leia notícias sobre o Brasileiro e acompanhe resultados, rodadas e classificação da mais importante competição entre clubes brasileiros.",
+      "resumoFonte": "Confira no site da Folha a tabela do Campeonato Brasileiro atualizada com jogos e resultados por dia e classificação nos grupos",
       "imagem": "https://f.i.uol.com.br/fotografia/2026/12/03/17962703026b10e8de49a46_1796270302_3x2_xs.jpg",
-      "descobertaEm": "2026-12-03T04:20:16.949Z",
+      "descobertaEm": "2026-12-03T05:20:43.125Z",
       "reportagem": {
-        "titulo": "Campeonato Brasileiro: notícias sobre jogos e times",
-        "slug": "campeonato-brasileiro-noticias-sobre-jogos-e-times",
+        "titulo": "Campeonato Brasileiro: jogos, resultados e classificação",
+        "slug": "campeonato-brasileiro-jogos-resultados-e-classificacao",
         "categoria": "Esporte",
         "data": "2026-12-02",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/campeonato-brasileiro-noticias-sobre-jogos-e-times.jpg",
-        "resumo": "Leia notícias sobre o Brasileiro e acompanhe resultados, rodadas e classificação da mais importante competição entre clubes brasileiros.",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/campeonato-brasileiro-jogos-resultados-e-classificacao.jpg",
+        "resumo": "Confira no site da Folha a tabela do Campeonato Brasileiro atualizada com jogos e resultados por dia e classificação nos grupos",
         "conteudo": "<p>Gostaria de receber as principais notícias do Brasil e do mundo?</p><h2>As informações principais do assunto</h2><p>Acesse seus artigos salvos em Minha Folha , sua área personalizada</p><p>Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada</p><p>Clube anunciou saída do técnico português na madrugada desta quinta (3)</p><h2>Contexto e informações complementares</h2><p>Clube gaúcho sofreu a segunda queda em sua história</p><p>Time carioca é goleado pelo Santos na última rodada e amarga rebaixamento</p><p>Time paulista derrotou o Botafogo por 4 a 0 com três gols de Everton Cebolinha</p><p>Time gaúcho perde do Cruzeiro e amarga a segunda queda de sua história</p><p>Desespero na fuga da segunda divisão e briga por lugar nos torneios sul-americanos marcam jornada derradeira do torneio</p><p>Já a do Grêmio dobra com a derrota em Itaquera e vai a 66,4%, segundo os cálculos da UFMG</p><p>Com vitória por 3 a 1 sobre o Grêmio, Corinthians só cai com combinação inédita de resultados</p><p>Equipe chega aos 44 pontos após ganhar duelo direto e fica muito perto de escapar da degola</p><p>Camisa 10 faz gol de falta e de pênalti e mantém time com chances de ir à Libertadores</p><p>Tricolor baiano derrota o alvinegro carioca, no Rio, por 2 a 1 e confirma presença no torneio continental de 2027</p><p>Em casa, equipe conhecida como Tigre vence o clássico por 2 a 0 e confirma o acesso</p><p>Em seu último jogo como mandante, equipe tricolor se despede com vitória</p>",
         "fonteNome": "Folha de S.Paulo - Capa",
-        "fonteUrl": "https://www1.folha.uol.com.br/esporte/campeonato-brasileiro/",
+        "fonteUrl": "https://www1.folha.uol.com.br/esporte/campeonato-brasileiro/tabela-e-classificacao/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -627,7 +894,7 @@
           }
         ],
         "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/03/17962703026b10e8de49a46_1796270302_3x2_xs.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/campeonato-brasileiro-noticias-sobre-jogos-e-times.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/campeonato-brasileiro-jogos-resultados-e-classificacao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -717,121 +984,61 @@
       "descobertaEm": "2026-12-03T02:19:02.262Z"
     },
     {
-      "id": "cf9c981c02dc45fc",
-      "titulo": "Waack: Políticos querem liberou geral para ocupação de cargos",
-      "categoria": "Política Nacional",
+      "id": "717a3e866c1b36a3",
+      "titulo": "Prazo para entrega da justificativa de falta no primeiro turno das eleições se encerra nesta quinta (3)",
+      "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos/",
-      "dataFonte": "2026-12-03T01:02:42.000Z",
-      "resumoFonte": "Senado se prepara para aprovar a redução da quarentena para cargos de direção de agências reguladoras",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXMPEM1B1B4-BASEIMAGE.jpg?w=800&h=483&crop=1",
-      "descobertaEm": "2026-12-03T02:20:59.918Z",
+      "fonteNome": "CBN - Política",
+      "urlFonte": "https://cbn.globo.com/politica/noticia/2026/12/03/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nesta-quinta-3.ghtml",
+      "dataFonte": "2026-12-03T03:00:01.024Z",
+      "resumoFonte": "Procedimento obrigatório pode ser realizado pelo celular via aplicativo e-Título e deve estar acompanhado de documentos que comprovem o motivo da ausência",
+      "imagem": "https://s2-cbn.glbimg.com/guWToBpPcClab2gdeOLN-qhM6OA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/P/o/eOa8cdTaWxyQvxAYZHwg/img-1368df.jpg",
+      "descobertaEm": "2026-12-03T03:18:14.868Z",
       "reportagem": {
-        "titulo": "Waack: Políticos querem liberou geral para ocupação de cargos",
-        "slug": "waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos",
-        "categoria": "Política Nacional",
-        "data": "2026-12-02",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos.jpg",
-        "resumo": "Senado se prepara para aprovar a redução da quarentena para cargos de direção de agências reguladoras",
-        "conteudo": "<p>Uma ideia que a classe política brasileira, em sua maioria, jamais engoliu foi a de que as estatais e as agências reguladoras pudessem estar fora de seu alcance.</p><h2>O contexto do cenário político</h2><p>Nunca se conformaram com a Lei das Estatais, que veio logo depois do grande choque da Lava Jato. Que não só proibia a nomeação de políticos para cargos de direção e conselhos, mas também de seus parentes em até terceiro grau.</p><p>E mais: tinha uma quarentena de três anos para quem tivesse atuado na política para ser nomeado para estatais e agências.</p><p>Mas isso vai ficar para o passado, assim como a Lava Jato, que parece que nem existiu.</p><h2>Informações e repercussões do episódio</h2><p>O Senado se prepara para aprovar a redução dessa quarentena para cargos de direção de agências reguladoras. Ainda estão brigando para saber o que vai acontecer com parentes.</p><p>Mas a tendência é muito clara. Vem vindo o liberou geral para nomeações de políticos , algo que interessa muitíssimo tanto à classe política como ao próprio governo, empenhado em acomodar quantos puder em troca de algum tipo de apoio.</p><p>Pois está se falando no momento em agências reguladoras, mas a Câmara já se prepara para incluir as estatais nesse liberou geral.</p><p>Os políticos se sentiam escravizados por uma lei que foi feita para proteger o interesse público, depois da farra desmascarada pela Lava Jato da ocupação de órgãos públicos para se desviar dinheiro de quem paga impostos.</p><p>Por isso que o senador Jaques Wagner (PT-BA) declarou hoje que se sentia um Treze de Maio de libertação da política brasileira.</p><p>Significa dizer que a sociedade é que volta à escravidão do passado. A do uso de agências de Estado e estatais pelos políticos e para os políticos.</p><p>Waack: Políticos querem &quot;liberou geral&quot; para ocupação de cargos | WW</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos/",
+        "titulo": "Prazo para entrega da justificativa de falta no primeiro turno das eleições se encerra nesta quinta (3)",
+        "slug": "prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes",
+        "categoria": "Tecnologia",
+        "data": "2026-12-03",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes.jpg",
+        "resumo": "Procedimento obrigatório pode ser realizado pelo celular via aplicativo e-Título e deve estar acompanhado de documentos que comprovem o motivo da ausência",
+        "conteudo": "<p>Os eleitores que não compareceram às urnas eletrônicas no primeiro turno das eleições deste ano, realizado no dia 04 de outubro, terão até esta quinta-feira (3) para efetuar a justificativa da ausência .</p><h2>Dados e contexto do setor</h2><p>Esse é um procedimento obrigatório para todos os brasileiros aptos a votar — que compreende o grupo de pessoas alfabetizadas maiores de 18 e menores de 70 anos —, e não efetuá-lo dentro do prazo estabelecido coloca o eleitor em débito com a Justiça Eleitoral.</p><p>A justificativa pode ser efetuada pelo aplicativo e-Título (disponível para celulares Android e iOS), pelo Autoatendimento Eleitoral – Título Net (serviço que pode ser acessado nos sites da Justiça Eleitoral) ou presencialmente em qualquer cartório eleitoral, respeitando o prazo estabelecido.</p><p>Após a votação, o eleitor deverá anexar ao requerimento de justificativa documentos que comprovem o motivo da ausência.</p><h2>Detalhes e consequências do caso</h2><p>Segundo o Tribunal Superior Eleitoral (TSE), a documentação será analisada pela autoridade judiciária da zona eleitoral responsável pelo título.</p><p>Se o pedido for aceito, a justificativa será registrada no histórico do título eleitoral. Caso contrário, o eleitor deverá pagar multa estipulada no valor de R$ 3,51 por turno em que não compareceu .</p><p>A obrigatoriedade da justificativa não se aplica aos grupos cujo voto é facultativo — analfabetos, jovens entre 16 e 17 anos e pessoas acima dos 70 anos.</p><p>Além deles, pessoas com direitos políticos suspensos ou cuja deficiência impeça o exercício do voto também não precisam justificar a ausência nas eleições.</p><p>Título pode ser cancelado em caso de irregularidade</p><p>Caso o eleitor não compareça ao seu local de votação em qualquer um dos turnos e não apresente a justificativa, essa ausência ficará registrada na Justiça Eleitoral, gerando a necessidade de pagamento da multa eleitoral.</p><p>O TSE assegura que os eleitores podem justificar as suas faltas quantas vezes forem preciso. Porém, a ausência em três eleições seguidas sem a apresentação de justificativas ou sem o pagamento das multas pode resultar no cancelamento do título de eleitor .</p><p>No primeiro turno deste ano, 33,4 milhões de brasileiros deixaram de comparecer às urnas, o equivalente a 21,08% do eleitorado.</p><p>Entre os brasileiros que vivem no exterior, o índice de abstenção também foi expressivo: dos 916.534 eleitores aptos a votar, 574.345 não exerceram o direito ao voto, o que corresponde a 62,67% do total.</p><p>O TSE ainda assegura que o eleitor tem até 60 dias após cada turno para justificar a ausência, uma vez que a Justiça Eleitoral considera cada etapa da votação um pleito independente.</p><p>Assim, quem deixou de comparecer ao primeiro e ao segundo turnos deste ano deverá apresentar duas justificativas, uma para cada ausência.</p><p>O prazo para regularizar a situação em relação ao segundo turno termina no dia 8 de janeiro .</p><p>Câmara pode votar projeto do mercado das big techs nesta semana</p><p>Justiça penhora R$ 1,5 milhão da OAS ao espólio de Marisa Letícia após venda de tríplex</p><p>Ex-primeira-dama do Paraguai é acusada de enriquecimento ilícito e lavagem de dinheiro em caso do Ueno Bank</p><p>Alcolumbre diz ter feito acordo com Lula para deixar indicação ao STF para 2027</p><p>Vista coletiva adia votação de maioridade penal a partir dos 16 anos</p>",
+        "fonteNome": "CBN - Política",
+        "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/03/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nesta-quinta-3.ghtml",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
+            "url": "https://agenciabrasil.ebc.com.br/"
           },
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Uma ideia que a classe política brasileira, em sua maioria, jamais engoliu foi a de que as estatais e as agências reguladoras pudessem estar fora de seu alcance."
+            "resposta": "Os eleitores que não compareceram às urnas eletrônicas no primeiro turno das eleições deste ano, realizado no dia 04 de outubro, terão até esta quinta-feira (3) para efetuar a justificativa da ausência ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Nunca se conformaram com a Lei das Estatais, que veio logo depois do grande choque da Lava Jato. Que não só proibia a nomeação de políticos para cargos de direção e conselhos, mas também de seus parentes em até terceiro grau."
+            "resposta": "A justificativa pode ser efetuada pelo aplicativo e-Título (disponível para celulares Android e iOS), pelo Autoatendimento Eleitoral – Título Net (serviço que pode ser acessado nos sites da Justiça Eleitoral) ou presencialmente em qualquer cartório eleitoral, respeitando o prazo estabelecido."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "E mais: tinha uma quarentena de três anos para quem tivesse atuado na política para ser nomeado para estatais e agências."
+            "resposta": "Após a votação, o eleitor deverá anexar ao requerimento de justificativa documentos que comprovem o motivo da ausência. Segundo o Tribunal Superior Eleitoral (TSE), a documentação será analisada pela autoridade judiciária da zona eleitoral responsável pelo título. Se o pedido for aceito, a justificativa será registrada no histórico do título eleitoral."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Mas isso vai ficar para o passado, assim como a Lava Jato, que parece que nem existiu."
+            "resposta": "A obrigatoriedade da justificativa não se aplica aos grupos cujo voto é facultativo — analfabetos, jovens entre 16 e 17 anos e pessoas acima dos 70 anos. Além deles, pessoas com direitos políticos suspensos ou cuja deficiência impeça o exercício do voto também não precisam justificar a ausência nas eleições."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O Senado se prepara para aprovar a redução dessa quarentena para cargos de direção de agências reguladoras. Ainda estão brigando para saber o que vai acontecer com parentes."
+            "resposta": "Título pode ser cancelado em caso de irregularidade"
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXMPEM1B1B4-BASEIMAGE.jpg?w=800&h=483&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1c11f57deecea93c",
-      "titulo": "PEC da reparação é prioridade da bancada negra em 2027",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Política",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-      "dataFonte": "2026-12-03T00:56:00.000Z",
-      "resumoFonte": "A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação. A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo. A PEC 27/2024 cria o Fundo Nacional da Igualdade Racial…",
-      "imagem": "https://imagens.ebc.com.br/j9hj4uySo_JQcmJa5GtHQ8h3tsc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sancao-lei-cotas_mcamgo_abr_13112023-6.jpg?itok=C-RuPQIw",
-      "descobertaEm": "2026-12-03T01:20:05.169Z",
-      "reportagem": {
-        "titulo": "PEC da reparação é prioridade da bancada negra em 2027",
-        "slug": "pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-        "categoria": "Política Nacional",
-        "data": "2026-12-02",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027.jpg",
-        "resumo": "Proposta cria fundo para financiar projetos culturais, sociais e econômicos para população negra",
-        "conteudo": "<p>A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação.</p><h2>O contexto do cenário político</h2><p>A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo.</p><p>A PEC 27/2024 cria o Fundo Nacional da Igualdade Racial , destinado a financiar projetos culturais, sociais e econômicos destinados à população negra.</p><p>Pelo texto, os recursos do fundo devem vir de fontes como multas aplicadas por atos de discriminação racial e de condenações definitivas por crimes de preconceito de raça e de cor, indenizações cobradas de empresas que lucraram com a escravidão e doações internacionais.</p><h2>Informações e repercussões do episódio</h2><p>Além disso, a União deverá fazer um aporte inicial de R$ 20 bilhões ao fundo.</p><p>“Nós acreditamos que o financiamento das políticas públicas é estruturante para um ciclo de uma agenda”, diz a deputada.</p><p>A proposta já foi aprovada pela comissão especial da Câmara dos Deputados e está pronta para ser votada no plenário da Casa.</p><p>Para integrar a Constituição Federal, ela precisa ser aprovada, em dois turnos tanto na Câmara como no Senado Federal, com votos de três quintos dos parlamentares de cada Casa.</p><p>Segundo a deputada Dandara, a expectativa é que toda essa tramitação ocorra ainda no primeiro trimestre de 2027.</p><p>A deputada participa esta semana em Brasília, juntamente com deputados e vereadores negros de todo o país, do Encontro Nacional de Parlamentares Negros e Negras, uma iniciativa do Ministério da Igualdade Racial (MIR) e da Frente Parlamentar Mista Antirracismo.</p><p>O objetivo do encontro é debater pautas de enfrentamento ao racismo e a ampliação de políticas públicas para a população negra. Entre os temas estão o fortalecimento do Sistema Nacional de Promoção da Igualdade Racial (Sinapir) e a educação antirracista como política de Estado.</p><p>A vereadora do Recife, Jô Cavalcante (PSOL), defende que o governo priorize políticas para a juventude negra dentro das comunidades.</p><p>“Hoje o que pega muito nos territórios é a questão da violência, principalmente para a juventude periférica, que não consegue chegar nem aos 30 anos.</p><p>Então, eu acho que deveria ter uma política direcionada de políticas afirmativas para esses jovens da periferia, como formação, e encaminhamento para um local de trabalho, porque essa juventude também está sendo precarizada pelo trabalho informal em aplicativos”, diz.</p><p>Sobre a campanha de indicação de uma ministra negra para o Supremo Tribunal Federal, a deputada Dandara Tonantzin (PT-MG) disse que a bancada negra apresentou ao presidente Lula nomes de mulheres negras com trajetórias acadêmicas e jurídicas capazes de ocupar esse espaço.</p><p>“O nosso movimento não é de pressionar, mas sim de apresentar a disponibilidade dos nomes. Mostrar que nós temos hoje pessoas muito qualificadas e à disposição de estarem no STF”, afirma.</p><p>Esportes Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez qui, 03/12/2026 - 00:24</p><p>Esportes Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico qua, 02/12/2026 - 22:09</p><p>Política PEC da reparação é prioridade da bancada negra em 2027 qua, 02/12/2026 - 21:56</p><p>Economia Saque-aniversário FGTS 2027: veja calendário completo e valores qua, 02/12/2026 - 21:43</p><p>Direitos Humanos Brasil e França anunciam parceria contra tráfico de pessoas qua, 02/12/2026 - 21:31</p>",
-        "fonteNome": "Agência Brasil - Política",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-        "fontesAdicionais": [
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          },
-          {
-            "nome": "Câmara dos Deputados",
-            "url": "https://www.camara.leg.br/noticias/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação. A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A PEC 27/2024 cria o Fundo Nacional da Igualdade Racial , destinado a financiar projetos culturais, sociais e econômicos destinados à população negra."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Nós acreditamos que o financiamento das políticas públicas é estruturante para um ciclo de uma agenda”, diz a deputada."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A proposta já foi aprovada pela comissão especial da Câmara dos Deputados e está pronta para ser votada no plenário da Casa. Para integrar a Constituição Federal, ela precisa ser aprovada, em dois turnos tanto na Câmara como no Senado Federal, com votos de três quintos dos parlamentares de cada Casa."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo a deputada Dandara, a expectativa é que toda essa tramitação ocorra ainda no primeiro trimestre de 2027."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/j9hj4uySo_JQcmJa5GtHQ8h3tsc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sancao-lei-cotas_mcamgo_abr_13112023-6.jpg?itok=C-RuPQIw",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027.jpg",
+        "imagemOriginal": "https://s2-cbn.glbimg.com/guWToBpPcClab2gdeOLN-qhM6OA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/P/o/eOa8cdTaWxyQvxAYZHwg/img-1368df.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/prazo-para-entrega-da-justificativa-de-falta-no-primeiro-turno-das-eleicoes-se-encerra-nes.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1173,163 +1380,55 @@
       }
     },
     {
-      "id": "495bf9b75cd8b3a7",
-      "titulo": "Palmeiras evita derrota para o Coritiba nos minutos finais",
+      "id": "df785d7527a9dd9e",
+      "titulo": "Renato Gaúcho se emociona após salvar o Grêmio do rebaixamento",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/palmeiras-evita-derrota-para-o-coritiba-nos-minutos-finais-02-12-2026/",
-      "dataFonte": "2026-12-03T03:06:56.000Z",
-      "resumoFonte": "O empate do Palmeiras saiu no fim: Andreas Pereira marcou e deixou o jogo com o Coritiba em 1 a 1 na quarta-feira (2), no Nubank Parque, em São Paulo, pela 38ª rodada do Brasileirão.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/palmeiras-x-coritiba-1492486.png?w=1200&h=630&crop=1",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/renato-gaucho-se-emociona-apos-salvar-o-gremio-do-rebaixamento",
+      "dataFonte": "2026-12-03T03:36:49.000Z",
+      "resumoFonte": "O Grêmio garantiu a permanência na Série A do Campeonato Brasileiro nesta quarta-feira (2/12), após vencer o Mirassol por 1 x 0, na Arena",
+      "imagem": "https://i.metroimg.com/zV24Kx4f8y9YeZZ7HoWmgmSP7pSnEQjY4fwxT91FFFw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/renato-gaucho-gremio.jpg",
+      "descobertaEm": "2026-12-03T04:18:20.111Z"
+    },
+    {
+      "id": "cad9ce98d32ba511",
+      "titulo": "Série B: em ritmo de \"arerê\", veja memes de rivais à Botafogo e Inter",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/serie-b-em-ritmo-de-arere-veja-memes-de-rivais-a-botafogo-e-inter",
+      "dataFonte": "2026-12-03T03:16:50.000Z",
+      "resumoFonte": "Queda de Botafogo e Internacional na última rodada do Brasileirão movimentou a web com piadas, provocações e mais. Confira",
+      "imagem": "https://i.metroimg.com/3jHLL0Js9LGlwVJq_q8coPUDPMEaX2HmbmynmPnfhRA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/botafogo-serie-b-scaled.jpg",
       "descobertaEm": "2026-12-03T03:18:14.868Z"
     },
     {
-      "id": "64dccefed9644ff7",
-      "titulo": "Grêmio vence o Mirassol com gol de Gustavo Martins",
+      "id": "c65aaf0229c27055",
+      "titulo": "Pedro e Viveros terminam empatados na artilharia do Brasileirão 2026",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/gremio-vence-o-mirassol-com-gol-de-gustavo-martins-02-12-2026/",
-      "dataFonte": "2026-12-03T03:05:53.000Z",
-      "resumoFonte": "Um gol bastou: Gustavo Martins decidiu, e o Grêmio venceu o Mirassol por 1 a 0 na quarta-feira (2), na Arena do Grêmio, em Porto Alegre, pela 38ª rodada do Brasileirão.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/gremio-x-mirassol-1492485.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T03:18:14.868Z"
-    },
-    {
-      "id": "d0c0dbc70f23b7d7",
-      "titulo": "Cruzeiro vira nos minutos finais e vence o Internacional por 3 a 2",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/cruzeiro-vira-nos-minutos-finais-e-vence-o-internacional-por-3-a-2-02-12-2026/",
-      "dataFonte": "2026-12-03T03:04:53.000Z",
-      "resumoFonte": "O Cruzeiro esteve em desvantagem, mas saiu com a vitória: 3 a 2 sobre o Internacional, na quarta-feira (2), no Mineirão, em Belo Horizonte, pela 38ª rodada do Brasileirão. O gol da virada, de Wesley Gassova Ribeiro Teixeira, só veio no fim.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/cruzeiro-x-internacional-1492483.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T03:18:14.868Z",
-      "reportagem": {
-        "titulo": "Cruzeiro vira nos minutos finais e vence o Internacional por 3 a 2",
-        "slug": "cruzeiro-vira-nos-minutos-finais-e-vence-o-internacional-por-3-a-2",
-        "categoria": "Esporte",
-        "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/cruzeiro-vira-nos-minutos-finais-e-vence-o-internacional-por-3-a-2.jpg",
-        "resumo": "O Cruzeiro esteve em desvantagem, mas saiu com a vitória: 3 a 2 sobre o Internacional, na quarta-feira (2), no Mineirão, em Belo Horizonte, pela 38ª rodada do Brasileirão. O gol da virada, de Wesley Gassova Ribeiro Teixeira, só veio no fim.",
-        "conteudo": "<p>O Cruzeiro esteve em desvantagem, mas saiu com a vitória: 3 a 2 sobre o Internacional, na quarta-feira (2), no Mineirão, em Belo Horizonte, pela 38ª rodada do Brasileirão. O gol da virada, de Wesley Gassova Ribeiro Teixeira, só veio no fim.</p><h2>As informações principais do assunto</h2><p>O primeiro gol saiu aos 24 minutos do primeiro tempo, com Alerrandro, para o Internacional. No intervalo, o Internacional vencia por 1 a 0.</p><p>O empate saiu aos 15 minutos do segundo tempo, com Gabriel Rojas, que tinha entrado 15 minutos antes, após assistência de Kaio Jorge. Aos 23, Kaio Jorge desempatou para o Cruzeiro: 2 a 1.</p><p>Johan Carbonero, que tinha entrado 11 minutos antes, empatou aos 32, após assistência de Alan Patrick.</p><h2>Contexto e informações complementares</h2><p>Wesley Gassova Ribeiro Teixeira, que tinha entrado 12 minutos antes, pôs o Cruzeiro na frente nos acréscimos do segundo tempo: 3 a 2.</p><p>Kaio Jorge saiu de campo com um gol e uma assistência.</p><p>O número de finalizações foi parecido: 19 do Internacional e 18 do Cruzeiro. Na direção do gol, o Internacional acertou 4, e o Cruzeiro, 5. O Cruzeiro ficou com a bola em 63% do tempo.</p><p>A vitória leva o Cruzeiro a 72 pontos. O Internacional permanece com 41 pontos. O Cruzeiro soma oito vitórias seguidas.</p><p>Agenda de jogos, tabelas e as últimas notícias dos campeonatos: está tudo na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Cruzeiro x Internacional: onde assistir ao vivo, horário e escalações</p><p>Veja horário, local e onde assistir ao vivo ao duelo pelo Brasileirão</p><p>Corinthians bate Remo, escapa do rebaixamento e garante vaga na Sul-Americana</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/cruzeiro-vira-nos-minutos-finais-e-vence-o-internacional-por-3-a-2-02-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Cruzeiro esteve em desvantagem, mas saiu com a vitória: 3 a 2 sobre o Internacional, na quarta-feira (2), no Mineirão, em Belo Horizonte, pela 38ª rodada do Brasileirão. O gol da virada, de Wesley Gassova Ribeiro Teixeira, só veio no fim."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O primeiro gol saiu aos 24 minutos do primeiro tempo, com Alerrandro, para o Internacional. No intervalo, o Internacional vencia por 1 a 0."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O empate saiu aos 15 minutos do segundo tempo, com Gabriel Rojas, que tinha entrado 15 minutos antes, após assistência de Kaio Jorge. Aos 23, Kaio Jorge desempatou para o Cruzeiro: 2 a 1. Johan Carbonero, que tinha entrado 11 minutos antes, empatou aos 32, após assistência de Alan Patrick."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Kaio Jorge saiu de campo com um gol e uma assistência."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O número de finalizações foi parecido: 19 do Internacional e 18 do Cruzeiro. Na direção do gol, o Internacional acertou 4, e o Cruzeiro, 5. O Cruzeiro ficou com a bola em 63% do tempo."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/cruzeiro-x-internacional-1492483.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/cruzeiro-vira-nos-minutos-finais-e-vence-o-internacional-por-3-a-2.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1a0a424af3ce6123",
-      "titulo": "Red Bull Bragantino vence o Fluminense por 2 a 1",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/red-bull-bragantino-vence-o-fluminense-por-2-a-1-02-12-2026/",
-      "dataFonte": "2026-12-03T03:03:41.000Z",
-      "resumoFonte": "Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bragantino-x-fluminense-1492482.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-03T03:18:14.868Z",
-      "reportagem": {
-        "titulo": "Red Bull Bragantino vence o Fluminense por 2 a 1",
-        "slug": "red-bull-bragantino-vence-o-fluminense-por-2-a-1",
-        "categoria": "Esporte",
-        "data": "2026-12-03",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/red-bull-bragantino-vence-o-fluminense-por-2-a-1.jpg",
-        "resumo": "Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.",
-        "conteudo": "<p>Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.</p><h2>As informações principais do assunto</h2><p>A vitória leva o Red Bull Bragantino a 53 pontos. O Fluminense permanece com 63 pontos.</p><p>O primeiro gol saiu aos 11 minutos do segundo tempo, com Juninho Capixaba, para o Red Bull Bragantino, com assistência de Wallace Yan. Lucas Henrique Barbosa ampliou aos 22. Hércules Pereira do Nascimento diminuiu nos acréscimos do segundo tempo.</p><p>Foram 24 finalizações do Red Bull Bragantino, contra 18 do Fluminense. Na direção do gol, o Red Bull Bragantino acertou 12, e o Fluminense, 7.</p><h2>Contexto e informações complementares</h2><p>Vitor Eudes, goleiro do Fluminense, terminou com dez defesas.</p><p>Não perca nenhum jogo: agenda, classificação e notícias estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Cruzeiro x Internacional hoje: onde assistir ao vivo e escalações</p><p>Red Bull Bragantino x Fluminense hoje: onde assistir ao vivo e escalações</p><p>Red Bull Bragantino x Fluminense começa às 21h30 (de Brasília) nesta quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Campeonato Brasileiro de 2026.</p><p>Palmeiras evita derrota para o Coritiba nos minutos finais</p><p>Grêmio vence o Mirassol com gol de Gustavo Martins</p><p>Cruzeiro vira nos minutos finais e vence o Internacional por 3 a 2</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/red-bull-bragantino-vence-o-fluminense-por-2-a-1-02-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A vitória leva o Red Bull Bragantino a 53 pontos. O Fluminense permanece com 63 pontos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O primeiro gol saiu aos 11 minutos do segundo tempo, com Juninho Capixaba, para o Red Bull Bragantino, com assistência de Wallace Yan. Lucas Henrique Barbosa ampliou aos 22. Hércules Pereira do Nascimento diminuiu nos acréscimos do segundo tempo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Foram 24 finalizações do Red Bull Bragantino, contra 18 do Fluminense. Na direção do gol, o Red Bull Bragantino acertou 12, e o Fluminense, 7."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Vitor Eudes, goleiro do Fluminense, terminou com dez defesas."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bragantino-x-fluminense-1492482.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/red-bull-bragantino-vence-o-fluminense-por-2-a-1.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/brasileirao/pedro-e-viveros-terminam-empatados-na-artilharia-do-brasileirao-2026/",
+      "dataFonte": "2026-12-03T03:13:32.000Z",
+      "resumoFonte": "Atacante do Flamengo e colombiano do Athletico-PR marcaram 21 gols cada na competição; Gabigol ficou na terceira posição",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/pedro-viveros-brasileirao.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-03T03:20:21.663Z"
     }
   ],
-  "reapuradoEm": "2026-12-03T06:49:25.568Z",
+  "reapuradoEm": "2026-12-03T07:49:24.612Z",
   "diagnosticoReapuracao": {
-    "produzidas": 18,
+    "produzidas": 20,
     "jaProntas": 0,
-    "incompletas": 15,
+    "incompletas": 13,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 18,
+    "geradas": 20,
     "reaproveitadas": 0,
-    "puladas": 15,
+    "puladas": 13,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-03T06:50:38.123Z"
+  "lapisEm": "2026-12-03T07:51:01.902Z"
 }
