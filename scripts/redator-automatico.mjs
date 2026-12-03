@@ -133,6 +133,11 @@ function detectarContaminacaoEditorial(html = '') {
 function validarReportagem(p) {
   const r = p?.reportagem;
   if (!r || typeof r !== 'object') return 'sem reportagem reapurada';
+  // Retirada editorial desta coluna específica. Não reintroduzir a cópia pelo fluxo automático.
+  const fonteRetirada = /^https:\/\/(?:www\.)?agazeta\.com\.br\/colunas\/vitor-vogas\/dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo-1226\/?(?:[?#]|$)/i;
+  if (String(p.id || '') === '244b02592febe284' || String(r.slug || '') === 'dobro-a-aposta-pazolini-se-afastara-do-bolsonarismo-alias-ja-esta-a-faze-lo' || [r.fonteUrl, p.urlFonte].some(url => fonteRetirada.test(String(url || '').trim()))) {
+    return 'fonte retirada por decisão editorial';
+  }
 
   const conteudo = String(r.conteudo || '').trim();
   const resumo = String(r.resumo || '').trim();
