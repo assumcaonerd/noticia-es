@@ -1,70 +1,78 @@
 {
-  "geradoEm": "2026-12-05T21:50:35.683Z",
+  "geradoEm": "2026-12-05T22:49:07.331Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 4,
+    "bloqueadasEditoriais": 3,
     "semImagem": 1,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 1,
-    "foraCategorias": 44
+    "foraCategorias": 49
   },
-  "quantidadeCandidatas": 30,
+  "quantidadeCandidatas": 26,
   "tentativasRecentes": {
-    "949df826b22de3ce": 1796507435683,
-    "23e5e278574d1ddc": 1796507435683,
-    "26581d09151c599f": 1796507435683,
-    "b511953dcfb0feca": 1796507435683,
-    "eb0890caf3f0b34a": 1796507435683,
-    "3e2f8c6e220a16b2": 1796507435683,
-    "b287e1013e06be8e": 1796507435683,
-    "5694b0e43f4c92ec": 1796507435683,
-    "d035bdeb0a3171bc": 1796507435683,
-    "7e7af2dc286bfc61": 1796507435683,
-    "f32512f0c39bb038": 1796507435683,
-    "05787e4ad8dbc701": 1796507435683,
-    "13c0cbe82ddc7a40": 1796507435683,
-    "896f2d5f1a7980bc": 1796507435683,
-    "29f49eb190f36ab0": 1796507435683,
-    "1f6edf5dce79a3cd": 1796507435683,
-    "ac753348f2042e65": 1796507435683,
-    "0f2cc12591f7a506": 1796507435683,
-    "ea63611eae175a0f": 1796507435683,
-    "9823605c9f683947": 1796507435683,
-    "da434573b2073eb8": 1796507435683,
-    "b3705c9571fced32": 1796507435683,
-    "7c1e1a39ab1a9344": 1796507435683,
-    "eb47be45e13a544d": 1796507435683,
-    "44bd2b87dff4923e": 1796507435683,
-    "f4f310b9a2457860": 1796507435683,
-    "ddebdb062b0cbe5a": 1796507435683,
-    "bfe8d4edaa20d414": 1796507435683,
-    "d680bf1ba430446e": 1796507435683,
-    "c2a50917c69e8129": 1796507435683
+    "b511953dcfb0feca": 1796510947331,
+    "eb0890caf3f0b34a": 1796510947331,
+    "3e2f8c6e220a16b2": 1796510947331,
+    "5694b0e43f4c92ec": 1796510947331,
+    "d035bdeb0a3171bc": 1796510947331,
+    "7e7af2dc286bfc61": 1796510947331,
+    "f32512f0c39bb038": 1796510947331,
+    "05787e4ad8dbc701": 1796510947331,
+    "13c0cbe82ddc7a40": 1796510947331,
+    "896f2d5f1a7980bc": 1796510947331,
+    "29f49eb190f36ab0": 1796510947331,
+    "1f6edf5dce79a3cd": 1796510947331,
+    "ac753348f2042e65": 1796510947331,
+    "9823605c9f683947": 1796510947331,
+    "da434573b2073eb8": 1796510947331,
+    "44bd2b87dff4923e": 1796510947331,
+    "ddebdb062b0cbe5a": 1796510947331,
+    "bfe8d4edaa20d414": 1796510947331,
+    "d680bf1ba430446e": 1796510947331,
+    "c2a50917c69e8129": 1796510947331,
+    "bc78e59cd1b6cd03": 1796510947331,
+    "12afaa06b352bb81": 1796510947331,
+    "32244ebbae5fb103": 1796510947331,
+    "eab8d1b862e814e8": 1796510947331,
+    "fe2798da1bbd99a3": 1796510947331,
+    "16d03100300ac5a0": 1796510947331
   },
   "candidatas": [
     {
-      "id": "ea63611eae175a0f",
-      "titulo": "Execução de condenado por ataque a Fort Hood reacende debate sobre pena de morte",
+      "id": "bc78e59cd1b6cd03",
+      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
+      "dataFonte": "2026-12-05T21:59:37.000Z",
+      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
+      "descobertaEm": "2026-12-05T22:18:44.390Z"
+    },
+    {
+      "id": "12afaa06b352bb81",
+      "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/",
-      "dataFonte": "2026-12-05T21:17:05.000Z",
-      "resumoFonte": "Pessoa está sentada sobre uma placa na entrada da base do Exército dos EUA em Fort Hood, antes da execução prevista para sábado do ex-major do Exército americano Nidal Hasan, condenado pelo ataque a tiros de 2009 que matou 13 pessoas – 03/12/2026 (Foto: REUTERS/Callaghan O’Hare) \"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Base-de-Fort-Hood-no-Texas.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
+      "dataFonte": "2026-12-05T22:13:09.000Z",
+      "resumoFonte": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/Nidal-Hasan-1-1200x675.png",
+      "descobertaEm": "2026-12-05T22:18:44.390Z",
       "reportagem": {
-        "titulo": "Execução de condenado por ataque a Fort Hood reacende debate sobre pena de morte",
-        "slug": "execucao-de-condenado-por-ataque-a-fort-hood-reacende-debate-sobre-pena-de-morte",
+        "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
+        "slug": "exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan",
         "categoria": "Política Nacional",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/execucao-de-condenado-por-ataque-a-fort-hood-reacende-debate-sobre-pena-de-morte.jpg",
-        "resumo": "Nidal Malik Hasan foi executado no Texas neste sábado. Condenado pelo ataque a Fort Hood em 2009, ele recebeu sentença de morte em 2013",
-        "conteudo": "<p>O ex-major do Exército dos Estados Unidos Nidal Malik Hasan foi executado por um pelotão de fuzilamento neste sábado, 5, em Fort Hood, no Texas, a mesma base militar onde ele matou 13 pessoas em 2009, em retaliação às guerras lideradas pelos Estados Unidos no Iraque e no Afeganistão.</p><h2>O contexto do cenário político</h2><p>Sua execução – a primeira realizada pelos militares desde 1961 e a única por fuzilamento desde a Segunda Guerra Mundial – foi acompanhada por cerca de 70 pessoas, entre elas familiares das vítimas e alguns dos aproximadamente 30 feridos no ataque.</p><p>Os detalhes de sua morte por fuzilamento foram mantidos em sigilo e não foram divulgados ao público.</p><p>O presidente Donald Trump autorizou a execução de Hasan em outubro. O secretário de Defesa, Pete Hegseth, afirmou inicialmente que o procedimento seria transmitido ao vivo, provocando uma onda de indignação, mas Trump cancelou o plano.</p><h2>Informações e repercussões do episódio</h2><p>Os advogados de Hasan passaram suas últimas horas apresentando uma série de recursos, incluindo um que foi rejeitado pela Suprema Corte dos Estados Unidos cerca de dez minutos antes do horário previsto para a execução.</p><p>Em 5 de novembro de 2009, Hasan, ex-psiquiatra do Exército, atacou um centro militar de Fort Hood onde soldados aguardavam liberação médica para serem enviados a uma missão. Durante o ataque, foi atingido por um policial e ficou paralisado.</p><p>Hasan foi considerado responsável por um ataque premeditado. Não reproduzi os detalhes operacionais do planejamento e da execução do ataque , que incluíam informações sobre armamento, munição e procedimentos que poderiam servir de referência para violência no mundo real.</p><p>Todas as vítimas fatais, com exceção de uma, eram militares.</p><p>Hasan, que atuou como seu próprio advogado e praticamente não tentou se defender durante o julgamento, reconheceu que era o autor dos disparos e se descreveu como um soldado que havia “mudado de lado”.</p><p>Ele afirmou que queria impedir que tropas fossem enviadas ao Afeganistão, onde matariam seus companheiros muçulmanos. Disse também que queria proteger combatentes do Talibã no que chamou de “guerra ilegal”.</p><p>Hasan foi considerado culpado e condenado à morte em agosto de 2013. Ele disse ao tribunal que “ainda seria um mártir” caso fosse executado.</p><p>*O jornalista da Associated Press Jeffrey Collins, em Columbia, na Carolina do Sul, contribuiu para esta reportagem.</p><p>*Este conteúdo foi traduzido com o auxílio de ferramentas de Inteligência Artificial e revisado pela equipe editorial do Estadão . Saiba mais em nossa Política de IA.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan.jpg",
+        "resumo": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945.",
+        "conteudo": "<p>Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945</p><h2>O contexto do cenário político</h2><p>O Exército dos Estados Unidos matou por fuzilamento o ex-major Nidal Hasan, 56 anos, neste sábado (5.dez.2026), em uma base militar de Fort Hood, no Texas (EUA).</p><p>Foi a 1ª execução por pelotão de fuzilamento no país desde 1945 e a 1ª execução militar desde 1961.</p><p>Hasan havia sido condenado à morte por ter assassinado 13 pessoas num tiroteio em massa em 2009 na mesma base militar onde veio a ser executado.</p><h2>Informações e repercussões do episódio</h2><p>O fuzilamento foi marcado depois de a Suprema Corte rejeitar na 6ª feira (4.dez) pedido da defesa de Hasan para suspender a execução.</p><p>Neste sábado, o juiz federal Anthony Mattivi, do Kansas, também negou um habeas corpus e um novo pedido de suspensão. O magistrado afirmou que os argumentos apresentados já haviam sido examinados e rejeitados pela Justiça militar. Eis a íntegra (PDF, em inglês – 80 KB).</p><p>Hasan foi declarado morto pelo Exército às 13h17 no horário local (16h17 no horário de Brasília). O pelotão de fuzilamento era formado por 1 comandante e 13 soldados armados, sendo que 4 estavam com munição real e 9 com munição de festim.</p><p>Segundo o Exército, Hasan sentou-se em uma cadeira de execução e ouviu as acusações pelas quais foi condenado. Depois, foi posto um capuz em sua cabeça e dada a ordem de execução.</p><p>O ato foi assistido por militares, representantes legais, jornalistas e 55 vítimas e familiares dos mortos no tiroteio em massa.</p><p>Hasan era psiquiatra do Exército quando abriu fogo, em 5 de novembro de 2009, em um centro de preparação de militares em Fort Hood. No local, eram realizadas avaliações médicas relacionadas ao envio e ao retorno de missões.</p><p>O ataque deixou 13 mortos e mais de 30 feridos. Entre os mortos estavam 12 militares e um funcionário civil da base. Hasan foi baleado por policiais civis que trabalhavam na instalação militar e passou a usar cadeira de rodas.</p><p>Em outubro, o Pentágono anunciou planos para transmitir a execução pela internet. Trump cancelou a iniciativa no dia 15 daquele mês.</p><p>Em publicação no Truth Social , o presidente afirmou que o procedimento não seria transmitido, mas que familiares diretos das vítimas poderiam acompanhá-lo presencialmente, se assim desejassem.</p><p>Hasan foi condenado à morte por um tribunal militar em 2013. A condenação foi mantida nos recursos apresentados à Justiça militar. Donald Trump (Partido Republicano) aprovou a execução em 2 de outubro de 2026.</p><p>A defesa buscava mais tempo para contestar a condenação e a pena em um tribunal federal civil, por meio de um pedido de habeas corpus. Os advogados afirmaram que o intervalo entre a aprovação presidencial e a execução não permitia preparar adequadamente a contestação.</p><p>O governo de Trump sustentou que Hasan demorou para procurar a Justiça civil e que os argumentos apresentados não justificavam adiar o cumprimento da pena.</p><p>Em 30 de novembro, Mattivi havia suspendido a execução para permitir que a defesa preparasse o pedido.</p><p>O Tribunal de Apelações do 10º Circuito derrubou a suspensão em 2 de dezembro, por entender que Hasan não demonstrou probabilidade suficiente de obter uma decisão favorável. Eis a íntegra (PDF, em inglês -149 KB).</p><p>A defesa também alegou influência indevida de Trump e do chefe do Pentágono, Pete Hegseth, na aprovação e no agendamento da execução. O tribunal de apelações considerou que as declarações públicas dos 2 não demonstravam a irregularidade apontada pelos advogados.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -79,112 +87,52 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O ex-major do Exército dos Estados Unidos Nidal Malik Hasan foi executado por um pelotão de fuzilamento neste sábado, 5, em Fort Hood, no Texas, a mesma base militar onde ele matou 13 pessoas em 2009, em retaliação às guerras lideradas pelos Estados Unidos no Iraque e no Afeganistão."
+            "resposta": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Sua execução – a primeira realizada pelos militares desde 1961 e a única por fuzilamento desde a Segunda Guerra Mundial – foi acompanhada por cerca de 70 pessoas, entre elas familiares das vítimas e alguns dos aproximadamente 30 feridos no ataque. Os detalhes de sua morte por fuzilamento foram mantidos em sigilo e não foram divulgados ao público."
+            "resposta": "O Exército dos Estados Unidos matou por fuzilamento o ex-major Nidal Hasan, 56 anos, neste sábado (5.dez.2026), em uma base militar de Fort Hood, no Texas (EUA). Foi a 1ª execução por pelotão de fuzilamento no país desde 1945 e a 1ª execução militar desde 1961."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presidente Donald Trump autorizou a execução de Hasan em outubro. O secretário de Defesa, Pete Hegseth, afirmou inicialmente que o procedimento seria transmitido ao vivo, provocando uma onda de indignação, mas Trump cancelou o plano."
+            "resposta": "O fuzilamento foi marcado depois de a Suprema Corte rejeitar na 6ª feira (4.dez) pedido da defesa de Hasan para suspender a execução."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Os advogados de Hasan passaram suas últimas horas apresentando uma série de recursos, incluindo um que foi rejeitado pela Suprema Corte dos Estados Unidos cerca de dez minutos antes do horário previsto para a execução."
+            "resposta": "Neste sábado, o juiz federal Anthony Mattivi, do Kansas, também negou um habeas corpus e um novo pedido de suspensão. O magistrado afirmou que os argumentos apresentados já haviam sido examinados e rejeitados pela Justiça militar. Eis a íntegra (PDF, em inglês – 80 KB)."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em 5 de novembro de 2009, Hasan, ex-psiquiatra do Exército, atacou um centro militar de Fort Hood onde soldados aguardavam liberação médica para serem enviados a uma missão. Durante o ataque, foi atingido por um policial e ficou paralisado."
+            "resposta": "Hasan foi declarado morto pelo Exército às 13h17 no horário local (16h17 no horário de Brasília). O pelotão de fuzilamento era formado por 1 comandante e 13 soldados armados, sendo que 4 estavam com munição real e 9 com munição de festim."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Base-de-Fort-Hood-no-Texas.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/execucao-de-condenado-por-ataque-a-fort-hood-reacende-debate-sobre-pena-de-morte.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/Nidal-Hasan-1-1200x675.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "9823605c9f683947",
-      "titulo": "Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
-      "dataFonte": "2026-12-05T21:00:00.000Z",
-      "resumoFonte": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado. Leia mais (12/05/2026 - 18h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
-      "reportagem": {
-        "titulo": "Painel: Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
-        "slug": "painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
-        "resumo": "OUTRO LADO: empresas afirmam que trabalham para se adequar às novas regras e que mudanças são complexas, mas fazem ajustes necessários",
-        "conteudo": "<p>Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado.</p><h2>Os números do levantamento</h2><p>Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026.</p><p>Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas.</p><p>Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras.</p><h2>Impactos e informações adicionais</h2><p>&quot;A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor.</p><p>Infelizmente, até o momento, as empresas vêm descumprindo as determinações legais&quot;, disse o diretor-executivo da ANR, Fernando Blower.</p><p>Blower reforça que as denúncias têm sido enviadas ao Ministério do Trabalho e que o governo federal trabalha em conjunto com o setor para punir as empresas em caso de descumprimento.</p><p>A ABBT (Associação Brasileira das Empresas de Benefícios ao Trabalhador) rejeitou a acusação de que as empresas descumprem as regras e disse que elas trabalham para se adequar a elas.</p><p>&quot;[Estamos] Acompanhando as diferentes etapas de implementação e os ajustes necessários diante da complexidade das mudanças estruturais introduzidas em uma política pública dessa relevância&quot;, disse ao Painel.</p><p>As empresas dizem que ainda buscam o diálogo com o governo em defesa da modernização do PAT (Programa de Alimentação do Trabalhador) para preservar a finalidade social do programa e o equilíbrio entre trabalhadores, empresas e estabelecimentos.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "da434573b2073eb8",
-      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+      "id": "32244ebbae5fb103",
+      "titulo": "NSA alerta para transformação da segurança de dados e criptografia pela IA",
       "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-      "dataFonte": "2026-12-05T20:51:30.000Z",
-      "resumoFonte": "Um teclado é visto diante de um logotipo da OpenAI exibido nesta ilustração produzida em 21 de fevereiro de 2023. REUTERS/Dado Ruvic/Ilustração/Foto de Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg?fit=1280%2C854&quality=70&strip=all\"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia/",
+      "dataFonte": "2026-12-05T22:09:51.000Z",
+      "resumoFonte": "Agência de segurança dos EUA emite aviso sobre risco de modelos agênticos quebrarem sistemas amplamente utilizados",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8M0LC-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-05T22:18:44.390Z",
       "reportagem": {
-        "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-        "slug": "openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital",
+        "titulo": "NSA alerta para transformação da segurança de dados e criptografia pela IA",
+        "slug": "nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia",
         "categoria": "Tecnologia",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
-        "resumo": "OpenAI e Anthropic antecipam para 2027 a migração para criptografia pós-quântica após identificar vulnerabilidades em sistemas de proteção digital",
-        "conteudo": "<p>5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet.</p><h2>Dados e contexto do setor</h2><p>A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros.</p><p>Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades.</p><p>As empresas afirmaram que as vulnerabilidades não representam nenhuma ameaça imediata ​ao público.</p><h2>Impactos e informações adicionais</h2><p>A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”.</p><p>No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais.</p><p>Outras medidas que as empresas estão adotando incluem restringir o acesso às suas pesquisas criptográficas, reforçar ​a segurança em torno de seus modelos mais avançados e não divulgar detalhes ​sobre os métodos ⁠utilizados para identificar as vulnerabilidades.</p><p>Uma coalizão das principais empresas de ⁠tecnologia dos EUA, incluindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare, pediu a adoção mais rápida de criptografia avançada projetada para resistir a ataques de futuros computadores quânticos.</p><p>(Reportagem de Preetika Parashuraman em ​Bengaluru)</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia.jpg",
+        "resumo": "Agência de segurança dos EUA emite aviso sobre risco de modelos agênticos quebrarem sistemas amplamente utilizados",
+        "conteudo": "<p>Suas senhas, informações de conta bancária, arquivos de computador e comunicações sensíveis estão seguros por enquanto.</p><h2>Dados e contexto do setor</h2><p>Mas o alerta contundente da NSA (Agência de Segurança Nacional) desta semana deve servir como um chamado à ação: os rápidos avanços nos modelos de IA de ponta ameaçam quebrar a criptografia atual, os complexos problemas matemáticos usados para proteger todas as informações que mais prezamos.</p><p>Existe uma criptografia mais robusta. Mas as empresas, instituições financeiras, agências governamentais e responsáveis pela infraestrutura crítica do mundo estão, em geral, atrasados na atualização de seus sistemas com essas ferramentas de segurança mais resilientes.</p><p>Esse não é o único problema. A impressionante capacidade da IA de resolver alguns dos problemas matemáticos mais desafiadores da história representa uma nova ameaça à segurança, mesmo para as instituições com as ferramentas de criptografia mais avançadas.</p><h2>Impactos e informações adicionais</h2><p>A IA já está encontrando vulnerabilidades nesses sistemas mais sofisticados e pode ser capaz de quebrar essa criptografia mais forte muito antes do esperado.</p><p>A ameaça é séria e não deve ser levada de forma leviana, de acordo com o aviso da NSA. A NSA não compartilhou a ameaça específica que uma empresa de IA apresentou ao governo.</p><p>Um profissional do setor informado com antecedência sobre o memorando de quarta-feira disse à CNN Internacional que um modelo de IA descobriu um método teórico de quebrar a criptografia amplamente utilizada hoje.</p><p>O modelo de IA ainda não foi capaz de quebrar a criptografia, mas a revelação prova que está cada vez mais próximo de alcançar isso.</p><p>A boa notícia, por enquanto, é que a ameaça não é iminente, de acordo com o governo e pesquisadores de segurança.</p><p>A má notícia é que ninguém consegue definir o que &quot;iminente&quot; significa.</p><p>&quot;Eu não entraria em pânico, mas também não ignoraria&quot;, disse Stuart Madnick, professor de segurança em TI no MIT.</p><p>&quot;Não consigo prever se está a uma semana ou a um ano de distância. Mas precisamos prestar atenção em quão rapidamente as coisas estão avançando.&quot;</p><p>No momento, parece que estamos longe de um agente mal-intencionado colocar as mãos na chave mestra da internet.</p><p>&quot;Para os consumidores, este não é um aviso de que suas mensagens criptografadas, sessões bancárias ou senhas de repente se tornarão legíveis amanhã&quot;, disse Daniel dos Santos, vice-presidente de pesquisa da empresa de cibersegurança Forescout.</p><p>&quot;A NSA não descreveu um colapso imediato e generalizado da criptografia moderna.&quot;</p><p>Mas a IA está virando de cabeça para baixo tudo o que pensávamos saber sobre segurança de dados.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -199,52 +147,52 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet."
+            "resposta": "Suas senhas, informações de conta bancária, arquivos de computador e comunicações sensíveis estão seguros por enquanto."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros."
+            "resposta": "Mas o alerta contundente da NSA (Agência de Segurança Nacional) desta semana deve servir como um chamado à ação: os rápidos avanços nos modelos de IA de ponta ameaçam quebrar a criptografia atual, os complexos problemas matemáticos usados para proteger todas as informações que mais prezamos."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades."
+            "resposta": "Existe uma criptografia mais robusta. Mas as empresas, instituições financeiras, agências governamentais e responsáveis pela infraestrutura crítica do mundo estão, em geral, atrasados na atualização de seus sistemas com essas ferramentas de segurança mais resilientes."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”."
+            "resposta": "Esse não é o único problema. A impressionante capacidade da IA de resolver alguns dos problemas matemáticos mais desafiadores da história representa uma nova ameaça à segurança, mesmo para as instituições com as ferramentas de criptografia mais avançadas."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais."
+            "resposta": "A IA já está encontrando vulnerabilidades nesses sistemas mais sofisticados e pode ser capaz de quebrar essa criptografia mais forte muito antes do esperado."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8M0LC-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "b3705c9571fced32",
-      "titulo": "Torcida do Palmeiras faz festa com sinalizadores em recepção aos jogadores",
+      "id": "eab8d1b862e814e8",
+      "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/torcida-do-palmeiras-faz-festa-com-sinalizadores-em-recepcao-aos-jogadores",
-      "dataFonte": "2026-12-05T21:10:25.000Z",
-      "resumoFonte": "O Palmeiras chegou a Brasília neste sábado (5/12) para a final da Copa do Brasil contra o Grêmio, no Mané Garrincha",
-      "imagem": "https://i.metroimg.com/oWBNi92VM-jlH0pWHVEiGUVknasUcLsPSMoQAVI7UaU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gremio-brasilia-copa-do-brasil-1.jpeg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
+      "dataFonte": "2026-12-05T20:50:05.000Z",
+      "resumoFonte": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-05T22:20:58.313Z",
       "reportagem": {
-        "titulo": "Torcida do Palmeiras lota hotel e faz linda festa para jogadores e comissão",
-        "slug": "torcida-do-palmeiras-lota-hotel-e-faz-linda-festa-para-jogadores-e-comissao",
+        "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
+        "slug": "islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina",
         "categoria": "Esporte",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/torcida-do-palmeiras-lota-hotel-e-faz-linda-festa-para-jogadores-e-comissao.jpg",
-        "resumo": "O Palmeiras chegou a Brasília neste sábado (5/12) para a final da Copa do Brasil contra o Grêmio, no Mané Garrincha",
-        "conteudo": "<p>O Palmeiras foi recepcionado com muita festa pela torcida que compareceu ao hotel em Brasília . Com muitos cantos, os adeptos lotaram o local para acompanhar a chegada dos jogadores à capital federal e fizeram bonito .</p><h2>As informações principais do assunto</h2><p>Neste domingo (6/12), a equipe enfrenta o Grêmio, no Mané Garrincha, na final da Copa do Brasil. A partida é uma realização Metrópoles Sports.</p><p>Os torcedores já podem fazer o reconhecimento facial por meio deste link , procedimento necessário para realizar a compra no site da Bilheteria Digital .</p><p>Os torcedores começaram a se aglomerar na porta do hotel no início da tarde e ficaram ansiosos pela chegada dos jogadores. A entrada do hotel, localizado no Setor Hoteleiro Norte, se tornou um verdadeiro estádio de futebol.</p><h2>Contexto e informações complementares</h2><p>Gustavo Dutra, de 11 anos, veio de Goiânia só para recepcionar os jogadores. O garotinho afirmou que o jogo será 2 x 0 e que o Palmeiras não pode tirar o pé por conta do Intercontinental.</p><p>“Se eu conhecer um palmeirense que não vai torcer para o Palmeiras ir com time completo, não é palmeirense. O Palmeiras não vai tirar o pé, porque o Palmeiras é o time do povo e o time da virada”, declarou.</p><p>Miqueas Bergmann, de 48 anos, é uruguaio e torcedor do Palmeiras. Ele contou ao Metrópoles que começou a vir para o Brasil nas férias quando era criança e que tomou gosto pelo Verdão.</p><p>“Eu tinha um monte de amigo palmeirense. Eu sempre fui Peñarol, sócio do Peñarol, jogava no Peñarol. Mas as circunstâncias me fizeram virar palmeirense”, declarou.</p><p>Ele se casou com Aline Bombonato, de 44 anos, que também é palmeirense. O amor pelo clube ajudou o casal a se aproximar. “Não tinha como casar com outra pessoa. Ela não me daria bola se eu fosse qualquer outra coisa (time)”, disse.</p><p>Eles estavam na final da Libertadores, no Uruguai, e agora vieram acompanhar a decisão da Copa do Brasil em Brasília. Para o casal, o jogo será 2 x 0.</p><p>Quando o ônibus chegou ao local, os torcedores acenderam sinalizadores e começaram a cantar diversas músicas do Palmeiras. Além disso, aproveitaram a ocasião para comemorar o título da Libertadores da América, conquistado no último fim de semana, contra o Estudiantes.</p><p>Ramón Sosa fez o único gol do jogo. Com a conquista, o time se tornou, ao lado do Flamengo, o maior vencedor da competição no Brasil, com quatro títulos. Por outro lado, Abel Ferreira chegou ao tricampeonato do torneio continental.</p><p>O técnico português pode conquistar a segunda Copa do Brasil no comando do clube. Em 2020, o Palmeiras venceu o Grêmio na final e conquistou o título.</p><p>A final deste domingo é a primeira decisão em jogo único da história da Copa do Brasil. O duelo entre Grêmio e Palmeiras marca o fim do calendário do futebol nacional em 2026. O Grêmio busca o hexacampeonato da competição, enquanto o Palmeiras luta pelo penta.</p><p>Os torcedores do Grêmio ficarão nos setores Sul e Oeste da Arena Mané Garrincha. Já os palmeirenses terão os setores Norte e Leste destinados a eles. Mais de 71 mil ingressos já foram vendidos para o duelo, que promete casa cheia e muita emoção no encerramento da temporada 2027.</p><p>Recepção da torcida: torcedores do Palmeiras lotaram o hotel da equipe em Brasília com cantos e sinalizadores; Final da competição: o Palmeiras enfrenta o Grêmio no Mané Garrincha em 6 de dezembro pela final da Copa do Brasil; Venda de ingressos: mais de 68.627 bilhetes foram comercializados para a partida, que será realizada em jogo único.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/torcida-do-palmeiras-faz-festa-com-sinalizadores-em-recepcao-aos-jogadores",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
+        "resumo": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
+        "conteudo": "<p>A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida.</p><h2>As informações principais do assunto</h2><p>Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias.</p><p>A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1.</p><p>O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro.</p><h2>Contexto e informações complementares</h2><p>As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro.</p><p>Além do Seleção Brasileira Feminina , o Pote 1 terá as sete seleções mais bem colocadas no ranking entre as classificadas. O Pote 2 reunirá as oito equipes seguintes, enquanto o Pote 3 contará com as oito posteriores.</p><p>Já o Pote 4 terá as cinco seleções restantes e três vagas reservadas aos vencedores da repescagem mundial.</p><p>O sorteio começará com o Brasil, que ficará automaticamente no Grupo A. Na sequência, as outras equipes do Pote 1 serão distribuídas entre os grupos. O procedimento seguirá com os potes 2, 3 e 4, nesta ordem.</p><p>A Fifa também estabeleceu restrições para a formação das chaves.</p><p>A regra geral impede que duas seleções da mesma confederação fiquem no mesmo grupo. A exceção é a Uefa, que poderá ter até duas representantes por chave.</p><p>Com isso, o Brasil não poderá enfrentar Argentina e Colômbia na primeira fase.</p><p>Seleção da Islândia comemora classificação para Copa do Mundo Feminina 2027</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -259,52 +207,52 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Palmeiras foi recepcionado com muita festa pela torcida que compareceu ao hotel em Brasília . Com muitos cantos, os adeptos lotaram o local para acompanhar a chegada dos jogadores à capital federal e fizeram bonito . Neste domingo (6/12), a equipe enfrenta o Grêmio, no Mané Garrincha, na final da Copa do Brasil."
+            "resposta": "A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Os torcedores já podem fazer o reconhecimento facial por meio deste link , procedimento necessário para realizar a compra no site da Bilheteria Digital ."
+            "resposta": "Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os torcedores começaram a se aglomerar na porta do hotel no início da tarde e ficaram ansiosos pela chegada dos jogadores. A entrada do hotel, localizado no Setor Hoteleiro Norte, se tornou um verdadeiro estádio de futebol."
+            "resposta": "A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Gustavo Dutra, de 11 anos, veio de Goiânia só para recepcionar os jogadores. O garotinho afirmou que o jogo será 2 x 0 e que o Palmeiras não pode tirar o pé por conta do Intercontinental."
+            "resposta": "O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Se eu conhecer um palmeirense que não vai torcer para o Palmeiras ir com time completo, não é palmeirense. O Palmeiras não vai tirar o pé, porque o Palmeiras é o time do povo e o time da virada”, declarou."
+            "resposta": "As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro."
           }
         ],
-        "imagemOriginal": "https://i.metroimg.com/oWBNi92VM-jlH0pWHVEiGUVknasUcLsPSMoQAVI7UaU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gremio-brasilia-copa-do-brasil-1.jpeg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/torcida-do-palmeiras-lota-hotel-e-faz-linda-festa-para-jogadores-e-comissao.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "7c1e1a39ab1a9344",
-      "titulo": "É obsceno que ministros do STF sugiram nomes para o tribunal",
+      "id": "fe2798da1bbd99a3",
+      "titulo": "STF: Moraes suspende julgamento sobre escola cívico-militar em SP",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/e-obsceno-que-ministros-do-stf-sugiram-nomes-para-o-tribunal/",
-      "dataFonte": "2026-12-05T21:00:00.000Z",
-      "resumoFonte": "O presidente do Supremo Tribunal Federal (STF) , Edson Fachin, disse que considera “inadequado” sugerir a Lula nomes para ocupar a vaga aberta no tribunal há bem mais de ano — tempo que, em si, já é sintoma de disfunção. https://www.youtube.com/watch?v=RZ8ZYAsoSFw “Considero inadequado ao presidente do STF fazer indicações de nomes ao presidente da…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/whatsapp-image-2026-09-23-at-14.29.50-910x568.jpeg.webp",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "fonteNome": "Correio Braziliense - Política",
+      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7549804-stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.html",
+      "dataFonte": "2026-12-05T18:22:00.000Z",
+      "resumoFonte": "Ministro pediu vista do processo após divergência de Zanin; ação no STF avalia se presença de policiais em unidades de ensino paulistas é válida",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/09/15/675x450/1_55531111375-b4eb595a86-k-67702029.jpg",
+      "descobertaEm": "2026-12-05T22:18:44.390Z",
       "reportagem": {
-        "titulo": "Mario Sabino: 'É obsceno que ministros do STF sugiram nomes para o tribunal'",
-        "slug": "mario-sabino-e-obsceno-que-ministros-do-stf-sugiram-nomes-para-o-tribunal",
+        "titulo": "STF: Moraes suspende julgamento sobre escola cívico-militar em SP",
+        "slug": "stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp",
         "categoria": "Justiça",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/mario-sabino-e-obsceno-que-ministros-do-stf-sugiram-nomes-para-o-tribunal.jpg",
-        "resumo": "'Ofende o princípio da separação de Poderes, da imparcialidade judicial, da impessoalidade no trato da coisa pública'",
-        "conteudo": "<p>É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país.</p><h2>O contexto da decisão judicial</h2><p>O presidente do STF, Edson Fachin, considerou &#39;inadequado&#39; sugerir nomes para a vaga no tribunal, que está aberta há mais de um ano, afirmando que isso quebra um princípio da Constituição.</p><p>Ele destacou que cabe ao Senado a sabatina dos indicados. Fachin criticou a postura do presidente Lula, que tem se reunido com ministros e senadores para buscar um consenso sobre um novo nome, sugerindo que isso compromete a imparcialidade judicial e a separação de poderes.</p><p>O presidente do Supremo Tribunal Federal (STF) , Edson Fachin, disse que considera “inadequado” sugerir a Lula nomes para ocupar a vaga aberta no tribunal há bem mais de ano — tempo que, em si, já é sintoma de disfunção.</p><h2>Detalhes e consequências do caso</h2><p>“Considero inadequado ao presidente do STF fazer indicações de nomes ao presidente da República, pois quebra um princípio republicano basilar da Constituição.</p><p>Assim como entendo que o Senado Federal tem o único papel de fazer a aferição, em sabatina, do requisito de notável saber jurídico e reputação ilibada ao indicado para a Suprema Corte”, escreveu Fachin às jornalistas Mariana Muniz e Thaís Barcellos.</p><p>Ao que se sabe, Lula vem ignorando o presidente do STF sobre a escolha de um nome.</p><p>Com a sua declaração, Fachin deu indireta bem direta: o chefão petista se reuniu mais de uma vez, fora da agenda oficial, com Gilmar Mendes, Alexandre de Moraes, Flávio Dino e Cristiano Zanin, acompanhados de Davi Alcolumbre, presidente do Senado, em busca de consenso sobre um nome que seja “palatável” a todos.</p><p>A palavra utilizada na imprensa é bastante reveladora do que essa gente quer do novo ministro do STF: que seja um Bispo Sardinha a ser devorado gostosamente pelos caetés do tribunal. O único objetivo deles é continuar a fazer as suas pajelanças sem impedimentos internos.</p><p>Ministros do STF e senadores articulando em favor desse e daquele, ou contra fulano e beltrano, para integrar o Supremo não é inadequado, como definiu Fachin. Inadequado é usar bermuda no tribunal. O que está acontecendo é inadmissível, escandaloso, obsceno.</p><p>Ofende o princípio da separação de Poderes, da imparcialidade judicial, da impessoalidade no trato da coisa pública. É mais uma deformação da ordem constitucional perpetrada por quem deveria preservá-la.</p><p>Já faz tempo que não temos um Supremo Tribunal Federal digno desse nome, mas uma organização comandada por uma facção política, que tem um aliado e um refém na Presidência da República e cúmplices no Legislativo.</p><p>Ainda não chegamos, porém, ao fundo do poço. Aguarde-se a anulação das investigações do caso Master e a chegada de Alexandre de Moraes à presidência do STF.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/e-obsceno-que-ministros-do-stf-sugiram-nomes-para-o-tribunal/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.jpg",
+        "resumo": "Ministro pediu vista do processo após divergência de Zanin; ação no STF avalia se presença de policiais em unidades de ensino paulistas é válida",
+        "conteudo": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), suspendeu o julgamento da Ação Direta de Inconstitucionalidade 7662 neste sábado (5/12). A interrupção ocorreu após pedido de vista apresentado pelo magistrado durante a deliberação da Corte.</p><h2>O contexto da decisão judicial</h2><p>O processo avalia a validade da Lei estadual 1.398/2024, que cria o Programa Escola-Cívico Militar no estado de São Paulo. A iniciativa partiu de uma ação proposta pelo PSOL, sob relatoria do ministro Gilmar Mendes.</p><p>Fique por dentro das notícias que importam para você!</p><p>TJMG mantém suspensão das escolas cívico-militares</p><h2>Detalhes e consequências do caso</h2><p>Por que escolas cívico-militares têm fila de espera no Paraná</p><p>O texto legislativo paulista estabelece o ingresso de policiais militares da reserva em unidades estaduais de ensino. O objetivo fixado pela norma envolve o monitoramento de atividades extracurriculares e da disciplina dos estudantes.</p><p>A análise virtual do tema havia sido retomada na sexta-feira (4/12), quando o ministro Cristiano Zanin manifestou divergência contra o voto do relator Gilmar Mendes, favorável à adoção da lei.</p><p>Em sua avaliação, Zanin apontou que o modelo escolar afronta preceitos da Constituição e princípios da Administração Pública. Para o magistrado, matérias voltadas à formação cívica e republicana precisam ser lecionadas por professores, e não por militares.</p><p>Ao justificar seu voto, o ministro afirmou: &quot;é incompatível com a Constituição a execução de atividades extracurriculares que exaltem o militarismo, as forças de segurança pública e suas instituições, especialmente por símbolos e hinos típicos das organizações militares&quot;.</p><p>O processo teve início em maio de 2024, logo após a promulgação da lei, ocorrida no dia 28 daquele mês. A etapa de julgamento virtual pelo plenário começou em dezembro de 2024.</p><p>A aplicação da norma estadual foi suspensa pelo Tribunal de Justiça de São Paulo em agosto de 2024. O efeito da decisão do tribunal paulista segue em vigor até que ocorra a conclusão da análise da matéria pelo Supremo Tribunal Federal.</p><p>Uma ferramenta de IA foi usada para auxiliar na produção desta reportagem, sob supervisão editorial humana.</p><p>Saiba Mais Política Lula recebe primeiro Prêmio Pepe Mujica durante visita ao Uruguai Política Após fala de Lula, Sarney defende fortalecimento do Mercosul Política Expectativa pela alta de Bolsonaro reúne apoiadores em frente a hospital</p><p>Jornalista e também formada em relações internacionais. É repórter do site do Correio, onde escreve sobre temas diversos, e assina o Blog do Servidor</p><p>Nathallie Lopes Repórter Jornalista e também formada em relações internacionais. É repórter do site do Correio, onde escreve sobre temas diversos, e assina o Blog do Servidor E-mail Instagram X-Twitter</p>",
+        "fonteNome": "Correio Braziliense - Política",
+        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7549804-stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.html",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -319,87 +267,87 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "É jornalista e escritor brasileiro, conhecido por sua atuação em veículos de grande relevância no cenário jornalístico do país."
+            "resposta": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), suspendeu o julgamento da Ação Direta de Inconstitucionalidade 7662 neste sábado (5/12). A interrupção ocorreu após pedido de vista apresentado pelo magistrado durante a deliberação da Corte."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente do STF, Edson Fachin, considerou 'inadequado' sugerir nomes para a vaga no tribunal, que está aberta há mais de um ano, afirmando que isso quebra um princípio da Constituição. Ele destacou que cabe ao Senado a sabatina dos indicados."
+            "resposta": "O processo avalia a validade da Lei estadual 1.398/2024, que cria o Programa Escola-Cívico Militar no estado de São Paulo. A iniciativa partiu de uma ação proposta pelo PSOL, sob relatoria do ministro Gilmar Mendes."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presidente do Supremo Tribunal Federal (STF) , Edson Fachin, disse que considera “inadequado” sugerir a Lula nomes para ocupar a vaga aberta no tribunal há bem mais de ano — tempo que, em si, já é sintoma de disfunção."
+            "resposta": "Fique por dentro das notícias que importam para você!"
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“Considero inadequado ao presidente do STF fazer indicações de nomes ao presidente da República, pois quebra um princípio republicano basilar da Constituição."
+            "resposta": "TJMG mantém suspensão das escolas cívico-militares"
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ao que se sabe, Lula vem ignorando o presidente do STF sobre a escolha de um nome."
+            "resposta": "Por que escolas cívico-militares têm fila de espera no Paraná"
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/whatsapp-image-2026-09-23-at-14.29.50-910x568.jpeg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/mario-sabino-e-obsceno-que-ministros-do-stf-sugiram-nomes-para-o-tribunal.jpg",
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/09/15/675x450/1_55531111375-b4eb595a86-k-67702029.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "949df826b22de3ce",
-      "titulo": "Dança das cadeiras em Vila Velha: secretário vira “chefe extraordinário”",
-      "categoria": "Política ES",
+      "id": "05787e4ad8dbc701",
+      "titulo": "Quanto ganha o brasileiro com diploma universitário?",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "A Gazeta - Política",
-      "urlFonte": "https://www.agazeta.com.br/colunas/leticia-goncalves/danca-das-cadeiras-em-vila-velha-secretario-vira-chefe-extraordinario-1226",
-      "dataFonte": "2026-12-05T17:59:28.000Z",
-      "resumoFonte": "George Pereira Alves deixa o Esporte e vai para a Secretaria de Governo; pasta tem segunda troca só em 2026",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794513451314_2021_08_31_prefeitura_de_vila_velha_pmvv_593162_article.jpg",
-      "descobertaEm": "2026-12-05T18:18:51.693Z",
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
+      "dataFonte": "2026-12-05T20:00:00.000Z",
+      "resumoFonte": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação. Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
+      "descobertaEm": "2026-12-05T20:18:51.011Z",
       "reportagem": {
-        "titulo": "Dança das cadeiras em Vila Velha: secretário vira “chefe extraordinário”",
-        "slug": "danca-das-cadeiras-em-vila-velha-secretario-vira-chefe-extraordinario",
-        "categoria": "Política ES",
+        "titulo": "Quanto ganha o brasileiro com diploma universitário?",
+        "slug": "quanto-ganha-o-brasileiro-com-diploma-universitario",
+        "categoria": "Economia",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/danca-das-cadeiras-em-vila-velha-secretario-vira-chefe-extraordinario.jpg",
-        "resumo": "George Pereira Alves deixa o Esporte e vai para a Secretaria de Governo; pasta tem segunda troca só em 2026",
-        "conteudo": "<p>O primeiro escalão da Prefeitura de Vila Velha, comandada por Arnaldinho Borgo (PSDB), passou por uma espécie de dança das cadeiras.</p><h2>O contexto do cenário político</h2><p>A mudança que mais chama a atenção ocorreu na Secretaria Municipal de Esporte e Lazer. O então secretário, George Pereira Alves, foi transferido para a Secretaria de Governo, onde passou a ocupar o cargo de chefe extraordinário de gestão.</p><p>Já é a segunda mudança na pasta de Esporte este ano. De janeiro de 2025 até o final de março de 2026, quem esteve à frente da secretaria foi Anadelso Pereira.</p><p>&gt; Quer receber as publicações da coluna Letícia Gonçalves em primeira mão pelo WhatsApp? Clique aqui</p><h2>Informações e repercussões do episódio</h2><p>Vereador de Vila Velha, ele estava licenciado do mandato, mas voltou à Câmara para disputar uma vaga na Assembleia Legislativa pelo PSDB. Não foi eleito e</p><p>Quem assume agora a Secretaria de Esporte e Lazer é Anderson de Oliveira Almeida, que estava na Secretaria de Relações Institucionais.</p><p>O servidor Samuel de Oliveira Paiva, que atua no gabinete do prefeito, passa a responder interina e cumulativamente por Relações Institucionais.</p><p>As alterações foram registradas no diário oficial de sexta-feira (4).</p><p>Em nota enviada à coluna, a Prefeitura de Vila Velha informou que “as mudanças na equipe são ajustes administrativos voltados ao fortalecimento da gestão e ao alinhamento das prioridades para a reta final do mandato, com foco na eficiência dos serviços públicos e nas entregas à população”.</p>",
-        "fonteNome": "A Gazeta - Política",
-        "fonteUrl": "https://www.agazeta.com.br/colunas/leticia-goncalves/danca-das-cadeiras-em-vila-velha-secretario-vira-chefe-extraordinario-1226",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
+        "resumo": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%",
+        "conteudo": "<p>• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%. • Embora graduados ganhem, em média, R$ 5.768, aqueles em funções adequadas ao seu nível educacional recebem R$ 7.025, enquanto os sobreeducados têm uma média de R$ 3.828.</p><h2>Dados e contexto do setor</h2><p>O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação.</p><p>Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta sexta-feira, 4.</p><p>De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil.</p><h2>Impactos e informações adicionais</h2><p>Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil.</p><p>Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil.</p><p>Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo.</p><p>Em 2022, os trabalhadores sobreeducados recebiam, em média, um valor mensal até 70% acima da média das pessoas ocupadas com ensino médio completo (R$ 2,2 mil).</p><p>O contraste evidencia um dilema estrutural: o diploma segue associado a ganhos maiores em média, mas a dificuldade de criar vagas qualificadas na mesma velocidade da expansão educacional limita o retorno pleno do investimento em formação superior.</p><p>Segundo o IBGE, os jovens são os mais atingidos pelo fenômeno da sobreeducação, com taxa de 46% entre os ocupados de até 29 anos.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
         "fontesAdicionais": [
           {
-            "nome": "Assembleia Legislativa do ES",
-            "url": "https://www.al.es.gov.br/"
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
           },
           {
-            "nome": "Governo do Estado do ES",
-            "url": "https://www.es.gov.br/"
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O primeiro escalão da Prefeitura de Vila Velha, comandada por Arnaldinho Borgo (PSDB), passou por uma espécie de dança das cadeiras."
+            "resposta": "• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A mudança que mais chama a atenção ocorreu na Secretaria Municipal de Esporte e Lazer. O então secretário, George Pereira Alves, foi transferido para a Secretaria de Governo, onde passou a ocupar o cargo de chefe extraordinário de gestão."
+            "resposta": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Já é a segunda mudança na pasta de Esporte este ano. De janeiro de 2025 até o final de março de 2026, quem esteve à frente da secretaria foi Anadelso Pereira."
+            "resposta": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "> Quer receber as publicações da coluna Letícia Gonçalves em primeira mão pelo WhatsApp? Clique aqui"
+            "resposta": "Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil. Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Vereador de Vila Velha, ele estava licenciado do mandato, mas voltou à Câmara para disputar uma vaga na Assembleia Legislativa pelo PSDB. Não foi eleito e"
+            "resposta": "Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo."
           }
         ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794513451314_2021_08_31_prefeitura_de_vila_velha_pmvv_593162_article.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/danca-das-cadeiras-em-vila-velha-secretario-vira-chefe-extraordinario.jpg",
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -465,61 +413,61 @@
       }
     },
     {
-      "id": "eb47be45e13a544d",
-      "titulo": "Análise: Por que o Exército dos EUA está retomando o pelotão de fuzilamento",
-      "categoria": "Política Nacional",
+      "id": "16d03100300ac5a0",
+      "titulo": "Matheus Cunha comanda vitória do Manchester United em dia caótico",
+      "categoria": "Esporte",
       "radar": null,
       "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento/",
-      "dataFonte": "2026-12-05T20:50:38.000Z",
-      "resumoFonte": "Quase 82 anos após o Exército executar o soldado Eddie Slovik por deserção, o atirador de Fort Hood enfrentou a pena de morte por fuzilamento",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXYwem1vM2cwMDAxM2I2cmswZXB6azJ3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NtdjB5MXN6YTAwMXcyZW04ZjN2ajRyN2s_thumbnail.jpg?w=200&h=133&crop=1",
-      "descobertaEm": "2026-12-05T21:20:37.097Z",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico/",
+      "dataFonte": "2026-12-05T18:50:21.000Z",
+      "resumoFonte": "Antes do jogo contra o Coventry, torcedores dos Red Devils protestaram e impediram elenco de ir ao Old Trafford",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_cunha_bruno-e1796495723188.jpg?w=1080&h=610&crop=1",
+      "descobertaEm": "2026-12-05T22:20:58.313Z",
       "reportagem": {
-        "titulo": "Análise: Por que o Exército dos EUA está retomando o pelotão de fuzilamento",
-        "slug": "analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento",
-        "categoria": "Política Nacional",
+        "titulo": "Matheus Cunha comanda vitória do Manchester United em dia caótico",
+        "slug": "matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico",
+        "categoria": "Esporte",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento.jpg",
-        "resumo": "Quase 82 anos após o Exército executar o soldado Eddie Slovik por deserção, o atirador de Fort Hood enfrentou a pena de morte por fuzilamento",
-        "conteudo": "<p>Segundo David Phillips, repórter militar do New York Times, em entrevista à CNN, cerca de 40 mil soldados americanos desertaram durante a Segunda Guerra Mundial, mas o Exército executou apenas um deles: Eddie Slovik.</p><h2>O contexto do cenário político</h2><p>De acordo com o jornalista, os militares enfrentavam um problema enorme nas linhas de frente na Europa, onde soldados simplesmente abandonavam seus postos.</p><p>Vários desertores haviam sido condenados por tribunais militares, e alguns chegaram a receber sentenças de morte, embora ninguém fosse executado pelo Exército havia gerações.</p><p>Phillips explicou que a cúpula militar sentiu a necessidade de dar um exemplo, mostrando que aquele comportamento era inaceitável.</p><h2>Informações e repercussões do episódio</h2><p>Como seria impossível fuzilar os 40 mil desertores, ou mesmo todos os que aguardavam no corredor da morte, decidiu-se executar apenas um.</p><p>Segundo ele, a escolha, da qual participou o principal general, Eisenhower, recaiu sobre um homem sem influência, cujos pais não tinham conexões importantes e cuja comunidade de origem dificilmente se mobilizaria ou faria protestos.</p><p>O soldado foi levado a um pátio coberto de neve, amarrado a um poste e fuzilado. A expectativa era que a execução transmitisse a mensagem desejada e restabelecesse a disciplina.</p><p>Para Phillips, o efeito foi o oposto: logo após a morte do jovem, a liderança percebeu que o ato era tão repulsivo, e potencialmente tão danoso ao esforço de guerra e à reputação do Exército, que resolveu escondê-lo.</p><p>Conforme o repórter, a execução foi mantida em segredo, e Slovik foi enterrado em uma sepultura sem identificação, em um cemitério escondido.</p><p>Sua esposa, que estava em casa, nem sequer foi avisada: disseram-lhe apenas que ele havia morrido no exterior, em circunstâncias desonrosas.</p><p>Historicamente, o Exército americano considerou o pelotão de fuzilamento uma forma honrosa de morrer, reservando a forca aos assassinos.</p><p>Esse contexto torna o caso de Nidal Hassan especialmente delicado: ele se autodenomina jihadista e afirma esperar morrer como mártir, e a opção pelo fuzilamento pode significar conceder a ele exatamente o que deseja.</p><p>Segundo Phillips, morrer como soldado diante de um pelotão de fuzilamento era visto pelo Exército como uma morte honrosa, algo considerado, por mais estranho que pareça, melhor do que o enforcamento.</p><p>Ele comentou que, pelo visto, (o Secretário de Defesa dos Estados Unidos) Pete Hegseth desconhece essa tradição e, ao conceder a um jihadista autoproclamado a morte por fuzilamento , atribui a ele certo grau de respeito.</p><p>O jornalista acrescentou que, no fim da Segunda Guerra Mundial, os líderes nazistas julgados nos tribunais de Nuremberg pediram para receber a chamada morte de soldado, por pelotão de fuzilamento.</p><p>Os Aliados, porém, recusaram, dizendo, em essência, que eles eram criminosos, e não soldados, e fizeram questão de enforcá-los.</p><p>Para Phillips, isso mostra que existe uma tradição de negar essa honra a pessoas cujos atos são particularmente condenáveis. Ele concluiu lamentando que, neste sábado, os Estados Unidos fizeram justamente o contrário.</p>",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico.jpg",
+        "resumo": "Antes do jogo contra o Coventry, torcedores dos Red Devils protestaram e impediram elenco de ir ao Old Trafford",
+        "conteudo": "<p>O Manchester United deu um sinal de recuperação na Premier League após um dia caótico.</p><h2>As informações principais do assunto</h2><p>Neste sábado (5), com dois gols do brasileiro Matheus Cunha, os Red Devils venceram o Coventry por 3 a 0 para tentarem iniciar uma recuperação na temporada. Mesmo com a vitória, o United está dentro da zona de rebaixamento do Campeonato Inglês.</p><p>Também foi o primeiro resultado positivo do técnico Mauricio Pocchetino no comando do clube.</p><p>Mas a vitória do Manchester United jogando em casa acabou ficando em segundo plano.</p><h2>Contexto e informações complementares</h2><p>O principal assunto deste sábado no futebol inglês acabou se tornando o grande protesto de cerca de 250 torcedores dos Red Devils que impediu o ônibus do clube de deixar o CT, na região de Carrington , para ir ao Old Trafford enfrentar o Coventry.</p><p>Por conta da confusão, o início da partida foi adiado por uma hora e meia.</p><p>Os manifestantes bloquearam a via por onde o ônibus com o time do Manchester United tentava sair para a partida da Premier League.</p><p>Mauricio Pocchetino , técnico da equipe, teve que descer do veículo e tentou negociar uma resolução com um dos torcedores que bloqueavam a saída do CT.</p><p>— The Athletic | Football (@TheAthleticFC) December 5, 2026</p><p>Um protesto menor também foi realizado nos arredores de Old Trafford neste sábado (5), antes da bola rolar na partida entre United e Coventry.</p><p>Grupos exibiram um cartaz com os rostos dos proprietários Joel e Avram Glazers, Sir Jim Ratcliffe, o CEO Omar Berrada, além do diretor técnico Jason Wilcox, demitido recentemente, com uma cruz no rosto.</p><p>Isso ocorre em um momento em que o Manchester United está na zona de rebaixamento da Premier League, com apenas duas vitórias em 14 jogos disputados na competição.</p><p>Matheus Cunha e Bruno Fernandes comemoram gol do United</p><p>Torcida do Manchester United impede ônibus do time de ir a jogo • Foto: Reprodução/ X</p>",
         "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento/",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Segundo David Phillips, repórter militar do New York Times, em entrevista à CNN, cerca de 40 mil soldados americanos desertaram durante a Segunda Guerra Mundial, mas o Exército executou apenas um deles: Eddie Slovik."
+            "resposta": "O Manchester United deu um sinal de recuperação na Premier League após um dia caótico."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "De acordo com o jornalista, os militares enfrentavam um problema enorme nas linhas de frente na Europa, onde soldados simplesmente abandonavam seus postos. Vários desertores haviam sido condenados por tribunais militares, e alguns chegaram a receber sentenças de morte, embora ninguém fosse executado pelo Exército havia gerações."
+            "resposta": "Neste sábado (5), com dois gols do brasileiro Matheus Cunha, os Red Devils venceram o Coventry por 3 a 0 para tentarem iniciar uma recuperação na temporada. Mesmo com a vitória, o United está dentro da zona de rebaixamento do Campeonato Inglês."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Phillips explicou que a cúpula militar sentiu a necessidade de dar um exemplo, mostrando que aquele comportamento era inaceitável. Como seria impossível fuzilar os 40 mil desertores, ou mesmo todos os que aguardavam no corredor da morte, decidiu-se executar apenas um."
+            "resposta": "Também foi o primeiro resultado positivo do técnico Mauricio Pocchetino no comando do clube."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O soldado foi levado a um pátio coberto de neve, amarrado a um poste e fuzilado. A expectativa era que a execução transmitisse a mensagem desejada e restabelecesse a disciplina."
+            "resposta": "Mas a vitória do Manchester United jogando em casa acabou ficando em segundo plano."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Conforme o repórter, a execução foi mantida em segredo, e Slovik foi enterrado em uma sepultura sem identificação, em um cemitério escondido. Sua esposa, que estava em casa, nem sequer foi avisada: disseram-lhe apenas que ele havia morrido no exterior, em circunstâncias desonrosas."
+            "resposta": "O principal assunto deste sábado no futebol inglês acabou se tornando o grande protesto de cerca de 250 torcedores dos Red Devils que impediu o ônibus do clube de deixar o CT, na região de Carrington , para ir ao Old Trafford enfrentar o Coventry."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXYwem1vM2cwMDAxM2I2cmswZXB6azJ3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NtdjB5MXN6YTAwMXcyZW04ZjN2ajRyN2s_thumbnail.jpg?w=200&h=133&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_cunha_bruno-e1796495723188.jpg?w=1080&h=610&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -537,26 +485,26 @@
       "descobertaEm": "2026-12-05T21:18:48.897Z"
     },
     {
-      "id": "f4f310b9a2457860",
-      "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+      "id": "f32512f0c39bb038",
+      "titulo": "Pelotão de fuzilamento do Exército dos EUA executa autor de ataque contra base militar",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
-      "dataFonte": "2026-12-05T20:44:10.000Z",
-      "resumoFonte": "Presidente da República, Luiz Inácio Lula da Silva, durante Sessão Plenária da 69.ª Cúpula de Presidentes do Mercosul, Países Associados e Convidados Especiais, no Edifício Mercosul, em Montevidéu. Foto: Ricardo Stuckert/PR \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/55690105813_55f7398236_b.jpg?fit=1023%2C682&quality…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55690105813_55f7398236_b.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar/",
+      "dataFonte": "2026-12-05T20:00:44.000Z",
+      "resumoFonte": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/bandeira-estados-unidos-eua-usa.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-05T20:18:51.011Z",
       "reportagem": {
-        "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
-        "slug": "lula-acusa-socios-do-mercosul-de-violar-regras-e-ameaca-rever-acordos",
+        "titulo": "Pelotão de fuzilamento do Exército dos EUA executa autor de ataque contra base militar",
+        "slug": "pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar",
         "categoria": "Política Nacional",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-acusa-socios-do-mercosul-de-violar-regras-e-ameaca-rever-acordos.jpg",
-        "resumo": "Na cúpula do Mercosul, Lula criticou acordos comerciais individuais, citou violações às regras do bloco e ameaçou rever a estratégia brasileira",
-        "conteudo": "<p>Na Cúpula do Mercosul nesta sexta-feira (dia 4), em Montevidéu, no Uruguai, o presidente Luiz Inácio Lula da Silva destacou que uma “linha vermelha está sendo cruzada” ao criticar os membros do bloco que teriam violado as regras da união aduaneira ao negociar acordos comerciais com terceiros de forma individual.</p><h2>O contexto do cenário político</h2><p>O presidente Lula disse que “alguns sócios” estão abrindo mão do Mercosul ao realizar obstruções “sistemáticas” que bloqueiam acordos coletivos e de violar o artigo 1º do Tratado de Assunção que aborda as negociações com países de fora da região.</p><p>“Nos obrigamos a adotar uma política comercial comum em relação a terceiros. Isso significa negociar acordos com outros países ou blocos de forma conjunta. Esse compromisso não é facultativo. Ele foi reafirmado por todos os sócios na decisão número 32 de 2000”, disse.</p><p>Apesar de não citar nomes, as críticas de Lula podem ser aplicadas à Argentina. No início de 2026, o governo de Javier Milei fechou acordo comercial com os Estados Unidos (EUA), mas que ainda precisa da aprovação do Congresso do país.</p><h2>Informações e repercussões do episódio</h2><p>Segundo o presidente Lula, um acordo por fora do bloco “abre espaço para a triangulação do comércio, permitindo que produtos de terceiros tenham acesso a nossos mercados por vias indiretas”.</p><p>Os presidentes dos cinco países membros do Mercosul participaram da 69ª cúpula, em Montevidéu, evento que marca a passagem da presidência do bloco do Uruguai para a Argentina.</p><p>Além de Lula, estavam presentes os presidentes da Argentina, Javier Milei, do Uruguai, Yamandú Orsi, do Paraguai, Pedro Alliana e da Bolívia, Rodrigo Paz.</p><p>Ainda na cúpula, Milei defendeu o direito de negociar acordos sem precisar passar pelo Mercosul e o presidente do Uruguai, Yamandú Orsi, ponderou que é preciso “flexibilidade” para negociação quando acordos em conjunto não obtiverem sucesso.</p><p>Para Lula, não é aceitável que sócios do Mercosul “barganhem” separadamente e acenem com a possibilidade de acesso ao mercado brasileiro, “sem que nós estejamos na mesa. Ser conivente com isso é sacrificar os interesses dos produtores brasileiros”.</p><p>O presidente Lula destacou que o Brasil convidou os membros do bloco para discutir “com franqueza” o destino do Mercosul. “As respostas foram decepcionantes”, concluiu.</p><p>“Acordos individuais, com EUA, Emirados Árabes e outros países, violam a letra e o espírito do Mercosul. A adesão de membros à Parceria Transpacífica fragiliza nossa união aduaneira. Mesmo quando negociamos juntos, a intransigência se tornou a regra”, reclamou.</p><p>O governo brasileiro tem criticado que negociações em separado de sócios do Mercosul tem contribuído para paralisar as negociações conjuntas em andamento.</p><p>O bloco iniciou negociações para acordos de livre comércio com Canadá, Índia, Coreia do Sul e Japão. Há debates ainda para acordos com a China e países do Caribe, como Guiana, Trinidade e Tobago e Suriname.</p><p>“O Mercosul foi concebido para ser um porto seguro em meio às turbulências do comércio internacional. Na conjuntura atual, deveria servir de anteparo frente ao tarifaço norte-americano.</p><p>Mas, ao invés disso, está se tornando um foco de insegurança e vulnerabilidade”, ressaltou Lula.</p><p>Neste cenário, o presidente brasileiro disse que “toda ação tem reação” e resta ao país adotar a reciprocidade e fazer o mesmo que outros sócios: negociar individualmente.</p><p>“Decidimos prosseguir sozinhos nas negociações com terceiros países. As portas para que outros membros do Mercosul se somem no futuro permanecerão abertas. Caso, no entanto, os sócios decidam dar seguimento a tratativas unilaterais, não teremos escolha”, ponderou.</p><p>O presidente brasileiro disse ainda que o governo será levado a propor a revisão das regras de origem do bloco e aumentar o controle alfandegário nas fronteiras.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar.jpg",
+        "resumo": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado.",
+        "conteudo": "<p>Nidal Hasan, condenado à morte pelo assassinato de 13 pessoas e por ferir outras 31 durante um ataque armado na base militar de Fort Hood, no Texas, em 2009, foi executado por fuzilamento neste sábado, o que marca o retorno da aplicação da pena capital pela Justiça Militar dos Estados Unidos após mais de seis décadas.</p><h2>O contexto do cenário político</h2><p>O Exército dos EUA confirmou a execução realizada em Fort Hood, o mesmo local onde ocorreu o massacre.</p><p>O procedimento foi concretizado depois que a defesa de Hasan, de 56 anos, esgotou os recursos jurídicos para impedir a sentença, incluindo um novo pedido à Suprema Corte, que foi rejeitado neste sábado.</p><p>Em outubro, o presidente americano, Donald Trump, aprovou a execução de Hasan por fuzilamento, e o secretário de Defesa, Pete Hegseth, chegou a anunciar que o procedimento seria transmitido ao vivo, mas o mandatário acabou revertendo o plano de transmissão devido às duras críticas recebidas da opinião pública.</p><h2>Informações e repercussões do episódio</h2><p>&quot;Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)&quot;, assinalou o comunicado.</p><p>EUA adiam execução de condenado por massacre em base militar no Texas</p><p>Defesa de Nidal Hasan pretende recorrer à Suprema Corte; aplicação da pena de morte está prevista para sábado (5)</p><p>Catar diz que fechamento de Ormuz causou perdas de bilhões de dólares ao país</p><p>Comboio de María Corina Machado é atacado com pedras e garrafas na Venezuela</p><p>Araghchi diz que negociação é a única saída para encerrar a guerra dos EUA contra o Irã</p><p>Catar diz que tentativas de mediação entre EUA e Irã enfrentam &#39;muitos desafios&#39;</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -571,27 +519,147 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Na Cúpula do Mercosul nesta sexta-feira (dia 4), em Montevidéu, no Uruguai, o presidente Luiz Inácio Lula da Silva destacou que uma “linha vermelha está sendo cruzada” ao criticar os membros do bloco que teriam violado as regras da união aduaneira ao negociar acordos comerciais com terceiros de forma individual."
+            "resposta": "Nidal Hasan, condenado à morte pelo assassinato de 13 pessoas e por ferir outras 31 durante um ataque armado na base militar de Fort Hood, no Texas, em 2009, foi executado por fuzilamento neste sábado, o que marca o retorno da aplicação da pena capital pela Justiça Militar dos Estados Unidos após mais de seis décadas."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente Lula disse que “alguns sócios” estão abrindo mão do Mercosul ao realizar obstruções “sistemáticas” que bloqueiam acordos coletivos e de violar o artigo 1º do Tratado de Assunção que aborda as negociações com países de fora da região."
+            "resposta": "O Exército dos EUA confirmou a execução realizada em Fort Hood, o mesmo local onde ocorreu o massacre. O procedimento foi concretizado depois que a defesa de Hasan, de 56 anos, esgotou os recursos jurídicos para impedir a sentença, incluindo um novo pedido à Suprema Corte, que foi rejeitado neste sábado."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Nos obrigamos a adotar uma política comercial comum em relação a terceiros. Isso significa negociar acordos com outros países ou blocos de forma conjunta. Esse compromisso não é facultativo. Ele foi reafirmado por todos os sócios na decisão número 32 de 2000”, disse."
+            "resposta": "Em outubro, o presidente americano, Donald Trump, aprovou a execução de Hasan por fuzilamento, e o secretário de Defesa, Pete Hegseth, chegou a anunciar que o procedimento seria transmitido ao vivo, mas o mandatário acabou revertendo o plano de transmissão devido às duras críticas recebidas da opinião pública."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Apesar de não citar nomes, as críticas de Lula podem ser aplicadas à Argentina. No início de 2026, o governo de Javier Milei fechou acordo comercial com os Estados Unidos (EUA), mas que ainda precisa da aprovação do Congresso do país."
+            "resposta": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo o presidente Lula, um acordo por fora do bloco “abre espaço para a triangulação do comércio, permitindo que produtos de terceiros tenham acesso a nossos mercados por vias indiretas”."
+            "resposta": "EUA adiam execução de condenado por massacre em base militar no Texas"
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55690105813_55f7398236_b.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-acusa-socios-do-mercosul-de-violar-regras-e-ameaca-rever-acordos.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/bandeira-estados-unidos-eua-usa.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1f6edf5dce79a3cd",
+      "titulo": "Crise na indústria brasileira",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
+      "dataFonte": "2026-12-05T19:00:00.000Z",
+      "resumoFonte": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista. Leia um trecho da coluna sobre a indústria no Brasil \"A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
+      "descobertaEm": "2026-12-05T20:18:51.011Z",
+      "reportagem": {
+        "titulo": "Crise na indústria brasileira",
+        "slug": "crise-na-industria-brasileira",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
+        "resumo": "Situação do setor é destaque da coluna de economia publicada na Edição 352 da Revista Oeste",
+        "conteudo": "<p>Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo.</p><h2>Os números do levantamento</h2><p>• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor. • Os novos pedidos estão em queda, e as empresas enfrentam dificuldades entre vendas fracas e a necessidade de manter suas margens.</p><p>Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista.</p><p>“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&amp;P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro.</p><h2>Impactos e informações adicionais</h2><p>O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração.</p><p>Os novos pedidos despencam e as empresas ficam pressionadas entre as vendas fracas e a necessidade de preservar as margens.”</p><p>Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” .</p><p>A Edição 352 da Revista Oeste vai além do texto de Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi &amp; Mateus Conte, Brendan O’Neill (da Spiked ), Artur Piva, Elizabeth Nolan Brown (da Reason ) e Daniela Giorno.</p><p>Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes.</p><p>Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro. O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” ."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "9823605c9f683947",
+      "titulo": "Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
+      "dataFonte": "2026-12-05T21:00:00.000Z",
+      "resumoFonte": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado. Leia mais (12/05/2026 - 18h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "reportagem": {
+        "titulo": "Painel: Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
+        "slug": "painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
+        "resumo": "OUTRO LADO: empresas afirmam que trabalham para se adequar às novas regras e que mudanças são complexas, mas fazem ajustes necessários",
+        "conteudo": "<p>Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado.</p><h2>Os números do levantamento</h2><p>Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026.</p><p>Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas.</p><p>Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras.</p><h2>Impactos e informações adicionais</h2><p>&quot;A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor.</p><p>Infelizmente, até o momento, as empresas vêm descumprindo as determinações legais&quot;, disse o diretor-executivo da ANR, Fernando Blower.</p><p>Blower reforça que as denúncias têm sido enviadas ao Ministério do Trabalho e que o governo federal trabalha em conjunto com o setor para punir as empresas em caso de descumprimento.</p><p>A ABBT (Associação Brasileira das Empresas de Benefícios ao Trabalhador) rejeitou a acusação de que as empresas descumprem as regras e disse que elas trabalham para se adequar a elas.</p><p>&quot;[Estamos] Acompanhando as diferentes etapas de implementação e os ajustes necessários diante da complexidade das mudanças estruturais introduzidas em uma política pública dessa relevância&quot;, disse ao Painel.</p><p>As empresas dizem que ainda buscam o diálogo com o governo em defesa da modernização do PAT (Programa de Alimentação do Trabalhador) para preservar a finalidade social do programa e o equilíbrio entre trabalhadores, empresas e estabelecimentos.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -666,7 +734,199 @@
       "dataFonte": "2026-12-05T20:35:40.000Z",
       "resumoFonte": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial",
       "imagem": "https://static.poder360.com.br/uploads/2023/05/Carteira-Trabalho-Emprego-Trabalhados-Economia-Previdencia-1-scaled.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z"
+      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "reportagem": {
+        "titulo": "Escala 5 X 2: saiba como alterar o eSocial do empregado doméstico",
+        "slug": "escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico.jpg",
+        "resumo": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial.",
+        "conteudo": "<p>Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial</p><h2>Dados e contexto do setor</h2><p>Os empregadores domésticos terão de atualizar os contratos de trabalho de seus funcionários no eSocial a partir de 16 de dezembro de 2026, quando entram em vigor as novas regras de jornada.</p><p>A medida será obrigatória mesmo para quem já concede 2 dias de folga por semana. O prazo termina em 15 de janeiro de 2027.</p><p>Neste sábado (5.dez.2026), o sistema ainda não disponibiliza os novos códigos de jornada. Segundo comunicado oficial do eSocial , a atualização da plataforma será realizada em 16 de dezembro.</p><h2>Impactos e informações adicionais</h2><p>A mudança decorre da Emenda Constitucional 141 de 2026 (PDF – 244 kB), promulgada em 16 de outubro, que estabeleceu o fim da escala 6 X 1 e a redução gradual da jornada semanal de 44 para 40 horas, sem redução salarial.</p><p>Eis o passo a passo para os empregadores domésticos:</p><p>O procedimento deverá ser repetido para cada empregado cadastrado no sistema.</p><p>Os empregadores também podem consultar o Manual do Empregador Doméstico (PDF – 8 MB), disponibilizado pelo governo federal.</p><p>A redução da carga horária será realizada em 2 etapas, conforme o artigo 6º da emenda constitucional:</p><p>O empregador poderá adotar uma jornada de 40 horas semanais desde a 1ª etapa, sem reduzir o salário do trabalhador.</p><p>A distribuição das 42 horas em 5 dias equivale a 8 horas e 24 minutos diários. A adoção desse horário exige atenção às regras de compensação de jornada e de negociação coletiva. A emenda trata das condições para ampliar a duração diária do trabalho durante a transição.</p><p>Uma alternativa é distribuir 40 horas em 5 dias de 8 horas de trabalho.</p><p>Os exemplos consideram uma hora diária de intervalo para alimentação e descanso.</p><p>O artigo 4º da Emenda Constitucional 141 estabelece que não haverá redução proporcional obrigatória das jornadas já fixadas em 40 horas semanais ou menos.</p><p>Isso significa que uma empregada doméstica contratada para trabalhar 30 horas semanais, por exemplo, poderá manter a carga horária, desde que respeitado o direito aos 2 dias de descanso remunerado.</p><p>Mesmo que não haja mudanças na rotina de trabalho, o empregador terá de atualizar as informações no eSocial por causa dos novos códigos de identificação das escalas.</p><p>A emenda constitucional estabelece que 1 dos 2 dias de descanso semanal remunerado deverá ser preferencialmente aos domingos.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os empregadores domésticos terão de atualizar os contratos de trabalho de seus funcionários no eSocial a partir de 16 de dezembro de 2026, quando entram em vigor as novas regras de jornada. A medida será obrigatória mesmo para quem já concede 2 dias de folga por semana. O prazo termina em 15 de janeiro de 2027."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Neste sábado (5.dez.2026), o sistema ainda não disponibiliza os novos códigos de jornada. Segundo comunicado oficial do eSocial , a atualização da plataforma será realizada em 16 de dezembro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A mudança decorre da Emenda Constitucional 141 de 2026 (PDF – 244 kB), promulgada em 16 de outubro, que estabeleceu o fim da escala 6 X 1 e a redução gradual da jornada semanal de 44 para 40 horas, sem redução salarial."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Eis o passo a passo para os empregadores domésticos:"
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/05/Carteira-Trabalho-Emprego-Trabalhados-Economia-Previdencia-1-scaled.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "ac753348f2042e65",
+      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
+      "dataFonte": "2026-12-05T19:45:21.000Z",
+      "resumoFonte": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-05T20:18:51.011Z",
+      "reportagem": {
+        "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
+        "slug": "lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
+        "resumo": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal.</p><h2>Dados e contexto do setor</h2><p>Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado.</p><p>Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita.</p><p>A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial.</p><h2>Impactos e informações adicionais</h2><p>Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC.</p><p>O objetivo do governo é aprová-la antes da votação da PLOA (Proposta de Lei Orçamentária) de 2017, prevista para o dia 17 de dezembro. Ou seja, entre a apresentação da PEC e sua análise final, haveria uma semana e meia.</p><p>O relator da PLOA, senador Eduardo Braga (MDB-AM), já alertou ao governo que não vê condições de incluir uma projeção de superávit primário no texto sem novas medidas fiscais aprovadas.</p><p>A PEC deverá propor uma redução das emendas parlamentares e estabelecer travas em gastos obrigatórios, como despesas previdenciárias, mediante o atingimento de determinados níveis da dívida pública. Também deve mexer em gastos fora do arcabouço, como o pagamento de precatórios.</p><p>O Palácio do Planalto já descartou fazer alterações no crescimento dos recursos destinados à saúde e à educação. Também está fora de cogitação promover mudanças em benefícios sociais.</p><p>“O presidente mantém o compromisso, reiterado em diversas ocasiões, de promover o equilíbrio das contas públicas sem reduzir direitos nem cortar benefícios sociais da população”, disse o Planalto em nota.</p><p>O governo quer reduzir o ritmo de crescimento das despesas da União. Para viabilizar isso, está sendo cogitada, entre outros pontos, a inclusão de um mecanismo para cortar ou flexibilizar valores de execução obrigatória das emendas parlamentares.</p><p>A formulação das medidas fiscais está acontecendo de forma conjunta com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O executivo esteve em Brasília na última semana para tratar do assunto com a atual equipe econômica.</p><p>Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7) | CNN AGORA</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b511953dcfb0feca",
+      "titulo": "Após 11 jogos sem vencer na Premier League, United vence com gols de Cunha",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/apos-11-jogos-sem-vencer-na-premier-league-united-vence-com-gols-de-cunha",
+      "dataFonte": "2026-12-05T19:14:55.000Z",
+      "resumoFonte": "Mesmo com a vitória no Old Trafford, o Manchester United permanece na zona de rebaixamento da elite inglesa",
+      "imagem": "https://i.metroimg.com/RoCuDc34L5GD34z619ilGFfjq0nhysPxsM5f080leNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2307761416.jpg",
+      "descobertaEm": "2026-12-05T19:20:11.821Z"
+    },
+    {
+      "id": "da434573b2073eb8",
+      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+      "dataFonte": "2026-12-05T20:51:30.000Z",
+      "resumoFonte": "Um teclado é visto diante de um logotipo da OpenAI exibido nesta ilustração produzida em 21 de fevereiro de 2023. REUTERS/Dado Ruvic/Ilustração/Foto de Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg?fit=1280%2C854&quality=70&strip=all\"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "reportagem": {
+        "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+        "slug": "openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital",
+        "categoria": "Tecnologia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "resumo": "OpenAI e Anthropic antecipam para 2027 a migração para criptografia pós-quântica após identificar vulnerabilidades em sistemas de proteção digital",
+        "conteudo": "<p>5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet.</p><h2>Dados e contexto do setor</h2><p>A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros.</p><p>Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades.</p><p>As empresas afirmaram que as vulnerabilidades não representam nenhuma ameaça imediata ​ao público.</p><h2>Impactos e informações adicionais</h2><p>A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”.</p><p>No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais.</p><p>Outras medidas que as empresas estão adotando incluem restringir o acesso às suas pesquisas criptográficas, reforçar ​a segurança em torno de seus modelos mais avançados e não divulgar detalhes ​sobre os métodos ⁠utilizados para identificar as vulnerabilidades.</p><p>Uma coalizão das principais empresas de ⁠tecnologia dos EUA, incluindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare, pediu a adoção mais rápida de criptografia avançada projetada para resistir a ataques de futuros computadores quânticos.</p><p>(Reportagem de Preetika Parashuraman em ​Bengaluru)</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "eb0890caf3f0b34a",
+      "titulo": "Houthis ameaçam atacar Aramco e Torre Faisaliah se Arábia Saudita atingir Sanaa",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mundo/houthis-ameacam-atacar-aramco-e-torre-faisaliah-se-arabia-saudita-atingir-sanaa/",
+      "dataFonte": "2026-12-05T18:57:37.000Z",
+      "resumoFonte": "Fumaça sobe de um incêndio na refinaria da Saudi Aramco ao sul de Riad, na Arábia Saudita – 03/10/2026 (Foto tirada com um telefone celular/REUTERS/Stringer) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg?fit=1280%2C720&quality=70&strip=all\" />Porta-voz da milícia também alertou no X companhias aéreas de…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg",
+      "descobertaEm": "2026-12-05T19:20:11.821Z"
     },
     {
       "id": "d680bf1ba430446e",
@@ -741,342 +1001,6 @@
       }
     },
     {
-      "id": "f32512f0c39bb038",
-      "titulo": "Pelotão de fuzilamento do Exército dos EUA executa autor de ataque contra base militar",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/mundo/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar/",
-      "dataFonte": "2026-12-05T20:00:44.000Z",
-      "resumoFonte": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/bandeira-estados-unidos-eua-usa.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
-      "reportagem": {
-        "titulo": "Pelotão de fuzilamento do Exército dos EUA executa autor de ataque contra base militar",
-        "slug": "pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar",
-        "categoria": "Política Nacional",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar.jpg",
-        "resumo": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado.",
-        "conteudo": "<p>Nidal Hasan, condenado à morte pelo assassinato de 13 pessoas e por ferir outras 31 durante um ataque armado na base militar de Fort Hood, no Texas, em 2009, foi executado por fuzilamento neste sábado, o que marca o retorno da aplicação da pena capital pela Justiça Militar dos Estados Unidos após mais de seis décadas.</p><h2>O contexto do cenário político</h2><p>O Exército dos EUA confirmou a execução realizada em Fort Hood, o mesmo local onde ocorreu o massacre.</p><p>O procedimento foi concretizado depois que a defesa de Hasan, de 56 anos, esgotou os recursos jurídicos para impedir a sentença, incluindo um novo pedido à Suprema Corte, que foi rejeitado neste sábado.</p><p>Em outubro, o presidente americano, Donald Trump, aprovou a execução de Hasan por fuzilamento, e o secretário de Defesa, Pete Hegseth, chegou a anunciar que o procedimento seria transmitido ao vivo, mas o mandatário acabou revertendo o plano de transmissão devido às duras críticas recebidas da opinião pública.</p><h2>Informações e repercussões do episódio</h2><p>&quot;Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)&quot;, assinalou o comunicado.</p><p>EUA adiam execução de condenado por massacre em base militar no Texas</p><p>Defesa de Nidal Hasan pretende recorrer à Suprema Corte; aplicação da pena de morte está prevista para sábado (5)</p><p>Pai de Elon Musk é internado em Roma devido a um mini-AVC</p><p>Catar diz que fechamento de Ormuz causou perdas de bilhões de dólares ao país</p><p>Comboio de María Corina Machado é atacado com pedras e garrafas na Venezuela</p><p>Araghchi diz que negociação é a única saída para encerrar a guerra dos EUA contra o Irã</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/mundo/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Nidal Hasan, condenado à morte pelo assassinato de 13 pessoas e por ferir outras 31 durante um ataque armado na base militar de Fort Hood, no Texas, em 2009, foi executado por fuzilamento neste sábado, o que marca o retorno da aplicação da pena capital pela Justiça Militar dos Estados Unidos após mais de seis décadas."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Exército dos EUA confirmou a execução realizada em Fort Hood, o mesmo local onde ocorreu o massacre. O procedimento foi concretizado depois que a defesa de Hasan, de 56 anos, esgotou os recursos jurídicos para impedir a sentença, incluindo um novo pedido à Suprema Corte, que foi rejeitado neste sábado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em outubro, o presidente americano, Donald Trump, aprovou a execução de Hasan por fuzilamento, e o secretário de Defesa, Pete Hegseth, chegou a anunciar que o procedimento seria transmitido ao vivo, mas o mandatário acabou revertendo o plano de transmissão devido às duras críticas recebidas da opinião pública."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "\"Hasan foi declarado morto às 13h17, hora central (16h17 de Brasília)\", assinalou o comunicado."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "EUA adiam execução de condenado por massacre em base militar no Texas"
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/03/bandeira-estados-unidos-eua-usa.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "23e5e278574d1ddc",
-      "titulo": "PSOL cogita apoiar reeleição de Motta após PL lançar candidato próprio",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-cogita-apoiar-reeleicao-de-motta-apos-pl-lancar-candidato-proprio.shtml",
-      "dataFonte": "2026-12-05T18:00:00.000Z",
-      "resumoFonte": "O PSOL não descarta apoiar a reeleição do presidente da Câmara dos Deputados , Hugo Motta ( Republicanos -PB), após o PL recusar-se a fazer parte do bloco de sustentação a ele e decidir lançar um candidato próprio ao comando da Casa. A decisão será tomada em reunião da bancada na próxima terça-feira (8). Leia mais (12/05/2026 - 15h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2025/10/29/176177471669028c7ce10bc_1761774716_3x2_rt.jpg",
-      "descobertaEm": "2026-12-05T18:18:51.693Z"
-    },
-    {
-      "id": "05787e4ad8dbc701",
-      "titulo": "Quanto ganha o brasileiro com diploma universitário?",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
-      "dataFonte": "2026-12-05T20:00:00.000Z",
-      "resumoFonte": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação. Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
-      "reportagem": {
-        "titulo": "Quanto ganha o brasileiro com diploma universitário?",
-        "slug": "quanto-ganha-o-brasileiro-com-diploma-universitario",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
-        "resumo": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%",
-        "conteudo": "<p>• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%. • Embora graduados ganhem, em média, R$ 5.768, aqueles em funções adequadas ao seu nível educacional recebem R$ 7.025, enquanto os sobreeducados têm uma média de R$ 3.828.</p><h2>Dados e contexto do setor</h2><p>O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação.</p><p>Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta sexta-feira, 4.</p><p>De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil.</p><h2>Impactos e informações adicionais</h2><p>Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil.</p><p>Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil.</p><p>Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo.</p><p>Em 2022, os trabalhadores sobreeducados recebiam, em média, um valor mensal até 70% acima da média das pessoas ocupadas com ensino médio completo (R$ 2,2 mil).</p><p>O contraste evidencia um dilema estrutural: o diploma segue associado a ganhos maiores em média, mas a dificuldade de criar vagas qualificadas na mesma velocidade da expansão educacional limita o retorno pleno do investimento em formação superior.</p><p>Segundo o IBGE, os jovens são os mais atingidos pelo fenômeno da sobreeducação, com taxa de 46% entre os ocupados de até 29 anos.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil. Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1f6edf5dce79a3cd",
-      "titulo": "Crise na indústria brasileira",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
-      "dataFonte": "2026-12-05T19:00:00.000Z",
-      "resumoFonte": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista. Leia um trecho da coluna sobre a indústria no Brasil \"A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
-      "reportagem": {
-        "titulo": "Crise na indústria brasileira",
-        "slug": "crise-na-industria-brasileira",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
-        "resumo": "Situação do setor é destaque da coluna de economia publicada na Edição 352 da Revista Oeste",
-        "conteudo": "<p>Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo.</p><h2>Os números do levantamento</h2><p>• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor. • Os novos pedidos estão em queda, e as empresas enfrentam dificuldades entre vendas fracas e a necessidade de manter suas margens.</p><p>Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista.</p><p>“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&amp;P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro.</p><h2>Impactos e informações adicionais</h2><p>O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração.</p><p>Os novos pedidos despencam e as empresas ficam pressionadas entre as vendas fracas e a necessidade de preservar as margens.”</p><p>Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” .</p><p>A Edição 352 da Revista Oeste vai além do texto de Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi &amp; Mateus Conte, Brendan O’Neill (da Spiked ), Artur Piva, Elizabeth Nolan Brown (da Reason ) e Daniela Giorno.</p><p>Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes.</p><p>Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro. O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” ."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ac753348f2042e65",
-      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
-      "dataFonte": "2026-12-05T19:45:21.000Z",
-      "resumoFonte": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
-      "reportagem": {
-        "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
-        "slug": "lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
-        "resumo": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal.</p><h2>Dados e contexto do setor</h2><p>Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado.</p><p>Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita.</p><p>A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial.</p><h2>Impactos e informações adicionais</h2><p>Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC.</p><p>O objetivo do governo é aprová-la antes da votação da PLOA (Proposta de Lei Orçamentária) de 2017, prevista para o dia 17 de dezembro. Ou seja, entre a apresentação da PEC e sua análise final, haveria uma semana e meia.</p><p>O relator da PLOA, senador Eduardo Braga (MDB-AM), já alertou ao governo que não vê condições de incluir uma projeção de superávit primário no texto sem novas medidas fiscais aprovadas.</p><p>A PEC deverá propor uma redução das emendas parlamentares e estabelecer travas em gastos obrigatórios, como despesas previdenciárias, mediante o atingimento de determinados níveis da dívida pública. Também deve mexer em gastos fora do arcabouço, como o pagamento de precatórios.</p><p>O Palácio do Planalto já descartou fazer alterações no crescimento dos recursos destinados à saúde e à educação. Também está fora de cogitação promover mudanças em benefícios sociais.</p><p>“O presidente mantém o compromisso, reiterado em diversas ocasiões, de promover o equilíbrio das contas públicas sem reduzir direitos nem cortar benefícios sociais da população”, disse o Planalto em nota.</p><p>O governo quer reduzir o ritmo de crescimento das despesas da União. Para viabilizar isso, está sendo cogitada, entre outros pontos, a inclusão de um mecanismo para cortar ou flexibilizar valores de execução obrigatória das emendas parlamentares.</p><p>A formulação das medidas fiscais está acontecendo de forma conjunta com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O executivo esteve em Brasília na última semana para tratar do assunto com a atual equipe econômica.</p><p>O presidente da República, Luiz Inácio Lula da Silva, durante o anúncio do atendimento Sem Fila na Previdência Social, no Palácio do Planalto, em Brasília (DF)</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "26581d09151c599f",
-      "titulo": "‘Nós fomos ensinados a pagar boleto’, diz consultor de consórcios",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/negocios/nos-fomos-ensinados-a-pagar-boleto-diz-consultor-de-consorcios/",
-      "dataFonte": "2026-12-05T18:00:00.000Z",
-      "resumoFonte": "Walter Negrão afirma que empresários procuram cartas de crédito para comprar imóveis, enquanto as vendas de cotas crescem 15,1% no ano, segundo a ABAC",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Walter-Negrao-e1796408755481.jpeg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-05T18:18:51.693Z",
-      "reportagem": {
-        "titulo": "‘Nós fomos ensinados a pagar boleto’, diz consultor de consórcios | Consórcios crescem 15,1% e atraem empresários para imóveis",
-        "slug": "nos-fomos-ensinados-a-pagar-boleto-diz-consultor-de-consorcios-consorcios-crescem-15-1-e-a",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/nos-fomos-ensinados-a-pagar-boleto-diz-consultor-de-consorcios-consorcios-crescem-15-1-e-a.jpg",
-        "resumo": "Vendas de cotas de consórcio avançam 15,1% no ano, segundo a ABAC. Empresários usam cartas de crédito como ferramenta de planejamento para aquisição de imóveis.",
-        "conteudo": "<p>Quando um empresário diz que quer comprar um prédio próprio, o empresário e consultor de negócios Walter Negrão pergunta há quantos anos a empresa paga aluguel. “Imagina se há 15 anos você tivesse começado um consórcio, já estaria no prédio próprio”, diz.</p><h2>Dados e contexto do setor</h2><p>O argumento ganha espaço num momento em que o sistema soma 13,55 milhões de participantes ativos, segundo a Associação Brasileira de Administradoras de Consórcios (ABAC), e a Selic está em 13,75% ao ano, mantida pelo Comitê de Política Monetária (Copom) em 4 de novembro de 2026.</p><p>Os dados da ABAC, levantados junto à maioria das associadas, mostram que o sistema vendeu 3,82 milhões de cotas entre janeiro e agosto, alta de 15,1%, e que os negócios cresceram 24,2%, chegando a quase R$ 390 bilhões.</p><p>No segmento imobiliário, foram vendidas 557,49 mil cotas nos quatro primeiros meses do ano, alta de 48,4%.</p><h2>Impactos e informações adicionais</h2><p>Para Walter Negrão, o consórcio funciona como ferramenta de disciplina financeira porque o brasileiro não foi ensinado a investir. “Nós fomos ensinados a pagar boleto”, afirma.</p><p>Segundo ele, existem três formas de adquirir um bem: pagar à vista, financiar ou entrar num consórcio. O pagamento à vista descapitaliza a empresa, e o financiamento pesa com juros altos.</p><p>O consórcio, que a Lei 11.795, de 2008, regulamenta como autofinanciamento em grupo, seria a alternativa planejada.</p><p>O consultor diz que, diferentemente do financiamento, o consórcio não cobra juros, mas o participante paga taxas de administração previstas em contrato.</p><p>Ele afirma que empresários com capital têm usado as cartas para diversificar investimentos e ampliar o patrimônio, principalmente em imóveis, num mercado que descreve como aquecido.</p><p>A próxima decisão sobre os juros será tomada nos dias 8 e 9 de dezembro, quando o Copom volta a se reunir.</p><p>A primeira resistência dos clientes, segundo Walter, é que o consórcio demora. Ele diz que não há como garantir o prazo de contemplação, que depende de sorteio e de lances.</p><p>Para o consultor, o planejamento consiste em escolher o grupo certo, e a estratégia muda conforme o perfil do cliente.</p><p>Quem tem capital para ofertar lance, diz ele, tende a ir para grupos com mais espaço para lance livre. Quem prefere não se descapitalizar vai para grupos de lance fixo. Em ambos, afirma, a antecipação depende de planejamento.</p><p>O consórcio também tem limites. O economista da ABAC Luiz Antonio Barbagallo declara que dizer que o segmento está imune a crises “não seria necessariamente verdade”. A entidade diz, porém, que o segmento já mostrou capacidade de enfrentar períodos adversos.</p><p>“Consórcio não é sorte. É um planejamento estruturado”, afirma Walter Negrão. Quem não tem fôlego financeiro pode começar com cotas menores e ampliar aos poucos, diz ele, que afirma deixar de fazer o projeto quando o cliente não demonstra disciplina.</p><p>O acompanhamento mensal faz parte da consultoria. Segundo o consultor, a falta de pagamento tira o participante da assembleia e pode comprometer o projeto.</p><p>Por isso, a equipe avisa o cliente sobre boleto, sorteio e assembleia, e esclarece dúvidas que surgem mesmo depois do contrato ser fechado.</p><p>Walter vê espaço de crescimento no Alto Tietê e no Vale do Paraíba, tanto para empresas que querem investir quanto para pessoas físicas. Ele considera que os juros altos favorecem o consórcio imobiliário, mas afirma que o produto continua viável com taxas menores.</p><p>Walter Negrão afirma que empresários procuram cartas de crédito para comprar imóveis, enquanto as vendas de cotas crescem 15,1% no ano, segundo a ABAC</p><p>Mercado vê risco de recessão aumentar com choques atingindo poder de compra</p><p>Três sócios aplicam escoras leves para a engenharia do Minha Casa Minha Vida</p><p>Fundada há quase três anos por profissionais com 100 anos de experiência somada, a BMX só compra equipamento depois de fechar a obra e direciona a engenharia do produto para o mercado</p><p>A pinça de 2027: inflação em alta, PIB em desaceleração e o valor da liquidez</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/economia/negocios/nos-fomos-ensinados-a-pagar-boleto-diz-consultor-de-consorcios/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Quando um empresário diz que quer comprar um prédio próprio, o empresário e consultor de negócios Walter Negrão pergunta há quantos anos a empresa paga aluguel. “Imagina se há 15 anos você tivesse começado um consórcio, já estaria no prédio próprio”, diz."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O argumento ganha espaço num momento em que o sistema soma 13,55 milhões de participantes ativos, segundo a Associação Brasileira de Administradoras de Consórcios (ABAC), e a Selic está em 13,75% ao ano, mantida pelo Comitê de Política Monetária (Copom) em 4 de novembro de 2026."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os dados da ABAC, levantados junto à maioria das associadas, mostram que o sistema vendeu 3,82 milhões de cotas entre janeiro e agosto, alta de 15,1%, e que os negócios cresceram 24,2%, chegando a quase R$ 390 bilhões. No segmento imobiliário, foram vendidas 557,49 mil cotas nos quatro primeiros meses do ano, alta de 48,4%."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Para Walter Negrão, o consórcio funciona como ferramenta de disciplina financeira porque o brasileiro não foi ensinado a investir. “Nós fomos ensinados a pagar boleto”, afirma. Segundo ele, existem três formas de adquirir um bem: pagar à vista, financiar ou entrar num consórcio."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O consultor diz que, diferentemente do financiamento, o consórcio não cobra juros, mas o participante paga taxas de administração previstas em contrato. Ele afirma que empresários com capital têm usado as cartas para diversificar investimentos e ampliar o patrimônio, principalmente em imóveis, num mercado que descreve como aquecido."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Walter-Negrao-e1796408755481.jpeg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/nos-fomos-ensinados-a-pagar-boleto-diz-consultor-de-consorcios-consorcios-crescem-15-1-e-a.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b511953dcfb0feca",
-      "titulo": "Após 11 jogos sem vencer na Premier League, United vence com gols de Cunha",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/apos-11-jogos-sem-vencer-na-premier-league-united-vence-com-gols-de-cunha",
-      "dataFonte": "2026-12-05T19:14:55.000Z",
-      "resumoFonte": "Mesmo com a vitória no Old Trafford, o Manchester United permanece na zona de rebaixamento da elite inglesa",
-      "imagem": "https://i.metroimg.com/RoCuDc34L5GD34z619ilGFfjq0nhysPxsM5f080leNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2307761416.jpg",
-      "descobertaEm": "2026-12-05T19:20:11.821Z"
-    },
-    {
-      "id": "eb0890caf3f0b34a",
-      "titulo": "Houthis ameaçam atacar Aramco e Torre Faisaliah se Arábia Saudita atingir Sanaa",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/houthis-ameacam-atacar-aramco-e-torre-faisaliah-se-arabia-saudita-atingir-sanaa/",
-      "dataFonte": "2026-12-05T18:57:37.000Z",
-      "resumoFonte": "Fumaça sobe de um incêndio na refinaria da Saudi Aramco ao sul de Riad, na Arábia Saudita – 03/10/2026 (Foto tirada com um telefone celular/REUTERS/Stringer) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg?fit=1280%2C720&quality=70&strip=all\" />Porta-voz da milícia também alertou no X companhias aéreas de…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg",
-      "descobertaEm": "2026-12-05T19:20:11.821Z"
-    },
-    {
       "id": "896f2d5f1a7980bc",
       "titulo": "Copa Feminina: Gana e África do Sul avançam à etapa final da repescagem",
       "categoria": "Esporte",
@@ -1144,126 +1068,6 @@
         ],
         "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/eintracht-frankfurt-x-werder-bremen-1575243.png?w=1200&h=630&crop=1",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/eintracht-frankfurt-sai-atras-vira-e-vence-o-werder-bremen-por-2-a-1.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0f2cc12591f7a506",
-      "titulo": "Brasil avança às quartas da Copa do Mundo da Vela",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "O Globo - Capa",
-      "urlFonte": "https://oglobo.globo.com/esportes/noticia/2026/12/05/brasil-avanca-as-quartas-da-copa-do-mundo-da-vela.ghtml",
-      "dataFonte": "2026-12-05T18:19:51.400Z",
-      "resumoFonte": "Em dia nublado, equipe fez duelo com a Polônia na Baía de Guanabara",
-      "imagem": "https://s2-oglobo.glbimg.com/9Q2dmQWYBjpbatR82fWO-3OERg8=/1024x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/t/A/hNJcMSQ7mXDASHcntTiw/473959-1232078-ssl-brasil-web-.jpg",
-      "descobertaEm": "2026-12-05T20:20:24.176Z",
-      "reportagem": {
-        "titulo": "Brasil avança às quartas da Copa do Mundo da Vela",
-        "slug": "brasil-avanca-as-quartas-da-copa-do-mundo-da-vela",
-        "categoria": "Esporte",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/brasil-avanca-as-quartas-da-copa-do-mundo-da-vela.jpg",
-        "resumo": "Em dia nublado, equipe fez duelo com a Polônia na Baía de Guanabara",
-        "conteudo": "<p>O Brasil garantiu neste sábado a classificação às quartas de final da SSL Gold Cup 2026, a Copa do Mundo da Vela, ao terminar em segundo lugar no Grupo B das oitavas de final.</p><h2>As informações principais do assunto</h2><p>A equipe Brazilian Storm, comandada pelo bicampeão olímpico Robert Scheidt, somou 14 pontos e assegurou uma das vagas da chave após uma regata marcada pela disputa direta com a Polônia, na Baía de Guanabara, no Rio.</p><p>A Malásia avançou na liderança do grupo, com 17 pontos. O Brasil ficou em segundo, seguido por Ucrânia, com 11, e Polônia, com 8. Ucrânia e Polônia foram eliminadas.</p><p>A definição da vaga brasileira passou pela estratégia adotada antes mesmo da largada. Com a Malásia já à frente na classificação e a Ucrânia sem chances de avançar, a Polônia era a única seleção que poderia tirar a classificação do Brasil.</p><h2>Contexto e informações complementares</h2><p>A equipe de Robert Scheidt passou então a acompanhar de perto os movimentos dos poloneses na linha de partida. A Polônia queimou a largada e precisou cumprir uma penalização, o que favoreceu os brasileiros na disputa pela classificação.</p><p>Foi preciso ainda lidar com o vento (ente sete e nove nós), num dia nublado. A marca de barlavento foi posicionada na direção de 170 graus, a uma distância de 0,9 milha náutica.</p><p>— Estávamos bastante abertos no começo, mas a Polônia veio em nossa direção e acabamos nos envolvendo um pouco.</p><p>Percebemos que eles estavam chegando muito cedo à linha, então conseguimos nos posicionar por trás, e eles acabaram voltando — explicou Robert Scheidt. — A Malásia fez a melhor largada e começou a nos atacar.</p><p>Isso deu à Polônia a oportunidade de voltar. Foi uma regata muito estressante, com muitas situações e muitos ataques, mas estou muito feliz porque a equipe manteve a calma.</p><p>Com a segunda posição no Grupo B, o Brasil já conhece parte do caminho nas quartas de final. A seleção integrará o Grupo C da próxima fase ao lado de Espanha e Itália, que estavam classificadas diretamente para essa etapa.</p><p>A terceira adversária sairá do Grupo D das oitavas de final, formado por França, Argentina, Tailândia e Uruguai, que disputam uma regata ainda neste sábado.</p><p>As quartas de final serão disputadas entre segunda e quinta-feira, com 16 seleções divididas em quatro grupos. As duas melhores equipes de cada chave avançam às semifinais, marcadas para o dia 12. A decisão da SSL Gold Cup 2026 está prevista para o dia 13, no Rio.</p>",
-        "fonteNome": "O Globo - Capa",
-        "fonteUrl": "https://oglobo.globo.com/esportes/noticia/2026/12/05/brasil-avanca-as-quartas-da-copa-do-mundo-da-vela.ghtml",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Brasil garantiu neste sábado a classificação às quartas de final da SSL Gold Cup 2026, a Copa do Mundo da Vela, ao terminar em segundo lugar no Grupo B das oitavas de final."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Malásia avançou na liderança do grupo, com 17 pontos. O Brasil ficou em segundo, seguido por Ucrânia, com 11, e Polônia, com 8. Ucrânia e Polônia foram eliminadas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A definição da vaga brasileira passou pela estratégia adotada antes mesmo da largada. Com a Malásia já à frente na classificação e a Ucrânia sem chances de avançar, a Polônia era a única seleção que poderia tirar a classificação do Brasil."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A equipe de Robert Scheidt passou então a acompanhar de perto os movimentos dos poloneses na linha de partida. A Polônia queimou a largada e precisou cumprir uma penalização, o que favoreceu os brasileiros na disputa pela classificação."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Foi preciso ainda lidar com o vento (ente sete e nove nós), num dia nublado. A marca de barlavento foi posicionada na direção de 170 graus, a uma distância de 0,9 milha náutica."
-          }
-        ],
-        "imagemOriginal": "https://s2-oglobo.glbimg.com/9Q2dmQWYBjpbatR82fWO-3OERg8=/1024x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/t/A/hNJcMSQ7mXDASHcntTiw/473959-1232078-ssl-brasil-web-.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/brasil-avanca-as-quartas-da-copa-do-mundo-da-vela.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b287e1013e06be8e",
-      "titulo": "Um exemplo da pressão do STF sobre senadores",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/um-exemplo-da-pressao-do-stf-sobre-senadores/",
-      "dataFonte": "2026-12-05T18:00:00.000Z",
-      "resumoFonte": "Em fevereiro de 2027, uma nova legislatura terá início no Senado Federal. Com ela, haverá a eleição para a presidência da Casa. O assunto, que deveria ser restrito ao Poder Legislativo, atravessou a Praça dos Três Poderes e passou a movimentar os bastidores do Supremo Tribunal Federal (STF) . É o que aponta a reportagem de capa da Edição 352 da…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/08/Moraes-Davi.jpeg.webp",
-      "descobertaEm": "2026-12-05T19:20:11.821Z",
-      "reportagem": {
-        "titulo": "Um exemplo da pressão do STF sobre senadores",
-        "slug": "um-exemplo-da-pressao-do-stf-sobre-senadores",
-        "categoria": "Justiça",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/um-exemplo-da-pressao-do-stf-sobre-senadores.jpg",
-        "resumo": "Parlamentares reclamam de movimentações de ministros em relação à eleição para a presidência do Senado",
-        "conteudo": "<p>Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo.</p><h2>O contexto da decisão judicial</h2><p>• Em fevereiro de 2027, uma nova legislatura começará no Senado Federal, com a eleição para a presidência da Casa, onde Davi Alcolumbre (União-AP) busca a reeleição. • A oposição apresenta Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) como candidatos. • Reportagem da Revista Oeste revela que parte do Supremo Tribunal Federal (STF) está atuando para garantir a reeleição de Alcolumbre, que manteria a prerrogativa de pautar pedidos de impeachment contra ministros.</p><p>Em fevereiro de 2027, uma nova legislatura terá início no Senado Federal. Com ela, haverá a eleição para a presidência da Casa.</p><p>O assunto, que deveria ser restrito ao Poder Legislativo, atravessou a Praça dos Três Poderes e passou a movimentar os bastidores do Supremo Tribunal Federal (STF) .</p><h2>Detalhes e consequências do caso</h2><p>É o que aponta a reportagem de capa da Edição 352 da Revista Oeste .</p><p>Atual presidente do Senado, Davi Alcolumbre (União-AP) se articula para seguir no posto. Pela oposição, os nomes que surgem como candidatos são Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS).</p><p>Conforme a matéria de Oeste , parte do Supremo age para que Alcolumbre tenha êxito na tentativa de se reeleger presidente do Senado.</p><p>Dessa forma, o político do União Brasil continuará com a prerrogativa de decidir pautar — ou não pautar — pedidos de impeachment contra ministros da Corte.</p><p>“Uma ala do STF luta pela reeleição de Alcolumbre ao comando do Senado. Ministros têm pressionado parlamentares que ameaçam apoiar Marinho ou Tereza”, informa a reportagem de Anderson Scardoelli.</p><p>“O medo de sofrer represálias fez com que a oposição suspendesse a divulgação de votos para a presidência da Casa.</p><p>Antes disso, metade dos senadores eleitos em outubro afirmou ser favorável à abertura de processos de impeachment de ministros do Supremo.”</p><p>A pressão do STF não se resume à eleição para a presidência do Senado. Senadores eleitos que se mostram críticos a ministros se tornaram alvos de processos que podem ser julgados pelo próprio tribunal. Esses e outros detalhes constam na matéria o “AI-5 do Supremo” .</p><p>A leitura na íntegra do conteúdo está disponível de forma exclusiva à comunidade de assinantes da Revista Oeste .</p><p>Ainda não assina Oeste ? Clique aqui , escolha um dos planos e siga os passos indicados.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/um-exemplo-da-pressao-do-stf-sobre-senadores/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "• Em fevereiro de 2027, uma nova legislatura começará no Senado Federal, com a eleição para a presidência da Casa, onde Davi Alcolumbre (União-AP) busca a reeleição. • A oposição apresenta Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) como candidatos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em fevereiro de 2027, uma nova legislatura terá início no Senado Federal. Com ela, haverá a eleição para a presidência da Casa. O assunto, que deveria ser restrito ao Poder Legislativo, atravessou a Praça dos Três Poderes e passou a movimentar os bastidores do Supremo Tribunal Federal (STF) ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Atual presidente do Senado, Davi Alcolumbre (União-AP) se articula para seguir no posto. Pela oposição, os nomes que surgem como candidatos são Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Conforme a matéria de Oeste , parte do Supremo age para que Alcolumbre tenha êxito na tentativa de se reeleger presidente do Senado. Dessa forma, o político do União Brasil continuará com a prerrogativa de decidir pautar — ou não pautar — pedidos de impeachment contra ministros da Corte."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/08/Moraes-Davi.jpeg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/um-exemplo-da-pressao-do-stf-sobre-senadores.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1461,19 +1265,19 @@
       }
     }
   ],
-  "reapuradoEm": "2026-12-05T21:50:43.363Z",
+  "reapuradoEm": "2026-12-05T22:49:10.683Z",
   "diagnosticoReapuracao": {
-    "produzidas": 22,
+    "produzidas": 19,
     "jaProntas": 0,
-    "incompletas": 8,
+    "incompletas": 7,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 22,
+    "geradas": 19,
     "reaproveitadas": 0,
-    "puladas": 8,
+    "puladas": 7,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-05T21:52:27.030Z"
+  "lapisEm": "2026-12-05T22:50:18.863Z"
 }
