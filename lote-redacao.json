@@ -1,318 +1,80 @@
 {
-  "geradoEm": "2026-12-05T22:49:07.331Z",
+  "geradoEm": "2026-12-05T23:48:59.311Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 3,
-    "semImagem": 1,
+    "bloqueadasEditoriais": 4,
+    "semImagem": 0,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 1,
-    "foraCategorias": 49
+    "duplicadasSemanticas": 3,
+    "foraCategorias": 45
   },
-  "quantidadeCandidatas": 26,
+  "quantidadeCandidatas": 28,
   "tentativasRecentes": {
-    "b511953dcfb0feca": 1796510947331,
-    "eb0890caf3f0b34a": 1796510947331,
-    "3e2f8c6e220a16b2": 1796510947331,
-    "5694b0e43f4c92ec": 1796510947331,
-    "d035bdeb0a3171bc": 1796510947331,
-    "7e7af2dc286bfc61": 1796510947331,
-    "f32512f0c39bb038": 1796510947331,
-    "05787e4ad8dbc701": 1796510947331,
-    "13c0cbe82ddc7a40": 1796510947331,
-    "896f2d5f1a7980bc": 1796510947331,
-    "29f49eb190f36ab0": 1796510947331,
-    "1f6edf5dce79a3cd": 1796510947331,
-    "ac753348f2042e65": 1796510947331,
-    "9823605c9f683947": 1796510947331,
-    "da434573b2073eb8": 1796510947331,
-    "44bd2b87dff4923e": 1796510947331,
-    "ddebdb062b0cbe5a": 1796510947331,
-    "bfe8d4edaa20d414": 1796510947331,
-    "d680bf1ba430446e": 1796510947331,
-    "c2a50917c69e8129": 1796510947331,
-    "bc78e59cd1b6cd03": 1796510947331,
-    "12afaa06b352bb81": 1796510947331,
-    "32244ebbae5fb103": 1796510947331,
-    "eab8d1b862e814e8": 1796510947331,
-    "fe2798da1bbd99a3": 1796510947331,
-    "16d03100300ac5a0": 1796510947331
+    "3e2f8c6e220a16b2": 1796514539311,
+    "5694b0e43f4c92ec": 1796514539311,
+    "f32512f0c39bb038": 1796514539311,
+    "05787e4ad8dbc701": 1796514539311,
+    "13c0cbe82ddc7a40": 1796514539311,
+    "896f2d5f1a7980bc": 1796514539311,
+    "29f49eb190f36ab0": 1796514539311,
+    "9823605c9f683947": 1796514539311,
+    "da434573b2073eb8": 1796514539311,
+    "44bd2b87dff4923e": 1796514539311,
+    "ddebdb062b0cbe5a": 1796514539311,
+    "d680bf1ba430446e": 1796514539311,
+    "c2a50917c69e8129": 1796514539311,
+    "bc78e59cd1b6cd03": 1796514539311,
+    "eab8d1b862e814e8": 1796514539311,
+    "99eb266e3a4675ac": 1796514539311,
+    "0a20fd2ad1474fa5": 1796514539311,
+    "6eaeb4e5197eb224": 1796514539311,
+    "5502c22386328692": 1796514539311,
+    "73211a698dcabd65": 1796514539311,
+    "db094ddd3b8bfe33": 1796514539311,
+    "47cd58605e32e076": 1796514539311,
+    "dd207abac4ee9542": 1796514539311,
+    "69e70bd1fd278a94": 1796514539311,
+    "21776f52216c3af6": 1796514539311,
+    "486c6b3ef79ed23d": 1796514539311,
+    "b80df257d5158636": 1796514539311,
+    "a4cfca0abad1ec9e": 1796514539311
   },
   "candidatas": [
     {
-      "id": "bc78e59cd1b6cd03",
-      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
-      "dataFonte": "2026-12-05T21:59:37.000Z",
-      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
-      "descobertaEm": "2026-12-05T22:18:44.390Z"
-    },
-    {
-      "id": "12afaa06b352bb81",
-      "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
+      "id": "99eb266e3a4675ac",
+      "titulo": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
-      "dataFonte": "2026-12-05T22:13:09.000Z",
-      "resumoFonte": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/Nidal-Hasan-1-1200x675.png",
-      "descobertaEm": "2026-12-05T22:18:44.390Z",
-      "reportagem": {
-        "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
-        "slug": "exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan",
-        "categoria": "Política Nacional",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan.jpg",
-        "resumo": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945.",
-        "conteudo": "<p>Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945</p><h2>O contexto do cenário político</h2><p>O Exército dos Estados Unidos matou por fuzilamento o ex-major Nidal Hasan, 56 anos, neste sábado (5.dez.2026), em uma base militar de Fort Hood, no Texas (EUA).</p><p>Foi a 1ª execução por pelotão de fuzilamento no país desde 1945 e a 1ª execução militar desde 1961.</p><p>Hasan havia sido condenado à morte por ter assassinado 13 pessoas num tiroteio em massa em 2009 na mesma base militar onde veio a ser executado.</p><h2>Informações e repercussões do episódio</h2><p>O fuzilamento foi marcado depois de a Suprema Corte rejeitar na 6ª feira (4.dez) pedido da defesa de Hasan para suspender a execução.</p><p>Neste sábado, o juiz federal Anthony Mattivi, do Kansas, também negou um habeas corpus e um novo pedido de suspensão. O magistrado afirmou que os argumentos apresentados já haviam sido examinados e rejeitados pela Justiça militar. Eis a íntegra (PDF, em inglês – 80 KB).</p><p>Hasan foi declarado morto pelo Exército às 13h17 no horário local (16h17 no horário de Brasília). O pelotão de fuzilamento era formado por 1 comandante e 13 soldados armados, sendo que 4 estavam com munição real e 9 com munição de festim.</p><p>Segundo o Exército, Hasan sentou-se em uma cadeira de execução e ouviu as acusações pelas quais foi condenado. Depois, foi posto um capuz em sua cabeça e dada a ordem de execução.</p><p>O ato foi assistido por militares, representantes legais, jornalistas e 55 vítimas e familiares dos mortos no tiroteio em massa.</p><p>Hasan era psiquiatra do Exército quando abriu fogo, em 5 de novembro de 2009, em um centro de preparação de militares em Fort Hood. No local, eram realizadas avaliações médicas relacionadas ao envio e ao retorno de missões.</p><p>O ataque deixou 13 mortos e mais de 30 feridos. Entre os mortos estavam 12 militares e um funcionário civil da base. Hasan foi baleado por policiais civis que trabalhavam na instalação militar e passou a usar cadeira de rodas.</p><p>Em outubro, o Pentágono anunciou planos para transmitir a execução pela internet. Trump cancelou a iniciativa no dia 15 daquele mês.</p><p>Em publicação no Truth Social , o presidente afirmou que o procedimento não seria transmitido, mas que familiares diretos das vítimas poderiam acompanhá-lo presencialmente, se assim desejassem.</p><p>Hasan foi condenado à morte por um tribunal militar em 2013. A condenação foi mantida nos recursos apresentados à Justiça militar. Donald Trump (Partido Republicano) aprovou a execução em 2 de outubro de 2026.</p><p>A defesa buscava mais tempo para contestar a condenação e a pena em um tribunal federal civil, por meio de um pedido de habeas corpus. Os advogados afirmaram que o intervalo entre a aprovação presidencial e a execução não permitia preparar adequadamente a contestação.</p><p>O governo de Trump sustentou que Hasan demorou para procurar a Justiça civil e que os argumentos apresentados não justificavam adiar o cumprimento da pena.</p><p>Em 30 de novembro, Mattivi havia suspendido a execução para permitir que a defesa preparasse o pedido.</p><p>O Tribunal de Apelações do 10º Circuito derrubou a suspensão em 2 de dezembro, por entender que Hasan não demonstrou probabilidade suficiente de obter uma decisão favorável. Eis a íntegra (PDF, em inglês -149 KB).</p><p>A defesa também alegou influência indevida de Trump e do chefe do Pentágono, Pete Hegseth, na aprovação e no agendamento da execução. O tribunal de apelações considerou que as declarações públicas dos 2 não demonstravam a irregularidade apontada pelos advogados.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Exército dos Estados Unidos matou por fuzilamento o ex-major Nidal Hasan, 56 anos, neste sábado (5.dez.2026), em uma base militar de Fort Hood, no Texas (EUA). Foi a 1ª execução por pelotão de fuzilamento no país desde 1945 e a 1ª execução militar desde 1961."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O fuzilamento foi marcado depois de a Suprema Corte rejeitar na 6ª feira (4.dez) pedido da defesa de Hasan para suspender a execução."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Neste sábado, o juiz federal Anthony Mattivi, do Kansas, também negou um habeas corpus e um novo pedido de suspensão. O magistrado afirmou que os argumentos apresentados já haviam sido examinados e rejeitados pela Justiça militar. Eis a íntegra (PDF, em inglês – 80 KB)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Hasan foi declarado morto pelo Exército às 13h17 no horário local (16h17 no horário de Brasília). O pelotão de fuzilamento era formado por 1 comandante e 13 soldados armados, sendo que 4 estavam com munição real e 9 com munição de festim."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/Nidal-Hasan-1-1200x675.png",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
+      "dataFonte": "2026-12-05T23:17:00.000Z",
+      "resumoFonte": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília. Leia mais (12/05/2026 - 20h17)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/22/17953685496b032665ef3ae_1795368549_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z"
     },
     {
-      "id": "32244ebbae5fb103",
-      "titulo": "NSA alerta para transformação da segurança de dados e criptografia pela IA",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia/",
-      "dataFonte": "2026-12-05T22:09:51.000Z",
-      "resumoFonte": "Agência de segurança dos EUA emite aviso sobre risco de modelos agênticos quebrarem sistemas amplamente utilizados",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8M0LC-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "descobertaEm": "2026-12-05T22:18:44.390Z",
-      "reportagem": {
-        "titulo": "NSA alerta para transformação da segurança de dados e criptografia pela IA",
-        "slug": "nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia",
-        "categoria": "Tecnologia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia.jpg",
-        "resumo": "Agência de segurança dos EUA emite aviso sobre risco de modelos agênticos quebrarem sistemas amplamente utilizados",
-        "conteudo": "<p>Suas senhas, informações de conta bancária, arquivos de computador e comunicações sensíveis estão seguros por enquanto.</p><h2>Dados e contexto do setor</h2><p>Mas o alerta contundente da NSA (Agência de Segurança Nacional) desta semana deve servir como um chamado à ação: os rápidos avanços nos modelos de IA de ponta ameaçam quebrar a criptografia atual, os complexos problemas matemáticos usados para proteger todas as informações que mais prezamos.</p><p>Existe uma criptografia mais robusta. Mas as empresas, instituições financeiras, agências governamentais e responsáveis pela infraestrutura crítica do mundo estão, em geral, atrasados na atualização de seus sistemas com essas ferramentas de segurança mais resilientes.</p><p>Esse não é o único problema. A impressionante capacidade da IA de resolver alguns dos problemas matemáticos mais desafiadores da história representa uma nova ameaça à segurança, mesmo para as instituições com as ferramentas de criptografia mais avançadas.</p><h2>Impactos e informações adicionais</h2><p>A IA já está encontrando vulnerabilidades nesses sistemas mais sofisticados e pode ser capaz de quebrar essa criptografia mais forte muito antes do esperado.</p><p>A ameaça é séria e não deve ser levada de forma leviana, de acordo com o aviso da NSA. A NSA não compartilhou a ameaça específica que uma empresa de IA apresentou ao governo.</p><p>Um profissional do setor informado com antecedência sobre o memorando de quarta-feira disse à CNN Internacional que um modelo de IA descobriu um método teórico de quebrar a criptografia amplamente utilizada hoje.</p><p>O modelo de IA ainda não foi capaz de quebrar a criptografia, mas a revelação prova que está cada vez mais próximo de alcançar isso.</p><p>A boa notícia, por enquanto, é que a ameaça não é iminente, de acordo com o governo e pesquisadores de segurança.</p><p>A má notícia é que ninguém consegue definir o que &quot;iminente&quot; significa.</p><p>&quot;Eu não entraria em pânico, mas também não ignoraria&quot;, disse Stuart Madnick, professor de segurança em TI no MIT.</p><p>&quot;Não consigo prever se está a uma semana ou a um ano de distância. Mas precisamos prestar atenção em quão rapidamente as coisas estão avançando.&quot;</p><p>No momento, parece que estamos longe de um agente mal-intencionado colocar as mãos na chave mestra da internet.</p><p>&quot;Para os consumidores, este não é um aviso de que suas mensagens criptografadas, sessões bancárias ou senhas de repente se tornarão legíveis amanhã&quot;, disse Daniel dos Santos, vice-presidente de pesquisa da empresa de cibersegurança Forescout.</p><p>&quot;A NSA não descreveu um colapso imediato e generalizado da criptografia moderna.&quot;</p><p>Mas a IA está virando de cabeça para baixo tudo o que pensávamos saber sobre segurança de dados.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Suas senhas, informações de conta bancária, arquivos de computador e comunicações sensíveis estão seguros por enquanto."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Mas o alerta contundente da NSA (Agência de Segurança Nacional) desta semana deve servir como um chamado à ação: os rápidos avanços nos modelos de IA de ponta ameaçam quebrar a criptografia atual, os complexos problemas matemáticos usados para proteger todas as informações que mais prezamos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Existe uma criptografia mais robusta. Mas as empresas, instituições financeiras, agências governamentais e responsáveis pela infraestrutura crítica do mundo estão, em geral, atrasados na atualização de seus sistemas com essas ferramentas de segurança mais resilientes."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Esse não é o único problema. A impressionante capacidade da IA de resolver alguns dos problemas matemáticos mais desafiadores da história representa uma nova ameaça à segurança, mesmo para as instituições com as ferramentas de criptografia mais avançadas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A IA já está encontrando vulnerabilidades nesses sistemas mais sofisticados e pode ser capaz de quebrar essa criptografia mais forte muito antes do esperado."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8M0LC-BASEIMAGE.jpg?w=800&h=533&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/nsa-alerta-para-transformacao-da-seguranca-de-dados-e-criptografia-pela-ia.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "eab8d1b862e814e8",
-      "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
-      "dataFonte": "2026-12-05T20:50:05.000Z",
-      "resumoFonte": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-05T22:20:58.313Z",
-      "reportagem": {
-        "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
-        "slug": "islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina",
-        "categoria": "Esporte",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
-        "resumo": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
-        "conteudo": "<p>A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida.</p><h2>As informações principais do assunto</h2><p>Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias.</p><p>A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1.</p><p>O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro.</p><h2>Contexto e informações complementares</h2><p>As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro.</p><p>Além do Seleção Brasileira Feminina , o Pote 1 terá as sete seleções mais bem colocadas no ranking entre as classificadas. O Pote 2 reunirá as oito equipes seguintes, enquanto o Pote 3 contará com as oito posteriores.</p><p>Já o Pote 4 terá as cinco seleções restantes e três vagas reservadas aos vencedores da repescagem mundial.</p><p>O sorteio começará com o Brasil, que ficará automaticamente no Grupo A. Na sequência, as outras equipes do Pote 1 serão distribuídas entre os grupos. O procedimento seguirá com os potes 2, 3 e 4, nesta ordem.</p><p>A Fifa também estabeleceu restrições para a formação das chaves.</p><p>A regra geral impede que duas seleções da mesma confederação fiquem no mesmo grupo. A exceção é a Uefa, que poderá ter até duas representantes por chave.</p><p>Com isso, o Brasil não poderá enfrentar Argentina e Colômbia na primeira fase.</p><p>Seleção da Islândia comemora classificação para Copa do Mundo Feminina 2027</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fe2798da1bbd99a3",
-      "titulo": "STF: Moraes suspende julgamento sobre escola cívico-militar em SP",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Correio Braziliense - Política",
-      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7549804-stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.html",
-      "dataFonte": "2026-12-05T18:22:00.000Z",
-      "resumoFonte": "Ministro pediu vista do processo após divergência de Zanin; ação no STF avalia se presença de policiais em unidades de ensino paulistas é válida",
-      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/09/15/675x450/1_55531111375-b4eb595a86-k-67702029.jpg",
-      "descobertaEm": "2026-12-05T22:18:44.390Z",
-      "reportagem": {
-        "titulo": "STF: Moraes suspende julgamento sobre escola cívico-militar em SP",
-        "slug": "stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp",
-        "categoria": "Justiça",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.jpg",
-        "resumo": "Ministro pediu vista do processo após divergência de Zanin; ação no STF avalia se presença de policiais em unidades de ensino paulistas é válida",
-        "conteudo": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), suspendeu o julgamento da Ação Direta de Inconstitucionalidade 7662 neste sábado (5/12). A interrupção ocorreu após pedido de vista apresentado pelo magistrado durante a deliberação da Corte.</p><h2>O contexto da decisão judicial</h2><p>O processo avalia a validade da Lei estadual 1.398/2024, que cria o Programa Escola-Cívico Militar no estado de São Paulo. A iniciativa partiu de uma ação proposta pelo PSOL, sob relatoria do ministro Gilmar Mendes.</p><p>Fique por dentro das notícias que importam para você!</p><p>TJMG mantém suspensão das escolas cívico-militares</p><h2>Detalhes e consequências do caso</h2><p>Por que escolas cívico-militares têm fila de espera no Paraná</p><p>O texto legislativo paulista estabelece o ingresso de policiais militares da reserva em unidades estaduais de ensino. O objetivo fixado pela norma envolve o monitoramento de atividades extracurriculares e da disciplina dos estudantes.</p><p>A análise virtual do tema havia sido retomada na sexta-feira (4/12), quando o ministro Cristiano Zanin manifestou divergência contra o voto do relator Gilmar Mendes, favorável à adoção da lei.</p><p>Em sua avaliação, Zanin apontou que o modelo escolar afronta preceitos da Constituição e princípios da Administração Pública. Para o magistrado, matérias voltadas à formação cívica e republicana precisam ser lecionadas por professores, e não por militares.</p><p>Ao justificar seu voto, o ministro afirmou: &quot;é incompatível com a Constituição a execução de atividades extracurriculares que exaltem o militarismo, as forças de segurança pública e suas instituições, especialmente por símbolos e hinos típicos das organizações militares&quot;.</p><p>O processo teve início em maio de 2024, logo após a promulgação da lei, ocorrida no dia 28 daquele mês. A etapa de julgamento virtual pelo plenário começou em dezembro de 2024.</p><p>A aplicação da norma estadual foi suspensa pelo Tribunal de Justiça de São Paulo em agosto de 2024. O efeito da decisão do tribunal paulista segue em vigor até que ocorra a conclusão da análise da matéria pelo Supremo Tribunal Federal.</p><p>Uma ferramenta de IA foi usada para auxiliar na produção desta reportagem, sob supervisão editorial humana.</p><p>Saiba Mais Política Lula recebe primeiro Prêmio Pepe Mujica durante visita ao Uruguai Política Após fala de Lula, Sarney defende fortalecimento do Mercosul Política Expectativa pela alta de Bolsonaro reúne apoiadores em frente a hospital</p><p>Jornalista e também formada em relações internacionais. É repórter do site do Correio, onde escreve sobre temas diversos, e assina o Blog do Servidor</p><p>Nathallie Lopes Repórter Jornalista e também formada em relações internacionais. É repórter do site do Correio, onde escreve sobre temas diversos, e assina o Blog do Servidor E-mail Instagram X-Twitter</p>",
-        "fonteNome": "Correio Braziliense - Política",
-        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7549804-stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.html",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), suspendeu o julgamento da Ação Direta de Inconstitucionalidade 7662 neste sábado (5/12). A interrupção ocorreu após pedido de vista apresentado pelo magistrado durante a deliberação da Corte."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O processo avalia a validade da Lei estadual 1.398/2024, que cria o Programa Escola-Cívico Militar no estado de São Paulo. A iniciativa partiu de uma ação proposta pelo PSOL, sob relatoria do ministro Gilmar Mendes."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Fique por dentro das notícias que importam para você!"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "TJMG mantém suspensão das escolas cívico-militares"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Por que escolas cívico-militares têm fila de espera no Paraná"
-          }
-        ],
-        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/09/15/675x450/1_55531111375-b4eb595a86-k-67702029.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/stf-moraes-suspende-julgamento-sobre-escola-civico-militar-em-sp.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "05787e4ad8dbc701",
-      "titulo": "Quanto ganha o brasileiro com diploma universitário?",
+      "id": "0a20fd2ad1474fa5",
+      "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
-      "dataFonte": "2026-12-05T20:00:00.000Z",
-      "resumoFonte": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação. Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
+      "fonteNome": "BBC Brasil",
+      "urlFonte": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
+      "dataFonte": "2026-12-05T22:22:56.000Z",
+      "resumoFonte": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
+      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
       "reportagem": {
-        "titulo": "Quanto ganha o brasileiro com diploma universitário?",
-        "slug": "quanto-ganha-o-brasileiro-com-diploma-universitario",
+        "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
+        "slug": "o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte",
         "categoria": "Economia",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
-        "resumo": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%",
-        "conteudo": "<p>• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%. • Embora graduados ganhem, em média, R$ 5.768, aqueles em funções adequadas ao seu nível educacional recebem R$ 7.025, enquanto os sobreeducados têm uma média de R$ 3.828.</p><h2>Dados e contexto do setor</h2><p>O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação.</p><p>Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta sexta-feira, 4.</p><p>De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil.</p><h2>Impactos e informações adicionais</h2><p>Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil.</p><p>Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil.</p><p>Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo.</p><p>Em 2022, os trabalhadores sobreeducados recebiam, em média, um valor mensal até 70% acima da média das pessoas ocupadas com ensino médio completo (R$ 2,2 mil).</p><p>O contraste evidencia um dilema estrutural: o diploma segue associado a ganhos maiores em média, mas a dificuldade de criar vagas qualificadas na mesma velocidade da expansão educacional limita o retorno pleno do investimento em formação superior.</p><p>Segundo o IBGE, os jovens são os mais atingidos pelo fenômeno da sobreeducação, com taxa de 46% entre os ocupados de até 29 anos.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.jpg",
+        "resumo": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
+        "conteudo": "<p>A imagem transmitida pelos meios de comunicação estatais na Coreia do Norte é de que há carne na grelha de sobra.</p><h2>Dados e contexto do setor</h2><p>Segundo o Rodong Sinmun, o jornal oficial do regime, desde setembro foram inaugurados mais de uma dúzia de restaurantes especializados em bulgogi, prato tradicional da culinária coreana que leva carne grelhada ou churrasco.</p><p>As fotos mostram salões suntuosos, repletos de mesas equipadas com grelhas impecáveis. Alguns contam com televisores fixados nas paredes.</p><p>Os frequentadores vestem suas melhores roupas: os homens, trajes de estilo ocidental ou uniformes militares; as mulheres, o tradicional hanbok .</p><h2>Impactos e informações adicionais</h2><p>De acordo com os relatos da imprensa oficial, esses estabelecimentos estão abrindo as portas não apenas na capital, Pyongyang, que abriga as elites do país, mas também em cidades por todo o território nacional.</p><p>Observadores enxergam no movimento o surgimento de uma classe média e a recuperação da economia , financiada por novas fontes de receita como a guerra na Ucrânia e o cibercrime.</p><p>E também um meio de propaganda, para despertar o desejo no restante da população de um país profundamente desigual, onde, para muitos, uma refeição em um restaurante de alto padrão permanece fora de alcance.</p><p>De acordo com o Programa Mundial de Alimentos da ONU, mais de 40% da população — ou seja, quase 11 milhões de pessoas — ainda sofrem com a desnutrição.</p><p>&quot;Muitas pessoas nunca foram a um restaurante na vida&quot;, diz à BBC uma norte-coreana que fugiu do país em 2017.</p><p>&quot;Comer fora, uma única vez, custa quase o mesmo que a quantidade de arroz que uma família inteira consome em um mês. É muito dinheiro&quot;, afirma a mulher, que prefere não ter o nome divulgado.</p><p>A popularização das churrascarias não é o único indício de mudanças na situação econômica da Coreia do Norte.</p><p>Antes disso, falava-se em hotéis de luxo recém-inaugurados e em um complexo turístico litorâneo ao estilo da cidade espanhola de Benidorm.</p><p>Em abril, a televisão estatal registrou a visita do líder norte-coreano Kim Jong-un ao distrito de Hwasong, em Pyongyang — local de sua emblemática campanha de habitação urbana.</p><p>Na ocasião, ele visitou uma loja de animais de estimação com sua filha e destacou o número crescente de pessoas que possuem animais de companhia no país.</p><p>&quot;Se algo aparece nas notícias da Coreia do Norte, trata-se de propaganda orquestrada&quot;, afirma Simon Cockerell, diretor-geral da Koryo Tours, uma das poucas operadoras de turismo ocidentais autorizadas a entrar no país.</p><p>&quot;Isso não significa que não seja verdade&quot;, ele ressalva.</p><p>Nas mais de 180 viagens que realizou à Coreia do Norte ao longo de mais de duas décadas, Cockerell observou uma mudança tangível na atitude da população em relação a bens materiais — desde o aumento exponencial do número de automóveis até a popularização das refeições ao ar livre.</p>",
+        "fonteNome": "BBC Brasil",
+        "fonteUrl": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -327,30 +89,282 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%."
+            "resposta": "A imagem transmitida pelos meios de comunicação estatais na Coreia do Norte é de que há carne na grelha de sobra."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação."
+            "resposta": "Segundo o Rodong Sinmun, o jornal oficial do regime, desde setembro foram inaugurados mais de uma dúzia de restaurantes especializados em bulgogi, prato tradicional da culinária coreana que leva carne grelhada ou churrasco."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil."
+            "resposta": "As fotos mostram salões suntuosos, repletos de mesas equipadas com grelhas impecáveis. Alguns contam com televisores fixados nas paredes."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil. Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil."
+            "resposta": "Os frequentadores vestem suas melhores roupas: os homens, trajes de estilo ocidental ou uniformes militares; as mulheres, o tradicional hanbok ."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo."
+            "resposta": "De acordo com os relatos da imprensa oficial, esses estabelecimentos estão abrindo as portas não apenas na capital, Pyongyang, que abriga as elites do país, mas também em cidades por todo o território nacional."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
+        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "6eaeb4e5197eb224",
+      "titulo": "Opinião - Celso Rocha de Barros: Lula 4 está zerando lista de tarefas da frente ampla",
+      "categoria": "Opinião",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Capa",
+      "urlFonte": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml",
+      "dataFonte": "2026-12-05T19:43:00.000Z",
+      "resumoFonte": "Em Lula 3, ministros petistas precisavam implementar políticas centristas para agradar ao eleitorado heterogêneo",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/01/17961404946b0eedce29a9a_1796140494_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T23:21:32.489Z",
+      "reportagem": {
+        "titulo": "Opinião - Celso Rocha de Barros: Lula 4 está zerando lista de tarefas da frente ampla",
+        "slug": "opiniao-celso-rocha-de-barros-lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla",
+        "categoria": "Opinião",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/opiniao-celso-rocha-de-barros-lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.jpg",
+        "resumo": "Em Lula 3, ministros petistas precisavam implementar políticas centristas para agradar ao eleitorado heterogêneo",
+        "conteudo": "<p>Servidor federal, é doutor em sociologia pela Universidade de Oxford (Inglaterra) e autor de &quot;PT, uma História&quot;</p><h2>As informações principais do assunto</h2><p>Muita gente achou que o terceiro mandato de Lula deveria ter tido mais cara de &quot;frente ampla&quot;. Isto é, deveria ter incluído mais gente de fora da esquerda que ajudou a eleger Lula em 2022 para derrotar os golpistas de Bolsonaro.</p><p>Sim, entre os que o diziam havia quem já quisesse declarar a morte da frente ampla em fevereiro de 2023 para apoiar Tarcísio de Freitas .</p><p>Em geral, era gente que deve ter sido muito discreta nas trincheiras contra o bolsonarismo, porque nem eu, nem ninguém que eu conheça lembra deles por lá.</p><h2>Contexto e informações complementares</h2><p>Mas também teve gente séria reclamando da falta de &quot;frenteamplismo&quot;.</p><p>Algumas críticas apontavam o pouco espaço que Simone Tebet teve na administração, apesar de seu apoio decisivo no segundo turno de 2022.</p><p>Outros pediam um ministro da Fazenda de fora do PT, com um perfil mais próximo dos tucanos. Havia quem defendesse um governo com mais cara de Geraldo Alckmin .</p><p>E muita gente propunha que a articulação com o Congresso ficasse com um aliado de Lula no centrão, que navegaria melhor um Congresso conservador.</p><p>Os críticos tinham alguma razão, mas sempre achei que o problema parecia menor quando se olhava menos para os nomes e mais para as políticas que Lula 3 implementou.</p><p>A gestão de Haddad foi bastante centrista, Tebet e Alckmin tiveram papel importante na discussão econômica, e todo o capital político do primeiro ano de governo foi gasto com a aprovação de uma reforma tributária com que nove entre dez economistas sonhavam.</p><p>Não era com isso que o PT queria gastar a popularidade de primeiro ano.</p><p>Seja como for, Lula 4 está zerando a lista de tarefas do &quot;frenteamplismo&quot;.</p><p>O ministro da Fazenda será Luiz Trabuco , Geraldo Alckmin comandará um dos ministérios com maior visibilidade do governo , Isnaldo Bulhões fará a articulação com um Congresso ainda mais conservador.</p><p>Falta saber para onde irão Simone Tebet e outros membros da frente ampla de 2026, como João Campos e Eduardo Paes . Será um desastre se Marina Silva não for reconduzida ao ministério do Meio Ambiente.</p><p>Mas se em Lula 3 ministros petistas precisavam implementar políticas centristas para agradar ao eleitorado heterogêneo de Lula (e o Congresso de direita), os centristas e direitistas de Lula 4 não podem esquecer que a maioria nesse eleitorado heterogêneo é ou de esquerda ou, em algum sentido difuso, progressista.</p><p>Luiz Trabuco fará um ajuste fiscal que desagradará a esquerda. Mas é ministro de Lula, e por isso terá que seguir o caminho de Haddad em várias pautas: um pedaço grande do ajuste fiscal terá que ser feito às custas do andar de cima, especialmente se o ajuste encostar em pautas delicadas para a esquerda.</p><p>Do mesmo modo, seja de que partido forem os ministros, eles têm uma lista de promessas de campanha de Lula para cumprir. A maioria delas tem conteúdo bastante progressista.</p><p>Por fim, a mudança de perfil do governo só será mantida se produzir resultados, inclusive em termos de popularidade.</p><p>Por exemplo: a reforma tributária era, até 2023, o item número 1 na lista de desejos de nove entre dez economistas.</p><p>Quase sumiu nos balanços críticos sobre o governo publicados na mídia durante a última campanha presidencial. Se as medidas centristas não gerarem apoio quando forem tomadas pelo PT, o PT não tomará medidas centristas.</p><p>Muita gente achou que o terceiro mandato de Lula deveria ter tido mais cara de &quot;frente ampla&quot;.</p><p>Isto é, deveria ter incluído mais gente de fora da esquerda que ajudou a eleger Lula em 2022 para derrotar os golpistas de Bolsonaro.</p><p>Sim, entre os que o diziam havia quem já quisesse declarar a morte da frente ampla em fevereiro de 2023 para apoiar Tarcísio de Freitas .</p><p>Em geral, era gente que deve ter sido muito discreta nas trincheiras contra o bolsonarismo, porque nem eu, nem ninguém que eu conheça lembra deles por lá.</p><p>Mas também teve gente séria reclamando da falta de &quot;frenteamplismo&quot;.</p>",
+        "fonteNome": "Folha de S.Paulo - Capa",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Servidor federal, é doutor em sociologia pela Universidade de Oxford (Inglaterra) e autor de \"PT, uma História\""
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Muita gente achou que o terceiro mandato de Lula deveria ter tido mais cara de \"frente ampla\". Isto é, deveria ter incluído mais gente de fora da esquerda que ajudou a eleger Lula em 2022 para derrotar os golpistas de Bolsonaro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Sim, entre os que o diziam havia quem já quisesse declarar a morte da frente ampla em fevereiro de 2023 para apoiar Tarcísio de Freitas . Em geral, era gente que deve ter sido muito discreta nas trincheiras contra o bolsonarismo, porque nem eu, nem ninguém que eu conheça lembra deles por lá."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Mas também teve gente séria reclamando da falta de \"frenteamplismo\"."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Algumas críticas apontavam o pouco espaço que Simone Tebet teve na administração, apesar de seu apoio decisivo no segundo turno de 2022. Outros pediam um ministro da Fazenda de fora do PT, com um perfil mais próximo dos tucanos. Havia quem defendesse um governo com mais cara de Geraldo Alckmin ."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/01/17961404946b0eedce29a9a_1796140494_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/opiniao-celso-rocha-de-barros-lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5502c22386328692",
+      "titulo": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+      "dataFonte": "2026-12-05T22:56:55.000Z",
+      "resumoFonte": "Billie Holiday – Crédito: reprodução do Instagram (@billieholidayofficial) \" data-image-caption=\" Billie Holiday – Crédito: reprodução do Instagram (@billieholidayofficial) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-05-195319-e1796511360358.png?fit=567%2C452&quality=70&strip=all\" />Cantora de…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-05-195319-e1796511360358.png",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
+        "slug": "trump-concede-perdao-a-billie-holiday-condenada-por-posse-de-drogas-em-1947",
+        "categoria": "Cultura",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/trump-concede-perdao-a-billie-holiday-condenada-por-posse-de-drogas-em-1947.jpg",
+        "resumo": "Donald Trump concedeu perdão póstumo à cantora Billie Holiday por uma condenação federal por posse de entorpecentes ocorrida em 1947",
+        "conteudo": "<p>O presidente dos EUA, Donald Trump, concedeu um perdão póstumo à célebre cantora Billie Holiday por uma condenação federal envolvendo drogas na Pensilvânia há quase 80 anos, anunciou o Departamento de Justiça na sexta-feira, 5.</p><h2>As informações principais do assunto</h2><p>Billie Holiday é amplamente vista como uma das maiores artistas de jazz e swing do Estados Unidos no século 20, mas também lutou contra o vício em drogas e álcool.</p><p>O Departamento de Justiça informou em seu site de indultos que o perdão estava relacionado a um caso de posse de entorpecentes em 1947 no distrito do leste da Pensilvânia, pelo qual Holiday foi sentenciada a um ano e um dia.</p><p>Billie Holiday foi um entre os 63 perdões e comutações de pena que a Casa Branca informou que Trump assinou no início desta semana. O Departamento de Justiça não divulgou uma lista completa daqueles que receberam clemência até sexta-feira.</p><h2>Contexto e informações complementares</h2><p>Outros que receberam clemência incluíram um rapper pró-Trump, um ex-executivo de cassino de Las Vegas que violou regras de combate à lavagem de dinheiro e uma mulher da Flórida condenada por fraude no Medicare.</p><p>Holiday estava se apresentando na Filadélfia quando as autoridades federais invadiram seu quarto de hotel na cidade e a acusaram de posse de entorpecentes. A prisão, julgamento e prisão de Holiday ocorreram em questão de semanas em maio de 1947.</p><p>Uma reportagem da Associated Press sobre a prisão, que ocorreu após uma batida em um clube noturno na Filadélfia, chamou-a de “uma história sórdida de vício em entorpecentes que se desenrolou no Tribunal Distrital dos EUA.</p><p>“Holiday, cujo nome legal era Eleanora Fagan, era vista por alguns como uma heroína dos direitos civis não reconhecida, que foi alvo do governo dos EUA por seu uso de drogas e sua canção de protesto Strange Fruit.</p><p>A luta legal foi destacada no filme de 2021 The United States vs. Billie Holiday.”</p><p>As ações de clemência de Trump em seu segundo mandato foram direcionadas principalmente a um mix de amigos, aliados, figuras de destaque e outros que ele acreditava terem sido processados injustamente.</p><p>Antes de quinta-feira, 3, Trump já havia emitido cerca de 220 perdões durante seu segundo mandato, além de um perdão geral destinado a limpar todas as mais de 1,5 mil pessoas acusadas de crimes após o motim no Capitólio dos EUA em 6 de janeiro de 2021, de acordo com um registro dos registros do Departamento de Justiça.</p><p>Os perdões do segundo mandato de Trump já superam o total de seu primeiro mandato, 144, e estão no número mais alto desde que o presidente Bill Clinton estava no cargo.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente dos EUA, Donald Trump, concedeu um perdão póstumo à célebre cantora Billie Holiday por uma condenação federal envolvendo drogas na Pensilvânia há quase 80 anos, anunciou o Departamento de Justiça na sexta-feira, 5."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Departamento de Justiça informou em seu site de indultos que o perdão estava relacionado a um caso de posse de entorpecentes em 1947 no distrito do leste da Pensilvânia, pelo qual Holiday foi sentenciada a um ano e um dia."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Billie Holiday foi um entre os 63 perdões e comutações de pena que a Casa Branca informou que Trump assinou no início desta semana. O Departamento de Justiça não divulgou uma lista completa daqueles que receberam clemência até sexta-feira."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Outros que receberam clemência incluíram um rapper pró-Trump, um ex-executivo de cassino de Las Vegas que violou regras de combate à lavagem de dinheiro e uma mulher da Flórida condenada por fraude no Medicare."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Holiday estava se apresentando na Filadélfia quando as autoridades federais invadiram seu quarto de hotel na cidade e a acusaram de posse de entorpecentes. A prisão, julgamento e prisão de Holiday ocorreram em questão de semanas em maio de 1947."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-05-195319-e1796511360358.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/trump-concede-perdao-a-billie-holiday-condenada-por-posse-de-drogas-em-1947.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "73211a698dcabd65",
+      "titulo": "Raphinha brilha, Barcelona goleia Celta e se isola na liderança de LaLiga",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/raphinha-brilha-barcelona-goleia-celta-e-se-isola-na-lideranca-de-laliga/",
+      "dataFonte": "2026-12-05T22:34:32.000Z",
+      "resumoFonte": "Triunfo sobre o Celta mantém o time catalão com 45 pontos, um jogo à frente do vice-líder Real Madrid",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/raphinha-barcelona-e1796510043297.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-05T23:21:32.489Z",
+      "reportagem": {
+        "titulo": "Raphinha brilha, Barcelona goleia Celta e se isola na liderança de LaLiga",
+        "slug": "raphinha-brilha-barcelona-goleia-celta-e-se-isola-na-lideranca-de-laliga",
+        "categoria": "Esporte",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/raphinha-brilha-barcelona-goleia-celta-e-se-isola-na-lideranca-de-laliga.jpg",
+        "resumo": "Triunfo sobre o Celta mantém o time catalão com 45 pontos, um jogo à frente do vice-líder Real Madrid",
+        "conteudo": "<p>O Barcelona goleou o Celta de Vigo por 4 a 1 neste sábado (5), no Camp Nou, em partida válida pela 15ª rodada do Campeonato Espanhol. Gavi, Anthony Gordon e Raphinha, duas vezes, foram os autores dos gols da equipe catalã, enquanto Williot Swedberg descontou para os visitantes.</p><h2>As informações principais do assunto</h2><p>Com o triunfo, o Barça se mantém na liderança isolada da competição, agora com 45 pontos. O time catalão tem um jogo a mais que o Real Madrid, vice-líder do torneio, que entra em campo neste domingo (6) para enfrentar o Athletic Bilbao fora de casa.</p><p>O atacante Raphinha também alcançou uma importante marca individual durante o jogo. Com os dois gols na partida, o brasileiro chegou a 100 tentos em jogos oficiais com a camisa do Barcelona. Nesta temporada, o camisa 11 soma 25 gols em 19 atuações.</p><h2>Contexto e informações complementares</h2><p>Na próxima rodada do Campeonato Espanhol, o Barcelona visitará o Málaga no sábado (12), às 14h30 (horário de Brasília), no Estádio La Rosaleda. O Celta de Vigo, por sua vez, enfrentará o Espanyol na segunda-feira (14), às 17h (de Brasília), no Stage Front Stadium.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>Raphinha comemora durante vitória do Barcelona sobre o Celta; brasileiro anotou dois gols na partida</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/raphinha-brilha-barcelona-goleia-celta-e-se-isola-na-lideranca-de-laliga/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Barcelona goleou o Celta de Vigo por 4 a 1 neste sábado (5), no Camp Nou, em partida válida pela 15ª rodada do Campeonato Espanhol. Gavi, Anthony Gordon e Raphinha, duas vezes, foram os autores dos gols da equipe catalã, enquanto Williot Swedberg descontou para os visitantes."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Com o triunfo, o Barça se mantém na liderança isolada da competição, agora com 45 pontos. O time catalão tem um jogo a mais que o Real Madrid, vice-líder do torneio, que entra em campo neste domingo (6) para enfrentar o Athletic Bilbao fora de casa."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O atacante Raphinha também alcançou uma importante marca individual durante o jogo. Com os dois gols na partida, o brasileiro chegou a 100 tentos em jogos oficiais com a camisa do Barcelona. Nesta temporada, o camisa 11 soma 25 gols em 19 atuações."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na próxima rodada do Campeonato Espanhol, o Barcelona visitará o Málaga no sábado (12), às 14h30 (horário de Brasília), no Estádio La Rosaleda. O Celta de Vigo, por sua vez, enfrentará o Espanyol na segunda-feira (14), às 17h (de Brasília), no Stage Front Stadium."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/raphinha-barcelona-e1796510043297.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/raphinha-brilha-barcelona-goleia-celta-e-se-isola-na-lideranca-de-laliga.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "db094ddd3b8bfe33",
+      "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml",
+      "dataFonte": "2026-12-05T22:54:00.000Z",
+      "resumoFonte": "O TRE-CE (Tribunal Regional Eleitoral do Ceará) manteve na sexta-feira (4), por maioria de votos, a condenação do ex-ministro Ciro Gomes ( PSDB ) por violência política de gênero contra a então senadora Janaína Farias ( PT ), atual prefeita de Crateús (CE). Leia mais (12/05/2026 - 19h54)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/10/06/17913242726ac5707055179_1791324272_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso",
+        "slug": "tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-",
+        "categoria": "Justiça",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-.jpg",
+        "resumo": "OUTRO LADO: assessoria de ex-ministro não respondeu, mas defesa diz que críticas não tinham menosprezo",
+        "conteudo": "<p>O TRE-CE (Tribunal Regional Eleitoral do Ceará) manteve na sexta-feira (4), por maioria de votos, a condenação do ex-ministro Ciro Gomes ( PSDB ) por violência política de gênero contra a então senadora Janaína Farias ( PT ), atual prefeita de Crateús (CE).</p><h2>O contexto da decisão judicial</h2><p>Com a condenação em órgão colegiado, Ciro Gomes passa a se enquadrar na sanção de inelegibilidade, pelo prazo de oito anos, prevista na Lei da Ficha Limpa. Cabe recurso.</p><p>O ex-ministro fez uma série de ofensas à petista em 2024 , quando ela ocupava no Senado cadeira como suplente de Camilo Santana (PT), ex-ministro da Educação do governo Lula e rival de Gomes.</p><p>Em declarações públicas , Janaína Farias foi chamada de &quot;cortesã&quot; e &quot;assessora para assuntos de cama do Camilo Santana&quot;.</p><h2>Detalhes e consequências do caso</h2><p>&quot;Ela é simplesmente a pessoa que organizava as farras do Camilo Santana. É isso que eu estou dizendo. O que eu tenho a ver com a vida particular de Santana? Nada. E a vida particular dela? Nada.</p><p>Agora, botar no Senado, a voz do Ceará no Senado, a mulher cearense que está representada no Senado por uma cortesã, isso é machismo?&quot;, declarou Ciro Gomes em entrevista ao Jornal Jangadeiro, de Fortaleza, em abril de 2024.</p><p>A defesa sustenta que as críticas não tinham menosprezo ou discriminação à condição de gênero.</p><p>&quot;Não há, em nenhuma passagem, demonstração concreta de que o recorrente se valeu do gênero feminino da suposta ofendida como meio de exclusão política, inferiorização ou silenciamento&quot;, diz.</p><p>Ciro Gomes recebeu uma pena de um ano e quatro meses de prisão, em regime inicial aberto, substituída pelo pagamento de 70 salários mínimos.</p><p>A pena pecuniária foi reduzida de 30 para 13 dias-multa, com cada um no valor de um décimo do salário mínimo vigente à época dos fatos.</p><p>Também foi estabelecida uma medida cautelar de abstenção de manifestações públicas contra a ex-senadora sob multa de R$ 10 mil por descumprimento.</p><p>O pleno do TRE-CE manteve a condenação por cinco votos a um. No voto divergente, o desembargador eleitoral Antônio Edilberto Oliveira Lima avaliou não ter ficado demonstrado que o acusado utilizou de humilhação discriminatória com a finalidade de impedir ou dificultar mandato parlamentar, reconhecendo incompetência da Justiça Eleitoral para julgar o caso e sugerindo o envio dos autos para a Justiça comum.</p><p>A relatora Arsênia Parente Breckenfeld, durante a sessão, destacou o conteúdo sexualizado das expressões e reprodução de estereótipos historicamente empregados para desqualificar mulheres.</p><p>&quot;O recorrente não se limitou a formular crítica política severa, nem a questionar a experiência profissional da ofendida.</p><p>Associou reiteradamente sua ascensão política e a própria obtenção de mandato senatorial a supostos favores íntimos prestados a uma liderança masculina&quot;, declarou.</p><p>&quot;O conteúdo das declarações não apenas atingiu a honra pessoal da vítima, mas procurou retirar-lhe mérito, autonomia, representatividade e legitimidade para exercer o mandato.</p><p>Tal afirmação dificulta ou prejudica de forma inequívoca o exercício do mandato parlamentar&quot;, completou a magistrada.</p><p>A prefeita de Crateús comemorou a decisão nas redes sociais. &quot;Essa é uma vitória de todas as mulheres contra a misoginia, o desrespeito e a impunidade&quot;, afirmou.</p><p>&quot;A decisão representa um marco na luta contra o machismo, a violência psicológica e a tentativa de silenciar mulheres na política&quot;, completou Farias.</p><p>Ciro Gomes também foi condenado na esfera cível. Em maio de 2025, a juíza da 12ª Vara Cível de Brasília, do Tribunal de Justiça do Distrito Federal e Territórios, determinou que o ex-ministro indenize Janaína Farias em R$ 52 mil por danos morais e que se abstenha de repetir ofensas de mesmo teor contra ela.</p><p>Neste ano, a prefeita pediu aplicação de multa, afirmando que ele teria descumprido a sentença e reiterado ofensas. O pedido foi negado.</p><p>Ciro Gomes foi candidato ao Governo do Ceará neste ano. Ele ficou em segundo lugar, derrotado em primeiro turno, com 46,22% dos votos. Elmano de Freitas (PT) venceu com 53,19%.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O TRE-CE (Tribunal Regional Eleitoral do Ceará) manteve na sexta-feira (4), por maioria de votos, a condenação do ex-ministro Ciro Gomes ( PSDB ) por violência política de gênero contra a então senadora Janaína Farias ( PT ), atual prefeita de Crateús (CE)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Com a condenação em órgão colegiado, Ciro Gomes passa a se enquadrar na sanção de inelegibilidade, pelo prazo de oito anos, prevista na Lei da Ficha Limpa. Cabe recurso."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O ex-ministro fez uma série de ofensas à petista em 2024 , quando ela ocupava no Senado cadeira como suplente de Camilo Santana (PT), ex-ministro da Educação do governo Lula e rival de Gomes. Em declarações públicas , Janaína Farias foi chamada de \"cortesã\" e \"assessora para assuntos de cama do Camilo Santana\"."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Ela é simplesmente a pessoa que organizava as farras do Camilo Santana. É isso que eu estou dizendo. O que eu tenho a ver com a vida particular de Santana? Nada. E a vida particular dela? Nada."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A defesa sustenta que as críticas não tinham menosprezo ou discriminação à condição de gênero."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/10/06/17913242726ac5707055179_1791324272_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "bc78e59cd1b6cd03",
+      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
+      "dataFonte": "2026-12-05T21:59:37.000Z",
+      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
+      "descobertaEm": "2026-12-05T22:18:44.390Z"
     },
     {
       "id": "13c0cbe82ddc7a40",
@@ -413,61 +427,385 @@
       }
     },
     {
-      "id": "16d03100300ac5a0",
-      "titulo": "Matheus Cunha comanda vitória do Manchester United em dia caótico",
-      "categoria": "Esporte",
+      "id": "da434573b2073eb8",
+      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+      "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico/",
-      "dataFonte": "2026-12-05T18:50:21.000Z",
-      "resumoFonte": "Antes do jogo contra o Coventry, torcedores dos Red Devils protestaram e impediram elenco de ir ao Old Trafford",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_cunha_bruno-e1796495723188.jpg?w=1080&h=610&crop=1",
-      "descobertaEm": "2026-12-05T22:20:58.313Z",
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+      "dataFonte": "2026-12-05T20:51:30.000Z",
+      "resumoFonte": "Um teclado é visto diante de um logotipo da OpenAI exibido nesta ilustração produzida em 21 de fevereiro de 2023. REUTERS/Dado Ruvic/Ilustração/Foto de Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg?fit=1280%2C854&quality=70&strip=all\"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+      "descobertaEm": "2026-12-05T21:18:48.897Z",
       "reportagem": {
-        "titulo": "Matheus Cunha comanda vitória do Manchester United em dia caótico",
-        "slug": "matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico",
-        "categoria": "Esporte",
+        "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+        "slug": "openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital",
+        "categoria": "Tecnologia",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico.jpg",
-        "resumo": "Antes do jogo contra o Coventry, torcedores dos Red Devils protestaram e impediram elenco de ir ao Old Trafford",
-        "conteudo": "<p>O Manchester United deu um sinal de recuperação na Premier League após um dia caótico.</p><h2>As informações principais do assunto</h2><p>Neste sábado (5), com dois gols do brasileiro Matheus Cunha, os Red Devils venceram o Coventry por 3 a 0 para tentarem iniciar uma recuperação na temporada. Mesmo com a vitória, o United está dentro da zona de rebaixamento do Campeonato Inglês.</p><p>Também foi o primeiro resultado positivo do técnico Mauricio Pocchetino no comando do clube.</p><p>Mas a vitória do Manchester United jogando em casa acabou ficando em segundo plano.</p><h2>Contexto e informações complementares</h2><p>O principal assunto deste sábado no futebol inglês acabou se tornando o grande protesto de cerca de 250 torcedores dos Red Devils que impediu o ônibus do clube de deixar o CT, na região de Carrington , para ir ao Old Trafford enfrentar o Coventry.</p><p>Por conta da confusão, o início da partida foi adiado por uma hora e meia.</p><p>Os manifestantes bloquearam a via por onde o ônibus com o time do Manchester United tentava sair para a partida da Premier League.</p><p>Mauricio Pocchetino , técnico da equipe, teve que descer do veículo e tentou negociar uma resolução com um dos torcedores que bloqueavam a saída do CT.</p><p>— The Athletic | Football (@TheAthleticFC) December 5, 2026</p><p>Um protesto menor também foi realizado nos arredores de Old Trafford neste sábado (5), antes da bola rolar na partida entre United e Coventry.</p><p>Grupos exibiram um cartaz com os rostos dos proprietários Joel e Avram Glazers, Sir Jim Ratcliffe, o CEO Omar Berrada, além do diretor técnico Jason Wilcox, demitido recentemente, com uma cruz no rosto.</p><p>Isso ocorre em um momento em que o Manchester United está na zona de rebaixamento da Premier League, com apenas duas vitórias em 14 jogos disputados na competição.</p><p>Matheus Cunha e Bruno Fernandes comemoram gol do United</p><p>Torcida do Manchester United impede ônibus do time de ir a jogo • Foto: Reprodução/ X</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "resumo": "OpenAI e Anthropic antecipam para 2027 a migração para criptografia pós-quântica após identificar vulnerabilidades em sistemas de proteção digital",
+        "conteudo": "<p>5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet.</p><h2>Dados e contexto do setor</h2><p>A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros.</p><p>Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades.</p><p>As empresas afirmaram que as vulnerabilidades não representam nenhuma ameaça imediata ​ao público.</p><h2>Impactos e informações adicionais</h2><p>A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”.</p><p>No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais.</p><p>Outras medidas que as empresas estão adotando incluem restringir o acesso às suas pesquisas criptográficas, reforçar ​a segurança em torno de seus modelos mais avançados e não divulgar detalhes ​sobre os métodos ⁠utilizados para identificar as vulnerabilidades.</p><p>Uma coalizão das principais empresas de ⁠tecnologia dos EUA, incluindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare, pediu a adoção mais rápida de criptografia avançada projetada para resistir a ataques de futuros computadores quânticos.</p><p>(Reportagem de Preetika Parashuraman em ​Bengaluru)</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
         "fontesAdicionais": [
           {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
           },
           {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Manchester United deu um sinal de recuperação na Premier League após um dia caótico."
+            "resposta": "5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Neste sábado (5), com dois gols do brasileiro Matheus Cunha, os Red Devils venceram o Coventry por 3 a 0 para tentarem iniciar uma recuperação na temporada. Mesmo com a vitória, o United está dentro da zona de rebaixamento do Campeonato Inglês."
+            "resposta": "A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Também foi o primeiro resultado positivo do técnico Mauricio Pocchetino no comando do clube."
+            "resposta": "Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Mas a vitória do Manchester United jogando em casa acabou ficando em segundo plano."
+            "resposta": "A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O principal assunto deste sábado no futebol inglês acabou se tornando o grande protesto de cerca de 250 torcedores dos Red Devils que impediu o ônibus do clube de deixar o CT, na região de Carrington , para ir ao Old Trafford enfrentar o Coventry."
+            "resposta": "No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/matheus_cunha_bruno-e1796495723188.jpg?w=1080&h=610&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/matheus-cunha-comanda-vitoria-do-manchester-united-em-dia-caotico.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "47cd58605e32e076",
+      "titulo": "Bolsonaro soma cerca de 140 dias internado desde a facada; ex-presidente teve alta neste sábado",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sabado/",
+      "dataFonte": "2026-12-05T23:16:12.000Z",
+      "resumoFonte": "Desde o atentado durante a campanha eleitoral de 2018, ex-presidente passou por ao menos 18 internações e dez cirurgias; desde a prisão, passou 40 dias hospitalizado",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/whatsapp-image-2024-02-08-at-11.55.03.jpeg?w=1170&h=630&crop=1",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Bolsonaro soma cerca de 140 dias internado desde a facada; ex-presidente teve alta neste sábado",
+        "slug": "bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sa",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sa.jpg",
+        "resumo": "Desde o atentado durante a campanha eleitoral de 2018, ex-presidente passou por ao menos 18 internações e dez cirurgias; desde a prisão, passou 40 dias hospitalizado",
+        "conteudo": "<p>O ex-presidente Jair Bolsonaro (PL) recebeu alta médica neste sábado (5), após permanecer 15 dias internado no Hospital DF Star, em Brasília, para tratar um quadro de obstrução intestinal e pneumonia.</p><h2>Os números do levantamento</h2><p>Com a saída da unidade hospitalar, o capitão da reserva, de 71 anos, acumula cerca de 140 dias de internação desde a facada que sofreu durante a campanha eleitoral de 2018, segundo levantamento da Jovem Pan .</p><p>Ao longo dos últimos oito anos, Bolsonaro passou por ao menos 18 internações hospitalares, dez cirurgias e uma série de outras intervenções médicas.</p><p>Somente desde que foi preso, em 22 de novembro de 2025, o ex-presidente passou 40 dias hospitalizado, distribuídos em quatro internações.</p><h2>Detalhes e consequências do caso</h2><p>Os problemas de saúde motivaram a concessão da prisão domiciliar humanitária pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), em março deste ano.</p><p>Mais cedo, a senadora eleita Michelle Bolsonaro (PL-DF) havia antecipado a saída do marido do hospital em uma publicação nas redes sociais. “Volto à tarde para levar meu galego para casa. Obrigada pelas orações de todos vocês”, escreveu a ex-primeira-dama.</p><p>Bolsonaro estava internado desde 20 de novembro, quando apresentou fortes dores abdominais e foi diagnosticado com uma obstrução intestinal.</p><p>Dois dias depois, exames identificaram uma pneumonia broncoaspirativa bilateral.</p><p>Durante o período de internação, o ex-presidente precisou permanecer na Unidade de Terapia Intensiva (UTI), utilizar uma sonda nasogástrica e receber suporte nutricional.</p><p>A equipe médica chegou a avaliar a necessidade de uma nova cirurgia abdominal, mas optou pelo tratamento clínico, sem intervenção cirúrgica . Na última semana de novembro, Bolsonaro apresentou uma melhora gradual do quadro de saúde, com a retomada da alimentação por via oral.</p><p>Em 6 de setembro de 2018, durante um ato de campanha em Juiz de Fora (MG), Bolsonaro foi atingido por uma facada desferida por Adélio Bispo de Oliveira.</p><p>O então candidato à Presidência da República foi levado à Santa Casa do município, onde passou por uma cirurgia de emergência para conter uma hemorragia interna e reparar lesões no intestino.</p><p>Transferido no dia seguinte para o Hospital Israelita Albert Einstein, em São Paulo, Bolsonaro precisou passar por uma segunda cirurgia em 12 de setembro, após apresentar uma obstrução no intestino delgado.</p><p>Recebeu alta no dia 29 daquele mês, pouco mais de uma semana antes do primeiro turno das eleições. Ao todo, foram 23 dias hospitalizado.</p><p>Em janeiro de 2019, já empossado presidente da República, Bolsonaro voltou ao hospital para retirar a bolsa de colostomia utilizada desde o atentado. Permaneceu internado entre 27 de janeiro e 13 de fevereiro, totalizando 17 dias.</p><p>Em setembro daquele mesmo ano, foi submetido a uma nova operação para corrigir uma hérnia incisional que se desenvolveu na região da cicatriz abdominal. A internação durou nove dias.</p><p>Somadas, as três primeiras internações relacionadas ao atentado representaram 49 dias de hospitalização.</p><p>As complicações intestinais continuaram durante o mandato presidencial. Em julho de 2021, Bolsonaro foi internado após apresentar dores abdominais e crises persistentes de soluços.</p><p>Transferido de Brasília para São Paulo, recebeu alta quatro dias depois, sem a necessidade de uma nova cirurgia.</p><p>Em janeiro de 2022, o então presidente voltou a ser hospitalizado com um quadro de obstrução intestinal. Permaneceu dois dias internado e recebeu tratamento clínico. Em março do mesmo ano, precisou passar mais uma noite no hospital devido a um desconforto abdominal.</p><p>Em janeiro de 2023, após deixar a Presidência da República, Bolsonaro foi internado nos Estados Unidos em razão de complicações intestinais.</p><p>Em setembro, passou por procedimentos no Hospital Vila Nova Star, em São Paulo, para tratar problemas respiratórios e de refluxo gastroesofágico.</p><p>O ex-presidente também enfrentou problemas de saúde sem relação direta comprovada com o atentado.</p><p>Entre eles estão uma cirurgia para retirada de um cálculo na bexiga, em setembro de 2020, e um quadro de erisipela, infecção bacteriana na pele que provocou uma internação de 12 dias em maio de 2024.</p><p>Em abril de 2025, Bolsonaro enfrentou uma das internações mais prolongadas desde o atentado.</p><p>O ex-presidente passou mal durante uma agenda política no interior do Rio Grande do Norte e precisou ser hospitalizado em Natal. No dia seguinte, foi transferido para Brasília em uma aeronave equipada com UTI.</p><p>Em 13 de abril, Bolsonaro foi submetido a uma cirurgia de aproximadamente 12 horas para liberar aderências intestinais e reconstruir a parede abdominal.</p><p>Foi a operação mais demorada realizada pelo ex-presidente desde 2018. Ele recebeu alta em 4 de maio, após 23 dias de internação, considerando o período em que esteve hospitalizado no Rio Grande do Norte.</p><p>Em agosto, quando já cumpria prisão domiciliar por determinação de Alexandre de Moraes, Bolsonaro foi autorizado a deixar sua residência para realizar exames que identificaram problemas pulmonares, esofagite e gastrite.</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sabado/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente Jair Bolsonaro (PL) recebeu alta médica neste sábado (5), após permanecer 15 dias internado no Hospital DF Star, em Brasília, para tratar um quadro de obstrução intestinal e pneumonia."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Ao longo dos últimos oito anos, Bolsonaro passou por ao menos 18 internações hospitalares, dez cirurgias e uma série de outras intervenções médicas. Somente desde que foi preso, em 22 de novembro de 2025, o ex-presidente passou 40 dias hospitalizado, distribuídos em quatro internações."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Mais cedo, a senadora eleita Michelle Bolsonaro (PL-DF) havia antecipado a saída do marido do hospital em uma publicação nas redes sociais. “Volto à tarde para levar meu galego para casa. Obrigada pelas orações de todos vocês”, escreveu a ex-primeira-dama."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Bolsonaro estava internado desde 20 de novembro, quando apresentou fortes dores abdominais e foi diagnosticado com uma obstrução intestinal. Dois dias depois, exames identificaram uma pneumonia broncoaspirativa bilateral."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A equipe médica chegou a avaliar a necessidade de uma nova cirurgia abdominal, mas optou pelo tratamento clínico, sem intervenção cirúrgica . Na última semana de novembro, Bolsonaro apresentou uma melhora gradual do quadro de saúde, com a retomada da alimentação por via oral."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/whatsapp-image-2024-02-08-at-11.55.03.jpeg?w=1170&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sa.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "dd207abac4ee9542",
+      "titulo": "Fundação FHC diz ver com preocupação projeto para acomodar políticos em agências",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
+      "dataFonte": "2026-12-05T23:01:00.000Z",
+      "resumoFonte": "A Fundação FHC divulgou nota em que \"manifesta grande preocupação\" com um projeto de lei em discussão no Senado que facilita as indicações políticas em agências reguladoras. Leia mais (12/05/2026 - 20h01)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/17/17949639676afcf9ff0ba78_1794963967_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Painel: Fundação FHC diz ver com preocupação projeto para acomodar políticos em agências",
+        "slug": "painel-fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.jpg",
+        "resumo": "Texto no Senado reduziria quarentena exigida para nomeação para os órgãos",
+        "conteudo": "<p>A Fundação FHC divulgou nota em que &quot;manifesta grande preocupação&quot; com um projeto de lei em discussão no Senado que facilita as indicações políticas em agências reguladoras.</p><h2>O contexto do cenário político</h2><p>A criação destes órgãos de supervisão a diversos setores da economia ocorreu durante os governos de Fernando Henrique Cardoso (1995-2002).</p><p>Pelo projeto, a quarentena exigida para que políticos ou pessoas que participaram da direção de partidos ou campanhas possam ser indicados para as agências cai de 36 meses para apenas 30 dias.</p><p>&quot;O modelo de regulação independente é um legado dos governos de Fernando Henrique Cardoso.</p><h2>Informações e repercussões do episódio</h2><p>Nasceu para disciplinar as relações econômicas resultantes do processo de privatização e desestatização então em curso&quot;, diz a nota, assinada pelo presidente do conselho da fundação, o ex-chanceler Celso Lafer, e pelo diretor-geral da entidade, Sergio Fausto.</p><p>A nota acrescenta que o modelo atual &quot;visa garantir a segurança jurídica necessária à atração de investimentos privados na expansão e na melhoria da qualidade da oferta de bens e serviços e os interesses gerais da sociedade, em um ampla gama de setores de infraestrutura, além da saúde complementar e da vigilância sanitária&quot;.</p><p>O governo Lula e líderes de diversos partidos têm interesse na alteração, para que as agências acomodem políticos que perderam a eleição.</p><p>Segundo a Fundação FHC, &quot;as agências reguladoras foram concebidas com autonomia técnica, administrativa e financeira, mandatos fixos e não coincidentes de seus dirigentes e decisões colegiadas justamente para resguardá-las o mais possível das pressões e interesses particulares de grupos políticos e econômicos&quot;.</p><p>O projeto, que já foi aprovado pela Câmara dos Deputados, estava na pauta do Senado na semana passada, mas sua votação foi adiada após críticas de que ele minaria a autonomia das agências.</p><p>A relatora, senadora Eliziane Gama (PT-MA) vem fazendo alterações no projeto, mas que não são suficientes para preservar estes órgãos, segundo a Fundação FHC.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A Fundação FHC divulgou nota em que \"manifesta grande preocupação\" com um projeto de lei em discussão no Senado que facilita as indicações políticas em agências reguladoras."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A criação destes órgãos de supervisão a diversos setores da economia ocorreu durante os governos de Fernando Henrique Cardoso (1995-2002)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Pelo projeto, a quarentena exigida para que políticos ou pessoas que participaram da direção de partidos ou campanhas possam ser indicados para as agências cai de 36 meses para apenas 30 dias."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"O modelo de regulação independente é um legado dos governos de Fernando Henrique Cardoso. Nasceu para disciplinar as relações econômicas resultantes do processo de privatização e desestatização então em curso\", diz a nota, assinada pelo presidente do conselho da fundação, o ex-chanceler Celso Lafer, e pelo diretor-geral da entidade, Sergio Fausto."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A nota acrescenta que o modelo atual \"visa garantir a segurança jurídica necessária à atração de investimentos privados na expansão e na melhoria da qualidade da oferta de bens e serviços e os interesses gerais da sociedade, em um ampla gama de setores de infraestrutura, além da saúde complementar e da vigilância sanitária\"."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/17/17949639676afcf9ff0ba78_1794963967_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "69e70bd1fd278a94",
+      "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+      "dataFonte": "2026-12-05T22:59:51.000Z",
+      "resumoFonte": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia. \"A sequência agora é tratamento clínico, fisioterapia em casa. Ele já vai para casa em uma situação bem melhor do que na semana passada\", afirmou o médico do ex-presidente, Brasil Caiado.…",
+      "imagem": "https://s2-g1.glbimg.com/vkSeQAHml9uqhJE_OmI8fyYu9R4=/8256x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/v/ezHm5zSIuTpPTlr0YTIw/bolsonaro.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z"
+    },
+    {
+      "id": "21776f52216c3af6",
+      "titulo": "Bolsonaro recebe alta e deixa hospital após 15 dias de internação",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/bolsonaro-recebe-alta-e-deixa-hospital-apos-15-dias-de-internacao",
+      "dataFonte": "2026-12-05T22:57:42.000Z",
+      "resumoFonte": "Ex-presidente foi internado em 20 de novembro após sentir fortes dores abdominais e recebeu diagnóstico de obstrução intestinal e pneumonia",
+      "imagem": "https://i.metroimg.com/-ILTRptT3aUVdYtypADvb_MepxfKoaNDzeDMn8MeW0M/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/Ex-presidente-Jair-Bolsonaro-acompanhado-de-autoridades-concede-coletiva-de-imprensa-no-aeroporto-de-Brasilia-Metropoles-3-1.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z"
+    },
+    {
+      "id": "486c6b3ef79ed23d",
+      "titulo": "PSOL diz que segue na base de Lula e aprova congresso para 2027",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
+      "dataFonte": "2026-12-05T22:23:00.000Z",
+      "resumoFonte": "O diretório nacional do PSOL aprovou em reunião neste sábado (5) a permanência na base de apoio ao presidente Luiz Inácio Lula da Silva, além da realização de um congresso no ano que vem que leve em conta a nova realidade interna, com a saída iminente do grupo ligado ao ministro Guilherme Boulos (Secretaria Geral). Leia mais (12/05/2026 - 19h23)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/05/17965086676b148bfb821dc_1796508667_3x2_lg.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Painel: PSOL diz que segue na base de Lula e aprova congresso para 2027",
+        "slug": "painel-psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.jpg",
+        "resumo": "Legenda reuniu seu diretório nacional neste sábado em São Paulo",
+        "conteudo": "<p>O diretório nacional do PSOL aprovou em reunião neste sábado (5) a permanência na base de apoio ao presidente Luiz Inácio Lula da Silva, além da realização de um congresso no ano que vem que leve em conta a nova realidade interna, com a saída iminente do grupo ligado ao ministro Guilherme Boulos (Secretaria Geral).</p><h2>O contexto do cenário político</h2><p>O partido tem sido crítico das medidas de contenção de despesas propostas pelo governo, e seus parlamentares votaram contra o &quot;plano Moretti&quot;, de contingenciamento de gastos. A legenda diz que, embora siga na base governista, não abre mão de sua autonomia.</p><p>Já a proposta do congresso foi apresentada por dois grupos minoritários no partido, o MES (Movimento Esquerda Socialista) e o MRB (Movimento Revolucionário Brasileiro), que esperam ganhar espaço após a debandada da ala de Boulos.</p><p>Ambos têm posição mais crítica ao governo e defendem postura mais independente.</p><h2>Informações e repercussões do episódio</h2><p>O crescimento mais expressivo destes grupos seria na bancada na Câmara dos Deputados, caso as saídas cogitadas se confirmem —a direção partidária ainda trabalha para reverter parte delas, no entanto.</p><p>O PSOL elegeu 14 deputados neste ano. Destes, 3 devem sair junto com o ministro, rumo ao PT: Natalia Boulos (SP), Luciene Cavalcanti (SP) e Rick Azevedo (RJ). A eles pode se somar Erika Hilton (SP), o que baixaria a bancada para 10 deputados.</p><p>Neste grupo reduzido, a &quot;esquerda&quot;, que é minoritária no partido, teria 6 representantes: Sâmia Bomfim (SP), Fábio Felix (DF), Fernanda Melchionna (RS), Glauber Braga (RJ), Jones Manoel (PE) e Duda Salabert (MG).</p><p>A proposta de novo congresso foi aprovada por unanimidade. O evento ainda não tem data marcada, e sua organização ficará a cargo da Executiva Nacional.</p><p>A saída do grupo de Boulos, chamado Revolução Solidária, deve provocar diversas mudanças no PSOL. Como mostrou o Painel, a ala dominante da legenda, que era aliada ao ministro, também está se reorganizando e compondo um novo campo majoritário.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O diretório nacional do PSOL aprovou em reunião neste sábado (5) a permanência na base de apoio ao presidente Luiz Inácio Lula da Silva, além da realização de um congresso no ano que vem que leve em conta a nova realidade interna, com a saída iminente do grupo ligado ao ministro Guilherme Boulos (Secretaria Geral)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O partido tem sido crítico das medidas de contenção de despesas propostas pelo governo, e seus parlamentares votaram contra o \"plano Moretti\", de contingenciamento de gastos. A legenda diz que, embora siga na base governista, não abre mão de sua autonomia."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Já a proposta do congresso foi apresentada por dois grupos minoritários no partido, o MES (Movimento Esquerda Socialista) e o MRB (Movimento Revolucionário Brasileiro), que esperam ganhar espaço após a debandada da ala de Boulos. Ambos têm posição mais crítica ao governo e defendem postura mais independente."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O crescimento mais expressivo destes grupos seria na bancada na Câmara dos Deputados, caso as saídas cogitadas se confirmem —a direção partidária ainda trabalha para reverter parte delas, no entanto."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O PSOL elegeu 14 deputados neste ano. Destes, 3 devem sair junto com o ministro, rumo ao PT: Natalia Boulos (SP), Luciene Cavalcanti (SP) e Rick Azevedo (RJ). A eles pode se somar Erika Hilton (SP), o que baixaria a bancada para 10 deputados."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/05/17965086676b148bfb821dc_1796508667_3x2_lg.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b80df257d5158636",
+      "titulo": "Hegseth pressiona Congresso a aprovar orçamento de defesa de Trump",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump/",
+      "dataFonte": "2026-12-05T22:21:45.000Z",
+      "resumoFonte": "Pete Hegseth defendeu a urgência do plano de US$ 1,5 trilhão proposto pelo presidente americano durante evento na Califórnia",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/Donald-Trump-e-Pete-Hegseth.jpg?w=1024&h=630&crop=1",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Hegseth pressiona Congresso a aprovar orçamento de defesa de Trump",
+        "slug": "hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump.jpg",
+        "resumo": "Pete Hegseth defendeu a urgência do plano de US$ 1,5 trilhão proposto pelo presidente americano durante evento na Califórnia",
+        "conteudo": "<p>&quot;O orçamento garante que os Estados Unidos tenham capacidade industrial para inovar, produzir e fornecer os recursos de que os combatentes americanos precisam para vencer guerras&quot;, afirmou Hegseth durante o Fórum Nacional de Defesa Ronald Reagan, na Califórnia.</p><h2>O contexto do cenário político</h2><p>Se aprovada, a proposta de Trump elevará os gastos militares ao maior patamar da história moderna do país.</p><p>&quot;Nosso Exército não pode se contentar com o mínimo necessário sem correr o risco de sofrer uma derrota no futuro&quot;, declarou Hegseth.</p><p>O secretário também argumentou que a não aprovação do orçamento pelo Congresso poderia afetar as negociações entre a Ucrânia e a Rússia , enquanto a guerra entre Kiev e Moscou continua.</p><h2>Informações e repercussões do episódio</h2><p>&quot;A ausência de recursos para a defesa coloca em risco nossa capacidade, por exemplo, de fortalecer a posição da Ucrânia na mesa de negociações&quot;, afirmou Pete Hegseth .</p><p>&quot;A aprovação do orçamento do presidente pelo Congresso é fundamental para manter o apoio dos Estados Unidos, não apenas às nossas próprias Forças Armadas e aos nossos aliados, mas também à Ucrânia , especialmente no que diz respeito a interceptadores.&quot;</p><p>Os parlamentares têm até o fim do ano para aprovar o projeto anual de política de defesa.</p><p>Os democratas demonstraram forte ceticismo em relação à liberação de mais recursos que possam ser destinados à guerra contra o Irã, ao mesmo tempo que criticam os cortes promovidos pelo governo em programas de saúde e outras áreas.</p><p>A CNN informou anteriormente que integrantes da Casa Branca e líderes republicanos no Congresso estão em negociações avançadas com os democratas sobre um pacote de financiamento militar para o fim do ano. A proposta inclui restrições a futuras operações ofensivas no Irã.</p><p>O presidente Donald Trump fala durante uma coletiva de imprensa, enquanto o secretário de Guerra dos EUA, Pete Hegseth (à direita), observa na Sala de Briefing James S. Brady da Casa Branca em 6 de abril de 2026, em Washington, DC.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "\"O orçamento garante que os Estados Unidos tenham capacidade industrial para inovar, produzir e fornecer os recursos de que os combatentes americanos precisam para vencer guerras\", afirmou Hegseth durante o Fórum Nacional de Defesa Ronald Reagan, na Califórnia."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "\"Nosso Exército não pode se contentar com o mínimo necessário sem correr o risco de sofrer uma derrota no futuro\", declarou Hegseth."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O secretário também argumentou que a não aprovação do orçamento pelo Congresso poderia afetar as negociações entre a Ucrânia e a Rússia , enquanto a guerra entre Kiev e Moscou continua."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"A ausência de recursos para a defesa coloca em risco nossa capacidade, por exemplo, de fortalecer a posição da Ucrânia na mesa de negociações\", afirmou Pete Hegseth ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Os parlamentares têm até o fim do ano para aprovar o projeto anual de política de defesa. Os democratas demonstraram forte ceticismo em relação à liberação de mais recursos que possam ser destinados à guerra contra o Irã, ao mesmo tempo que criticam os cortes promovidos pelo governo em programas de saúde e outras áreas."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/Donald-Trump-e-Pete-Hegseth.jpg?w=1024&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a4cfca0abad1ec9e",
+      "titulo": "Bolsonaro deixa hospital e seguirá tratamento médico em casa",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Correio Braziliense - Política",
+      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7549825-bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.html",
+      "dataFonte": "2026-12-05T20:08:00.000Z",
+      "resumoFonte": "Ex-presidente seguirá em prisão domiciliar, com acompanhamento médico em casa, após tratamento de obstrução intestinal e pneumonia",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/23/675x450/1_sem-titulo-1e-68286868.jpg",
+      "descobertaEm": "2026-12-05T23:19:01.677Z",
+      "reportagem": {
+        "titulo": "Bolsonaro deixa hospital e seguirá tratamento médico em casa",
+        "slug": "bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.jpg",
+        "resumo": "Ex-presidente seguirá em prisão domiciliar, com acompanhamento médico em casa, após tratamento de obstrução intestinal e pneumonia",
+        "conteudo": "<p>O ex-presidente da República Jair Bolsonaro recebeu alta hospitalar na noite deste sábado (5/12), após passar 15 dias internado. Ele deixou o hospital acompanhado da esposa, Michelle Bolsonaro (PL), senadora eleita, em um carro oficial.</p><h2>O contexto do cenário político</h2><p>Fique por dentro das notícias que importam para você!</p><p>Segundo o cardiologista Brasil Caiado , responsável pelo acompanhamento médico do ex-presidente, Bolsonaro apresentou boa evolução clínica e dará continuidade ao tratamento em casa.</p><p>Michelle diz que Bolsonaro vai para casa neste sábado (5/12)</p><h2>Informações e repercussões do episódio</h2><p>Jair Bolsonaro apresenta melhora no quadro abdominal, diz boletim médico</p><p>Michelle relata melhora de Bolsonaro e diz que sonda foi retirada</p><p>“A sequência agora é tratamento clínico e fisioterapia em casa. Nós prolongamos esses últimos dias justamente para que ele saia em ótimas condições, boas condições, pelo menos.</p><p>O que foi feito permitiu que ele já vá para casa em uma situação bem melhor do que na semana passada”, afirmou Caiado.</p><p>Durante toda a tarde, apoiadores se reuniram em frente ao hospital e fizeram rodas de oração em apoio ao ex-presidente.</p><p>Em prisão domiciliar, Bolsonaro precisou ser levado ao hospital DF Star, em Brasília, após se queixar de dores abdominais. Uma tomografia apontou comprometimento quase total do intestino grosso.</p><p>Ele foi diagnosticado com suboclusão intestinal e broncopneumonia e passou a receber alimentação pastosa por via oral.</p><p>Saiba Mais Política Lula faz retirada de lesão na pele e cirurgia nas pálpebras Política Após fala de Lula, Sarney defende fortalecimento do Mercosul Política Expectativa pela alta de Bolsonaro reúne apoiadores em frente a hospital Política Cleitinho diz ser alvo de ameaças vindas de penitenciárias Política PEC propõe vetar condenados por agressão contra mulheres no serviço público Política Ciro Gomes tem condenação e inelegibilidade mantidas pelo TRE do Ceará</p><p>Estudante de jornalismo do 8º semestre. Passou pela Rádio Senado, TV Band e atualmente trabalha em Política, Economia e Brasil no Correio Braziliense.</p><p>Maria Beatriz Giusti Repórter da editoria de Política Estudante de jornalismo do 8º semestre. Passou pela Rádio Senado, TV Band e atualmente trabalha em Política, Economia e Brasil no Correio Braziliense. E-mail Instagram</p>",
+        "fonteNome": "Correio Braziliense - Política",
+        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7549825-bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.html",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente da República Jair Bolsonaro recebeu alta hospitalar na noite deste sábado (5/12), após passar 15 dias internado. Ele deixou o hospital acompanhado da esposa, Michelle Bolsonaro (PL), senadora eleita, em um carro oficial."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Fique por dentro das notícias que importam para você!"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o cardiologista Brasil Caiado , responsável pelo acompanhamento médico do ex-presidente, Bolsonaro apresentou boa evolução clínica e dará continuidade ao tratamento em casa."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Michelle diz que Bolsonaro vai para casa neste sábado (5/12)"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Jair Bolsonaro apresenta melhora no quadro abdominal, diz boletim médico"
+          }
+        ],
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/23/675x450/1_sem-titulo-1e-68286868.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -545,26 +883,26 @@
       }
     },
     {
-      "id": "1f6edf5dce79a3cd",
-      "titulo": "Crise na indústria brasileira",
+      "id": "05787e4ad8dbc701",
+      "titulo": "Quanto ganha o brasileiro com diploma universitário?",
       "categoria": "Economia",
       "radar": null,
       "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
-      "dataFonte": "2026-12-05T19:00:00.000Z",
-      "resumoFonte": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista. Leia um trecho da coluna sobre a indústria no Brasil \"A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
+      "urlFonte": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
+      "dataFonte": "2026-12-05T20:00:00.000Z",
+      "resumoFonte": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação. Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
       "descobertaEm": "2026-12-05T20:18:51.011Z",
       "reportagem": {
-        "titulo": "Crise na indústria brasileira",
-        "slug": "crise-na-industria-brasileira",
+        "titulo": "Quanto ganha o brasileiro com diploma universitário?",
+        "slug": "quanto-ganha-o-brasileiro-com-diploma-universitario",
         "categoria": "Economia",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
-        "resumo": "Situação do setor é destaque da coluna de economia publicada na Edição 352 da Revista Oeste",
-        "conteudo": "<p>Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo.</p><h2>Os números do levantamento</h2><p>• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor. • Os novos pedidos estão em queda, e as empresas enfrentam dificuldades entre vendas fracas e a necessidade de manter suas margens.</p><p>Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista.</p><p>“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&amp;P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro.</p><h2>Impactos e informações adicionais</h2><p>O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração.</p><p>Os novos pedidos despencam e as empresas ficam pressionadas entre as vendas fracas e a necessidade de preservar as margens.”</p><p>Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” .</p><p>A Edição 352 da Revista Oeste vai além do texto de Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi &amp; Mateus Conte, Brendan O’Neill (da Spiked ), Artur Piva, Elizabeth Nolan Brown (da Reason ) e Daniela Giorno.</p><p>Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes.</p><p>Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados.</p>",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
+        "resumo": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%",
+        "conteudo": "<p>• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%. • Embora graduados ganhem, em média, R$ 5.768, aqueles em funções adequadas ao seu nível educacional recebem R$ 7.025, enquanto os sobreeducados têm uma média de R$ 3.828.</p><h2>Dados e contexto do setor</h2><p>O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação.</p><p>Os dados constam na Síntese de Indicadores Sociais , do Instituto Brasileiro de Geografia e Estatística (IBGE) , divulgados nesta sexta-feira, 4.</p><p>De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil.</p><h2>Impactos e informações adicionais</h2><p>Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil.</p><p>Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil.</p><p>Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo.</p><p>Em 2022, os trabalhadores sobreeducados recebiam, em média, um valor mensal até 70% acima da média das pessoas ocupadas com ensino médio completo (R$ 2,2 mil).</p><p>O contraste evidencia um dilema estrutural: o diploma segue associado a ganhos maiores em média, mas a dificuldade de criar vagas qualificadas na mesma velocidade da expansão educacional limita o retorno pleno do investimento em formação superior.</p><p>Segundo o IBGE, os jovens são os mais atingidos pelo fenômeno da sobreeducação, com taxa de 46% entre os ocupados de até 29 anos.</p>",
         "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/crise-na-industria-brasileira/",
+        "fonteUrl": "https://revistaoeste.com/economia/quanto-ganha-o-brasileiro-com-diploma-universitario/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -579,27 +917,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Revista Oeste: jornalismo independente com análises aprofundadas sobre política, economia e os principais acontecimentos do Brasil e do mundo."
+            "resposta": "• O Brasil ampliou o acesso ao ensino superior na última década, mas muitos graduados ainda ocupam funções que não exigem diploma, caracterizando a sobreeducação, segundo dados do IBGE divulgados em 4 de dezembro de 2026. • De 2016 a 2025, a proporção de pessoas com 25 anos ou mais com ensino superior aumentou de 15,4% para 21,4%."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "• Na coluna de economia da Edição 352 da Revista Oeste, Carlo Cauti analisa a crise da indústria brasileira, destacando que o Índice de Gerentes de Compras (PMI) caiu para 43,4 em novembro, o menor nível desde maio de 2020, indicando uma contração do setor."
+            "resposta": "O Brasil ampliou o acesso ao ensino superior na última década, mas o mercado de trabalho ainda absorve parte relevante desses profissionais em funções que não exigem graduação — fenômeno conhecido como sobreeducação."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na coluna de economia publicada na Edição 352 da Revista Oeste , Carlo Cauti aborda a atual situação da indústria brasileira. O cenário está longe de ser animador, informa o jornalista."
+            "resposta": "De 2016 a 2025, a proporção de pessoas com 25 anos ou mais que concluíram o ensino superior subiu de 15,4% para 21,4%. De forma geral, brasileiros com diploma universitário ganham, em média, R$ 5,7 mil."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“A crise da indústria brasileira se aprofunda. O Índice de Gerentes de Compras (PMI) da indústria, compilado pela S&P Global, que mede a atividade do setor industrial, caiu no mês passado para 43,4, ante 46,1 de outubro. O pior nível desde maio de 2020, no auge da pandemia de covid-19. A marca de 50 separa crescimento de contração."
+            "resposta": "Entretanto, aquelas que trabalham em funções compatíveis com seu nível de escolaridade apresentavam rendimento médio maior, de R$ 7 mil. Por outro lado, a média salarial das pessoas sobreeducadas (quem tem nível de escolaridade ou qualificação superior ao exigido pelo cargo que ocupa) é de R$ 3,8 mil."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Esse é um dos nove destaques da coluna assinada por Cauti. A íntegra do conteúdo está disponível em “Ataque às agências reguladoras” ."
+            "resposta": "Ou seja, embora recebam menos, mesmo quando exercem funções aquém da exigência formal do diploma, os profissionais com diploma de ensino superior ainda obtêm vantagem salarial na comparação com quem tem apenas ensino médio completo."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/CNI.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/crise-na-industria-brasileira.jpg",
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2024/10/diploma-interna-scaled.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/quanto-ganha-o-brasileiro-com-diploma-universitario.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -725,210 +1063,6 @@
       }
     },
     {
-      "id": "bfe8d4edaa20d414",
-      "titulo": "Escala 5 X 2: saiba como alterar o eSocial do empregado doméstico",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico/",
-      "dataFonte": "2026-12-05T20:35:40.000Z",
-      "resumoFonte": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial",
-      "imagem": "https://static.poder360.com.br/uploads/2023/05/Carteira-Trabalho-Emprego-Trabalhados-Economia-Previdencia-1-scaled.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
-      "reportagem": {
-        "titulo": "Escala 5 X 2: saiba como alterar o eSocial do empregado doméstico",
-        "slug": "escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico.jpg",
-        "resumo": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial.",
-        "conteudo": "<p>Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial</p><h2>Dados e contexto do setor</h2><p>Os empregadores domésticos terão de atualizar os contratos de trabalho de seus funcionários no eSocial a partir de 16 de dezembro de 2026, quando entram em vigor as novas regras de jornada.</p><p>A medida será obrigatória mesmo para quem já concede 2 dias de folga por semana. O prazo termina em 15 de janeiro de 2027.</p><p>Neste sábado (5.dez.2026), o sistema ainda não disponibiliza os novos códigos de jornada. Segundo comunicado oficial do eSocial , a atualização da plataforma será realizada em 16 de dezembro.</p><h2>Impactos e informações adicionais</h2><p>A mudança decorre da Emenda Constitucional 141 de 2026 (PDF – 244 kB), promulgada em 16 de outubro, que estabeleceu o fim da escala 6 X 1 e a redução gradual da jornada semanal de 44 para 40 horas, sem redução salarial.</p><p>Eis o passo a passo para os empregadores domésticos:</p><p>O procedimento deverá ser repetido para cada empregado cadastrado no sistema.</p><p>Os empregadores também podem consultar o Manual do Empregador Doméstico (PDF – 8 MB), disponibilizado pelo governo federal.</p><p>A redução da carga horária será realizada em 2 etapas, conforme o artigo 6º da emenda constitucional:</p><p>O empregador poderá adotar uma jornada de 40 horas semanais desde a 1ª etapa, sem reduzir o salário do trabalhador.</p><p>A distribuição das 42 horas em 5 dias equivale a 8 horas e 24 minutos diários. A adoção desse horário exige atenção às regras de compensação de jornada e de negociação coletiva. A emenda trata das condições para ampliar a duração diária do trabalho durante a transição.</p><p>Uma alternativa é distribuir 40 horas em 5 dias de 8 horas de trabalho.</p><p>Os exemplos consideram uma hora diária de intervalo para alimentação e descanso.</p><p>O artigo 4º da Emenda Constitucional 141 estabelece que não haverá redução proporcional obrigatória das jornadas já fixadas em 40 horas semanais ou menos.</p><p>Isso significa que uma empregada doméstica contratada para trabalhar 30 horas semanais, por exemplo, poderá manter a carga horária, desde que respeitado o direito aos 2 dias de descanso remunerado.</p><p>Mesmo que não haja mudanças na rotina de trabalho, o empregador terá de atualizar as informações no eSocial por causa dos novos códigos de identificação das escalas.</p><p>A emenda constitucional estabelece que 1 dos 2 dias de descanso semanal remunerado deverá ser preferencialmente aos domingos.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-economia/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Empregadores terão de atualizar os contratos de 16 de dezembro a 15 de janeiro; nova jornada não permite redução salarial"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Os empregadores domésticos terão de atualizar os contratos de trabalho de seus funcionários no eSocial a partir de 16 de dezembro de 2026, quando entram em vigor as novas regras de jornada. A medida será obrigatória mesmo para quem já concede 2 dias de folga por semana. O prazo termina em 15 de janeiro de 2027."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Neste sábado (5.dez.2026), o sistema ainda não disponibiliza os novos códigos de jornada. Segundo comunicado oficial do eSocial , a atualização da plataforma será realizada em 16 de dezembro."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A mudança decorre da Emenda Constitucional 141 de 2026 (PDF – 244 kB), promulgada em 16 de outubro, que estabeleceu o fim da escala 6 X 1 e a redução gradual da jornada semanal de 44 para 40 horas, sem redução salarial."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Eis o passo a passo para os empregadores domésticos:"
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/05/Carteira-Trabalho-Emprego-Trabalhados-Economia-Previdencia-1-scaled.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/escala-5-x-2-saiba-como-alterar-o-esocial-do-empregado-domestico.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ac753348f2042e65",
-      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
-      "dataFonte": "2026-12-05T19:45:21.000Z",
-      "resumoFonte": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-05T20:18:51.011Z",
-      "reportagem": {
-        "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
-        "slug": "lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
-        "resumo": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal.</p><h2>Dados e contexto do setor</h2><p>Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado.</p><p>Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita.</p><p>A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial.</p><h2>Impactos e informações adicionais</h2><p>Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC.</p><p>O objetivo do governo é aprová-la antes da votação da PLOA (Proposta de Lei Orçamentária) de 2017, prevista para o dia 17 de dezembro. Ou seja, entre a apresentação da PEC e sua análise final, haveria uma semana e meia.</p><p>O relator da PLOA, senador Eduardo Braga (MDB-AM), já alertou ao governo que não vê condições de incluir uma projeção de superávit primário no texto sem novas medidas fiscais aprovadas.</p><p>A PEC deverá propor uma redução das emendas parlamentares e estabelecer travas em gastos obrigatórios, como despesas previdenciárias, mediante o atingimento de determinados níveis da dívida pública. Também deve mexer em gastos fora do arcabouço, como o pagamento de precatórios.</p><p>O Palácio do Planalto já descartou fazer alterações no crescimento dos recursos destinados à saúde e à educação. Também está fora de cogitação promover mudanças em benefícios sociais.</p><p>“O presidente mantém o compromisso, reiterado em diversas ocasiões, de promover o equilíbrio das contas públicas sem reduzir direitos nem cortar benefícios sociais da população”, disse o Planalto em nota.</p><p>O governo quer reduzir o ritmo de crescimento das despesas da União. Para viabilizar isso, está sendo cogitada, entre outros pontos, a inclusão de um mecanismo para cortar ou flexibilizar valores de execução obrigatória das emendas parlamentares.</p><p>A formulação das medidas fiscais está acontecendo de forma conjunta com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O executivo esteve em Brasília na última semana para tratar do assunto com a atual equipe econômica.</p><p>Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7) | CNN AGORA</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) deu aval, neste sábado (5), à apresentação de uma PEC (Proposta de Emenda Constitucional) que representa a segunda etapa do ajuste fiscal."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo relatos feitos à CNN , o texto deverá ser protocolado na segunda-feira (7) e iniciar sua tramitação pelo Senado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Dessa forma, o governo repete a mesma estratégia adotada na primeira rodada do ajuste, apelidado de Plano Moretti -- em referência ao ministro do Planejamento, Bruno Moretti, principal formulador das medidas de contenção de despesas e ganhos de receita."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A PEC, conforme fontes, deverá ser relatada pelo líder do PT no Senado, Camilo Santana (CE), escolhido por Lula como futuro chefe da Casa Civil em seu quarto mandato presidencial."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Na quinta-feira passada (3), o petista se reuniu com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para falar sobre a tramitação da PEC."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Lula_8d9e9d.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b511953dcfb0feca",
-      "titulo": "Após 11 jogos sem vencer na Premier League, United vence com gols de Cunha",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/apos-11-jogos-sem-vencer-na-premier-league-united-vence-com-gols-de-cunha",
-      "dataFonte": "2026-12-05T19:14:55.000Z",
-      "resumoFonte": "Mesmo com a vitória no Old Trafford, o Manchester United permanece na zona de rebaixamento da elite inglesa",
-      "imagem": "https://i.metroimg.com/RoCuDc34L5GD34z619ilGFfjq0nhysPxsM5f080leNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2307761416.jpg",
-      "descobertaEm": "2026-12-05T19:20:11.821Z"
-    },
-    {
-      "id": "da434573b2073eb8",
-      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-      "dataFonte": "2026-12-05T20:51:30.000Z",
-      "resumoFonte": "Um teclado é visto diante de um logotipo da OpenAI exibido nesta ilustração produzida em 21 de fevereiro de 2023. REUTERS/Dado Ruvic/Ilustração/Foto de Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg?fit=1280%2C854&quality=70&strip=all\"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
-      "reportagem": {
-        "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-        "slug": "openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital",
-        "categoria": "Tecnologia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
-        "resumo": "OpenAI e Anthropic antecipam para 2027 a migração para criptografia pós-quântica após identificar vulnerabilidades em sistemas de proteção digital",
-        "conteudo": "<p>5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet.</p><h2>Dados e contexto do setor</h2><p>A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros.</p><p>Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades.</p><p>As empresas afirmaram que as vulnerabilidades não representam nenhuma ameaça imediata ​ao público.</p><h2>Impactos e informações adicionais</h2><p>A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”.</p><p>No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais.</p><p>Outras medidas que as empresas estão adotando incluem restringir o acesso às suas pesquisas criptográficas, reforçar ​a segurança em torno de seus modelos mais avançados e não divulgar detalhes ​sobre os métodos ⁠utilizados para identificar as vulnerabilidades.</p><p>Uma coalizão das principais empresas de ⁠tecnologia dos EUA, incluindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare, pediu a adoção mais rápida de criptografia avançada projetada para resistir a ataques de futuros computadores quânticos.</p><p>(Reportagem de Preetika Parashuraman em ​Bengaluru)</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "eb0890caf3f0b34a",
-      "titulo": "Houthis ameaçam atacar Aramco e Torre Faisaliah se Arábia Saudita atingir Sanaa",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/houthis-ameacam-atacar-aramco-e-torre-faisaliah-se-arabia-saudita-atingir-sanaa/",
-      "dataFonte": "2026-12-05T18:57:37.000Z",
-      "resumoFonte": "Fumaça sobe de um incêndio na refinaria da Saudi Aramco ao sul de Riad, na Arábia Saudita – 03/10/2026 (Foto tirada com um telefone celular/REUTERS/Stringer) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg?fit=1280%2C720&quality=70&strip=all\" />Porta-voz da milícia também alertou no X companhias aéreas de…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Saudi-Aramco.jpg",
-      "descobertaEm": "2026-12-05T19:20:11.821Z"
-    },
-    {
       "id": "d680bf1ba430446e",
       "titulo": "Jogadoras da seleção brasileira de futebol vão ganhar documentário",
       "categoria": "Esporte",
@@ -939,6 +1073,66 @@
       "resumoFonte": "Projeto 'Guerreiras douradas' poderá captar recursos via Lei Rouanet",
       "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2243834135.jpg?quality=70&strip=info&resize=1200,630&crop=1",
       "descobertaEm": "2026-12-05T21:18:48.897Z"
+    },
+    {
+      "id": "eab8d1b862e814e8",
+      "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
+      "dataFonte": "2026-12-05T20:50:05.000Z",
+      "resumoFonte": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-05T22:20:58.313Z",
+      "reportagem": {
+        "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
+        "slug": "islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina",
+        "categoria": "Esporte",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
+        "resumo": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
+        "conteudo": "<p>A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida.</p><h2>As informações principais do assunto</h2><p>Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias.</p><p>A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1.</p><p>O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro.</p><h2>Contexto e informações complementares</h2><p>As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro.</p><p>Além do Seleção Brasileira Feminina , o Pote 1 terá as sete seleções mais bem colocadas no ranking entre as classificadas. O Pote 2 reunirá as oito equipes seguintes, enquanto o Pote 3 contará com as oito posteriores.</p><p>Já o Pote 4 terá as cinco seleções restantes e três vagas reservadas aos vencedores da repescagem mundial.</p><p>O sorteio começará com o Brasil, que ficará automaticamente no Grupo A. Na sequência, as outras equipes do Pote 1 serão distribuídas entre os grupos. O procedimento seguirá com os potes 2, 3 e 4, nesta ordem.</p><p>A Fifa também estabeleceu restrições para a formação das chaves.</p><p>A regra geral impede que duas seleções da mesma confederação fiquem no mesmo grupo. A exceção é a Uefa, que poderá ter até duas representantes por chave.</p><p>Com isso, o Brasil não poderá enfrentar Argentina e Colômbia na primeira fase.</p><p>Seleção da Islândia comemora classificação para Copa do Mundo Feminina 2027</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A lista de participantes da Copa do Mundo Feminina de 2027 está cada vez mais perto de ser definida."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Neste sábado (5), a Islândia conquistou uma vaga inédita no torneio após vencer Portugal nas Eliminatórias Europeias."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A equipe islandesa carimbou a vaga após derrotar as rivais por 3 a 1 em jogo decisivo das competição. A Islândia já havia vencido o jogo de ida, disputado em território português, por 2 a 1."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O sorteio dos grupos da Copa do Mundo Feminina de 2027 está marcado para 11 de dezembro, às 13h30 (de Brasília), no Museu de Arte Moderna, no Rio de Janeiro."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As 32 seleções serão divididas em quatro potes, com oito equipes cada, de acordo com o ranking mundial feminino da Fifa, cuja próxima atualização ocorrerá em 7 de dezembro."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/islandia_selecao_feminina-e1796502812283.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "c2a50917c69e8129",
@@ -1143,141 +1337,21 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "d035bdeb0a3171bc",
-      "titulo": "No STF, Amazonas contesta omissão no combate a incêndios e culpa Pará",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para/",
-      "dataFonte": "2026-12-05T18:36:50.000Z",
-      "resumoFonte": "Em manifestação encaminhada ao Supremo, a PGE-AM argumentou que a persistência da fumaça não pode ser tomada como prova, de forma isolada, diante da ocorrência de incêndios fora do território estadual, em especial no vizinho Pará",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM3S0WI-BASEIMAGE.jpg?w=800&h=600&crop=1",
-      "descobertaEm": "2026-12-05T19:20:11.821Z",
-      "reportagem": {
-        "titulo": "No STF, Amazonas contesta omissão no combate a incêndios e culpa Pará",
-        "slug": "no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para",
-        "categoria": "Justiça",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para.jpg",
-        "resumo": "Em manifestação encaminhada ao Supremo, a PGE-AM argumentou que a persistência da fumaça não pode ser tomada como prova, de forma isolada, diante da ocorrência de incêndios fora do território estadual, em especial no vizinho Pará",
-        "conteudo": "<p>O governo do Amazonas contestou as acusações de omissão no combate aos incêndios florestais e na assistência à população amazonense afetada pela fumaça .</p><h2>O contexto da decisão judicial</h2><p>Nesta sexta-feira (4), a PGE-AM (Procuradoria Geral do Estado) apresentou uma manifestação com detalhamento das medidas adotadas.</p><p>A manifestação atende à decisão proferida pelo ministro Flávio Dino, em 30 de novembro, no âmbito da ação que acompanha as políticas públicas de prevenção e combate aos incêndios florestais na Amazônia e no Pantanal.</p><p>No documento, a PGE-AM contestou a responsabilidade pela persistência da crise da fumaça . Na ação, o órgão alegou que a análise da atuação estadual não pode desconsiderar a contribuição dos incêndios florestais em outros estados, em especial o Pará.</p><h2>Detalhes e consequências do caso</h2><p>“Dados apresentados pelas próprias defensorias reforçam o argumento da PGE-AM: entre 1º e 25 de novembro, o Pará registrou 12.075 focos de calor, enquanto o Amazonas contabilizou 709 no mesmo período, diferença de cerca de 17 vezes”, diz a nota do governo amazonense em resposta aos questionamentos apresentados pela Defensoria Pública do Estado do Amazonas e pela Defensoria Pública da União, encaminhados ao Supremo.</p><p>Para contestar as defensorias, o governo do Amazonas também apresentou dados de um levantamento técnico da Secretaria de Estado do Meio Ambiente do estado.</p><p>Segundo a pasta, nove das 12 trajetórias de massas de ar analisadas entre 22 e 25 de novembro passaram pelo território paraense.</p><p>“A persistência da fumaça não pode ser tomada, de forma isolada, como prova de omissão do Estado do Amazonas, diante das ações executadas e da presença de fontes emissoras fora do território estadual”, afirma a nota.</p><p>Além disso, o governo amazonense listou as ações que está adotando para lidar com o problema:</p><p>O governo amazonense se referiu ao caso como “alegações genéricas” e defendeu o fortalecimento da cooperação federativa.</p><p>“A procuradoria reforçou que o foco deve ser o enfrentamento direto das fontes emissoras da fumaça, a proteção à saúde da população e a adoção de medidas estruturais para evitar que a crise ambiental se repita nos próximos anos”, diz.</p><p>A CNN Brasil entrou em contato com o governo do Pará. O espaço segue aberto para manifestações.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo do Amazonas contestou as acusações de omissão no combate aos incêndios florestais e na assistência à população amazonense afetada pela fumaça . Nesta sexta-feira (4), a PGE-AM (Procuradoria Geral do Estado) apresentou uma manifestação com detalhamento das medidas adotadas."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A manifestação atende à decisão proferida pelo ministro Flávio Dino, em 30 de novembro, no âmbito da ação que acompanha as políticas públicas de prevenção e combate aos incêndios florestais na Amazônia e no Pantanal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "No documento, a PGE-AM contestou a responsabilidade pela persistência da crise da fumaça . Na ação, o órgão alegou que a análise da atuação estadual não pode desconsiderar a contribuição dos incêndios florestais em outros estados, em especial o Pará."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Dados apresentados pelas próprias defensorias reforçam o argumento da PGE-AM: entre 1º e 25 de novembro, o Pará registrou 12.075 focos de calor, enquanto o Amazonas contabilizou 709 no mesmo período, diferença de cerca de 17 vezes”, diz a nota do governo amazonense em resposta aos questionamentos apresentados pela Defensoria Pública do Estado do Amazonas e pela Defensoria Pública da União, encaminhados ao Supremo."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para contestar as defensorias, o governo do Amazonas também apresentou dados de um levantamento técnico da Secretaria de Estado do Meio Ambiente do estado. Segundo a pasta, nove das 12 trajetórias de massas de ar analisadas entre 22 e 25 de novembro passaram pelo território paraense."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM3S0WI-BASEIMAGE.jpg?w=800&h=600&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "7e7af2dc286bfc61",
-      "titulo": "Gonet e PF jogam juntos para adiar exame da suspeição de ministros",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros.shtml",
-      "dataFonte": "2026-12-05T18:35:00.000Z",
-      "resumoFonte": "Tem jeito e cheiro de jogada ensaiada o pedido do procurador-geral da República para que o presidente do Supremo Tribunal Federal solicite à Polícia Federal mais informações sobre as citações de ministros nas investigações do Banco Master , depois de a PF ter apresentado relatórios deliberadamente incompletos. Leia mais (12/05/2026 - 15h35)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/09/16/17896000186aab211257dee_1789600018_3x2_rt.jpg",
-      "descobertaEm": "2026-12-05T19:20:11.821Z",
-      "reportagem": {
-        "titulo": "Opinião - Dora Kramer: Gonet e PF jogam juntos para adiar exame da suspeição de ministros",
-        "slug": "opiniao-dora-kramer-gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros",
-        "categoria": "Justiça",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/opiniao-dora-kramer-gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros.jpg",
-        "resumo": "Manobras permitem que STF tão cedo não retome o debate sobre as menções a juízes no caso",
-        "conteudo": "<p>Tem jeito e cheiro de jogada ensaiada o pedido do procurador-geral da República para que o presidente do Supremo Tribunal Federal solicite à Polícia Federal mais informações sobre as citações de ministros nas investigações do Banco Master , depois de a PF ter apresentado relatórios deliberadamente incompletos.</p><h2>O contexto da decisão judicial</h2><p>A cadência dos movimentos sinaliza a intenção de atrasar o exame dos casos no plenário do STF .</p><p>Entramos agora na penúltima semana de trabalho do tribunal antes do recesso que se inicia em 20 de dezembro, a cinco dias do vencimento do prazo do pedido de vista apresentado na infamante sessão de 15 de setembro por Flávio Dino .</p><p>Ainda que o ministro pretendesse retomar o debate na data limite, não haveria tempo para se voltar à pauta ainda neste ano. O presidente do STF deu dez dias para a polícia refazer os relatórios malfeitos.</p><h2>Detalhes e consequências do caso</h2><p>Cumprida a ordem de Edson Fachin nos termos propostos, o material chegará a ele já no recesso.</p><p>Portanto, a menos que Fachin tenha alguma ação diferente em mente, no mínimo até fevereiro não se fala no assunto e dificilmente se falará antes da eleição para a presidência do Senado , que definirá a chance de haver abertura de processos de impeachment contra ministros do Supremo.</p><p>Acrescente-se a isso o adiamento para 2027 da indicação de um nome para substituir Luís Roberto Barroso na corte. A prender as atenções haverá os efeitos da validação da redução das penas dos golpistas condenados e as propostas de reforma do Judiciário.</p><p>São distrações suficientes para que se deixem as averiguações sobre as suspeitas que rondam ministros supremos e do próprio Paulo Gonet com o fraudador-geral da República, Daniel Vorcaro , para um tempo aparentado ao dia de São Nunca.</p><p>Ainda que seja essa a intenção, uma hora as manobras protelatórias se esgotam e o STF terá de decidir se aceita ter na presidência e na vice-presidência dois juízes sob grave suspeição ou se revoga para os ministros presentes e futuros o timbre da reputação ilibada.</p><p>Tem jeito e cheiro de jogada ensaiada o pedido do procurador-geral da República para que o presidente do Supremo Tribunal Federal solicite à Polícia Federal mais informações sobre as citações de ministros nas investigações do Banco Master , depois de a PF ter apresentado relatórios deliberadamente incompletos.</p><p>A cadência dos movimentos sinaliza a intenção de atrasar o exame dos casos no plenário do STF .</p><p>Entramos agora na penúltima semana de trabalho do tribunal antes do recesso que se inicia em 20 de dezembro, a cinco dias do vencimento do prazo do pedido de vista apresentado na infamante sessão de 15 de setembro por Flávio Dino .</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Tem jeito e cheiro de jogada ensaiada o pedido do procurador-geral da República para que o presidente do Supremo Tribunal Federal solicite à Polícia Federal mais informações sobre as citações de ministros nas investigações do Banco Master , depois de a PF ter apresentado relatórios deliberadamente incompletos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A cadência dos movimentos sinaliza a intenção de atrasar o exame dos casos no plenário do STF . Entramos agora na penúltima semana de trabalho do tribunal antes do recesso que se inicia em 20 de dezembro, a cinco dias do vencimento do prazo do pedido de vista apresentado na infamante sessão de 15 de setembro por Flávio Dino ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ainda que o ministro pretendesse retomar o debate na data limite, não haveria tempo para se voltar à pauta ainda neste ano. O presidente do STF deu dez dias para a polícia refazer os relatórios malfeitos. Cumprida a ordem de Edson Fachin nos termos propostos, o material chegará a ele já no recesso."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Portanto, a menos que Fachin tenha alguma ação diferente em mente, no mínimo até fevereiro não se fala no assunto e dificilmente se falará antes da eleição para a presidência do Senado , que definirá a chance de haver abertura de processos de impeachment contra ministros do Supremo."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Acrescente-se a isso o adiamento para 2027 da indicação de um nome para substituir Luís Roberto Barroso na corte. A prender as atenções haverá os efeitos da validação da redução das penas dos golpistas condenados e as propostas de reforma do Judiciário."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/09/16/17896000186aab211257dee_1789600018_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/opiniao-dora-kramer-gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-05T22:49:10.683Z",
+  "reapuradoEm": "2026-12-05T23:49:06.146Z",
   "diagnosticoReapuracao": {
-    "produzidas": 19,
+    "produzidas": 20,
     "jaProntas": 0,
-    "incompletas": 7,
+    "incompletas": 8,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 19,
+    "geradas": 20,
     "reaproveitadas": 0,
-    "puladas": 7,
+    "puladas": 8,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-05T22:50:18.863Z"
+  "lapisEm": "2026-12-05T23:50:08.940Z"
 }
