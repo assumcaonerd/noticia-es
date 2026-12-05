@@ -1,4 +1,5 @@
 const noticiasAutoArquivos = [
+  "auto-redacao-20261205-163308.js",
   "auto-redacao-20261205-155118.js",
   "auto-redacao-20261205-145123.js",
   "auto-redacao-20261205-135107.js",
