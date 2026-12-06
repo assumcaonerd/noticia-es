@@ -267,7 +267,7 @@
     completarNavegacaoERodape();
     mostrarConsentimento();
     carregarConfiguracao().then(function () {
-      inserirEspacos();
+      // Campanhas encerradas: não inserir Flaviômetro na capa nem Polymarket nas matérias.
       ativarAdSense();
     });
   }
