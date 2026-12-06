@@ -1,45 +1,349 @@
 {
-  "geradoEm": "2026-12-06T15:49:14.319Z",
+  "geradoEm": "2026-12-06T16:50:10.086Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 1,
+    "bloqueadasEditoriais": 3,
     "semImagem": 0,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 8,
-    "foraCategorias": 45
+    "duplicadasSemanticas": 9,
+    "foraCategorias": 38
   },
-  "quantidadeCandidatas": 26,
+  "quantidadeCandidatas": 30,
   "tentativasRecentes": {
-    "7ee540c7cf9a882a": 1796572154319,
-    "fb7a1759ea7ce803": 1796572154319,
-    "58d8e6c1fa7a4c13": 1796572154319,
-    "54a043b9617cf588": 1796572154319,
-    "42e8ff3688f183ae": 1796572154319,
-    "bcb0cb76c60c947b": 1796572154319,
-    "ec00715e11d95366": 1796572154319,
-    "189d4de2e4fd4331": 1796572154319,
-    "e80e48b9fc84e7e2": 1796572154319,
-    "e6ea0fa82b18a8f7": 1796572154319,
-    "2cda70c9b2777b01": 1796572154319,
-    "431a89d13763833f": 1796572154319,
-    "5bcda6eb95daee4f": 1796572154319,
-    "3652d04c9a325888": 1796572154319,
-    "18e58d58349da264": 1796572154319,
-    "66f4d7171569b6d6": 1796572154319,
-    "e92b67d7e12e308c": 1796572154319,
-    "ebbb456345120f49": 1796572154319,
-    "b7c08d7379e8f051": 1796572154319,
-    "440208a5bf8b4e19": 1796572154319,
-    "ef6a8c1881202aed": 1796572154319,
-    "9819ec36aa72c82b": 1796572154319,
-    "ff532301d8dd9949": 1796572154319,
-    "548948a30f7168ce": 1796572154319,
-    "c32aa68f94f41585": 1796572154319,
-    "ad92076043662e8f": 1796572154319
+    "e80e48b9fc84e7e2": 1796575810086,
+    "e6ea0fa82b18a8f7": 1796575810086,
+    "2cda70c9b2777b01": 1796575810086,
+    "431a89d13763833f": 1796575810086,
+    "5bcda6eb95daee4f": 1796575810086,
+    "3652d04c9a325888": 1796575810086,
+    "18e58d58349da264": 1796575810086,
+    "66f4d7171569b6d6": 1796575810086,
+    "e92b67d7e12e308c": 1796575810086,
+    "ebbb456345120f49": 1796575810086,
+    "b7c08d7379e8f051": 1796575810086,
+    "440208a5bf8b4e19": 1796575810086,
+    "9819ec36aa72c82b": 1796575810086,
+    "ff532301d8dd9949": 1796575810086,
+    "548948a30f7168ce": 1796575810086,
+    "c32aa68f94f41585": 1796575810086,
+    "ad92076043662e8f": 1796575810086,
+    "0036ea4fc2358ba0": 1796575810086,
+    "b76a9bd7e882aa82": 1796575810086,
+    "2a37045c32f0c11e": 1796575810086,
+    "a6a30cb1397b51b8": 1796575810086,
+    "af81a309f4ca7d2d": 1796575810086,
+    "4d0aacfcb1071635": 1796575810086,
+    "86060b32bbe16048": 1796575810086,
+    "e60c1a1d738bbb64": 1796575810086,
+    "d1425e359da1fb9b": 1796575810086,
+    "25a6019cc13b28e5": 1796575810086,
+    "8a8d243aff85c6f2": 1796575810086,
+    "f7ea076cf1cf5094": 1796575810086,
+    "715fb71e4ed2ad36": 1796575810086
   },
   "candidatas": [
+    {
+      "id": "0036ea4fc2358ba0",
+      "titulo": "Ameaça à criptografia faz ações de cibersegurança dispararem nos EUA",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/mercado/ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua/",
+      "dataFonte": "2026-12-06T15:58:53.000Z",
+      "resumoFonte": "Papéis de empresas como Cloudflare e Fortinet subiram mais de 20% na semana após alerta de agência de segurança sobre computação quântica",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/GettyImages-1079012962.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "Ameaça à criptografia faz ações de cibersegurança dispararem nos EUA",
+        "slug": "ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua",
+        "categoria": "Economia",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua.jpg",
+        "resumo": "Papéis de empresas como Cloudflare e Fortinet subiram mais de 20% na semana após alerta de agência de segurança sobre computação quântica",
+        "conteudo": "<p>Ações de empresas de cibersegurança listadas nas bolsas dos EUA dispararam mais de 20% na última semana após a NSA (Agência de Segurança Nacional dos EUA) recomendar a transição de sistemas de segurança para criptografia pós-quântica.</p><h2>Dados e contexto do setor</h2><p>Nos últimos cinco dias, os papéis da Cloudflare, empresa que assinou declaração conjunta reforçando o alerta da agência, dispararam 24%.</p><p>A companhia não foi o único destaque positivo do setor de cibersegurança na bolsa de Nova York: a SentinelOne teve alta de 24,38% nos últimos cinco pregões.</p><p>Já no índice Nasdaq, a Fortinet teve ganhos semanais de 26,94%, enquanto Palo Alto e CrowdStrike subiram 23,11% e 20,08%, respectivamente.</p><h2>Impactos e informações adicionais</h2><p>Empresas de tecnologia alertaram a agência de segurança americana sobre descobertas que impactam a segurança de sistemas criptográficos em uso atualmente, o que poderia prejudicar sistemas de segurança nacional americanos.</p><p>Gigantes do setor de tecnologia como Anthropic, Apple, Google, Microsoft e OpenAI assinaram carta conjunta defendendo a adoção de criptografia avançada &quot;o mais rápido possível&quot;.</p><p>A disparada das ações ligadas à defesa no ambiente digital contrasta com a forte queda nos ativos virtuais. Os investidores temem que o avanço da IA e da computação quântica possa quebrar a segurança das criptomoedas.</p><p>Com isso, o bitcoin derretia mais de 20% nos últimos sete dias, apesar da recuperação deste domingo (6), quando operava na casa dos US$ 46 mil.</p><p>Ações de empresas de cibersegurança listadas nas bolsas dos EUA dispararam mais de 20% após alerta de segurança quântica</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/mercado/ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Ações de empresas de cibersegurança listadas nas bolsas dos EUA dispararam mais de 20% na última semana após a NSA (Agência de Segurança Nacional dos EUA) recomendar a transição de sistemas de segurança para criptografia pós-quântica."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Nos últimos cinco dias, os papéis da Cloudflare, empresa que assinou declaração conjunta reforçando o alerta da agência, dispararam 24%. A companhia não foi o único destaque positivo do setor de cibersegurança na bolsa de Nova York: a SentinelOne teve alta de 24,38% nos últimos cinco pregões."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Já no índice Nasdaq, a Fortinet teve ganhos semanais de 26,94%, enquanto Palo Alto e CrowdStrike subiram 23,11% e 20,08%, respectivamente."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Empresas de tecnologia alertaram a agência de segurança americana sobre descobertas que impactam a segurança de sistemas criptográficos em uso atualmente, o que poderia prejudicar sistemas de segurança nacional americanos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Gigantes do setor de tecnologia como Anthropic, Apple, Google, Microsoft e OpenAI assinaram carta conjunta defendendo a adoção de criptografia avançada \"o mais rápido possível\"."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/GettyImages-1079012962.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b76a9bd7e882aa82",
+      "titulo": "Greve do Transcol: vai ter aula nas unidades de ensino da Grande Vitória?",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-vai-ter-aula-nas-unidades-de-ensino-da-grande-vitoria-1226",
+      "dataFonte": "2026-12-06T15:47:21.000Z",
+      "resumoFonte": "Duas prefeituras já confirmaram a manutenção das atividades; Ifes e Ufes ainda avaliam possíveis impactos da paralisação",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796319297158_template_radar_a_gazeta_100.jpg",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "Greve do Transcol: vai ter aula nas unidades de ensino da Grande Vitória?",
+        "slug": "greve-do-transcol-vai-ter-aula-nas-unidades-de-ensino-da-grande-vitoria",
+        "categoria": "Cidades",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/greve-do-transcol-vai-ter-aula-nas-unidades-de-ensino-da-grande-vitoria.jpg",
+        "resumo": "Duas prefeituras já confirmaram a manutenção das atividades; Ifes e Ufes ainda avaliam possíveis impactos da paralisação",
+        "conteudo": "<p>Com a greve dos rodoviários do Sistema Transcol marcada para segunda-feira (7) , surge a dúvida sobre o funcionamento das unidades de ensino municipais, estaduais e federais. A Gazeta perguntou às instituições sobre o funcionamento e mostra, abaixo, quais foram as respostas.</p><h2>Dados e informações dos municípios</h2><p>Vitória: a Secretaria Municipal de Educação de Vitória (Seme) informou que está avaliando as soluções para atender à demanda, conforme as necessidades, sem prejudicar o calendário escolar.</p><p>As unidades escolares estão se organizando para garantir o funcionamento na segunda-feira e a manutenção das atividades enquanto a greve permanecer.</p><p>A Seme está acompanhando os desdobramentos da greve para avaliar eventuais situações excepcionais.</p><h2>Contexto e diferenças locais</h2><p>Vila Velha: a Secretaria de Educação (Semed) declarou que as aulas na rede municipal de ensino estão mantidas para a próxima segunda-feira.</p><p>A Semed está realizando um levantamento junto às 118 unidades escolares para monitorar os eventuais impactos da paralisação do transporte coletivo e assegurar o atendimento aos estudantes.</p><p>Caso haja necessidade de ajustes pontuais em alguma unidade, os pais e responsáveis serão comunicados previamente pelas respectivas equipes escolares.</p><p>Serra: a Secretaria de Educação da Serra afirmou que as aulas na rede municipal de ensino estão mantidas na segunda-feira.</p><p>A pasta está realizando um levantamento junto às 152 unidades escolares para monitorar os eventuais impactos da paralisação do transporte coletivo e assegurar o atendimento aos estudantes.</p><p>Caso haja necessidade de ajustes pontuais em alguma unidade, os pais e responsáveis serão comunicados previamente pelas respectivas equipes escolares.</p><p>Importante lembrar que na terça-feira (8) não haverá aula em razão do feriado municipal de Nossa Senhora da Conceição.</p><p>Ifes: o Instituto Federal do Espírito Santo ( Ifes ) disse que está monitorando os eventuais impactos da paralisação do transporte público anunciada para segunda-feira.</p><p>De acordo com os desdobramentos, a instituição afirmou que divulgará orientações sobre o funcionamento das unidades, mas, até este domingo (6), não enviou atualizações.</p><p>Ufes: a Administração Central da Universidade Federal do Espírito Santo ( Ufes ) informou que está acompanhando os desdobramentos da greve, ao longo deste fim de semana.</p><p>Assim que houver mais informações sobre os impactos do movimento, a universidade divulgará um comunicado com orientações sobre o funcionamento das atividades acadêmicas e administrativas.</p><p>No entanto, até este domingo (6), não houve atualizações.</p><p>Não responderam: Cariacica, Guarapari, Viana e Secretaria de Estado da Educação ( Sedu ). O espaço segue aberto para manifestação das instituições.</p><p>Entre os principais pontos de insatisfação, de acordo com o Sindicato dos Trabalhadores em Transportes Rodoviários do Espírito Santo (Sindirodoviários), está a proposta patronal de ampliar a jornada diária de sete horas para oito horas e 24 minutos , dentro da adoção da escala 5x2.</p><p>O sindicato defende a manutenção da jornada atual, além das condições do plano de saúde e do tíquete-alimentação. A categoria também reivindica reajuste salarial com ganho real acima da inflação.</p><p>Segundo o Sindirodoviários, os trabalhadores já enfrentam escalas consideradas exaustivas, horas extras, estresse no trânsito e condições precárias de trabalho.</p><p>Para a entidade, o aumento da carga horária pode agravar o adoecimento dos profissionais e comprometer a segurança dos passageiros.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-vai-ter-aula-nas-unidades-de-ensino-da-grande-vitoria-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Com a greve dos rodoviários do Sistema Transcol marcada para segunda-feira (7) , surge a dúvida sobre o funcionamento das unidades de ensino municipais, estaduais e federais. A Gazeta perguntou às instituições sobre o funcionamento e mostra, abaixo, quais foram as respostas."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Vitória: a Secretaria Municipal de Educação de Vitória (Seme) informou que está avaliando as soluções para atender à demanda, conforme as necessidades, sem prejudicar o calendário escolar. As unidades escolares estão se organizando para garantir o funcionamento na segunda-feira e a manutenção das atividades enquanto a greve permanecer."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Vila Velha: a Secretaria de Educação (Semed) declarou que as aulas na rede municipal de ensino estão mantidas para a próxima segunda-feira. A Semed está realizando um levantamento junto às 118 unidades escolares para monitorar os eventuais impactos da paralisação do transporte coletivo e assegurar o atendimento aos estudantes."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Serra: a Secretaria de Educação da Serra afirmou que as aulas na rede municipal de ensino estão mantidas na segunda-feira. A pasta está realizando um levantamento junto às 152 unidades escolares para monitorar os eventuais impactos da paralisação do transporte coletivo e assegurar o atendimento aos estudantes."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Ifes: o Instituto Federal do Espírito Santo ( Ifes ) disse que está monitorando os eventuais impactos da paralisação do transporte público anunciada para segunda-feira. De acordo com os desdobramentos, a instituição afirmou que divulgará orientações sobre o funcionamento das unidades, mas, até este domingo (6), não enviou atualizações."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796319297158_template_radar_a_gazeta_100.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/greve-do-transcol-vai-ter-aula-nas-unidades-de-ensino-da-grande-vitoria.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "2a37045c32f0c11e",
+      "titulo": "MC Poze cancela show após vídeo de ameaças de morte de supostos faccionados",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/celebridades/mc-poze-cancela-show-apos-video-de-ameacas-de-morte-de-supostos-faccionados",
+      "dataFonte": "2026-12-06T16:15:13.000Z",
+      "resumoFonte": "Produção do evento decidiu cancelar apresentação de MC Poze após circular vídeo de supostos integrantes de facção ameaçando os presentes",
+      "imagem": "https://i.metroimg.com/ygUiP94be8wAXPcgn2ora3_66SzkVBbcvSNZpi6muCA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mc-poze-show-cancelado.jpg",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "MC Poze cancela show após vídeo de ameaças de morte de supostos faccionados",
+        "slug": "mc-poze-cancela-show-apos-video-de-ameacas-de-morte-de-supostos-faccionados",
+        "categoria": "Cultura",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/mc-poze-cancela-show-apos-video-de-ameacas-de-morte-de-supostos-faccionados.jpg",
+        "resumo": "Produção do evento decidiu cancelar apresentação de MC Poze após circular vídeo de supostos integrantes de facção ameaçando os presentes",
+        "conteudo": "<p>MC Poze do Rodo se pronunciou nas redes sociais para explicar o cancelamento do show que faria na noite desse sábado (5/12) na Região Metropolitana do Recife (PE).</p><h2>As informações principais do assunto</h2><p>A apresentação foi cancelada depois da circulação de vídeos em que supostos faccionados fazem ameaças de morte ao cantor, à equipe e à produção.</p><p>Aos seguidores, Poze explicou que já estava no local do show, disposto a confrontar as ameaças. Ele foi orientado pelo contratante, no entanto, de que os membros da casa noturna poderiam estar sujeitos a represálias caso o funkeiro desafiasse os supostos criminosos.</p><h2>Contexto e informações complementares</h2><p>imagem de suposto atentado contra casa de show onde mc poze faria apresentação</p><p>Cantor foi denunciado por adolescente e é investigado por estupro de vulnerável</p><p>“Por precaução do público, pensando nos fãs e no contratante, automaticamente entendemos que não iria fazer um show para ele ter problema depois”, afirmou.</p><p>Cancelamento de show: o MC Poze do Rodo cancelou uma apresentação agendada para 5 de dezembro na Região Metropolitana do Recife, após circulação de vídeos com ameaças de morte contra o cantor e sua equipe; Investigação policial: a Polícia Civil de Pernambuco apura a veracidade das imagens e investiga o possível envolvimento dos autores das ameaças com facções criminosas; Medidas de segurança: o local recebeu reforço policial na data do evento.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/celebridades/mc-poze-cancela-show-apos-video-de-ameacas-de-morte-de-supostos-faccionados",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "MC Poze do Rodo se pronunciou nas redes sociais para explicar o cancelamento do show que faria na noite desse sábado (5/12) na Região Metropolitana do Recife (PE). A apresentação foi cancelada depois da circulação de vídeos em que supostos faccionados fazem ameaças de morte ao cantor, à equipe e à produção."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Aos seguidores, Poze explicou que já estava no local do show, disposto a confrontar as ameaças. Ele foi orientado pelo contratante, no entanto, de que os membros da casa noturna poderiam estar sujeitos a represálias caso o funkeiro desafiasse os supostos criminosos."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "imagem de suposto atentado contra casa de show onde mc poze faria apresentação"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Cantor foi denunciado por adolescente e é investigado por estupro de vulnerável"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Por precaução do público, pensando nos fãs e no contratante, automaticamente entendemos que não iria fazer um show para ele ter problema depois”, afirmou."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/ygUiP94be8wAXPcgn2ora3_66SzkVBbcvSNZpi6muCA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mc-poze-show-cancelado.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/mc-poze-cancela-show-apos-video-de-ameacas-de-morte-de-supostos-faccionados.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a6a30cb1397b51b8",
+      "titulo": "Elversberg x Stuttgart hoje: onde assistir ao vivo e escalações",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/elversberg-x-stuttgart-hoje-escalacoes-06-12-2026/",
+      "dataFonte": "2026-12-06T16:09:44.000Z",
+      "resumoFonte": "O Elversberg e o Stuttgart se enfrentam às 13h30 (de Brasília) neste domingo (6), no Ursapharm-Arena an der Kaiserlinde, em Spiesen-Elversberg, pela 12ª rodada do Campeonato Alemão 2026/27.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/elversberg-x-stuttgart-1575247.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "Elversberg x Stuttgart hoje: onde assistir ao vivo e escalações",
+        "slug": "elversberg-x-stuttgart-hoje-onde-assistir-ao-vivo-e-escalacoes",
+        "categoria": "Esporte",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/elversberg-x-stuttgart-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "resumo": "O Elversberg e o Stuttgart se enfrentam às 13h30 (de Brasília) neste domingo (6), no Ursapharm-Arena an der Kaiserlinde, em Spiesen-Elversberg, pela 12ª rodada do Campeonato Alemão 2026/27.",
+        "conteudo": "<p>O Elversberg e o Stuttgart se enfrentam às 13h30 (de Brasília) neste domingo (6), no Ursapharm-Arena an der Kaiserlinde, em Spiesen-Elversberg, pela 12ª rodada do Campeonato Alemão 2026/27.</p><h2>As informações principais do assunto</h2><p>A transmissão de Elversberg x Stuttgart fica por conta de GOAT (YouTube), Canal GOAT (YouTube), SportyNet e OneFootball (streaming).</p><p>Elversberg (4-2-3-1): N. Kristof; L. Sirch, L. Pinckert, M. Rohr, L. Günther; F. Keidel, Ł. Poręba, L. Petkov, Francis-Ikechukwu Onyeka, T. Zimmerschied; N. Futkeu. Técnico: V. Wagner.</p><p>São três mudanças em relação ao último jogo, derrota por 5 a 0 para o Colônia. Entram Sirch, Zimmerschied e Futkeu. Saem Gyamerah, Krattenmacher e Mokwa. A formação é a mesma, 4-2-3-1.</p><h2>Contexto e informações complementares</h2><p>Stuttgart (3-5-2): D. Seimen; L. Jaquez, A. Al Dakhil, R. Hendriks; J. Leweling, G. Prömel, A. Karazor, A. Stiller, C. Führich; E. Demirović, B. El Khannouss. Técnico: S. Hoeneb.</p><p>São cinco mudanças em relação ao último jogo, vitória por 2 a 1 sobre o Dynamo Dresden. Entram Seimen, Al Dakhil, Hendriks, Leweling e Prömel. Saem Bredlow, Finn Jeltsch, Mittelstädt, Vagnoman e Pejčinović. A formação passa de 3-4-1-2 para 3-5-2.</p><p>O Elversberg entra em campo como 15º colocado, com 13 pontos. Em seu jogo mais recente, a equipe perdeu para o Colônia por 5 a 0. Nos cinco jogos mais recentes da competição, foram uma vitória e quatro derrotas.</p><p>Com 14 pontos, o Stuttgart é o 11º colocado da competição. Em sua última apresentação, a equipe venceu o Dynamo Dresden por 2 a 1, pela Copa da Alemanha. Nas últimas cinco rodadas, o retrospecto é de duas vitórias, dois empates e uma derrota.</p><p>Veja também o guia completo de Elversberg x Stuttgart</p><p>Jogos do dia, tabelas e estatísticas dos principais campeonatos estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>RB Leipzig x Mainz 05 hoje: onde assistir ao vivo e escalações</p><p>Arminia Bielefeld x Dynamo Dresden hoje: onde assistir ao vivo e escalações</p><p>Arminia Bielefeld x Dynamo Dresden começa às 14h30 (de Brasília) nesta sexta-feira (4), no Schüco-Arena, em Bielefeld, pela 14ª rodada da segunda divisão do Campeonato Alemão 2026/27.</p><p>Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações</p><p>SV Darmstadt 98 x Eintracht Braunschweig: onde assistir ao vivo, horário e escalações</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/elversberg-x-stuttgart-hoje-escalacoes-06-12-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Elversberg e o Stuttgart se enfrentam às 13h30 (de Brasília) neste domingo (6), no Ursapharm-Arena an der Kaiserlinde, em Spiesen-Elversberg, pela 12ª rodada do Campeonato Alemão 2026/27."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A transmissão de Elversberg x Stuttgart fica por conta de GOAT (YouTube), Canal GOAT (YouTube), SportyNet e OneFootball (streaming)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Elversberg (4-2-3-1): N. Kristof; L. Sirch, L. Pinckert, M. Rohr, L. Günther; F. Keidel, Ł. Poręba, L. Petkov, Francis-Ikechukwu Onyeka, T. Zimmerschied; N. Futkeu. Técnico: V. Wagner."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "São três mudanças em relação ao último jogo, derrota por 5 a 0 para o Colônia. Entram Sirch, Zimmerschied e Futkeu. Saem Gyamerah, Krattenmacher e Mokwa. A formação é a mesma, 4-2-3-1."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Stuttgart (3-5-2): D. Seimen; L. Jaquez, A. Al Dakhil, R. Hendriks; J. Leweling, G. Prömel, A. Karazor, A. Stiller, C. Führich; E. Demirović, B. El Khannouss. Técnico: S. Hoeneb."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/elversberg-x-stuttgart-1575247.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/elversberg-x-stuttgart-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "af81a309f4ca7d2d",
+      "titulo": "PT vê ‘retrocesso’ em maioria do STF a favor da Lei da Dosimetria",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria/",
+      "dataFonte": "2026-12-06T16:15:16.000Z",
+      "resumoFonte": "O Partido dos Trabalhadores (PT) classificou como “retrocesso” a formação de maioria no Supremo Tribunal Federal (STF) a favor da Lei da Dosimetria. Em nota, a sigla criticou a redução das penas dos condenados pela tentativa de golpe de Estado e pelos ataques de 8 de janeiro de 2023. Neste domingo, o ministro Flávio Dino acompanhou o relator,…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Edinho-Silva_presidente-do-PT-910x568.jpeg.webp",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "PT vê 'retrocesso' em maioria do STF a favor da Lei da Dosimetria",
+        "slug": "pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria",
+        "categoria": "Justiça",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria.jpg",
+        "resumo": "Flávio Dino deu o sexto voto pela validade da norma, que pode reduzir a pena de 27 anos e três meses de Jair Bolsonaro",
+        "conteudo": "<p>O Partido dos Trabalhadores (PT) classificou como “retrocesso” a formação de maioria no Supremo Tribunal Federal (STF) a favor da Lei da Dosimetria.</p><h2>O contexto da decisão judicial</h2><p>Em nota, a sigla criticou a redução das penas dos condenados pela tentativa de golpe de Estado e pelos ataques de 8 de janeiro de 2023.</p><p>Neste domingo, o ministro Flávio Dino acompanhou o relator, Alexandre de Moraes, e deu o sexto voto pela validade da lei. A norma pode reduzir a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro (PL) pela suposta trama golpista.</p><p>Segundo o presidente do PT, Edinho Silva, a redução das penas “enfraquece a responsabilização de quem atentou contra a democracia”.</p><h2>Detalhes e consequências do caso</h2><p>A sigla defendeu a punição de quem planejou, financiou ou executou a alegada tentativa de golpe. “A gravidade dos ataques à democracia brasileira exige que as penas sejam proporcionais aos crimes cometidos”, afirmou.</p><p>Moraes votou pela validade integral da lei no plenário virtual. Os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Kassio Nunes Marques acompanharam o relator antes de Dino.</p><p>Um pedido de vista, porém, pode suspender a análise. Já um pedido de destaque leva o caso ao plenário presencial.</p><p>O presidente do Congresso, Davi Alcolumbre (União-AP), promulgou a lei em 8 de maio, depois que deputados e senadores derrubaram o veto presidencial. No dia seguinte, Moraes suspendeu a norma e determinou que os pedidos de redução de pena aguardassem a decisão final do STF.</p><p>Quando o réu comete os crimes de tentativa de abolição violenta do Estado Democrático de Direito e de golpe de Estado no mesmo contexto, a lei prevê apenas a pena do crime mais grave.</p><p>A norma também reduz de um terço a dois terços as penas por crimes contra o Estado Democrático de Direito cometidos em multidão.</p><p>O benefício, porém, exclui quem liderou ou financiou os atos. A lei exige o cumprimento de ao menos um sexto da pena para pedir a progressão de regime.</p><p>A Presidência da República e a Advocacia-Geral da União sustentam que as mudanças violam a Constituição. O Congresso e a Procuradoria-Geral da República defendem a validade da lei e afirmam que cabe ao Legislativo definir os critérios de punição.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Partido dos Trabalhadores (PT) classificou como “retrocesso” a formação de maioria no Supremo Tribunal Federal (STF) a favor da Lei da Dosimetria. Em nota, a sigla criticou a redução das penas dos condenados pela tentativa de golpe de Estado e pelos ataques de 8 de janeiro de 2023."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Neste domingo, o ministro Flávio Dino acompanhou o relator, Alexandre de Moraes, e deu o sexto voto pela validade da lei. A norma pode reduzir a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro (PL) pela suposta trama golpista."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o presidente do PT, Edinho Silva, a redução das penas “enfraquece a responsabilização de quem atentou contra a democracia”. A sigla defendeu a punição de quem planejou, financiou ou executou a alegada tentativa de golpe. “A gravidade dos ataques à democracia brasileira exige que as penas sejam proporcionais aos crimes cometidos”, afirmou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Moraes votou pela validade integral da lei no plenário virtual. Os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Kassio Nunes Marques acompanharam o relator antes de Dino. Um pedido de vista, porém, pode suspender a análise. Já um pedido de destaque leva o caso ao plenário presencial."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O presidente do Congresso, Davi Alcolumbre (União-AP), promulgou a lei em 8 de maio, depois que deputados e senadores derrubaram o veto presidencial. No dia seguinte, Moraes suspendeu a norma e determinou que os pedidos de redução de pena aguardassem a decisão final do STF."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Edinho-Silva_presidente-do-PT-910x568.jpeg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
     {
       "id": "3652d04c9a325888",
       "titulo": "Tentativa de latrocínio em Cariacica deixa comerciante ferido",
@@ -113,38 +417,134 @@
       }
     },
     {
-      "id": "66f4d7171569b6d6",
-      "titulo": "Resultado da Timemania 2477 (6/12): ninguém acerta e prêmio vai a R$ 33,5 milhões",
-      "categoria": "Economia",
+      "id": "ebbb456345120f49",
+      "titulo": "Loteria Federal: confira o resultado do concurso 6123-9 sorteado neste domingo (6)",
+      "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/resultado-da-timemania-2477/",
-      "dataFonte": "2026-12-06T15:02:01.000Z",
-      "resumoFonte": "Veja as dezenas e o Time do Coração no concurso 2477 da Timemania, de domingo (6/12), e quanto paga cada faixa.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-timemania.jpg?w=1200&h=630&crop=1",
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/consumo/loteria-federal-confira-o-resultado-do-concurso-06123-9/",
+      "dataFonte": "2026-12-06T14:49:10.000Z",
+      "resumoFonte": "Imagem ilustrativa de bilhetes da Loteria Federal, inspirada nos modelos físicos comercializados pela Caixa. Os números, valores e demais informações exibidos não correspondem ao resultado do concurso. \" data-image-caption=\" Bilhetes da Loteria Federal; números e valores exibidos são meramente ilustrativos.. Imagem gerada com uso de IA \"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/loteria-federal-01.jpg",
       "descobertaEm": "2026-12-06T15:19:25.447Z"
     },
     {
-      "id": "e92b67d7e12e308c",
-      "titulo": "Poze do Rodo cancela show em PE após risco de segurança em apresentação",
+      "id": "4d0aacfcb1071635",
+      "titulo": "Lula diz que começará a anunciar novos ministros nesta semana",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CBN - Política",
+      "urlFonte": "https://cbn.globo.com/politica/noticia/2026/12/06/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.ghtml",
+      "dataFonte": "2026-12-06T15:53:31.345Z",
+      "resumoFonte": "O presidente afirmou que pretende fazer do próximo mandato o melhor de todos e chegar a 21% do Produto Interno Bruto (PIB) em investimentos.",
+      "imagem": "https://s2-cbn.glbimg.com/e4aZPJo4Jr-omx1g4BM15hlSaq0=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/h/L/1oRA1fQPGOYZvbcfcyBA/lulaaaaa.png",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "Lula diz que começará a anunciar novos ministros nesta semana",
+        "slug": "lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana",
+        "categoria": "Economia",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.jpg",
+        "resumo": "O presidente afirmou que pretende fazer do próximo mandato o melhor de todos e chegar a 21% do Produto Interno Bruto (PIB) em investimentos.",
+        "conteudo": "<p>Lula diz que começará a anunciar novos ministros nesta semana</p><h2>Dados e contexto do setor</h2><p>O presidente Lula afirmou, em live nas redes sociais, que começará a anunciar, a partir desta semana, os novos ministros do próximo mandato.</p><p>Segundo ele, também serão iniciadas as conversas com os partidos que vão integrar a base governista no Congresso Nacional, além de integrantes do próprio PT.</p><p>Lula disse que pretende fazer do próximo mandato o melhor de todos e chegar a 21% do Produto Interno Bruto (PIB) em investimentos. Para isso, será necessário fazer ajustes no orçamento de 2027.</p><h2>Impactos e informações adicionais</h2><p>O governo discute uma segunda etapa do ajuste fiscal, que deve ser enviada ao Congresso Nacional nesta segunda-feira (7). O senador Camilo Santana será o relator da proposta e também é cotado para integrar o novo governo como ministro da Casa Civil.</p><p>&quot;Na semana que vem, eu vou começar a mudar o governo, porque eu tenho que conversar com os partidos que vão ser aliados nossos e com o nosso partido.</p><p>O que eu quero é que todo mundo saiba quem vai entrar, quem vai sair, porque, quando chegar dia 5 de janeiro, na posse, a gente vai começar a trabalhar.</p><p>E eu quero afirmar ao povo brasileiro: eu vou fazer desse mandato o melhor mandato da minha vida, para que a gente consiga chegar até 21% do PIB de investimento.&quot;</p><p>Lula também criticou o presidente dos Estados Unidos, Donald Trump, e o da França, Emmanuel Macron. Segundo o brasileiro, não é adequado fazer política ofendendo outras pessoas.</p><p>Recentemente, Macron afirmou que a carne brasileira é dopada. A declaração teve repercussão negativa.</p><p>Já em relação a Trump, Lula mencionou os atritos entre os dois países, incluindo as tarifas comerciais impostas pelos Estados Unidos, além das discussões envolvendo conflitos internacionais.</p><p>O presidente afirmou ainda que o Brasil já gastou R$ 57 bilhões para evitar o aumento dos preços dos alimentos. O valor, segundo ele, foi destinado à subvenção dos combustíveis.</p><p>Lula também defendeu o fim da guerra e afirmou que apenas Trump e o primeiro-ministro de Israel, Benjamin Netanyahu, estão envolvidos no conflito, acrescentando que os dois já perderam as eleições.</p><p>Por fim, Lula disse que está livre de qualquer problema relacionado ao câncer de pele, após passar por um procedimento no Hospital Sírio-Libanês no sábado (6).</p><p>Gilmar Mendes propõe que plenário julgue ações quando houver ministros impedidos ou suspeitos</p><p>Polícia libera corpos das quatro vítimas de acidente com ônibus na BR-040, em Juiz de Fora</p><p>Atletas africanos vencem provas masculina e feminina da Volta Internacional da Pampulha</p>",
+        "fonteNome": "CBN - Política",
+        "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/06/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Lula diz que começará a anunciar novos ministros nesta semana"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O presidente Lula afirmou, em live nas redes sociais, que começará a anunciar, a partir desta semana, os novos ministros do próximo mandato. Segundo ele, também serão iniciadas as conversas com os partidos que vão integrar a base governista no Congresso Nacional, além de integrantes do próprio PT."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Lula disse que pretende fazer do próximo mandato o melhor de todos e chegar a 21% do Produto Interno Bruto (PIB) em investimentos. Para isso, será necessário fazer ajustes no orçamento de 2027."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O governo discute uma segunda etapa do ajuste fiscal, que deve ser enviada ao Congresso Nacional nesta segunda-feira (7). O senador Camilo Santana será o relator da proposta e também é cotado para integrar o novo governo como ministro da Casa Civil."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"Na semana que vem, eu vou começar a mudar o governo, porque eu tenho que conversar com os partidos que vão ser aliados nossos e com o nosso partido. O que eu quero é que todo mundo saiba quem vai entrar, quem vai sair, porque, quando chegar dia 5 de janeiro, na posse, a gente vai começar a trabalhar."
+          }
+        ],
+        "imagemOriginal": "https://s2-cbn.glbimg.com/e4aZPJo4Jr-omx1g4BM15hlSaq0=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/h/L/1oRA1fQPGOYZvbcfcyBA/lulaaaaa.png",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "86060b32bbe16048",
+      "titulo": "Resultado da Loteria Federal 6123 (6/12): bilhete 042046 leva R$ 500 mil",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/resultado-da-loteria-federal-6123/",
+      "dataFonte": "2026-12-06T15:31:59.000Z",
+      "resumoFonte": "Veja os bilhetes premiados no concurso 6123 da Loteria Federal, de domingo (6/12), e quanto paga cada faixa.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-federal.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T16:18:54.511Z"
+    },
+    {
+      "id": "e60c1a1d738bbb64",
+      "titulo": "Lotofácil: aposta de Vila Velha acerta 15 dezenas e leva sozinha quase R$ 1,9 milhão",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/consumo/lotofacil-aposta-espirito-santo-premio-19-milhao/",
+      "dataFonte": "2026-12-06T15:47:12.000Z",
+      "resumoFonte": "https://www.infomoney.com.br/wp-content/uploads/2026/08/cropped-sorteio-lotofacil.webp \" data-image-caption=\" Lotofácil da Independência é um sorteio especial da Lotofácil, realizado em setembro. Foto: Marcelo Camargo/Agência Brasil \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/08/cropped-sorteio-lotofacil.webp?fit=640%2C8…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/cropped-sorteio-lotofacil.webp",
+      "descobertaEm": "2026-12-06T16:18:54.511Z"
+    },
+    {
+      "id": "d1425e359da1fb9b",
+      "titulo": "Embaixadora do Metrópoles Games disputa final do desfile de cosplay da CCXP",
       "categoria": "Cultura",
       "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/pop/musica/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao/",
-      "dataFonte": "2026-12-06T15:07:47.000Z",
-      "resumoFonte": "Artista informou que decisão foi tomada junto ao dono da casa de shows onde o evento ocorreria; polícia investiga supostas ameaças que impediram realização do evento",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-3.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T15:19:25.447Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/metropoles-games/embaixadora-do-metropoles-games-disputa-final-do-desfile-de-cosplay-da-ccxp",
+      "dataFonte": "2026-12-06T15:24:38.000Z",
+      "resumoFonte": "Carol Frazão é finalista do Torneio Cosplay Universe, da CCXP, maior festival de cultura pop da América Latina",
+      "imagem": "https://i.metroimg.com/cJujYVi2IaeUJa1BSp_KT3VrfjQ7b4PLm5Ys8AUijqs/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/carol-frazao-concurso-cosplay-ccxp.jpg",
+      "descobertaEm": "2026-12-06T16:18:54.511Z"
+    },
+    {
+      "id": "25a6019cc13b28e5",
+      "titulo": "Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil?",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/esportes/gremio-palmeiras-copa-brasil-onde-assistir-final/",
+      "dataFonte": "2026-12-06T16:00:00.000Z",
+      "resumoFonte": "Foto: Montagem IM/ Grêmio x Palmeiras \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/thumb-gremio-x-palmeiras.jpg?fit=1100%2C700&quality=70&strip=all\" />O jogo será disputado neste domingo (6), a partir das 16h The post Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil? appeared first on InfoMoney .",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/thumb-gremio-x-palmeiras.jpg?fit=1100%2C700&quality=70&strip=all",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
       "reportagem": {
-        "titulo": "Poze do Rodo cancela show em PE após risco de segurança em apresentação",
-        "slug": "poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao",
-        "categoria": "Cultura",
+        "titulo": "Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil?",
+        "slug": "gremio-x-palmeiras-onde-assistir-a-final-da-copa-do-brasil",
+        "categoria": "Esporte",
         "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao.jpg",
-        "resumo": "Artista informou que decisão foi tomada junto ao dono da casa de shows onde o evento ocorreria; polícia investiga supostas ameaças que impediram realização do evento",
-        "conteudo": "<p>O cantor Marlon Brendon Coelho Couto da Silva, conhecido artisticamente como Poze do Rodo , informou que cancelou um show que realizaria neste sábado (5) em Jaboatão dos Guararapes, na Região Metropolitana de Recife, por riscos à segurança dos envolvidos .</p><h2>As informações principais do assunto</h2><p>Não há detalhes sobre o motivo específico que teria levado ao cancelamento, mas a polícia confirmou que investiga supostas ameaças de organizações criminosas contra o artista.</p><p>&quot;Até dava para acontecer o show, mas, por precaução do contratante e do público, que é nosso foco, para não passar nenhum tipo de perigo, estamos cancelando o show&quot;, disse Poze.</p><p>O artista estava pronto para iniciar o show quando o cancelamento foi confirmado. Veja o pronunciamento:</p><h2>Contexto e informações complementares</h2><p>A SDS (Secretaria Defesa Social) informou, em nota, que o policiamento foi reforçado na região e que manteve um esquema de segurança até a total dispersão do público.</p><p>A Polícia Civil também investiga , por meio da Delegacia de Piedade, com apoio da Diretoria de Inteligência, &quot;ações criminosas&quot; e &quot;tentativas de intimidação&quot; que comprometeram a realização do evento.</p><p>A Lounge Music e 18K Produções, responsáveis pelo local do evento, informaram que o cancelamento do evento &quot;Funk na ZS&quot; ocorreu por &quot;motivos de força maior&quot; e &quot;circunstâncias de segurança&quot;.</p><p>Segundo as empresas, a decisão ocorreu priorizando a &quot;preservação da integridade física&quot; do público e das equipes envolvidas na produção.</p><p>Sobre o estorno dos ingressos, elas informaram que ocorrerá a partir da próxima segunda (7), pelos canais oficiais de venda.</p><p>Cantor se pronunciou nas redes sociais informando o cancelamento do show</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/pop/musica/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-onde-assistir-a-final-da-copa-do-brasil.jpg",
+        "resumo": "O jogo está previsto para começar às 16h (horário de Brasília) no estádio Mané Garrincha, em Brasília (DF).",
+        "conteudo": "<p>Grêmio e Palmeiras entram em campo neste domingo (6) pela final da Copa do Brasil. O jogo está previsto para começar às 16h (horário de Brasília) no estádio Mané Garrincha, em Brasília (DF).</p><h2>As informações principais do assunto</h2><p>O Grêmio conseguiu escapar do rebaixamento do Campeonato Brasileiro de forma heroica e agora busca o título da Copa do Brasil. Nas semifinais, o time venceu o Atlético-MG nas duas partidas.</p><p>O Palmeiras, por sua vez, chega embalado após o título da Libertadores 2026 e segundo lugar do Brasileirão, porém, terá o desgaste físico dos jogadores como ingrediente a mais para a difícil jornada em busca da vitória. O time superou o Vasco na ida e na volta das semifinais.</p><h2>Contexto e informações complementares</h2><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>A partida da final da Copa do Brasil 2026 terá transmissão ao vivo pela Globo (TV aberta), Sportv (TV fechada), geTV (YouTube) e Amazon Prime Video (streaming) .</p><p>O Grêmio pode trazer ao campo Weverton, João Pedro, Balbuena, Wallace e Marlon; Noriega, Danilo Barbosa, Pavón, Villassanti e Amuzu; Carlos Vinícius: Técnico: Renato Gaúcho.</p><p>O Palmeiras deve escalar para esta partida : Carlos Miguel, Murilo, Gustavo Gómez e Barboza; Giay, Lucas Evangelista, Marlon Freitas e Artur (Piquerez); Ramón Sosa e Jhon Arias; Flaco López. Técnico: Abel Ferreira.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/esportes/gremio-palmeiras-copa-brasil-onde-assistir-final/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -159,64 +559,112 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O cantor Marlon Brendon Coelho Couto da Silva, conhecido artisticamente como Poze do Rodo , informou que cancelou um show que realizaria neste sábado (5) em Jaboatão dos Guararapes, na Região Metropolitana de Recife, por riscos à segurança dos envolvidos ."
+            "resposta": "Grêmio e Palmeiras entram em campo neste domingo (6) pela final da Copa do Brasil. O jogo está previsto para começar às 16h (horário de Brasília) no estádio Mané Garrincha, em Brasília (DF)."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Não há detalhes sobre o motivo específico que teria levado ao cancelamento, mas a polícia confirmou que investiga supostas ameaças de organizações criminosas contra o artista."
+            "resposta": "O Grêmio conseguiu escapar do rebaixamento do Campeonato Brasileiro de forma heroica e agora busca o título da Copa do Brasil. Nas semifinais, o time venceu o Atlético-MG nas duas partidas."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"Até dava para acontecer o show, mas, por precaução do contratante e do público, que é nosso foco, para não passar nenhum tipo de perigo, estamos cancelando o show\", disse Poze. O artista estava pronto para iniciar o show quando o cancelamento foi confirmado. Veja o pronunciamento:"
+            "resposta": "O Palmeiras, por sua vez, chega embalado após o título da Libertadores 2026 e segundo lugar do Brasileirão, porém, terá o desgaste físico dos jogadores como ingrediente a mais para a difícil jornada em busca da vitória. O time superou o Vasco na ida e na volta das semifinais."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A SDS (Secretaria Defesa Social) informou, em nota, que o policiamento foi reforçado na região e que manteve um esquema de segurança até a total dispersão do público."
+            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A Polícia Civil também investiga , por meio da Delegacia de Piedade, com apoio da Diretoria de Inteligência, \"ações criminosas\" e \"tentativas de intimidação\" que comprometeram a realização do evento."
+            "resposta": "A partida da final da Copa do Brasil 2026 terá transmissão ao vivo pela Globo (TV aberta), Sportv (TV fechada), geTV (YouTube) e Amazon Prime Video (streaming) ."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-3.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/thumb-gremio-x-palmeiras.jpg?fit=1100%2C700&quality=70&strip=all",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-onde-assistir-a-final-da-copa-do-brasil.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "ebbb456345120f49",
-      "titulo": "Loteria Federal: confira o resultado do concurso 6123-9 sorteado neste domingo (6)",
-      "categoria": "Tecnologia",
+      "id": "8a8d243aff85c6f2",
+      "titulo": "Grêmio x Palmeiras: Geromel e Evair levarão taça da Copa do Brasil ao campo",
+      "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/consumo/loteria-federal-confira-o-resultado-do-concurso-06123-9/",
-      "dataFonte": "2026-12-06T14:49:10.000Z",
-      "resumoFonte": "Imagem ilustrativa de bilhetes da Loteria Federal, inspirada nos modelos físicos comercializados pela Caixa. Os números, valores e demais informações exibidos não correspondem ao resultado do concurso. \" data-image-caption=\" Bilhetes da Loteria Federal; números e valores exibidos são meramente ilustrativos.. Imagem gerada com uso de IA \"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/loteria-federal-01.jpg",
-      "descobertaEm": "2026-12-06T15:19:25.447Z"
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/gremio-x-palmeiras-geromel-e-evair-levarao-taca-da-copa-do-brasil-ao-campo",
+      "dataFonte": "2026-12-06T15:34:32.000Z",
+      "resumoFonte": "Grêmio e Palmeiras se enfrentam na Arena Mané Garrincha, em Brasília, pelo título da Copa do Brasil de 2026",
+      "imagem": "https://i.metroimg.com/6h_cB4-GiTKy0CFyqq6dzDGQhU5jsGwFuFEUKp-rhEY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/evair-geromel-gremio-palmeiras.jpg",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
+      "reportagem": {
+        "titulo": "Grêmio x Palmeiras: Geromel e Evair levarão taça da Copa do Brasil ao campo",
+        "slug": "gremio-x-palmeiras-geromel-e-evair-levarao-taca-da-copa-do-brasil-ao-campo",
+        "categoria": "Esporte",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-geromel-e-evair-levarao-taca-da-copa-do-brasil-ao-campo.jpg",
+        "resumo": "Grêmio e Palmeiras se enfrentam na Arena Mané Garrincha, em Brasília, pelo título da Copa do Brasil de 2026",
+        "conteudo": "<p>Ídolos de Grêmio e Palmeiras , Pedro Geromel e Evair serão os responsáveis por levar a taça da Copa do Brasil ao gramado da Arena Mané Garrincha.</p><h2>As informações principais do assunto</h2><p>As equipes se enfrentam neste domingo (6/12), às 16h, pelo último título nacional em jogo na temporada. O duelo é uma realização Metrópoles Sports .</p><p>Os torcedores já podem fazer o reconhecimento facial por meio deste link , procedimento necessário para realizar a compra no site da Bilheteria Digital .</p><p>A Confederação Brasileira de Futebol (CBF) anunciou que Pedro Geromel e Evair foram os escolhidos para carregar a taça da Copa do Brasil ao campo de jogo neste domingo.</p><h2>Contexto e informações complementares</h2><p>Geromel vestiu a camisa do Grêmio entre 2014 e 2025, quando encerrou a carreira. Pelo Imortal, o ex-zagueiro venceu a Copa do Brasil de 2016. Além disso, foi campeão da Copa Libertadores no ano seguinte, em 2017 .</p><p>Já Evair possui duas passagens pelo Palmeiras. Entre 1991 e 1994, quando foi bicampeão do Brasileirão, e entre 1999 e 2000, quando foi campeão da Copa Libertadores .</p><p>Estádio Mané Garrincha será o palco da final da Copa do Brasil</p><p>Palmeiras busca a dobradinha de Libertadores e Copa do Brasil</p><p>Cerimônia da taça: Pedro Geromel e Evair levarão o troféu da Copa do Brasil ao gramado da Arena Mané Garrincha; Duelo decisivo: Grêmio e Palmeiras disputam o título da competição em confronto realizado pelo Metrópoles Sports; Trajetória das equipes: o Palmeiras eliminou o Vasco nas semifinais, enquanto o Grêmio garantiu vaga após superar o Atlético-MG.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/gremio-x-palmeiras-geromel-e-evair-levarao-taca-da-copa-do-brasil-ao-campo",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Ídolos de Grêmio e Palmeiras , Pedro Geromel e Evair serão os responsáveis por levar a taça da Copa do Brasil ao gramado da Arena Mané Garrincha. As equipes se enfrentam neste domingo (6/12), às 16h, pelo último título nacional em jogo na temporada. O duelo é uma realização Metrópoles Sports ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os torcedores já podem fazer o reconhecimento facial por meio deste link , procedimento necessário para realizar a compra no site da Bilheteria Digital ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A Confederação Brasileira de Futebol (CBF) anunciou que Pedro Geromel e Evair foram os escolhidos para carregar a taça da Copa do Brasil ao campo de jogo neste domingo."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Geromel vestiu a camisa do Grêmio entre 2014 e 2025, quando encerrou a carreira. Pelo Imortal, o ex-zagueiro venceu a Copa do Brasil de 2016. Além disso, foi campeão da Copa Libertadores no ano seguinte, em 2017 ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Já Evair possui duas passagens pelo Palmeiras. Entre 1991 e 1994, quando foi bicampeão do Brasileirão, e entre 1999 e 2000, quando foi campeão da Copa Libertadores ."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/6h_cB4-GiTKy0CFyqq6dzDGQhU5jsGwFuFEUKp-rhEY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/evair-geromel-gremio-palmeiras.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-geromel-e-evair-levarao-taca-da-copa-do-brasil-ao-campo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "b7c08d7379e8f051",
-      "titulo": "Entenda o que pode mudar se o STF validar a Lei da Dosimetria",
+      "id": "f7ea076cf1cf5094",
+      "titulo": "Gilmar Mendes propõe que plenário julgue ações quando houver ministros impedidos ou suspeitos",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-justica/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria/",
-      "dataFonte": "2026-12-06T15:15:31.000Z",
-      "resumoFonte": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2023/01/Apoiadores-Bolsobaro-Vandalismo-PalacioDoPlanalto-STF-CongressoNacional-362-scaled.jpg",
-      "descobertaEm": "2026-12-06T15:19:25.447Z",
+      "fonteNome": "CBN - Política",
+      "urlFonte": "https://cbn.globo.com/politica/noticia/2026/12/06/gilmar-mendes-propoe-mudanca-no-regimento-do-stf-para-levar-acoes-ao-plenario.ghtml",
+      "dataFonte": "2026-12-06T15:37:39.702Z",
+      "resumoFonte": "O ministro apresentou uma proposta para mudar o regimento interno do Supremo Tribunal Federal (STF)",
+      "imagem": "https://s2-cbn.glbimg.com/57X29FTnokxsx-MXFCC2HHJH1Us=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/2/k/xuVflCTxA4WpBTrRvRUw/55530341958-dd7fa370e0-k.jpg",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
       "reportagem": {
-        "titulo": "Entenda o que pode mudar se o STF validar a Lei da Dosimetria",
-        "slug": "entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria",
+        "titulo": "Gilmar Mendes propõe que plenário julgue ações quando houver ministros impedidos ou suspeitos",
+        "slug": "gilmar-mendes-propoe-que-plenario-julgue-acoes-quando-houver-ministros-impedidos-ou-suspei",
         "categoria": "Justiça",
         "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria.jpg",
-        "resumo": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro.",
-        "conteudo": "<p>STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro</p><h2>O contexto da decisão judicial</h2><p>O Supremo Tribunal Federal alcançou neste domingo (6.dez.2026) 6 votos para manter a validade da Lei da Dosimetria (lei 15.402 de 2026 ), que altera regras de cálculo e execução de penas.</p><p>A norma pode beneficiar o ex-presidente Jair Bolsonaro (PL) e condenados pelos atos de 8 de Janeiro (8.jan.2023) e pela tentativa de golpe de Estado, mas a eventual redução das condenações depende da aplicação das novas regras a cada caso.</p><p>O ministro Flávio Dino acompanhou o relator, Alexandre de Moraes , e votou pela constitucionalidade da Lei da Dosimetria.</p><h2>Detalhes e consequências do caso</h2><p>Segundo Dino, não há dados suficientes para afirmar que a redução das penas prejudica a proteção das instituições democráticas.</p><p>O ministro, porém, afirmou que o STF poderá reavaliar a norma conforme seus efeitos práticos e defendeu que o Congresso corrija eventuais falhas técnicas no texto.</p><p>Também acompanharam o relator os ministros Kassio Nunes Marques , Dias Toffoli , Gilmar Mendes e Cristiano Zanin , que votaram na 6ª feira (4.dez.2026).</p><p>Faltam votar 4 ministros no plenário virtual. O julgamento das 4 ações contra a norma segue até 3ª feira (15.dez.2026), mas pode ser interrompido caso algum ministro faça pedido de vista (mais tempo para analisar o processo) ou pedido de destaque (que leva o caso ao plenário físico e reinicia a votação).</p><p>Em seu voto, Moraes considerou constitucional toda a lei aprovada pelo Congresso Nacional.</p><p>O ministro argumentou que os congressistas têm legitimidade para definir critérios de combinação de penas (concurso de crimes) e prazos de progressão de regime, sem extinguir delitos nem conceder perdão.</p><p>“A nova legislação não afastou a responsabilidade por qualquer dos crimes, nem tampouco diminuiu a pena de qualquer deles; mas sim, estabeleceu nova regra de concurso de crimes para efeito do cômputo final da pena” , escreveu o relator.</p><p>Moraes escreveu que seria inconstitucional conceder anistia ou indulto aos condenados por tentativa de golpe de Estado e que o abatimento das penas não é automático.</p><p>As defesas precisarão pedir a revisão à Justiça, e caberá ao juiz responsável pela execução penal –o próprio Moraes nos processos do 8 de Janeiro que tramitam no STF– analisar a conduta individual de cada condenado.</p><p>Sancionada depois da derrubada de veto presidencial, a Lei da Dosimetria modificou o Código Penal e a Lei de Execução Penal em 4 pontos principais, mas não apaga condenações nem liberta presos automaticamente:</p><p>Jair Bolsonaro, que iniciou o cumprimento da pena em regime fechado em novembro de 2025 e está em prisão domiciliar humanitária desde março de 2026, foi condenado originalmente a 27 anos e 3 meses.</p><p>Simulações baseadas na Lei da Dosimetria mostram o impacto estimado para os 8 condenados do chamado núcleo 1 da tentativa de golpe (ação penal 2.668 ), que inclui ex-ministros, militares de alta patente e o ex-diretor da Abin (Agência Brasileira de Inteligência) Alexandre Ramagem (PL-RJ), que fugiu para os Estados Unidos em setembro de 2025, foi detido e solto pelo ICE (Serviço de Imigração e Alfândega norte-americano) em abril de 2026 e aguarda análise de pedido de extradição.</p><p>Todas as projeções dependem de decisões individuais do STF e são estimativas. Os cálculos consideram fatores como a interpretação das frações legais, a detração –desconto do tempo de prisão provisória cumprido antes da sentença– e a remição –abatimento de dias por trabalho ou estudo homologados.</p><p>A tramitação da Lei da Dosimetria começou no fim de 2025 e envolveu veto presidencial, derrubada pelo Legislativo e suspensão cautelar antes do julgamento no Supremo:</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-justica/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/gilmar-mendes-propoe-que-plenario-julgue-acoes-quando-houver-ministros-impedidos-ou-suspei.jpg",
+        "resumo": "O ministro apresentou uma proposta para mudar o regimento interno do Supremo Tribunal Federal (STF)",
+        "conteudo": "<p>Gilmar Mendes propõe que plenário julgue ações quando houver ministros impedidos ou suspeitos</p><h2>O contexto da decisão judicial</h2><p>O ministro Gilmar Mendes apresentou uma proposta para mudar o regimento interno do Supremo Tribunal Federal (STF) e levar ao plenário investigações e ações penais quando dois ou mais ministros de uma turma forem impedidos ou considerados suspeitos.</p><p>Neste momento, quatro ministros do STF são citados em relatórios da Polícia Federal que apontam um suposto envolvimento com o ex-banqueiro Daniel Vorcaro, no caso Master.</p><p>Na Segunda Turma do Supremo, três ministros são mencionados nesses relatórios: Dias Toffoli, Kassio Nunes Marques e André Mendonça.</p><h2>Detalhes e consequências do caso</h2><p>Hoje, cada uma das duas turmas do STF tem cinco integrantes e pode funcionar com pelo menos três. Na justificativa, Gilmar Mendes afirma que, com a turma reduzida a três julgadores, apenas dois dos 11 ministros do Supremo bastam para definir uma condenação criminal.</p><p>Segundo ele, esse cenário também impede a defesa de apresentar o recurso que leva o caso ao plenário, porque o tribunal exige ao menos dois votos pela absolvição para aceitá-lo.</p><p>Pela proposta, quando houver dois ou mais afastamentos por impedimento ou suspeição, o relator deverá enviar o processo ao plenário por conta própria ou a pedido da Procuradoria-Geral da República, do investigado ou do réu, sem possibilidade de recurso contra essa transferência.</p><p>A regra entraria em vigor na data da publicação e valeria também para processos já em andamento, exceto para julgamentos que já tenham começado.</p><p>O texto ainda será analisado pelos demais ministros da Corte.</p><p>Lula diz que começará a anunciar novos ministros nesta semana</p><p>Polícia libera corpos das quatro vítimas de acidente com ônibus na BR-040, em Juiz de Fora</p><p>Atletas africanos vencem provas masculina e feminina da Volta Internacional da Pampulha</p>",
+        "fonteNome": "CBN - Política",
+        "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/06/gilmar-mendes-propoe-mudanca-no-regimento-do-stf-para-levar-acoes-ao-plenario.ghtml",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -231,159 +679,87 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro"
+            "resposta": "Gilmar Mendes propõe que plenário julgue ações quando houver ministros impedidos ou suspeitos"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Supremo Tribunal Federal alcançou neste domingo (6.dez.2026) 6 votos para manter a validade da Lei da Dosimetria (lei 15.402 de 2026 ), que altera regras de cálculo e execução de penas."
+            "resposta": "O ministro Gilmar Mendes apresentou uma proposta para mudar o regimento interno do Supremo Tribunal Federal (STF) e levar ao plenário investigações e ações penais quando dois ou mais ministros de uma turma forem impedidos ou considerados suspeitos."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O ministro Flávio Dino acompanhou o relator, Alexandre de Moraes , e votou pela constitucionalidade da Lei da Dosimetria. Segundo Dino, não há dados suficientes para afirmar que a redução das penas prejudica a proteção das instituições democráticas."
+            "resposta": "Neste momento, quatro ministros do STF são citados em relatórios da Polícia Federal que apontam um suposto envolvimento com o ex-banqueiro Daniel Vorcaro, no caso Master."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Também acompanharam o relator os ministros Kassio Nunes Marques , Dias Toffoli , Gilmar Mendes e Cristiano Zanin , que votaram na 6ª feira (4.dez.2026)."
+            "resposta": "Na Segunda Turma do Supremo, três ministros são mencionados nesses relatórios: Dias Toffoli, Kassio Nunes Marques e André Mendonça."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Faltam votar 4 ministros no plenário virtual. O julgamento das 4 ações contra a norma segue até 3ª feira (15.dez.2026), mas pode ser interrompido caso algum ministro faça pedido de vista (mais tempo para analisar o processo) ou pedido de destaque (que leva o caso ao plenário físico e reinicia a votação)."
+            "resposta": "Hoje, cada uma das duas turmas do STF tem cinco integrantes e pode funcionar com pelo menos três. Na justificativa, Gilmar Mendes afirma que, com a turma reduzida a três julgadores, apenas dois dos 11 ministros do Supremo bastam para definir uma condenação criminal."
           }
         ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/01/Apoiadores-Bolsobaro-Vandalismo-PalacioDoPlanalto-STF-CongressoNacional-362-scaled.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria.jpg",
+        "imagemOriginal": "https://s2-cbn.glbimg.com/57X29FTnokxsx-MXFCC2HHJH1Us=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/2/k/xuVflCTxA4WpBTrRvRUw/55530341958-dd7fa370e0-k.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/gilmar-mendes-propoe-que-plenario-julgue-acoes-quando-houver-ministros-impedidos-ou-suspei.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "189d4de2e4fd4331",
-      "titulo": "Pré-candidatos a prefeito de Cachoeiro iniciam articulações visando 2028 - Século Diário",
-      "categoria": "Política ES",
-      "radar": null,
-      "fonteNome": "Século Diário",
-      "urlFonte": "https://seculodiario.com.br/politica/pre-candidatos-a-prefeito-de-cachoeiro-iniciam-articulacoes-visando-2028/",
-      "dataFonte": "2026-12-06T13:20:00.000Z",
-      "resumoFonte": "Theodorico Ferraço pode tentar se reeleger, mas é pouco provável que seja candidato",
-      "imagem": "https://seculodiario.com.br/wp-content/uploads/2026/09/theodorico-ferraco_leonardo-sa-4.webp",
-      "descobertaEm": "2026-12-06T14:18:56.673Z"
-    },
-    {
-      "id": "58d8e6c1fa7a4c13",
-      "titulo": "Inmet dispara alerta de risco de vento de até 100 km/h e chuva de granizo em SP",
-      "categoria": "Cidades",
+      "id": "715fb71e4ed2ad36",
+      "titulo": "PT chama de ‘retrocesso’ decisão do STF de validar Lei da Dosimetria",
+      "categoria": "Justiça",
       "radar": null,
       "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/brasil/inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp/",
-      "dataFonte": "2026-12-06T12:55:46.000Z",
-      "resumoFonte": "A próxima semana, ainda segundo o CGE, deve começar com o tempo instável, com a possibilidade de pancadas de chuva na segunda (7), e na terça-feira (8)",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/imagem-jvp-97.png?w=1000&h=600&crop=1",
-      "descobertaEm": "2026-12-06T13:18:51.364Z",
+      "urlFonte": "https://jovempan.com.br/politica/pt-chama-de-retrocesso-decisao-do-stf-de-validar-lei-da-dosimetria/",
+      "dataFonte": "2026-12-06T15:29:41.000Z",
+      "resumoFonte": "Em nota assinada pelo presidente nacional do partido, Edinho Silva, sigla reafirmou posição contrária à redução das penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de Janeiro",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/Design-sem-nome-2026-06-18T094649.177.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2026-12-06T16:18:54.511Z",
       "reportagem": {
-        "titulo": "Inmet dispara alerta de risco de vento de até 100 km/h e chuva de granizo em SP",
-        "slug": "inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp",
-        "categoria": "Cidades",
+        "titulo": "PT chama de ‘retrocesso’ decisão do STF de validar Lei da Dosimetria",
+        "slug": "pt-chama-de-retrocesso-decisao-do-stf-de-validar-lei-da-dosimetria",
+        "categoria": "Justiça",
         "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp.jpg",
-        "resumo": "A próxima semana, ainda segundo o CGE, deve começar com o tempo instável, com a possibilidade de pancadas de chuva na segunda (7), e na terça-feira (8)",
-        "conteudo": "<p>O Instituto Nacional de Meteorologia (Inmet) disparou na manhã deste domingo, 6, alerta de risco de chuva com granizo e ventos de até 100 quilômetros por hora na maior parte do Estado de São Paulo, incluindo a capital, no sul de Minas Gerais, no sul do Rio de Janeiro, na altura do Vale do Paraíba, e no norte do Paraná.</p><h2>Dados e informações dos municípios</h2><p>O órgão federal aponta ainda para “risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos”. A chuva prevista é de até 100 milímetros no acumulado do dia. O alerta é válido até o fim deste domingo.</p><p>Conforme o Centro de Gerenciamento de Emergências (CGE) da Prefeitura de São Paulo, o risco maior de temporal na cidade é no fim da tarde.</p><p>A manhã, segundo o órgão, “começou com muita nebulosidade, garoa e termômetros oscilando em torno dos 15,8°C durante a madrugada”.</p><h2>Contexto e diferenças locais</h2><p>A temperatura mais baixa registrada nas estações meteorológicas do município foi de 14,9°C.</p><p>A próxima semana, ainda segundo o CGE, deve começar com o tempo instável, com a possibilidade de pancadas de chuva na segunda, 7, e na terça-feira, 8.</p><p>O Brasil sofre neste ano a influência de um Super El Niño, fenômeno climático ligado ao aquecimento das águas do Oceano Pacífico que aumenta a chance de temporais no Sul e no Sudeste.</p><p>Em contrapartida, o fenômeno agrava a estiagem no Norte e no Nordeste. Um dos piores efeitos dessa seca tem sido a escalada de incêndios na Amazônia, com o espalhamento de nuvens de fumaça em Estados como o Amazonas e o Pará.</p><p>A próxima semana, ainda segundo o CGE, deve começar com o tempo instável, com a possibilidade de pancadas de chuva na segunda (7), e na terça-feira (8)</p><p>Inmet emite alerta laranja de tempestade para 7 estados; veja as cidades</p><p>Inmet emite alerta laranja de tempestade para 6 estados; veja as cidades</p><p>Alerta laranja de tempestade vale das 0h01 às 23h59 de domingo (6/12) para áreas do Paraná, de Santa Catarina, de São Paulo, de Minas Gerais, de Mato Grosso do Sul e do Rio de Janeiro.</p><p>Em crise, Correios negociam compra de 63 mil computadores por R$ 538 milhões</p><p>Deputado José Rocha é localizado após desaparecer durante trilha na Bahia</p><p>Segunda fase da Fuvest 2027 começa neste domingo; veja horários e regras</p><p>Escultura de Picasso é furtada em museu de Juiz de Fora (MG)</p>",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/pt-chama-de-retrocesso-decisao-do-stf-de-validar-lei-da-dosimetria.jpg",
+        "resumo": "Em nota assinada pelo presidente nacional do partido, Edinho Silva, sigla reafirmou posição contrária à redução das penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de Janeiro",
+        "conteudo": "<p>O Partido dos Trabalhadores (PT) classificou neste domingo (6) como um “retrocesso” a formação de maioria no Supremo Tribunal Federal (STF) pela constitucionalidade da Lei da Dosimetria .</p><h2>O contexto da decisão judicial</h2><p>Em nota assinada e divulgada pelo presidente nacional da legenda, Edinho Silva, o partido reafirmou sua posição contrária à legislação, que pode beneficiar o ex-presidente Jair Bolsonaro (PL) e outros condenados pela tentativa de golpe de Estado.</p><p>“A redução das penas dos condenados pela tentativa de golpe de Estado e pelos ataques de 8 de janeiro de 2023 enfraquece a responsabilização de quem atentou contra a democracia”, afirmou o partido.</p><p>O PT é um dos autores das ações diretas de inconstitucionalidade (ADIs) que questionam a legislação no Supremo, por meio da Federação Brasil da Esperança, que reúne também o PCdoB e o PV.</p><h2>Detalhes e consequências do caso</h2><p>A sigla defendeu a responsabilização de todos os envolvidos no planejamento, financiamento e execução da tentativa de golpe.</p><p>Na nota, Edinho Silva também lembrou o plano que previa os assassinatos do presidente Luiz Inácio Lula da Silva (PT), do vice-presidente Geraldo Alckmin (PSB) e do ministro Alexandre de Moraes, então presidente do Tribunal Superior Eleitoral (TSE).</p><p>O Supremo chegou ao placar de 6 a 0 pela constitucionalidade da legislação após o voto do ministro Flávio Dino. Além dele, votaram pela manutenção da norma o relator, Alexandre de Moraes, e os ministros Gilmar Mendes, Dias Toffoli, Cristiano Zanin e Kassio Nunes Marques.</p><p>Apesar de votar pela constitucionalidade, Dino classificou a Lei da Dosimetria como uma norma de “baixa qualidade” científica, apontou falhas técnicas no texto e defendeu que o Congresso Nacional revise a legislação.</p><p>A lei foi promulgada em 8 de maio deste ano, após o Congresso derrubar parte do veto integral de Lula. A norma estabelece critérios mais brandos para o cálculo das penas e a progressão de regime de condenados por crimes contra o Estado Democrático de Direito.</p><p>O julgamento das quatro ações que questionam a legislação teve início na última sexta-feira (4), no plenário virtual, e tem encerramento previsto para 15 de dezembro.</p><p>A formação de maioria não implica a redução imediata das penas, que dependerá da conclusão do julgamento e da análise individual das condenações.</p><p>Em nota assinada pelo presidente nacional do partido, Edinho Silva, sigla reafirmou posição contrária à redução das penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de Janeiro</p><p>STF tem 4 a 0 para manter a Lei da Dosimetria, que pode beneficiar Bolsonaro</p><p>Dino classifica Lei da Dosimetria como norma de ‘baixa qualidade’</p><p>Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma</p><p>PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal</p><p>Flávio Bolsonaro fala em &#39;traíras&#39; e critica direita que nega vínculo com bolsonarismo</p><p>Gilmar Mendes propõe mudança nas regras de julgamentos criminais do STF</p><p>Camilo Santana é escolhido para relatar PEC do ajuste fiscal no Senado</p>",
         "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/brasil/inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp/",
+        "fonteUrl": "https://jovempan.com.br/politica/pt-chama-de-retrocesso-decisao-do-stf-de-validar-lei-da-dosimetria/",
         "fontesAdicionais": [
           {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
           },
           {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Instituto Nacional de Meteorologia (Inmet) disparou na manhã deste domingo, 6, alerta de risco de chuva com granizo e ventos de até 100 quilômetros por hora na maior parte do Estado de São Paulo, incluindo a capital, no sul de Minas Gerais, no sul do Rio de Janeiro, na altura do Vale do Paraíba, e no norte do Paraná."
+            "resposta": "O Partido dos Trabalhadores (PT) classificou neste domingo (6) como um “retrocesso” a formação de maioria no Supremo Tribunal Federal (STF) pela constitucionalidade da Lei da Dosimetria ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O órgão federal aponta ainda para “risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos”. A chuva prevista é de até 100 milímetros no acumulado do dia. O alerta é válido até o fim deste domingo."
+            "resposta": "“A redução das penas dos condenados pela tentativa de golpe de Estado e pelos ataques de 8 de janeiro de 2023 enfraquece a responsabilização de quem atentou contra a democracia”, afirmou o partido."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Conforme o Centro de Gerenciamento de Emergências (CGE) da Prefeitura de São Paulo, o risco maior de temporal na cidade é no fim da tarde. A manhã, segundo o órgão, “começou com muita nebulosidade, garoa e termômetros oscilando em torno dos 15,8°C durante a madrugada”."
+            "resposta": "O PT é um dos autores das ações diretas de inconstitucionalidade (ADIs) que questionam a legislação no Supremo, por meio da Federação Brasil da Esperança, que reúne também o PCdoB e o PV. A sigla defendeu a responsabilização de todos os envolvidos no planejamento, financiamento e execução da tentativa de golpe."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A próxima semana, ainda segundo o CGE, deve começar com o tempo instável, com a possibilidade de pancadas de chuva na segunda, 7, e na terça-feira, 8."
+            "resposta": "Na nota, Edinho Silva também lembrou o plano que previa os assassinatos do presidente Luiz Inácio Lula da Silva (PT), do vice-presidente Geraldo Alckmin (PSB) e do ministro Alexandre de Moraes, então presidente do Tribunal Superior Eleitoral (TSE). “Assassinos não podem ser perdoados”, concluiu."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O Brasil sofre neste ano a influência de um Super El Niño, fenômeno climático ligado ao aquecimento das águas do Oceano Pacífico que aumenta a chance de temporais no Sul e no Sudeste."
+            "resposta": "O Supremo chegou ao placar de 6 a 0 pela constitucionalidade da legislação após o voto do ministro Flávio Dino. Além dele, votaram pela manutenção da norma o relator, Alexandre de Moraes, e os ministros Gilmar Mendes, Dias Toffoli, Cristiano Zanin e Kassio Nunes Marques."
           }
         ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/imagem-jvp-97.png?w=1000&h=600&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e80e48b9fc84e7e2",
-      "titulo": "Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/schalke-04-x-borussia-dortmund-hoje-escalacoes-06-12-2026/",
-      "dataFonte": "2026-12-06T14:05:47.000Z",
-      "resumoFonte": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/schalke-04-x-borussia-dortmund-1575246.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T14:18:56.673Z",
-      "reportagem": {
-        "titulo": "Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações",
-        "slug": "schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes",
-        "categoria": "Esporte",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
-        "resumo": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.",
-        "conteudo": "<p>Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.</p><h2>As informações principais do assunto</h2><p>Dá para assistir a Schalke 04 x Borussia Dortmund ao vivo por Xsports (TV fechada), GOAT (YouTube), SportyNet, CazéTV (YouTube) e OneFootball (streaming).</p><p>Schalke 04 (4-2-3-1): L. Karius; M. Ayhan, N. Katić, H. Kuruçay, Vitalie Becker; S. El-Faouzi, R. Gosens, D. Ljubičić, K. Karaman, A. Aouchiche; M. Sylla. Técnico: M. Muslić.</p><p>São três mudanças em relação ao último jogo, derrota por 8 a 1 para o SC Paderborn 07. Entram Ayhan, Gosens e Sylla. Saem Dina Ebimbe, Adamu e Džeko. A formação é a mesma, 4-2-3-1.</p><h2>Contexto e informações complementares</h2><p>Borussia Dortmund (3-5-2): G. Kobel; W. Anton, N. Schlotterbeck, R. Bensebaïni; Kouakou Joane Gadou, J. Bellingham, J. Veerman, F. Nmecha, M. Beier; Fábio Silva, S. Guirassy. Técnico: N. Kovač.</p><p>São três mudanças em relação ao último jogo, derrota por 5 a 2 para o Eintracht Frankfurt. Entram Kouakou Joane Gadou, Bellingham e Beier. Saem Ryerson, Chukwuemeka e Svensson. A formação passa de 3-1-4-2 para 3-5-2.</p><p>O Schalke 04 está em 16º lugar, com 7 pontos, dentro da zona de rebaixamento. No último compromisso, o time perdeu para o SC Paderborn 07 por 8 a 1. O desempenho recente na competição soma dois empates e três derrotas em cinco partidas.</p><p>O adversário, o Borussia Dortmund, entra em campo como 4º colocado, com 24 pontos, na zona de classificação para a Champions League.</p><p>No jogo anterior, o time perdeu para o Eintracht Frankfurt por 5 a 2, pela Copa da Alemanha. A campanha recente na competição tem três vitórias, um empate e uma derrota nos últimos cinco jogos.</p><p>Veja também o guia completo de Schalke 04 x Borussia Dortmund</p><p>Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias.</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Bayern de Munique x Paderborn 07 hoje: onde assistir ao vivo e escalações</p><p>Schalke 04 x Borussia Dortmund: onde assistir ao vivo, horário e escalações</p><p>Saiba onde assistir, horário e local do jogo pela Bundesliga</p><p>SV Darmstadt 98 x Eintracht Braunschweig: onde assistir ao vivo, horário e escalações</p><p>Wolfsburg x Magdeburg hoje: onde assistir ao vivo e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/schalke-04-x-borussia-dortmund-hoje-escalacoes-06-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Dá para assistir a Schalke 04 x Borussia Dortmund ao vivo por Xsports (TV fechada), GOAT (YouTube), SportyNet, CazéTV (YouTube) e OneFootball (streaming)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Schalke 04 (4-2-3-1): L. Karius; M. Ayhan, N. Katić, H. Kuruçay, Vitalie Becker; S. El-Faouzi, R. Gosens, D. Ljubičić, K. Karaman, A. Aouchiche; M. Sylla. Técnico: M. Muslić."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "São três mudanças em relação ao último jogo, derrota por 8 a 1 para o SC Paderborn 07. Entram Ayhan, Gosens e Sylla. Saem Dina Ebimbe, Adamu e Džeko. A formação é a mesma, 4-2-3-1."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Borussia Dortmund (3-5-2): G. Kobel; W. Anton, N. Schlotterbeck, R. Bensebaïni; Kouakou Joane Gadou, J. Bellingham, J. Veerman, F. Nmecha, M. Beier; Fábio Silva, S. Guirassy. Técnico: N. Kovač."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/schalke-04-x-borussia-dortmund-1575246.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/Design-sem-nome-2026-06-18T094649.177.png?w=1000&h=600&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/pt-chama-de-retrocesso-decisao-do-stf-de-validar-lei-da-dosimetria.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -449,61 +825,145 @@
       }
     },
     {
-      "id": "ef6a8c1881202aed",
-      "titulo": "Resultado da Lotofácil 3847 (6/12): aposta de Vila Velha (ES) leva R$ 1,9 milhão",
-      "categoria": "Economia",
+      "id": "e6ea0fa82b18a8f7",
+      "titulo": "Dino classifica Lei da Dosimetria como norma de ‘baixa qualidade’",
+      "categoria": "Política Nacional",
       "radar": null,
       "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/resultado-da-lotofacil-3847/",
-      "dataFonte": "2026-12-06T14:31:57.000Z",
-      "resumoFonte": "Veja as dezenas sorteadas no concurso 3847 da Lotofácil, de domingo (6/12), e quanto paga cada faixa.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-lotofacil.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T15:19:25.447Z",
+      "urlFonte": "https://jovempan.com.br/politica/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade/",
+      "dataFonte": "2026-12-06T13:51:28.000Z",
+      "resumoFonte": "Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55530238541_3deb6c7ebe_k.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T14:18:56.673Z",
       "reportagem": {
-        "titulo": "Resultado da Lotofácil 3847 (6/12): aposta de Vila Velha (ES) leva R$ 1,9 milhão",
-        "slug": "resultado-da-lotofacil-3847-6-12-aposta-de-vila-velha-es-leva-r-1-9-milhao",
-        "categoria": "Economia",
+        "titulo": "Dino classifica Lei da Dosimetria como norma de ‘baixa qualidade’",
+        "slug": "dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade",
+        "categoria": "Política Nacional",
         "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/resultado-da-lotofacil-3847-6-12-aposta-de-vila-velha-es-leva-r-1-9-milhao.jpg",
-        "resumo": "Veja as dezenas sorteadas no concurso 3847 da Lotofácil, de domingo (6/12), e quanto paga cada faixa.",
-        "conteudo": "<p>A Caixa Econômica Federal divulgou as dezenas do concurso 3847 da Lotofácil, sorteado no domingo (6/12), em São Paulo (SP).</p><h2>Dados e contexto do setor</h2><p>01 – 02 – 05 – 08 – 09 – 11 – 13 – 14 – 15 – 16 – 17 – 18 – 20 – 23 – 24</p><p>Uma aposta acertou a faixa principal (15 acertos) e vai receber R$ 1.862.078,17.</p><p>Os ganhadores da faixa principal: uma aposta feita em Vila Velha (ES).</p><h2>Impactos e informações adicionais</h2><p>O próximo sorteio da Lotofácil, o concurso 3848, será na segunda-feira (7/12), com prêmio estimado em R$ 2 milhões.</p><p>Confira o resultado completo do concurso 3847 e os concursos anteriores na página da Lotofácil da Jovem Pan .</p><p>Veja as dezenas sorteadas no concurso 3847 da Lotofácil, de domingo (6/12), e quanto paga cada faixa.</p><p>Resultado da Quina 7178 (4/12): ninguém acerta e prêmio vai a R$ 4,2 milhões</p><p>Resultado da Lotofácil 3845 (3/12): ninguém acerta e prêmio vai a R$ 5 milhões</p><p>Veja as dezenas sorteadas no concurso 3845 da Lotofácil, de quinta-feira (3/12), e quanto paga cada faixa.</p><p>‘Nós fomos ensinados a pagar boleto’, diz consultor de consórcios</p><p>Mercado vê risco de recessão aumentar com choques atingindo poder de compra</p><p>Resultado da +Milionária 413 (4/12): ninguém acerta e prêmio vai a R$ 123 milhões</p><p>Resultado do Dia de Sorte 1364 (4/12): ninguém acerta e prêmio vai a R$ 2 milhões</p>",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade.jpg",
+        "resumo": "Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma",
+        "conteudo": "<p>O ministro do Supremo Tribunal Federal (STF) Flávio Dino classificou a Lei da Dosimetria como uma norma de “baixa qualidade” científica e apontou uma série de falhas técnicas no texto aprovado pelo Congresso Nacional.</p><h2>O contexto do cenário político</h2><p>Apesar das críticas, o magistrado votou neste domingo (6) pela constitucionalidade da legislação , formando maioria na Corte pela manutenção das regras que podem beneficiar o ex-presidente Jair Bolsonaro (PL) e outros condenados pelos atos de 8 de Janeiro.</p><p>“A norma cientificamente é de baixa qualidade. Isso é fora de dúvida. Mas isso é suficiente para declarar a sua inconstitucionalidade?”, questionou Dino em seu voto de 54 páginas. “A resposta há de ser negativa”, concluiu.</p><p>O ministro afirmou que a legislação é “repleta de falhas científicas e técnicas” e atribuiu parte dos problemas às negociações políticas necessárias para a aprovação de projetos no Legislativo.</p><h2>Informações e repercussões do episódio</h2><p>Ex-deputado federal e ex-senador, Dino disse compreender a dinâmica do Congresso Nacional, mas ressaltou que cabe ao Judiciário apontar eventuais erros na elaboração das leis.</p><p>“Todos os relatores no Senado e na Câmara aprendem que, muitas vezes, ‘texto bom é o texto que passa’, isto é, o debate político pode levar ao sacrifício da melhor técnica em favor da viabilização dos votos necessários ao alcance de determinado fim”, escreveu.</p><p>Dino ponderou, contudo, que o controle de constitucionalidade exercido pelo Supremo não permite que os ministros substituam as escolhas dos parlamentares pelas suas próprias preferências.</p><p>“Não necessariamente uma lei tecnicamente equivocada é inconstitucional, pois o corpo burocrático judicial não pode constituir uma ‘aristocracia’ legitimada a sobrepujar o legislador democrático a cada esquina da vida institucional de uma Nação.”</p><p>Em seu voto, Dino destacou três pontos da Lei da Dosimetria que considera tecnicamente problemáticos:</p><p>O ministro fez ainda um apelo para que o Congresso Nacional revise a legislação. “Exorto, pois, o Parlamento a reexaminar a lei, buscando a melhor técnica, em relação aos pontos avessos à doutrina penal, conforme apontado na fundamentação.”</p><p>Dino também deixou aberta a possibilidade de o Supremo voltar a analisar a constitucionalidade da norma caso, no futuro, seus efeitos demonstrem que o abrandamento das punições compromete a proteção das instituições democráticas.</p><p>Com o voto de Flávio Dino, o Supremo chegou ao placar de 6 a 0 pela manutenção da Lei da Dosimetria. Além do magistrado e do relator, Alexandre de Moraes , votaram pela constitucionalidade da norma Gilmar Mendes, Dias Toffoli, Cristiano Zanin e Kassio Nunes Marques.</p><p>A legislação foi promulgada em 8 de maio deste ano, após o Congresso Nacional derrubar parte do veto integral do presidente Luiz Inácio Lula da Silva (PT). No dia seguinte, Moraes suspendeu a aplicação da lei até que o plenário da Corte analisasse sua constitucionalidade.</p><p>O julgamento das quatro ações que questionam a legislação teve início na última sexta-feira (4) e tem encerramento previsto para 15 de dezembro.</p><p>A formação de maioria não implica a redução imediata das penas, que dependerá da conclusão do julgamento e da análise individual das condenações.</p><p>Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma</p><p>Moraes diz que STF não poderia ter aplicado penas menores aos condenados do 8 de Janeiro</p><p>STF tem 4 a 0 para manter a Lei da Dosimetria, que pode beneficiar Bolsonaro</p><p>Em um voto de 155 páginas, o relator afastou os questionamentos sobre a tramitação da matéria no Congresso</p><p>Gilmar Mendes propõe mudança nas regras de julgamentos criminais do STF</p>",
         "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/economia/resultado-da-lotofacil-3847/",
+        "fonteUrl": "https://jovempan.com.br/politica/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A Caixa Econômica Federal divulgou as dezenas do concurso 3847 da Lotofácil, sorteado no domingo (6/12), em São Paulo (SP)."
+            "resposta": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino classificou a Lei da Dosimetria como uma norma de “baixa qualidade” científica e apontou uma série de falhas técnicas no texto aprovado pelo Congresso Nacional."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "01 – 02 – 05 – 08 – 09 – 11 – 13 – 14 – 15 – 16 – 17 – 18 – 20 – 23 – 24"
+            "resposta": "“A norma cientificamente é de baixa qualidade. Isso é fora de dúvida. Mas isso é suficiente para declarar a sua inconstitucionalidade?”, questionou Dino em seu voto de 54 páginas. “A resposta há de ser negativa”, concluiu."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Uma aposta acertou a faixa principal (15 acertos) e vai receber R$ 1.862.078,17."
+            "resposta": "O ministro afirmou que a legislação é “repleta de falhas científicas e técnicas” e atribuiu parte dos problemas às negociações políticas necessárias para a aprovação de projetos no Legislativo."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Os ganhadores da faixa principal: uma aposta feita em Vila Velha (ES)."
+            "resposta": "“Todos os relatores no Senado e na Câmara aprendem que, muitas vezes, ‘texto bom é o texto que passa’, isto é, o debate político pode levar ao sacrifício da melhor técnica em favor da viabilização dos votos necessários ao alcance de determinado fim”, escreveu."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O próximo sorteio da Lotofácil, o concurso 3848, será na segunda-feira (7/12), com prêmio estimado em R$ 2 milhões."
+            "resposta": "Dino ponderou, contudo, que o controle de constitucionalidade exercido pelo Supremo não permite que os ministros substituam as escolhas dos parlamentares pelas suas próprias preferências."
           }
         ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-lotofacil.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/resultado-da-lotofacil-3847-6-12-aposta-de-vila-velha-es-leva-r-1-9-milhao.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55530238541_3deb6c7ebe_k.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "66f4d7171569b6d6",
+      "titulo": "Resultado da Timemania 2477 (6/12): ninguém acerta e prêmio vai a R$ 33,5 milhões",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/resultado-da-timemania-2477/",
+      "dataFonte": "2026-12-06T15:02:01.000Z",
+      "resumoFonte": "Veja as dezenas e o Time do Coração no concurso 2477 da Timemania, de domingo (6/12), e quanto paga cada faixa.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-timemania.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T15:19:25.447Z"
+    },
+    {
+      "id": "2cda70c9b2777b01",
+      "titulo": "Banco do Japão informou ao governo que planeja elevar juros para 1,5%",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/banco-do-japao-informou-ao-governo-que-planeja-elevar-juros-para-15/",
+      "dataFonte": "2026-12-06T13:45:00.000Z",
+      "resumoFonte": "Sede do BC do Japão em Tóquio 18/03/2024. REUTERS/Kim Kyung-Hoon/File Photo \" data-image-caption=\" Sede do Banco do Japão (BoJ) em Tóquio – 18/03/2024 (Foto: Kim Kyung-Hoon/Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-19T112657Z_1_LYNXMPEK6I0FG_RTROPTP_4_JAPAN-ECONOMY-INFLATION.jpg?fit=1280%2C915&quali…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-19T112657Z_1_LYNXMPEK6I0FG_RTROPTP_4_JAPAN-ECONOMY-INFLATION.jpg",
+      "descobertaEm": "2026-12-06T14:18:56.673Z"
+    },
+    {
+      "id": "e92b67d7e12e308c",
+      "titulo": "Poze do Rodo cancela show em PE após risco de segurança em apresentação",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/pop/musica/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao/",
+      "dataFonte": "2026-12-06T15:07:47.000Z",
+      "resumoFonte": "Artista informou que decisão foi tomada junto ao dono da casa de shows onde o evento ocorreria; polícia investiga supostas ameaças que impediram realização do evento",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-3.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T15:19:25.447Z",
+      "reportagem": {
+        "titulo": "Poze do Rodo cancela show em PE após risco de segurança em apresentação",
+        "slug": "poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao",
+        "categoria": "Cultura",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao.jpg",
+        "resumo": "Artista informou que decisão foi tomada junto ao dono da casa de shows onde o evento ocorreria; polícia investiga supostas ameaças que impediram realização do evento",
+        "conteudo": "<p>O cantor Marlon Brendon Coelho Couto da Silva, conhecido artisticamente como Poze do Rodo , informou que cancelou um show que realizaria neste sábado (5) em Jaboatão dos Guararapes, na Região Metropolitana de Recife, por riscos à segurança dos envolvidos .</p><h2>As informações principais do assunto</h2><p>Não há detalhes sobre o motivo específico que teria levado ao cancelamento, mas a polícia confirmou que investiga supostas ameaças de organizações criminosas contra o artista.</p><p>&quot;Até dava para acontecer o show, mas, por precaução do contratante e do público, que é nosso foco, para não passar nenhum tipo de perigo, estamos cancelando o show&quot;, disse Poze.</p><p>O artista estava pronto para iniciar o show quando o cancelamento foi confirmado. Veja o pronunciamento:</p><h2>Contexto e informações complementares</h2><p>A SDS (Secretaria Defesa Social) informou, em nota, que o policiamento foi reforçado na região e que manteve um esquema de segurança até a total dispersão do público.</p><p>A Polícia Civil também investiga , por meio da Delegacia de Piedade, com apoio da Diretoria de Inteligência, &quot;ações criminosas&quot; e &quot;tentativas de intimidação&quot; que comprometeram a realização do evento.</p><p>A Lounge Music e 18K Produções, responsáveis pelo local do evento, informaram que o cancelamento do evento &quot;Funk na ZS&quot; ocorreu por &quot;motivos de força maior&quot; e &quot;circunstâncias de segurança&quot;.</p><p>Segundo as empresas, a decisão ocorreu priorizando a &quot;preservação da integridade física&quot; do público e das equipes envolvidas na produção.</p><p>Sobre o estorno dos ingressos, elas informaram que ocorrerá a partir da próxima segunda (7), pelos canais oficiais de venda.</p><p>Cantor se pronunciou nas redes sociais informando o cancelamento do show</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/pop/musica/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O cantor Marlon Brendon Coelho Couto da Silva, conhecido artisticamente como Poze do Rodo , informou que cancelou um show que realizaria neste sábado (5) em Jaboatão dos Guararapes, na Região Metropolitana de Recife, por riscos à segurança dos envolvidos ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Não há detalhes sobre o motivo específico que teria levado ao cancelamento, mas a polícia confirmou que investiga supostas ameaças de organizações criminosas contra o artista."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"Até dava para acontecer o show, mas, por precaução do contratante e do público, que é nosso foco, para não passar nenhum tipo de perigo, estamos cancelando o show\", disse Poze. O artista estava pronto para iniciar o show quando o cancelamento foi confirmado. Veja o pronunciamento:"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A SDS (Secretaria Defesa Social) informou, em nota, que o policiamento foi reforçado na região e que manteve um esquema de segurança até a total dispersão do público."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A Polícia Civil também investiga , por meio da Delegacia de Piedade, com apoio da Diretoria de Inteligência, \"ações criminosas\" e \"tentativas de intimidação\" que comprometeram a realização do evento."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-3.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/poze-do-rodo-cancela-show-em-pe-apos-risco-de-seguranca-em-apresentacao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -519,6 +979,126 @@
       "resumoFonte": "Em live com André Janones, um dia após passar por procedimentos médicos em São Paulo, presidente Lula deu orientações sobre exposição ao sol",
       "imagem": "https://i.metroimg.com/Y2kwGN43FqKYh5y4VfoHbHRLWbspmRa9AL1uMSkTjYQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/presidente-luiz-inacio-lula-da-silva.jpg",
       "descobertaEm": "2026-12-06T15:19:25.447Z"
+    },
+    {
+      "id": "e80e48b9fc84e7e2",
+      "titulo": "Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/schalke-04-x-borussia-dortmund-hoje-escalacoes-06-12-2026/",
+      "dataFonte": "2026-12-06T14:05:47.000Z",
+      "resumoFonte": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/schalke-04-x-borussia-dortmund-1575246.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T14:18:56.673Z",
+      "reportagem": {
+        "titulo": "Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações",
+        "slug": "schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes",
+        "categoria": "Esporte",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "resumo": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.",
+        "conteudo": "<p>Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27.</p><h2>As informações principais do assunto</h2><p>Dá para assistir a Schalke 04 x Borussia Dortmund ao vivo por Xsports (TV fechada), GOAT (YouTube), SportyNet, CazéTV (YouTube) e OneFootball (streaming).</p><p>Schalke 04 (4-2-3-1): L. Karius; M. Ayhan, N. Katić, H. Kuruçay, Vitalie Becker; S. El-Faouzi, R. Gosens, D. Ljubičić, K. Karaman, A. Aouchiche; M. Sylla. Técnico: M. Muslić.</p><p>São três mudanças em relação ao último jogo, derrota por 8 a 1 para o SC Paderborn 07. Entram Ayhan, Gosens e Sylla. Saem Dina Ebimbe, Adamu e Džeko. A formação é a mesma, 4-2-3-1.</p><h2>Contexto e informações complementares</h2><p>Borussia Dortmund (3-5-2): G. Kobel; W. Anton, N. Schlotterbeck, R. Bensebaïni; Kouakou Joane Gadou, J. Bellingham, J. Veerman, F. Nmecha, M. Beier; Fábio Silva, S. Guirassy. Técnico: N. Kovač.</p><p>São três mudanças em relação ao último jogo, derrota por 5 a 2 para o Eintracht Frankfurt. Entram Kouakou Joane Gadou, Bellingham e Beier. Saem Ryerson, Chukwuemeka e Svensson. A formação passa de 3-1-4-2 para 3-5-2.</p><p>O Schalke 04 está em 16º lugar, com 7 pontos, dentro da zona de rebaixamento. No último compromisso, o time perdeu para o SC Paderborn 07 por 8 a 1. O desempenho recente na competição soma dois empates e três derrotas em cinco partidas.</p><p>O adversário, o Borussia Dortmund, entra em campo como 4º colocado, com 24 pontos, na zona de classificação para a Champions League.</p><p>No jogo anterior, o time perdeu para o Eintracht Frankfurt por 5 a 2, pela Copa da Alemanha. A campanha recente na competição tem três vitórias, um empate e uma derrota nos últimos cinco jogos.</p><p>Veja também o guia completo de Schalke 04 x Borussia Dortmund</p><p>Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias.</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Bayern de Munique x Paderborn 07 hoje: onde assistir ao vivo e escalações</p><p>Schalke 04 x Borussia Dortmund: onde assistir ao vivo, horário e escalações</p><p>Saiba onde assistir, horário e local do jogo pela Bundesliga</p><p>SV Darmstadt 98 x Eintracht Braunschweig: onde assistir ao vivo, horário e escalações</p><p>Wolfsburg x Magdeburg hoje: onde assistir ao vivo e escalações</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/schalke-04-x-borussia-dortmund-hoje-escalacoes-06-12-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Schalke 04 x Borussia Dortmund começa às 11h30 (de Brasília) neste domingo (6), no VELTINS-Arena, em Gelsenkirchen, pela 12ª rodada do Campeonato Alemão 2026/27."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Dá para assistir a Schalke 04 x Borussia Dortmund ao vivo por Xsports (TV fechada), GOAT (YouTube), SportyNet, CazéTV (YouTube) e OneFootball (streaming)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Schalke 04 (4-2-3-1): L. Karius; M. Ayhan, N. Katić, H. Kuruçay, Vitalie Becker; S. El-Faouzi, R. Gosens, D. Ljubičić, K. Karaman, A. Aouchiche; M. Sylla. Técnico: M. Muslić."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "São três mudanças em relação ao último jogo, derrota por 8 a 1 para o SC Paderborn 07. Entram Ayhan, Gosens e Sylla. Saem Dina Ebimbe, Adamu e Džeko. A formação é a mesma, 4-2-3-1."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Borussia Dortmund (3-5-2): G. Kobel; W. Anton, N. Schlotterbeck, R. Bensebaïni; Kouakou Joane Gadou, J. Bellingham, J. Veerman, F. Nmecha, M. Beier; Fábio Silva, S. Guirassy. Técnico: N. Kovač."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/schalke-04-x-borussia-dortmund-1575246.png?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/schalke-04-x-borussia-dortmund-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b7c08d7379e8f051",
+      "titulo": "Entenda o que pode mudar se o STF validar a Lei da Dosimetria",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria/",
+      "dataFonte": "2026-12-06T15:15:31.000Z",
+      "resumoFonte": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2023/01/Apoiadores-Bolsobaro-Vandalismo-PalacioDoPlanalto-STF-CongressoNacional-362-scaled.jpg",
+      "descobertaEm": "2026-12-06T15:19:25.447Z",
+      "reportagem": {
+        "titulo": "Entenda o que pode mudar se o STF validar a Lei da Dosimetria",
+        "slug": "entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria",
+        "categoria": "Justiça",
+        "data": "2026-12-06",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria.jpg",
+        "resumo": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro.",
+        "conteudo": "<p>STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro</p><h2>O contexto da decisão judicial</h2><p>O Supremo Tribunal Federal alcançou neste domingo (6.dez.2026) 6 votos para manter a validade da Lei da Dosimetria (lei 15.402 de 2026 ), que altera regras de cálculo e execução de penas.</p><p>A norma pode beneficiar o ex-presidente Jair Bolsonaro (PL) e condenados pelos atos de 8 de Janeiro (8.jan.2023) e pela tentativa de golpe de Estado, mas a eventual redução das condenações depende da aplicação das novas regras a cada caso.</p><p>O ministro Flávio Dino acompanhou o relator, Alexandre de Moraes , e votou pela constitucionalidade da Lei da Dosimetria.</p><h2>Detalhes e consequências do caso</h2><p>Segundo Dino, não há dados suficientes para afirmar que a redução das penas prejudica a proteção das instituições democráticas.</p><p>O ministro, porém, afirmou que o STF poderá reavaliar a norma conforme seus efeitos práticos e defendeu que o Congresso corrija eventuais falhas técnicas no texto.</p><p>Também acompanharam o relator os ministros Kassio Nunes Marques , Dias Toffoli , Gilmar Mendes e Cristiano Zanin , que votaram na 6ª feira (4.dez.2026).</p><p>Faltam votar 4 ministros no plenário virtual. O julgamento das 4 ações contra a norma segue até 3ª feira (15.dez.2026), mas pode ser interrompido caso algum ministro faça pedido de vista (mais tempo para analisar o processo) ou pedido de destaque (que leva o caso ao plenário físico e reinicia a votação).</p><p>Em seu voto, Moraes considerou constitucional toda a lei aprovada pelo Congresso Nacional.</p><p>O ministro argumentou que os congressistas têm legitimidade para definir critérios de combinação de penas (concurso de crimes) e prazos de progressão de regime, sem extinguir delitos nem conceder perdão.</p><p>“A nova legislação não afastou a responsabilidade por qualquer dos crimes, nem tampouco diminuiu a pena de qualquer deles; mas sim, estabeleceu nova regra de concurso de crimes para efeito do cômputo final da pena” , escreveu o relator.</p><p>Moraes escreveu que seria inconstitucional conceder anistia ou indulto aos condenados por tentativa de golpe de Estado e que o abatimento das penas não é automático.</p><p>As defesas precisarão pedir a revisão à Justiça, e caberá ao juiz responsável pela execução penal –o próprio Moraes nos processos do 8 de Janeiro que tramitam no STF– analisar a conduta individual de cada condenado.</p><p>Sancionada depois da derrubada de veto presidencial, a Lei da Dosimetria modificou o Código Penal e a Lei de Execução Penal em 4 pontos principais, mas não apaga condenações nem liberta presos automaticamente:</p><p>Jair Bolsonaro, que iniciou o cumprimento da pena em regime fechado em novembro de 2025 e está em prisão domiciliar humanitária desde março de 2026, foi condenado originalmente a 27 anos e 3 meses.</p><p>Simulações baseadas na Lei da Dosimetria mostram o impacto estimado para os 8 condenados do chamado núcleo 1 da tentativa de golpe (ação penal 2.668 ), que inclui ex-ministros, militares de alta patente e o ex-diretor da Abin (Agência Brasileira de Inteligência) Alexandre Ramagem (PL-RJ), que fugiu para os Estados Unidos em setembro de 2025, foi detido e solto pelo ICE (Serviço de Imigração e Alfândega norte-americano) em abril de 2026 e aguarda análise de pedido de extradição.</p><p>Todas as projeções dependem de decisões individuais do STF e são estimativas. Os cálculos consideram fatores como a interpretação das frações legais, a detração –desconto do tempo de prisão provisória cumprido antes da sentença– e a remição –abatimento de dias por trabalho ou estudo homologados.</p><p>A tramitação da Lei da Dosimetria começou no fim de 2025 e envolveu veto presidencial, derrubada pelo Legislativo e suspensão cautelar antes do julgamento no Supremo:</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "STF tem 5 votos pela constitucionalidade da lei que reduz pena de Bolsonaro; redução das penas depende de análise individual dos envolvidos no 8 de Janeiro"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Supremo Tribunal Federal alcançou neste domingo (6.dez.2026) 6 votos para manter a validade da Lei da Dosimetria (lei 15.402 de 2026 ), que altera regras de cálculo e execução de penas."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O ministro Flávio Dino acompanhou o relator, Alexandre de Moraes , e votou pela constitucionalidade da Lei da Dosimetria. Segundo Dino, não há dados suficientes para afirmar que a redução das penas prejudica a proteção das instituições democráticas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Também acompanharam o relator os ministros Kassio Nunes Marques , Dias Toffoli , Gilmar Mendes e Cristiano Zanin , que votaram na 6ª feira (4.dez.2026)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Faltam votar 4 ministros no plenário virtual. O julgamento das 4 ações contra a norma segue até 3ª feira (15.dez.2026), mas pode ser interrompido caso algum ministro faça pedido de vista (mais tempo para analisar o processo) ou pedido de destaque (que leva o caso ao plenário físico e reinicia a votação)."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/01/Apoiadores-Bolsobaro-Vandalismo-PalacioDoPlanalto-STF-CongressoNacional-362-scaled.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/entenda-o-que-pode-mudar-se-o-stf-validar-a-lei-da-dosimetria.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "ff532301d8dd9949",
@@ -761,234 +1341,6 @@
       }
     },
     {
-      "id": "7ee540c7cf9a882a",
-      "titulo": "Homicídio em Nova Almeida: homem de 26 anos é morto",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homicidio-nova-almeida-praca/",
-      "dataFonte": "2026-12-06T13:02:22.000Z",
-      "resumoFonte": "Homicídio em Nova Almeida deixa homem de 26 anos morto a tiros em praça; suspeito com tatuagens pelo corpo foi detido após buscas na região.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/10/Vila-Velha-registra-novos-tiroteios-e-homem-e-bale0026849400202507191028-2.jpg",
-      "descobertaEm": "2026-12-06T13:18:51.364Z"
-    },
-    {
-      "id": "e6ea0fa82b18a8f7",
-      "titulo": "Dino classifica Lei da Dosimetria como norma de ‘baixa qualidade’",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/politica/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade/",
-      "dataFonte": "2026-12-06T13:51:28.000Z",
-      "resumoFonte": "Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55530238541_3deb6c7ebe_k.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T14:18:56.673Z",
-      "reportagem": {
-        "titulo": "Dino classifica Lei da Dosimetria como norma de ‘baixa qualidade’",
-        "slug": "dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade",
-        "categoria": "Política Nacional",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade.jpg",
-        "resumo": "Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma",
-        "conteudo": "<p>O ministro do Supremo Tribunal Federal (STF) Flávio Dino classificou a Lei da Dosimetria como uma norma de “baixa qualidade” científica e apontou uma série de falhas técnicas no texto aprovado pelo Congresso Nacional.</p><h2>O contexto do cenário político</h2><p>Apesar das críticas, o magistrado votou neste domingo (6) pela constitucionalidade da legislação , formando maioria na Corte pela manutenção das regras que podem beneficiar o ex-presidente Jair Bolsonaro (PL) e outros condenados pelos atos de 8 de Janeiro.</p><p>“A norma cientificamente é de baixa qualidade. Isso é fora de dúvida. Mas isso é suficiente para declarar a sua inconstitucionalidade?”, questionou Dino em seu voto de 54 páginas. “A resposta há de ser negativa”, concluiu.</p><p>O ministro afirmou que a legislação é “repleta de falhas científicas e técnicas” e atribuiu parte dos problemas às negociações políticas necessárias para a aprovação de projetos no Legislativo.</p><h2>Informações e repercussões do episódio</h2><p>Ex-deputado federal e ex-senador, Dino disse compreender a dinâmica do Congresso Nacional, mas ressaltou que cabe ao Judiciário apontar eventuais erros na elaboração das leis.</p><p>“Todos os relatores no Senado e na Câmara aprendem que, muitas vezes, ‘texto bom é o texto que passa’, isto é, o debate político pode levar ao sacrifício da melhor técnica em favor da viabilização dos votos necessários ao alcance de determinado fim”, escreveu.</p><p>Dino ponderou, contudo, que o controle de constitucionalidade exercido pelo Supremo não permite que os ministros substituam as escolhas dos parlamentares pelas suas próprias preferências.</p><p>“Não necessariamente uma lei tecnicamente equivocada é inconstitucional, pois o corpo burocrático judicial não pode constituir uma ‘aristocracia’ legitimada a sobrepujar o legislador democrático a cada esquina da vida institucional de uma Nação.”</p><p>Em seu voto, Dino destacou três pontos da Lei da Dosimetria que considera tecnicamente problemáticos:</p><p>O ministro fez ainda um apelo para que o Congresso Nacional revise a legislação. “Exorto, pois, o Parlamento a reexaminar a lei, buscando a melhor técnica, em relação aos pontos avessos à doutrina penal, conforme apontado na fundamentação.”</p><p>Dino também deixou aberta a possibilidade de o Supremo voltar a analisar a constitucionalidade da norma caso, no futuro, seus efeitos demonstrem que o abrandamento das punições compromete a proteção das instituições democráticas.</p><p>Com o voto de Flávio Dino, o Supremo chegou ao placar de 6 a 0 pela manutenção da Lei da Dosimetria. Além do magistrado e do relator, Alexandre de Moraes , votaram pela constitucionalidade da norma Gilmar Mendes, Dias Toffoli, Cristiano Zanin e Kassio Nunes Marques.</p><p>A legislação foi promulgada em 8 de maio deste ano, após o Congresso Nacional derrubar parte do veto integral do presidente Luiz Inácio Lula da Silva (PT). No dia seguinte, Moraes suspendeu a aplicação da lei até que o plenário da Corte analisasse sua constitucionalidade.</p><p>O julgamento das quatro ações que questionam a legislação teve início na última sexta-feira (4) e tem encerramento previsto para 15 de dezembro.</p><p>A formação de maioria não implica a redução imediata das penas, que dependerá da conclusão do julgamento e da análise individual das condenações.</p><p>Apesar de votar pela constitucionalidade da legislação, ministro apontou falhas técnicas no texto aprovado pelo Congresso Nacional e defendeu que parlamentares revisem a norma</p><p>Moraes diz que STF não poderia ter aplicado penas menores aos condenados do 8 de Janeiro</p><p>STF tem 4 a 0 para manter a Lei da Dosimetria, que pode beneficiar Bolsonaro</p><p>Em um voto de 155 páginas, o relator afastou os questionamentos sobre a tramitação da matéria no Congresso</p><p>Gilmar Mendes propõe mudança nas regras de julgamentos criminais do STF</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/politica/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino classificou a Lei da Dosimetria como uma norma de “baixa qualidade” científica e apontou uma série de falhas técnicas no texto aprovado pelo Congresso Nacional."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“A norma cientificamente é de baixa qualidade. Isso é fora de dúvida. Mas isso é suficiente para declarar a sua inconstitucionalidade?”, questionou Dino em seu voto de 54 páginas. “A resposta há de ser negativa”, concluiu."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O ministro afirmou que a legislação é “repleta de falhas científicas e técnicas” e atribuiu parte dos problemas às negociações políticas necessárias para a aprovação de projetos no Legislativo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Todos os relatores no Senado e na Câmara aprendem que, muitas vezes, ‘texto bom é o texto que passa’, isto é, o debate político pode levar ao sacrifício da melhor técnica em favor da viabilização dos votos necessários ao alcance de determinado fim”, escreveu."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Dino ponderou, contudo, que o controle de constitucionalidade exercido pelo Supremo não permite que os ministros substituam as escolhas dos parlamentares pelas suas próprias preferências."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55530238541_3deb6c7ebe_k.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/dino-classifica-lei-da-dosimetria-como-norma-de-baixa-qualidade.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fb7a1759ea7ce803",
-      "titulo": "Auditores fiscais enviam lista tríplice a Lula para comando da Receita Federal",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/auditores-fiscais-enviam-lista-triplice-a-lula-para-comando-da-receita-federal/",
-      "dataFonte": "2026-12-06T13:01:54.000Z",
-      "resumoFonte": "Indicação não é obrigatória para o Planalto, mas busca reforçar critérios técnicos e independência operacional na chefia do órgão",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/09/35492010245_8eb1f66038_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-06T13:18:51.364Z"
-    },
-    {
-      "id": "2cda70c9b2777b01",
-      "titulo": "Banco do Japão informou ao governo que planeja elevar juros para 1,5%",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/banco-do-japao-informou-ao-governo-que-planeja-elevar-juros-para-15/",
-      "dataFonte": "2026-12-06T13:45:00.000Z",
-      "resumoFonte": "Sede do BC do Japão em Tóquio 18/03/2024. REUTERS/Kim Kyung-Hoon/File Photo \" data-image-caption=\" Sede do Banco do Japão (BoJ) em Tóquio – 18/03/2024 (Foto: Kim Kyung-Hoon/Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-19T112657Z_1_LYNXMPEK6I0FG_RTROPTP_4_JAPAN-ECONOMY-INFLATION.jpg?fit=1280%2C915&quali…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-19T112657Z_1_LYNXMPEK6I0FG_RTROPTP_4_JAPAN-ECONOMY-INFLATION.jpg",
-      "descobertaEm": "2026-12-06T14:18:56.673Z"
-    },
-    {
-      "id": "bcb0cb76c60c947b",
-      "titulo": "Inmet alerta para tempestade e vento de até 100 km/h em SP neste domingo",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/sao-paulo/inmet-alerta-para-tempestade-e-vento-de-ate-100-km-h-em-sp-neste-domingo",
-      "dataFonte": "2026-12-06T12:32:51.000Z",
-      "resumoFonte": "Alerta laranja abrange quase todo o estado de SP. Na capital, domingo (6/12) deve ser de chuva e temperaturas baixas para a época do ano",
-      "imagem": "https://i.metroimg.com/b9gVtKPEspZpJeWHTks9_xTcoZQetqhP2_iMztnW3vc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/design-sem-nome-2026-10-09t174737-584.png",
-      "descobertaEm": "2026-12-06T13:18:51.364Z"
-    },
-    {
-      "id": "54a043b9617cf588",
-      "titulo": "Grêmio x Palmeiras: Veja 5 bares para assistir à final da Copa do Brasil",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/consumo/bares-assistir-final-copa-brasil/",
-      "dataFonte": "2026-12-06T13:00:00.000Z",
-      "resumoFonte": "Foto: Magnific \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/18338.jpg?fit=1000%2C667&quality=70&strip=all\" />Há uma série de bares e restaurantes que transmitem a partida, junto de muita comida, bebida e celebração The post Grêmio x Palmeiras: Veja 5 bares para assistir à final da Copa do Brasil appeared first on…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/18338.jpg?fit=1000%2C667&quality=70&strip=all",
-      "descobertaEm": "2026-12-06T13:18:51.364Z",
-      "reportagem": {
-        "titulo": "Grêmio x Palmeiras: Veja 5 bares para assistir à final da Copa do Brasil",
-        "slug": "gremio-x-palmeiras-veja-5-bares-para-assistir-a-final-da-copa-do-brasil",
-        "categoria": "Esporte",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-veja-5-bares-para-assistir-a-final-da-copa-do-brasil.jpg",
-        "resumo": "Onde assistir à final da Copa do Brasil em SP? Veja uma seleção de bares.",
-        "conteudo": "<p>A final da Copa do Brasil está marcada para este domingo (6), em que Grêmio e Palmeiras disputam a partir das 16h (horário de Brasília) no estádio Mané Garrincha, em Brasília (DF).</p><h2>As informações principais do assunto</h2><p>Para quem deseja assistir à finalização dos campeonatos nacionais de 2026, há uma série de bares e restaurantes que transmitem a partida, junto de muita comida, bebida e celebração.</p><p>O Palmeiras tenta seu quinto título da Copa do Brasil, enquanto o Grêmio busca o sexto. O jogo ainda remonta à final de seis anos atrás.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><h2>Contexto e informações complementares</h2><p>A partida da final da Copa do Brasil 2026 terá transmissão ao vivo pela Globo (TV aberta), Sportv (TV fechada), geTV (YouTube) e Amazon Prime Video (streaming) .</p><p>O “bar de todas as Copas” exibe a final em duas unidades. Na casa da Vila Madalena, serão dois telões e cinco televisores.</p><p>Já a unidade da Casa Verde possui um telão principal e cinco TVs. Vale lembrar que as duas oferecem samba ao vivo ao longo do dia.</p><p>A icônica esquina entre a Avenida Ipiranga e São João, no centro da capital paulista, também promete agito.</p><p>O Bar Brahma do centro possui telões pelos três salões e ainda conta com um repertório musical diferente em cada espaço.</p><p>As unidades do Bar do Juarez garantem uma série de telões que passam as transmissões de jogos ao longo da temporada.</p><p>Com comida boa, drinks diferentes e cerveja gelada, a comemoração fica completa.</p><p>O espaço na Vila Madalena se tornou um dos mais visitados dos finais de semana.</p><p>Na badalada rua Joaquim Távora, na Vila Mariana, o bar possui televisões e um grande telão para a transmissão de jogos.</p><p>Tem ainda música e vários petiscos em um espaço amplo.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/consumo/bares-assistir-final-copa-brasil/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A final da Copa do Brasil está marcada para este domingo (6), em que Grêmio e Palmeiras disputam a partir das 16h (horário de Brasília) no estádio Mané Garrincha, em Brasília (DF)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Para quem deseja assistir à finalização dos campeonatos nacionais de 2026, há uma série de bares e restaurantes que transmitem a partida, junto de muita comida, bebida e celebração."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Palmeiras tenta seu quinto título da Copa do Brasil, enquanto o Grêmio busca o sexto. O jogo ainda remonta à final de seis anos atrás."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A partida da final da Copa do Brasil 2026 terá transmissão ao vivo pela Globo (TV aberta), Sportv (TV fechada), geTV (YouTube) e Amazon Prime Video (streaming) ."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/18338.jpg?fit=1000%2C667&quality=70&strip=all",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/gremio-x-palmeiras-veja-5-bares-para-assistir-a-final-da-copa-do-brasil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ec00715e11d95366",
-      "titulo": "SV Darmstadt 98 x Eintracht Braunschweig: onde assistir ao vivo, horário e escalações",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/sv-darmstadt-98-x-eintracht-braunschweig-onde-assistir-06-12-2026/",
-      "dataFonte": "2026-12-06T12:31:02.000Z",
-      "resumoFonte": "No último jogo, o SV Darmstadt 98 venceu o Borussia Mönchengladbach e o Eintracht Braunschweig empatou com o VfL Wolfsburg",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/sv-darmstadt-98-x-eintracht-braunschweig-1576253.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T13:18:51.364Z",
-      "reportagem": {
-        "titulo": "SV Darmstadt 98 x Eintracht Braunschweig: onde assistir ao vivo, horário e escalações",
-        "slug": "sv-darmstadt-98-x-eintracht-braunschweig-onde-assistir-ao-vivo-horario-e-escalacoes",
-        "categoria": "Esporte",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/sv-darmstadt-98-x-eintracht-braunschweig-onde-assistir-ao-vivo-horario-e-escalacoes.jpg",
-        "resumo": "No último jogo, o SV Darmstadt 98 venceu o Borussia Mönchengladbach e o Eintracht Braunschweig empatou com o VfL Wolfsburg",
-        "conteudo": "<p>Fim de jogo: SV Darmstadt 98 1 x 0 Eintracht Braunschweig.</p><h2>As informações principais do assunto</h2><p>SV Darmstadt 98 e Eintracht Braunschweig medem forças neste domingo (6), às 9h30 (horário de Brasília), no Merck-Stadion am Böllenfalltor, em Darmstadt, pela 14ª rodada da segunda divisão do Campeonato Alemão 2026/27.</p><p>O SV Darmstadt 98 está em 17º lugar, com 12 pontos, dentro da zona de rebaixamento. Em sua última apresentação, a equipe venceu o Borussia Mönchengladbach por 2 a 1, pela Copa da Alemanha. Nas últimas cinco rodadas, o retrospecto é de uma vitória, dois empates e duas derrotas.</p><p>O adversário, o Eintracht Braunschweig, entra em campo como 11º colocado, com 15 pontos. A equipe vem de um empate em 1 a 1 com o VfL Wolfsburg. Nos últimos cinco jogos da competição, são duas vitórias, dois empates e uma derrota.</p><h2>Contexto e informações complementares</h2><p>O último duelo entre SV Darmstadt 98 e Eintracht Braunschweig, em 14/02/2026, acabou em 2 a 2.</p><p>A Jovem Pan transmite a partida no canal Jovem Pan Esportes, no YouTube.</p><p>O jogo está marcado para neste domingo (6), 06/12/2026, às 9h30 (horário de Brasília), no Merck-Stadion am Böllenfalltor, em Darmstadt.</p><p>SV Darmstadt 98 (3-1-4-2): M. Schuhen; P. Pfeiffer, A. Vukotić, R. Petretta; H. Akiyama, M. Bader, K. Klefisch, M. Richter, N. Weißhaupt; L. Kehl, M. Smit. Técnico: F. Kohfeldt.</p><p>Eintracht Braunschweig (3-5-2): R. Hoffmann; T. Wagner, K. Ehlers, L. Frenkert; A. Opoku, R. Heußer, F. Flick, Max Marie, F. Di Michele Sanchez; M. Entrup, Yann Sturm. Técnico: Lars Kornetka.</p><p>Jogos do dia, tabelas e estatísticas dos principais campeonatos estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>No último jogo, o SV Darmstadt 98 venceu o Borussia Mönchengladbach e o Eintracht Braunschweig empatou com o VfL Wolfsburg</p><p>Bayer Leverkusen x Borussia Mönchengladbach hoje: onde assistir ao vivo e escalações</p><p>Wolfsburg x Magdeburg hoje: onde assistir ao vivo e escalações</p><p>Está chegando a hora de Wolfsburg x Magdeburg: o jogo é às 9h30 (de Brasília) neste domingo (6), no Volkswagen Arena, em Wolfsburg, pela 14ª rodada da segunda divisão do Campeonato Alemão 2026/27.</p><p>Schalke 04 x Borussia Dortmund hoje: onde assistir ao vivo e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/sv-darmstadt-98-x-eintracht-braunschweig-onde-assistir-06-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Fim de jogo: SV Darmstadt 98 1 x 0 Eintracht Braunschweig."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "SV Darmstadt 98 e Eintracht Braunschweig medem forças neste domingo (6), às 9h30 (horário de Brasília), no Merck-Stadion am Böllenfalltor, em Darmstadt, pela 14ª rodada da segunda divisão do Campeonato Alemão 2026/27."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O SV Darmstadt 98 está em 17º lugar, com 12 pontos, dentro da zona de rebaixamento. Em sua última apresentação, a equipe venceu o Borussia Mönchengladbach por 2 a 1, pela Copa da Alemanha. Nas últimas cinco rodadas, o retrospecto é de uma vitória, dois empates e duas derrotas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O adversário, o Eintracht Braunschweig, entra em campo como 11º colocado, com 15 pontos. A equipe vem de um empate em 1 a 1 com o VfL Wolfsburg. Nos últimos cinco jogos da competição, são duas vitórias, dois empates e uma derrota."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O último duelo entre SV Darmstadt 98 e Eintracht Braunschweig, em 14/02/2026, acabou em 2 a 2."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/sv-darmstadt-98-x-eintracht-braunschweig-1576253.png?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/sv-darmstadt-98-x-eintracht-braunschweig-onde-assistir-ao-vivo-horario-e-escalacoes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "431a89d13763833f",
       "titulo": "Gilmar Mendes propõe mudança nas regras de julgamentos criminais do STF",
       "categoria": "Justiça",
@@ -1059,81 +1411,21 @@
       "resumoFonte": "Tribunal de Contas quer saber, entre outras coisas, se prefeitura checou compatibilidade de preços para alugar decoração no Centro",
       "imagem": "https://i.metroimg.com/8uxvJddT8eicH6sIHQzuCE_ZjR3ZrACHJ_IBTMA06po/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/decoracao-natal-centro.jpg",
       "descobertaEm": "2026-12-06T14:18:56.673Z"
-    },
-    {
-      "id": "42e8ff3688f183ae",
-      "titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
-      "dataFonte": "2026-12-06T12:52:00.000Z",
-      "resumoFonte": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos. Leia mais (12/06/2026 - 09h52)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/09/24/17902852656ab595d1e7e7f_1790285265_3x2_rt.jpg",
-      "descobertaEm": "2026-12-06T13:18:51.364Z",
-      "reportagem": {
-        "titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
-        "slug": "gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario",
-        "categoria": "Justiça",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.jpg",
-        "resumo": "Texto prevê mudança quando turmas tiverem só três ministros aptos e alcança casos já em andamento",
-        "conteudo": "<p>O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos.</p><h2>O contexto da decisão judicial</h2><p>A medida pode afetar diretamente a investigação do caso do Banco Master . Dias Toffoli se declarou suspeito e se afastou do caso em março.</p><p>Na sessão histórica de 15 de setembro, Kassio Nunes Marques se declarou impedido pela posição de presidente do TSE (Tribunal Superior Eleitoral), mas posteriormente foi definido relator de um pedido da defesa de Daniel Vorcaro.</p><p>A sugestão de alterar o regimento interno do STF foi levada ao presidente da corte, Edson Fachin , neste sábado (5).</p><h2>Detalhes e consequências do caso</h2><p>Caso aprovada pela maioria dos ministros, valerá para os processos penais de competência originária do Supremo, ou seja, aqueles com envolvidos que têm foro de prerrogativa de função, inclusive para casos em andamento.</p><p>Em caso de dúvida, o texto também afirma que qualquer ministro do colegiado pode levar o tema ao plenário.</p><p>Hoje, a Segunda Turma é formada por André Mendonça , Luiz Fux, Kassio, Toffoli e pelo próprio Gilmar.</p><p>De acordo com o decano do STF, a proposta tem o objetivo de aprimorar a disciplina quando houver casos com dois ou mais integrantes fora dos julgamentos.</p><p>De acordo com Gilmar, a colegialidade pressupõe &quot;a pluralidade de perspectivas, o confronto de razões e o controle recíproco entre os julgadores&quot;, para maior legitimidade das decisões.</p><p>A redução de ministros aptos a votar, portanto, prejudicaria a deliberação, especialmente nos temas penais em que o STF é a única instância.</p><p>&quot;Não se conferiu, contudo, tratamento específico às situações em que a turma, reduzida a três julgadores, exerce essa competência com menos de um terço da composição do tribunal, circunstância que, no limite, permite que uma condenação criminal resulte do voto de apenas 2 dos 11 ministros que integram a composição plena do Supremo Tribunal Federal&quot;, diz o ministro, no texto.</p><p>A competência para processar e julgar ações criminais no Supremo tem se alterado ao longo dos últimos anos. Ela foi levada às turmas em 2014 depois de o julgamento do mensalão tomar meses da pauta do plenário.</p><p>Em 2020, o plenário passou a ser novamente o responsável por esses temas. Por fim, em 2023 as turmas ficaram, mais uma vez, com essa competência.</p><p>No caso Master, o relator formal da investigação ainda é Mendonça. O comando está, no entanto, com Fachin desde o acirramento da crise sobre o tema na corte.</p><p>Em setembro, Fachin afastou Mendonça da condução do caso Master depois de o relator retirar o sigilo de um relatório da Polícia Federal que apontava o também ministro Alexandre de Moraes como um possível interlocutor do ex-banqueiro Daniel Vorcaro , dono do Master.</p><p>Como mostrou a Folha , a seleção de relatórios da Polícia Federal com menções a ministros do Supremo Tribunal enviados à PGR (Procuradoria-Geral da República) abriu um novo flanco de disputa em torno da condução do caso na corte.</p><p>Nos bastidores, o movimento de Fachin e da própria PF de classificar os documentos de acordo com a existência de elementos considerados relevantes motivou leituras distintas pelas alas que se dividem sobre a atuação de Mendonça.</p><p>O caso Master está com o seu terceiro relator no STF desde que chegou à corte, em 28 de novembro passado. Foi distribuído inicialmente a Dias Toffoli, com quem ficou por dois meses e 15 dias.</p><p>Mendonça conduziu o processo de fevereiro até 12 de setembro. Desde então, Fachin levou a investigação temporariamente à presidência.</p><p>Aliados de Mendonça viram na decisão de enviar à PGR o documento que reúne informações sobre o próprio ministro uma tentativa de criar condições para retirá-lo definitivamente da relatoria.</p><p>Na avaliação desse grupo, a iniciativa também envolve o diretor-geral da PF, Andrei Rodrigues, que entregou os relatórios a Fachin em novembro.</p><p>Do outro lado, interlocutores mais próximos de Alexandre de Moraes avaliam que não há condições para a permanência de Mendonça na relatoria.</p><p>Para esse grupo, os episódios envolvendo o ministro e a condução das apurações sobre as relações entre integrantes do Supremo e o ex-banqueiro Daniel Vorcaro tornaram insustentável sua continuidade à frente do caso.</p><p>Essa ala também tem defendido a migração do caso da Segunda Turma para o plenário completo.</p><p>O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos.</p><p>A medida pode afetar diretamente a investigação do caso do Banco Master . Dias Toffoli se declarou suspeito e se afastou do caso em março.</p><p>Na sessão histórica de 15 de setembro, Kassio Nunes Marques se declarou impedido pela posição de presidente do TSE (Tribunal Superior Eleitoral), mas posteriormente foi definido relator de um pedido da defesa de Daniel Vorcaro.</p><p>A sugestão de alterar o regimento interno do STF foi levada ao presidente da corte, Edson Fachin , neste sábado (5).</p><p>Caso aprovada pela maioria dos ministros, valerá para os processos penais de competência originária do Supremo, ou seja, aqueles com envolvidos que têm foro de prerrogativa de função, inclusive para casos em andamento.</p><p>Em caso de dúvida, o texto também afirma que qualquer ministro do colegiado pode levar o tema ao plenário.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A medida pode afetar diretamente a investigação do caso do Banco Master . Dias Toffoli se declarou suspeito e se afastou do caso em março."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A sugestão de alterar o regimento interno do STF foi levada ao presidente da corte, Edson Fachin , neste sábado (5). Caso aprovada pela maioria dos ministros, valerá para os processos penais de competência originária do Supremo, ou seja, aqueles com envolvidos que têm foro de prerrogativa de função, inclusive para casos em andamento."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Hoje, a Segunda Turma é formada por André Mendonça , Luiz Fux, Kassio, Toffoli e pelo próprio Gilmar."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "De acordo com o decano do STF, a proposta tem o objetivo de aprimorar a disciplina quando houver casos com dois ou mais integrantes fora dos julgamentos."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/09/24/17902852656ab595d1e7e7f_1790285265_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-06T15:49:17.411Z",
+  "reapuradoEm": "2026-12-06T16:50:16.368Z",
   "diagnosticoReapuracao": {
-    "produzidas": 16,
+    "produzidas": 21,
     "jaProntas": 0,
-    "incompletas": 10,
+    "incompletas": 9,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 16,
+    "geradas": 21,
     "reaproveitadas": 0,
-    "puladas": 10,
+    "puladas": 9,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-06T15:50:25.438Z"
+  "lapisEm": "2026-12-06T16:51:53.599Z"
 }
