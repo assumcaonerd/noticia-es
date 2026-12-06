@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2026-12-06T00:49:50.963Z",
+  "geradoEm": "2026-12-06T01:15:58.133Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
-    "totalPendentes": 80,
+    "totalPendentes": 79,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 5,
     "semImagem": 0,
@@ -10,35 +10,46 @@
     "duplicadasSemanticas": 2,
     "foraCategorias": 48
   },
-  "quantidadeCandidatas": 25,
+  "quantidadeCandidatas": 24,
   "tentativasRecentes": {
-    "896f2d5f1a7980bc": 1796518190963,
-    "29f49eb190f36ab0": 1796518190963,
-    "9823605c9f683947": 1796518190963,
-    "da434573b2073eb8": 1796518190963,
-    "44bd2b87dff4923e": 1796518190963,
-    "ddebdb062b0cbe5a": 1796518190963,
-    "d680bf1ba430446e": 1796518190963,
-    "c2a50917c69e8129": 1796518190963,
-    "bc78e59cd1b6cd03": 1796518190963,
-    "eab8d1b862e814e8": 1796518190963,
-    "99eb266e3a4675ac": 1796518190963,
-    "73211a698dcabd65": 1796518190963,
-    "dd207abac4ee9542": 1796518190963,
-    "69e70bd1fd278a94": 1796518190963,
-    "21776f52216c3af6": 1796518190963,
-    "486c6b3ef79ed23d": 1796518190963,
-    "b80df257d5158636": 1796518190963,
-    "a4cfca0abad1ec9e": 1796518190963,
-    "819db232d2628574": 1796518190963,
-    "87966cb881a9c866": 1796518190963,
-    "2d47b951730c0f45": 1796518190963,
-    "98c81c5995da6ebd": 1796518190963,
-    "d3bb4f782edb67c6": 1796518190963,
-    "e7ddd69be7819067": 1796518190963,
-    "261fb38c04f3fe69": 1796518190963
+    "896f2d5f1a7980bc": 1796519758133,
+    "29f49eb190f36ab0": 1796519758133,
+    "9823605c9f683947": 1796519758133,
+    "da434573b2073eb8": 1796519758133,
+    "44bd2b87dff4923e": 1796519758133,
+    "ddebdb062b0cbe5a": 1796519758133,
+    "d680bf1ba430446e": 1796519758133,
+    "c2a50917c69e8129": 1796519758133,
+    "bc78e59cd1b6cd03": 1796519758133,
+    "eab8d1b862e814e8": 1796519758133,
+    "73211a698dcabd65": 1796519758133,
+    "dd207abac4ee9542": 1796519758133,
+    "69e70bd1fd278a94": 1796519758133,
+    "21776f52216c3af6": 1796519758133,
+    "486c6b3ef79ed23d": 1796519758133,
+    "b80df257d5158636": 1796519758133,
+    "a4cfca0abad1ec9e": 1796519758133,
+    "819db232d2628574": 1796519758133,
+    "87966cb881a9c866": 1796519758133,
+    "2d47b951730c0f45": 1796519758133,
+    "98c81c5995da6ebd": 1796519758133,
+    "d3bb4f782edb67c6": 1796519758133,
+    "e7ddd69be7819067": 1796519758133,
+    "261fb38c04f3fe69": 1796519758133
   },
   "candidatas": [
+    {
+      "id": "bc78e59cd1b6cd03",
+      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
+      "dataFonte": "2026-12-05T21:59:37.000Z",
+      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
+      "descobertaEm": "2026-12-05T22:18:44.390Z"
+    },
     {
       "id": "819db232d2628574",
       "titulo": "Bolsonaro recebe alta hospitalar após 15 dias internado na UTI",
@@ -95,6 +106,66 @@
         ],
         "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/JAIR-BOLSONARO-internacao-2026-11-frame-internet-a.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-recebe-alta-hospitalar-apos-15-dias-internado-na-uti.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "9823605c9f683947",
+      "titulo": "Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
+      "dataFonte": "2026-12-05T21:00:00.000Z",
+      "resumoFonte": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado. Leia mais (12/05/2026 - 18h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
+      "descobertaEm": "2026-12-05T21:18:48.897Z",
+      "reportagem": {
+        "titulo": "Painel: Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
+        "slug": "painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
+        "resumo": "OUTRO LADO: empresas afirmam que trabalham para se adequar às novas regras e que mudanças são complexas, mas fazem ajustes necessários",
+        "conteudo": "<p>Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado.</p><h2>Os números do levantamento</h2><p>Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026.</p><p>Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas.</p><p>Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras.</p><h2>Impactos e informações adicionais</h2><p>&quot;A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor.</p><p>Infelizmente, até o momento, as empresas vêm descumprindo as determinações legais&quot;, disse o diretor-executivo da ANR, Fernando Blower.</p><p>Blower reforça que as denúncias têm sido enviadas ao Ministério do Trabalho e que o governo federal trabalha em conjunto com o setor para punir as empresas em caso de descumprimento.</p><p>A ABBT (Associação Brasileira das Empresas de Benefícios ao Trabalhador) rejeitou a acusação de que as empresas descumprem as regras e disse que elas trabalham para se adequar a elas.</p><p>&quot;[Estamos] Acompanhando as diferentes etapas de implementação e os ajustes necessários diante da complexidade das mudanças estruturais introduzidas em uma política pública dessa relevância&quot;, disse ao Painel.</p><p>As empresas dizem que ainda buscam o diálogo com o governo em defesa da modernização do PAT (Programa de Alimentação do Trabalhador) para preservar a finalidade social do programa e o equilíbrio entre trabalhadores, empresas e estabelecimentos.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -172,90 +243,6 @@
       }
     },
     {
-      "id": "98c81c5995da6ebd",
-      "titulo": "Três brasileiros vencem no UFC Fight Night em Riade, na Arábia Saudita",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/tres-brasileiros-vencem-no-ufc-fight-night-em-riade-na-arabia-saudita",
-      "dataFonte": "2026-12-06T00:10:10.000Z",
-      "resumoFonte": "No UFC Fight Night: Adesanya vs Kopylov realizado em Riade, na Arábia Saudita, neste sábado (5/12), sete brasileiros entraram no octógono em busca da vitória. Mairon Santos, Elves Brener e Jafel Filho venceram seus combates. Pelo card principal, Mairon Santos enfrentou Abdullaev, do Quirguistão, e encerrou a sequência de 14 vitórias do atleta do…",
-      "imagem": "https://i.metroimg.com/ZlWCohjf9uIPFkYfk8JcIFPNfDGAJhrFsRPprHlTcUk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308429459.jpg",
-      "descobertaEm": "2026-12-06T00:18:45.928Z"
-    },
-    {
-      "id": "bc78e59cd1b6cd03",
-      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
-      "dataFonte": "2026-12-05T21:59:37.000Z",
-      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
-      "descobertaEm": "2026-12-05T22:18:44.390Z"
-    },
-    {
-      "id": "9823605c9f683947",
-      "titulo": "Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
-      "dataFonte": "2026-12-05T21:00:00.000Z",
-      "resumoFonte": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado. Leia mais (12/05/2026 - 18h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
-      "descobertaEm": "2026-12-05T21:18:48.897Z",
-      "reportagem": {
-        "titulo": "Painel: Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
-        "slug": "painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
-        "resumo": "OUTRO LADO: empresas afirmam que trabalham para se adequar às novas regras e que mudanças são complexas, mas fazem ajustes necessários",
-        "conteudo": "<p>Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado.</p><h2>Os números do levantamento</h2><p>Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026.</p><p>Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas.</p><p>Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras.</p><h2>Impactos e informações adicionais</h2><p>&quot;A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor.</p><p>Infelizmente, até o momento, as empresas vêm descumprindo as determinações legais&quot;, disse o diretor-executivo da ANR, Fernando Blower.</p><p>Blower reforça que as denúncias têm sido enviadas ao Ministério do Trabalho e que o governo federal trabalha em conjunto com o setor para punir as empresas em caso de descumprimento.</p><p>A ABBT (Associação Brasileira das Empresas de Benefícios ao Trabalhador) rejeitou a acusação de que as empresas descumprem as regras e disse que elas trabalham para se adequar a elas.</p><p>&quot;[Estamos] Acompanhando as diferentes etapas de implementação e os ajustes necessários diante da complexidade das mudanças estruturais introduzidas em uma política pública dessa relevância&quot;, disse ao Painel.</p><p>As empresas dizem que ainda buscam o diálogo com o governo em defesa da modernização do PAT (Programa de Alimentação do Trabalhador) para preservar a finalidade social do programa e o equilíbrio entre trabalhadores, empresas e estabelecimentos.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Uma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Segundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Em novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/18/17950326266afe063284be6_1795032626_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/painel-restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-alta.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "da434573b2073eb8",
       "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
       "categoria": "Tecnologia",
@@ -314,6 +301,18 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "98c81c5995da6ebd",
+      "titulo": "Três brasileiros vencem no UFC Fight Night em Riade, na Arábia Saudita",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/tres-brasileiros-vencem-no-ufc-fight-night-em-riade-na-arabia-saudita",
+      "dataFonte": "2026-12-06T00:10:10.000Z",
+      "resumoFonte": "No UFC Fight Night: Adesanya vs Kopylov realizado em Riade, na Arábia Saudita, neste sábado (5/12), sete brasileiros entraram no octógono em busca da vitória. Mairon Santos, Elves Brener e Jafel Filho venceram seus combates. Pelo card principal, Mairon Santos enfrentou Abdullaev, do Quirguistão, e encerrou a sequência de 14 vitórias do atleta do…",
+      "imagem": "https://i.metroimg.com/ZlWCohjf9uIPFkYfk8JcIFPNfDGAJhrFsRPprHlTcUk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308429459.jpg",
+      "descobertaEm": "2026-12-06T00:18:45.928Z"
     },
     {
       "id": "29f49eb190f36ab0",
@@ -383,186 +382,6 @@
         ],
         "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportEntertainmentNews/tagreuters.com2026binary_LYNXMPEM4E14Y-BASEIMAGE.jpg?w=800&h=533&crop=1",
         "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-devera-fazer-fisioterapia-intensiva-apos-alta-diz-medico.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e7ddd69be7819067",
-      "titulo": "Renato vê Palmeiras superior, mas aponta &quot;algo a mais&quot; do Grêmio para final",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
-      "dataFonte": "2026-12-05T23:58:11.000Z",
-      "resumoFonte": "Técnico do Grêmio destacou a pressão após clube se salvar do rebaixamento na Série A e o fator psicológico para a final da Copa do Brasil contra o Palmeiras",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T00:20:51.331Z",
-      "reportagem": {
-        "titulo": "Renato vê Palmeiras superior, mas aponta \"algo a mais\" do Grêmio para final",
-        "slug": "renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final",
-        "categoria": "Esporte",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final.jpg",
-        "resumo": "Técnico do Grêmio destacou a pressão após clube se salvar do rebaixamento na Série A e o fator psicológico para a final da Copa do Brasil contra o Palmeiras",
-        "conteudo": "<p>Grêmio e Palmeiras decidem neste domingo (6) o título da Copa do Brasil . O técnico Renato Gaúcho , do Grêmio, admitiu a superioridade do adversário na final, mas destacou um &quot;algo a mais&quot; da sua equipe para a grande decisão.</p><h2>As informações principais do assunto</h2><p>O jogo será às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília.</p><p>Em coletiva de imprensa pré-jogo, Renato Gaúcho explicou que a permanência de Abel Ferreira no comando técnico do Palmeiras por mais tempo confere uma vantagem ao Alviverde. Ele ressaltou a força do grupo palmeirense.</p><p>&quot;A grande vantagem é que o Abel ficou esse tempo todo no Palmeiras. Ele conhece bem o grupo dele, mais que ninguém.</p><h2>Contexto e informações complementares</h2><p>É um grupo muito forte, eles sempre montam um grupo para vencer as competições, por isso que chega em todas elas e muitas delas eles vencem. Acho que essa é a grande vantagem que o Palmeiras tem sobre o Grêmio&quot;, iniciou.</p><p>O treinador gremista também lembrou a grande pressão que o Grêmio enfrentou nos últimos dias. A equipe conseguiu se salvar do rebaixamento à Série B do Campeonato Brasileiro na última rodada da Série A , apenas na quarta-feira (2) anterior à final.</p><p>&quot;A gente vem de uma de uma briga, de uma guerra violenta até três dias atrás pela permanência na Série A, enquanto que o Palmeiras ganhou a Libertadores. O grupo dele é muito forte.</p><p>Então essa é a grande vantagem que ele conhece bem o grupo dele há muito tempo, enquanto que a gente brigou pela permanência na série A&quot;, completou.</p><p>Apesar da desvantagem técnica apontada, Renato Gaúcho vê no aspecto psicológico um trunfo para o Grêmio.</p><p>&quot;Houve um desgaste muito grande na parte psicológica no meu grupo. Por isso que eu digo: de três dias atrás para hoje, a nossa grande contratação para o nosso grupo é a parte psicológica, é a cabeça por a gente ter cumprido o dever da permanência na Série A&quot;, explicou.</p><p>&quot;Muitos de vocês talvez não entendem, muitos vão entender, mas se [o mental] não estiver bem, nada funciona.</p><p>E a gente &#39;tirou um planeta&#39; das costas, que hoje nós estamos felizes, livres, leves e soltos por termos cumprido o nosso dever pela permanência do nosso clube na primeira divisão&quot;, completou.</p><p>Ele ponderou sobre a importância desse fator: &quot;Mas tem que ver o outro lado da moeda também. Imagina se a gente não tivesse conseguido esse objetivo. Hoje com que cara eu estaria aqui? Como que a cabeça dos meus jogadores estariam aqui por essa decisão&quot;, reforçou.</p><p>Mesmo reconhecendo a superioridade do elenco alviverde, Renato Gaúcho acredita que o Grêmio possui uma força extra.</p><p>&quot;Então, como o Abel falou, tenho certeza que vai ser uma grande decisão, são duas grandes equipes. Obviamente que o grupo do Palmeiras é mais forte que o meu, mas isso não credencia o Palmeiras como campeão.</p><p>O grupo deles é muito forte, mas eu ganhei esse algo a mais que é muito importante, que é a parte psicológica do meu grupo &quot;, concluiu o técnico gremista.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>Renato Gaúcho e Abel Ferreira falaram em coletiva de imprensa conjunta antes da final da Copa do Brasil entre Grêmio e Palmeiras</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Grêmio e Palmeiras decidem neste domingo (6) o título da Copa do Brasil . O técnico Renato Gaúcho , do Grêmio, admitiu a superioridade do adversário na final, mas destacou um \"algo a mais\" da sua equipe para a grande decisão. O jogo será às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em coletiva de imprensa pré-jogo, Renato Gaúcho explicou que a permanência de Abel Ferreira no comando técnico do Palmeiras por mais tempo confere uma vantagem ao Alviverde. Ele ressaltou a força do grupo palmeirense."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"A grande vantagem é que o Abel ficou esse tempo todo no Palmeiras. Ele conhece bem o grupo dele, mais que ninguém. É um grupo muito forte, eles sempre montam um grupo para vencer as competições, por isso que chega em todas elas e muitas delas eles vencem. Acho que essa é a grande vantagem que o Palmeiras tem sobre o Grêmio\", iniciou."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O treinador gremista também lembrou a grande pressão que o Grêmio enfrentou nos últimos dias. A equipe conseguiu se salvar do rebaixamento à Série B do Campeonato Brasileiro na última rodada da Série A , apenas na quarta-feira (2) anterior à final."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"A gente vem de uma de uma briga, de uma guerra violenta até três dias atrás pela permanência na Série A, enquanto que o Palmeiras ganhou a Libertadores. O grupo dele é muito forte. Então essa é a grande vantagem que ele conhece bem o grupo dele há muito tempo, enquanto que a gente brigou pela permanência na série A\", completou."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "261fb38c04f3fe69",
-      "titulo": "Copa do Brasil: Abel exalta Renato antes de final e manda recado à CBF",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
-      "dataFonte": "2026-12-05T23:52:13.000Z",
-      "resumoFonte": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-2-e1796514669626.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T00:18:45.928Z",
-      "reportagem": {
-        "titulo": "Copa do Brasil: Abel exalta Renato antes de final e manda recado à CBF",
-        "slug": "copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf",
-        "categoria": "Esporte",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf.jpg",
-        "resumo": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
-        "conteudo": "<p>Abel Ferreira , técnico do Palmeiras , elogiou Renato Gaúcho , comandante do Grêmio , e a decisão da CBF de ter final única na Copa do Brasil. A declaração foi feita em coletiva conjunta com o treinador rival, neste sábado (5), em Brasília, na véspera da decisão.</p><h2>As informações principais do assunto</h2><p>O técnico português expressou sua admiração por Renato Gaúcho e defendeu a valorização dos profissionais brasileiros.</p><p>&quot;Vocês sabem a admiração que tenho pelo Renato, não vou puxar pano para ele, ele sabe, já falei várias vezes. É um dos grandes treinadores do futebol brasileiro. O brasileiro tem um pouco do português, que a grama do vizinho é sempre melhor que a minha&quot;, declarou.</p><p>Abel Ferreira também demonstrou apoio à mudança do formato da Copa do Brasil para jogo único . Ele parabenizou a Confederação Brasileira de Futebol (CBF) pela iniciativa e ressaltou a importância de inovar no esporte nacional.</p><h2>Contexto e informações complementares</h2><p>&quot;Falando das finais únicas, eu particularmente gosto. Só tem um jogo, não tem nenhuma segunda oportunidade, e eu dou os parabéns à CBF por ter tomado essa decisão. Acho que é preciso continuar a inovar&quot;, declarou o treinador.</p><p>O treinador palmeirense ainda destacou a sua filosofia de trabalho, buscando inspiração em outros profissionais para aprimorar-se. Ele valorizou a jornada do Palmeiras até a final do torneio.</p><p>&quot;No meu trabalho, desde que sou profissional no futebol um dos meus lemas sempre foi entender o que faziam os melhores e adaptar à minha realidade. Portanto vejo com muito agrado poder estar aqui, é fruto de trabalho que fizemos&quot;, concluiu Abel Ferreira.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>Renato Gaúcho e Abel Ferreira falaram em coletiva de imprensa conjunta antes da final da Copa do Brasil entre Grêmio e Palmeiras</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Abel Ferreira , técnico do Palmeiras , elogiou Renato Gaúcho , comandante do Grêmio , e a decisão da CBF de ter final única na Copa do Brasil. A declaração foi feita em coletiva conjunta com o treinador rival, neste sábado (5), em Brasília, na véspera da decisão."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O técnico português expressou sua admiração por Renato Gaúcho e defendeu a valorização dos profissionais brasileiros."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"Vocês sabem a admiração que tenho pelo Renato, não vou puxar pano para ele, ele sabe, já falei várias vezes. É um dos grandes treinadores do futebol brasileiro. O brasileiro tem um pouco do português, que a grama do vizinho é sempre melhor que a minha\", declarou."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Abel Ferreira também demonstrou apoio à mudança do formato da Copa do Brasil para jogo único . Ele parabenizou a Confederação Brasileira de Futebol (CBF) pela iniciativa e ressaltou a importância de inovar no esporte nacional."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"Falando das finais únicas, eu particularmente gosto. Só tem um jogo, não tem nenhuma segunda oportunidade, e eu dou os parabéns à CBF por ter tomado essa decisão. Acho que é preciso continuar a inovar\", declarou o treinador."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-2-e1796514669626.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "99eb266e3a4675ac",
-      "titulo": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
-      "dataFonte": "2026-12-05T23:17:00.000Z",
-      "resumoFonte": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília. Leia mais (12/05/2026 - 20h17)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/11/22/17953685496b032665ef3ae_1795368549_3x2_rt.jpg",
-      "descobertaEm": "2026-12-05T23:19:01.677Z",
-      "reportagem": {
-        "titulo": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
-        "slug": "bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias",
-        "categoria": "Política Nacional",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.jpg",
-        "resumo": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília.",
-        "conteudo": "<p>O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília.</p><h2>O contexto do cenário político</h2><p>A alta foi informada na noite de hoje. Mais cedo, a ex-primeira-dama e senadora eleita Michelle Bolsonaro ( PL -DF) havia antecipado, em publicação nas redes sociais, que o marido deixaria o hospital neste sábado.</p><p>Bolsonaro foi internado em 20 de novembro após sentir fortes dores abdominais. Exames apontaram uma obstrução quase total do intestino delgado, com aderências na parede abdominal. Uma nova cirurgia foi cogitada, mas descartada pela equipe médica.</p><p>Dois dias após a internação, o ex-presidente também recebeu o diagnóstico de pneumonia broncoaspirativa nos dois pulmões, provocada pela aspiração de substâncias como alimentos, líquidos ou conteúdo gástrico para as vias respiratórias.</p><h2>Informações e repercussões do episódio</h2><p>O ex-presidente enfrenta sequelas da facada sofrida durante a campanha eleitoral de 2018. Desde então, ele passou por várias intervenções cirúrgicas .</p><p>Em abril do ano passado, ele foi submetido a uma operação de 12 horas para desobstrução intestinal . Em dezembro, fez uma cirurgia de correção de hérnia inguinal bilateral .</p><p>Jair Bolsonaro foi condenado em setembro de 2025 a 27 anos e 3 meses de prisão por tentativa de golpe de Estado, sob acusação de liderar uma trama para permanecer no poder .</p><p>A pena começou a ser executada em novembro do ano passado, inicialmente na Superintendência da Polícia Federal em Brasília. Em janeiro, Bolsonaro foi transferido para a chamada Papudinha, unidade prisional instalada em um batalhão da Polícia Militar do Distrito Federal.</p><p>Em março, após uma internação de duas semanas para tratar uma broncopneumonia bacteriana, Bolsonaro passou a cumprir pena em casa, por decisão de Moraes.</p><p>A PGR (Procuradoria-Geral da República) havia se manifestado favoravelmente à concessão da prisão domiciliar por razões de saúde.</p><p>O benefício, inicialmente concedido pelo prazo de 90 dias, foi prorrogado por tempo indeterminado em julho.</p><p>Entre as restrições impostas pelo ministro na concessão da prisão domiciliar estão o uso obrigatório de tornozeleira eletrônica e a proibição de utilizar redes sociais, celulares e outros meios de comunicação externa.</p><p>O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília. A alta foi informada na noite de hoje.</p><p>Mais cedo, a ex-primeira-dama e senadora eleita Michelle Bolsonaro ( PL -DF) havia antecipado, em publicação nas redes sociais, que o marido deixaria o hospital neste sábado.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A alta foi informada na noite de hoje. Mais cedo, a ex-primeira-dama e senadora eleita Michelle Bolsonaro ( PL -DF) havia antecipado, em publicação nas redes sociais, que o marido deixaria o hospital neste sábado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Bolsonaro foi internado em 20 de novembro após sentir fortes dores abdominais. Exames apontaram uma obstrução quase total do intestino delgado, com aderências na parede abdominal. Uma nova cirurgia foi cogitada, mas descartada pela equipe médica."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Dois dias após a internação, o ex-presidente também recebeu o diagnóstico de pneumonia broncoaspirativa nos dois pulmões, provocada pela aspiração de substâncias como alimentos, líquidos ou conteúdo gástrico para as vias respiratórias."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O ex-presidente enfrenta sequelas da facada sofrida durante a campanha eleitoral de 2018. Desde então, ele passou por várias intervenções cirúrgicas . Em abril do ano passado, ele foi submetido a uma operação de 12 horas para desobstrução intestinal . Em dezembro, fez uma cirurgia de correção de hérnia inguinal bilateral ."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/11/22/17953685496b032665ef3ae_1795368549_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -904,6 +723,126 @@
       }
     },
     {
+      "id": "e7ddd69be7819067",
+      "titulo": "Renato vê Palmeiras superior, mas aponta &quot;algo a mais&quot; do Grêmio para final",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
+      "dataFonte": "2026-12-05T23:58:11.000Z",
+      "resumoFonte": "Técnico do Grêmio destacou a pressão após clube se salvar do rebaixamento na Série A e o fator psicológico para a final da Copa do Brasil contra o Palmeiras",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T00:20:51.331Z",
+      "reportagem": {
+        "titulo": "Renato vê Palmeiras superior, mas aponta \"algo a mais\" do Grêmio para final",
+        "slug": "renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final",
+        "categoria": "Esporte",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final.jpg",
+        "resumo": "Técnico do Grêmio destacou a pressão após clube se salvar do rebaixamento na Série A e o fator psicológico para a final da Copa do Brasil contra o Palmeiras",
+        "conteudo": "<p>Grêmio e Palmeiras decidem neste domingo (6) o título da Copa do Brasil . O técnico Renato Gaúcho , do Grêmio, admitiu a superioridade do adversário na final, mas destacou um &quot;algo a mais&quot; da sua equipe para a grande decisão.</p><h2>As informações principais do assunto</h2><p>O jogo será às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília.</p><p>Em coletiva de imprensa pré-jogo, Renato Gaúcho explicou que a permanência de Abel Ferreira no comando técnico do Palmeiras por mais tempo confere uma vantagem ao Alviverde. Ele ressaltou a força do grupo palmeirense.</p><p>&quot;A grande vantagem é que o Abel ficou esse tempo todo no Palmeiras. Ele conhece bem o grupo dele, mais que ninguém.</p><h2>Contexto e informações complementares</h2><p>É um grupo muito forte, eles sempre montam um grupo para vencer as competições, por isso que chega em todas elas e muitas delas eles vencem. Acho que essa é a grande vantagem que o Palmeiras tem sobre o Grêmio&quot;, iniciou.</p><p>O treinador gremista também lembrou a grande pressão que o Grêmio enfrentou nos últimos dias. A equipe conseguiu se salvar do rebaixamento à Série B do Campeonato Brasileiro na última rodada da Série A , apenas na quarta-feira (2) anterior à final.</p><p>&quot;A gente vem de uma de uma briga, de uma guerra violenta até três dias atrás pela permanência na Série A, enquanto que o Palmeiras ganhou a Libertadores. O grupo dele é muito forte.</p><p>Então essa é a grande vantagem que ele conhece bem o grupo dele há muito tempo, enquanto que a gente brigou pela permanência na série A&quot;, completou.</p><p>Apesar da desvantagem técnica apontada, Renato Gaúcho vê no aspecto psicológico um trunfo para o Grêmio.</p><p>&quot;Houve um desgaste muito grande na parte psicológica no meu grupo. Por isso que eu digo: de três dias atrás para hoje, a nossa grande contratação para o nosso grupo é a parte psicológica, é a cabeça por a gente ter cumprido o dever da permanência na Série A&quot;, explicou.</p><p>&quot;Muitos de vocês talvez não entendem, muitos vão entender, mas se [o mental] não estiver bem, nada funciona.</p><p>E a gente &#39;tirou um planeta&#39; das costas, que hoje nós estamos felizes, livres, leves e soltos por termos cumprido o nosso dever pela permanência do nosso clube na primeira divisão&quot;, completou.</p><p>Ele ponderou sobre a importância desse fator: &quot;Mas tem que ver o outro lado da moeda também. Imagina se a gente não tivesse conseguido esse objetivo. Hoje com que cara eu estaria aqui? Como que a cabeça dos meus jogadores estariam aqui por essa decisão&quot;, reforçou.</p><p>Mesmo reconhecendo a superioridade do elenco alviverde, Renato Gaúcho acredita que o Grêmio possui uma força extra.</p><p>&quot;Então, como o Abel falou, tenho certeza que vai ser uma grande decisão, são duas grandes equipes. Obviamente que o grupo do Palmeiras é mais forte que o meu, mas isso não credencia o Palmeiras como campeão.</p><p>O grupo deles é muito forte, mas eu ganhei esse algo a mais que é muito importante, que é a parte psicológica do meu grupo &quot;, concluiu o técnico gremista.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>Renato Gaúcho e Abel Ferreira falaram em coletiva de imprensa conjunta antes da final da Copa do Brasil entre Grêmio e Palmeiras</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Grêmio e Palmeiras decidem neste domingo (6) o título da Copa do Brasil . O técnico Renato Gaúcho , do Grêmio, admitiu a superioridade do adversário na final, mas destacou um \"algo a mais\" da sua equipe para a grande decisão. O jogo será às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em coletiva de imprensa pré-jogo, Renato Gaúcho explicou que a permanência de Abel Ferreira no comando técnico do Palmeiras por mais tempo confere uma vantagem ao Alviverde. Ele ressaltou a força do grupo palmeirense."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"A grande vantagem é que o Abel ficou esse tempo todo no Palmeiras. Ele conhece bem o grupo dele, mais que ninguém. É um grupo muito forte, eles sempre montam um grupo para vencer as competições, por isso que chega em todas elas e muitas delas eles vencem. Acho que essa é a grande vantagem que o Palmeiras tem sobre o Grêmio\", iniciou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O treinador gremista também lembrou a grande pressão que o Grêmio enfrentou nos últimos dias. A equipe conseguiu se salvar do rebaixamento à Série B do Campeonato Brasileiro na última rodada da Série A , apenas na quarta-feira (2) anterior à final."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"A gente vem de uma de uma briga, de uma guerra violenta até três dias atrás pela permanência na Série A, enquanto que o Palmeiras ganhou a Libertadores. O grupo dele é muito forte. Então essa é a grande vantagem que ele conhece bem o grupo dele há muito tempo, enquanto que a gente brigou pela permanência na série A\", completou."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "261fb38c04f3fe69",
+      "titulo": "Copa do Brasil: Abel exalta Renato antes de final e manda recado à CBF",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
+      "dataFonte": "2026-12-05T23:52:13.000Z",
+      "resumoFonte": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-2-e1796514669626.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T00:18:45.928Z",
+      "reportagem": {
+        "titulo": "Copa do Brasil: Abel exalta Renato antes de final e manda recado à CBF",
+        "slug": "copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf",
+        "categoria": "Esporte",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf.jpg",
+        "resumo": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
+        "conteudo": "<p>Abel Ferreira , técnico do Palmeiras , elogiou Renato Gaúcho , comandante do Grêmio , e a decisão da CBF de ter final única na Copa do Brasil. A declaração foi feita em coletiva conjunta com o treinador rival, neste sábado (5), em Brasília, na véspera da decisão.</p><h2>As informações principais do assunto</h2><p>O técnico português expressou sua admiração por Renato Gaúcho e defendeu a valorização dos profissionais brasileiros.</p><p>&quot;Vocês sabem a admiração que tenho pelo Renato, não vou puxar pano para ele, ele sabe, já falei várias vezes. É um dos grandes treinadores do futebol brasileiro. O brasileiro tem um pouco do português, que a grama do vizinho é sempre melhor que a minha&quot;, declarou.</p><p>Abel Ferreira também demonstrou apoio à mudança do formato da Copa do Brasil para jogo único . Ele parabenizou a Confederação Brasileira de Futebol (CBF) pela iniciativa e ressaltou a importância de inovar no esporte nacional.</p><h2>Contexto e informações complementares</h2><p>&quot;Falando das finais únicas, eu particularmente gosto. Só tem um jogo, não tem nenhuma segunda oportunidade, e eu dou os parabéns à CBF por ter tomado essa decisão. Acho que é preciso continuar a inovar&quot;, declarou o treinador.</p><p>O treinador palmeirense ainda destacou a sua filosofia de trabalho, buscando inspiração em outros profissionais para aprimorar-se. Ele valorizou a jornada do Palmeiras até a final do torneio.</p><p>&quot;No meu trabalho, desde que sou profissional no futebol um dos meus lemas sempre foi entender o que faziam os melhores e adaptar à minha realidade. Portanto vejo com muito agrado poder estar aqui, é fruto de trabalho que fizemos&quot;, concluiu Abel Ferreira.</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p><p>Renato Gaúcho e Abel Ferreira falaram em coletiva de imprensa conjunta antes da final da Copa do Brasil entre Grêmio e Palmeiras</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Abel Ferreira , técnico do Palmeiras , elogiou Renato Gaúcho , comandante do Grêmio , e a decisão da CBF de ter final única na Copa do Brasil. A declaração foi feita em coletiva conjunta com o treinador rival, neste sábado (5), em Brasília, na véspera da decisão."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O técnico português expressou sua admiração por Renato Gaúcho e defendeu a valorização dos profissionais brasileiros."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"Vocês sabem a admiração que tenho pelo Renato, não vou puxar pano para ele, ele sabe, já falei várias vezes. É um dos grandes treinadores do futebol brasileiro. O brasileiro tem um pouco do português, que a grama do vizinho é sempre melhor que a minha\", declarou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Abel Ferreira também demonstrou apoio à mudança do formato da Copa do Brasil para jogo único . Ele parabenizou a Confederação Brasileira de Futebol (CBF) pela iniciativa e ressaltou a importância de inovar no esporte nacional."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"Falando das finais únicas, eu particularmente gosto. Só tem um jogo, não tem nenhuma segunda oportunidade, e eu dou os parabéns à CBF por ter tomado essa decisão. Acho que é preciso continuar a inovar\", declarou o treinador."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-2-e1796514669626.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "73211a698dcabd65",
       "titulo": "Raphinha brilha, Barcelona goleia Celta e se isola na liderança de LaLiga",
       "categoria": "Esporte",
@@ -1108,19 +1047,19 @@
       "descobertaEm": "2026-12-05T20:18:51.011Z"
     }
   ],
-  "reapuradoEm": "2026-12-06T00:50:00.116Z",
+  "reapuradoEm": "2026-12-06T01:16:06.509Z",
   "diagnosticoReapuracao": {
-    "produzidas": 16,
+    "produzidas": 15,
     "jaProntas": 0,
     "incompletas": 9,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 16,
+    "geradas": 15,
     "reaproveitadas": 0,
     "puladas": 9,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-06T00:51:00.093Z"
+  "lapisEm": "2026-12-06T01:16:54.031Z"
 }
