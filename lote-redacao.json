@@ -1,191 +1,149 @@
 {
-  "geradoEm": "2026-12-06T03:49:47.275Z",
+  "geradoEm": "2026-12-06T04:49:24.468Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
-    "totalPendentes": 66,
+    "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 8,
-    "semImagem": 2,
+    "bloqueadasEditoriais": 7,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 0,
-    "foraCategorias": 37
+    "duplicadasSemanticas": 1,
+    "foraCategorias": 46
   },
-  "quantidadeCandidatas": 19,
+  "quantidadeCandidatas": 25,
   "tentativasRecentes": {
-    "819db232d2628574": 1796528987275,
-    "87966cb881a9c866": 1796528987275,
-    "2d47b951730c0f45": 1796528987275,
-    "98c81c5995da6ebd": 1796528987275,
-    "d3bb4f782edb67c6": 1796528987275,
-    "e7ddd69be7819067": 1796528987275,
-    "261fb38c04f3fe69": 1796528987275,
-    "c049451b3579e4e3": 1796528987275,
-    "e4ff0323b7069472": 1796528987275,
-    "83abe01bfe32576f": 1796528987275,
-    "73ff842282b3ead4": 1796528987275,
-    "fde333f26cb6ea27": 1796528987275,
-    "4f9502ef74a64669": 1796528987275,
-    "6bfd181d6e28d9c5": 1796528987275,
-    "b0a88f3693234b2e": 1796528987275,
-    "043d16c8a7292a81": 1796528987275,
-    "680037c69d78a718": 1796528987275,
-    "9616da6bb42bfcf1": 1796528987275,
-    "1a224a4071471c0f": 1796528987275
+    "819db232d2628574": 1796532564468,
+    "87966cb881a9c866": 1796532564468,
+    "2d47b951730c0f45": 1796532564468,
+    "98c81c5995da6ebd": 1796532564468,
+    "d3bb4f782edb67c6": 1796532564468,
+    "e7ddd69be7819067": 1796532564468,
+    "261fb38c04f3fe69": 1796532564468,
+    "c049451b3579e4e3": 1796532564468,
+    "e4ff0323b7069472": 1796532564468,
+    "83abe01bfe32576f": 1796532564468,
+    "73ff842282b3ead4": 1796532564468,
+    "fde333f26cb6ea27": 1796532564468,
+    "4f9502ef74a64669": 1796532564468,
+    "6bfd181d6e28d9c5": 1796532564468,
+    "b0a88f3693234b2e": 1796532564468,
+    "680037c69d78a718": 1796532564468,
+    "bc78e59cd1b6cd03": 1796532564468,
+    "69e70bd1fd278a94": 1796532564468,
+    "da434573b2073eb8": 1796532564468,
+    "d8509ae3a967c908": 1796532564468,
+    "88a370363e1654ab": 1796532564468,
+    "ad22cd9d5cc12cf4": 1796532564468,
+    "1f1c11a0076aac46": 1796532564468,
+    "a4cfca0abad1ec9e": 1796532564468,
+    "d680bf1ba430446e": 1796532564468
   },
   "candidatas": [
     {
-      "id": "043d16c8a7292a81",
-      "titulo": "Lobista relata reunião com secretário de Lula no Planalto",
+      "id": "bc78e59cd1b6cd03",
+      "titulo": "Homem é preso suspeito de assassinar a tiros vítima em praça na Serra",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-assassinar-a-tiros-vitima-em-praca-na-serra-1226",
+      "dataFonte": "2026-12-05T21:59:37.000Z",
+      "resumoFonte": "Arma supostamente utilizada no crime foi apreendida pela Polícia Militar; homicídio ocorreu no bairro Parque Residencial Nova Almeida",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1774872928868_2021_10_31_sirene_de_policia_635206.png",
+      "descobertaEm": "2026-12-06T04:18:51.383Z"
+    },
+    {
+      "id": "69e70bd1fd278a94",
+      "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/lobista-relata-reuniao-com-secretario-de-lula-no-planalto/",
-      "dataFonte": "2026-12-06T03:02:32.000Z",
-      "resumoFonte": "Mensagens reunidas pela Polícia Federal (PF) na Operação EmendaFest II mostram que o lobista Cliver André Fiegenbaum se reuniu, em agosto de 2023, com Emanuel Hassen de Jesus, conhecido como Maneco, então secretário de Comunicação da Presidência da República, no Palácio do Planalto. Segundo os investigadores, a conversa envolveu a destinação de…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/lula-em-discurso-do-mercosul.jpeg.webp",
-      "descobertaEm": "2026-12-06T03:19:23.508Z",
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+      "dataFonte": "2026-12-05T22:59:51.000Z",
+      "resumoFonte": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia. \"A sequência agora é tratamento clínico, fisioterapia em casa. Ele já vai para casa em uma situação bem melhor do que na semana passada\", afirmou o médico do ex-presidente, Brasil Caiado.…",
+      "imagem": "https://s2-g1.glbimg.com/vkSeQAHml9uqhJE_OmI8fyYu9R4=/8256x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/v/ezHm5zSIuTpPTlr0YTIw/bolsonaro.jpg",
+      "descobertaEm": "2026-12-06T04:18:51.383Z"
+    },
+    {
+      "id": "da434573b2073eb8",
+      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+      "dataFonte": "2026-12-05T20:51:30.000Z",
+      "resumoFonte": "Um teclado é visto diante de um logotipo da OpenAI exibido nesta ilustração produzida em 21 de fevereiro de 2023. REUTERS/Dado Ruvic/Ilustração/Foto de Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg?fit=1280%2C854&quality=70&strip=all\"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+      "descobertaEm": "2026-12-06T04:18:51.383Z",
       "reportagem": {
-        "titulo": "Lobista relata reunião com secretário de Lula no Planalto",
-        "slug": "lobista-relata-reuniao-com-secretario-de-lula-no-planalto",
-        "categoria": "Política Nacional",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/lobista-relata-reuniao-com-secretario-de-lula-no-planalto.jpg",
-        "resumo": "Mensagens investigadas pela PF mencionam tratativas sobre verbas para hospitais gaúchos e reserva de dinheiro para pagamentos ilegais",
-        "conteudo": "<p>A Polícia Federal (PF) investiga o lobista Cliver André Fiegenbaum, que se reuniu em agosto de 2023 com Emanuel Hassen de Jesus, então secretário de Comunicação da Presidência, no Palácio do Planalto, para discutir a destinação de recursos federais a hospitais no Rio Grande do Sul.</p><h2>O contexto do cenário político</h2><p>Cliver relatou que Maneco preferia tratar demandas hospitalares sem parlamentares, mas admitiu negociar com deputados.</p><p>Mensagens reunidas pela Polícia Federal (PF) na Operação EmendaFest II mostram que o lobista Cliver André Fiegenbaum se reuniu, em agosto de 2023, com Emanuel Hassen de Jesus, conhecido como Maneco, então secretário de Comunicação da Presidência da República, no Palácio do Planalto.</p><p>Segundo os investigadores, a conversa envolveu a destinação de recursos federais a hospitais do Rio Grande do Sul.</p><h2>Informações e repercussões do episódio</h2><p>Em 2 de agosto daquele ano, Cliver avisou Carlos Rafael Mallmann, ex-prefeito de Estrela (RS), que Maneco havia marcado um encontro para as 13h30.</p><p>Pouco antes do horário, o lobista enviou uma fotografia de dentro do Planalto a Leandro Diedrich, funcionário de um dos hospitais investigados. Em seguida, escreveu que estava no palácio e aguardava ser chamado.</p><p>Às 14h04, Cliver relatou a conversa a Agnaldo Ferreira Machado, apontado pela PF como parceiro de Diedrich no esquema. Segundo o lobista, Maneco demonstrou preferência por resolver demandas hospitalares sem a participação de parlamentares, mas admitiu negociar com deputados.</p><p>Cliver afirmou que o secretário queria saber se os hospitais precisavam de recursos para obras, reformas, novas especialidades médicas ou regularização de leitos.</p><p>Mais tarde, disse a Leandro que Maneco poderia facilitar a destinação de verbas federais ao Hospital Ana Nery, em Santa Cruz do Sul (RS).</p><p>Na mesma conversa, Cliver mencionou uma possível divisão de propina com o parlamentar responsável pela indicação da emenda. Segundo o lobista, Carlos Mallmann ajudaria nas articulações com deputados federais.</p><p>A investigação também identificou tratativas com Lucas Eduardo Pompeo de Mattos, sobrinho do deputado federal Pompeo de Mattos (PDT-RS).</p><p>De acordo com a PF, Cliver conseguiu a indicação de R$ 5 milhões em recursos parlamentares para o Hospital Ana Nery. Lucas foi alvo de busca e apreensão e recebeu a proibição de entrar no Congresso Nacional.</p><p>Dino negou o pedido de prisão temporária apresentado pela PF.</p><p>Em mensagens com Leandro, Cliver perguntou se Gilberto Antonio Gobbi, então superintendente do hospital, havia comemorado a destinação da verba. Leandro respondeu que Gobbi estava satisfeito, mas temia que o presidente da instituição gastasse todo o dinheiro em obras.</p><p>Para a PF, a conversa indicava que parte dos recursos poderia ser desviada. Em outro áudio, Cliver orientou Leandro a reservar dinheiro para as chamadas contrapartidas, expressão associada pelos investigadores a pagamentos ilegais.</p><p>O lobista citou uma obra de R$ 3 milhões e sugeriu separar R$ 600 mil para esses pagamentos.</p><p>Na quarta-feira, 2, o ministro Flávio Dino, do Supremo Tribunal Federal (STF) , determinou a prisão preventiva de Cliver e Agnaldo Machado. Leandro e Maneco foram alvos de busca e apreensão.</p><p>Maneco deixou o governo federal em abril de 2026 para disputar uma vaga de deputado estadual pelo PT. Recebeu 33.786 votos e terminou como primeiro suplente do partido.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/lobista-relata-reuniao-com-secretario-de-lula-no-planalto/",
+        "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+        "slug": "openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital",
+        "categoria": "Tecnologia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
+        "resumo": "OpenAI e Anthropic antecipam para 2027 a migração para criptografia pós-quântica após identificar vulnerabilidades em sistemas de proteção digital",
+        "conteudo": "<p>5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet.</p><h2>Dados e contexto do setor</h2><p>A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros.</p><p>Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades.</p><p>As empresas afirmaram que as vulnerabilidades não representam nenhuma ameaça imediata ​ao público.</p><h2>Impactos e informações adicionais</h2><p>A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”.</p><p>No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais.</p><p>Outras medidas que as empresas estão adotando incluem restringir o acesso às suas pesquisas criptográficas, reforçar ​a segurança em torno de seus modelos mais avançados e não divulgar detalhes ​sobre os métodos ⁠utilizados para identificar as vulnerabilidades.</p><p>Uma coalizão das principais empresas de ⁠tecnologia dos EUA, incluindo OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare, pediu a adoção mais rápida de criptografia avançada projetada para resistir a ataques de futuros computadores quânticos.</p><p>(Reportagem de Preetika Parashuraman em ​Bengaluru)</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
+            "url": "https://agenciabrasil.ebc.com.br/"
           },
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A Polícia Federal (PF) investiga o lobista Cliver André Fiegenbaum, que se reuniu em agosto de 2023 com Emanuel Hassen de Jesus, então secretário de Comunicação da Presidência, no Palácio do Planalto, para discutir a destinação de recursos federais a hospitais no Rio Grande do Sul."
+            "resposta": "5 Dez (Reuters) – A Anthropic ⁠e a OpenAI anunciaram neste ⁠sábado que estão acelerando a implementação de medidas ‌de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de ‌impedir que sejam utilizados para atacar a criptografia que protege a internet."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Mensagens reunidas pela Polícia Federal (PF) na Operação EmendaFest II mostram que o lobista Cliver André Fiegenbaum se reuniu, em agosto de 2023, com Emanuel Hassen de Jesus, conhecido como Maneco, então secretário de Comunicação da Presidência da República, no Palácio do Planalto."
+            "resposta": "A medida surge depois que as empresas, durante testes, descobriram vulnerabilidades na criptografia, a codificação que mantém os dados seguros."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em 2 de agosto daquele ano, Cliver avisou Carlos Rafael Mallmann, ex-prefeito de Estrela (RS), que Maneco havia marcado um encontro para as 13h30. Pouco antes do horário, o lobista enviou uma fotografia de dentro do Planalto a Leandro Diedrich, funcionário de um dos hospitais investigados. Em seguida, escreveu que estava no palácio e aguardava ser chamado."
+            "resposta": "Em ⁠consonância ‌com as orientações do governo dos EUA, ⁠as empresas afirmaram, em comunicado conjunto, que apoiam veementemente a adoção de novos padrões de criptografia, conhecidos como criptografia pós-quântica, que se baseiam em princípios matemáticos diferentes e ​não apresentam essas vulnerabilidades."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Às 14h04, Cliver relatou a conversa a Agnaldo Ferreira Machado, apontado pela PF como parceiro de Diedrich no esquema. Segundo o lobista, Maneco demonstrou preferência por resolver demandas hospitalares sem a participação de parlamentares, mas admitiu negociar com deputados."
+            "resposta": "A Anthropic e a OpenAI afirmaram que “estão antecipando agressivamente a migração de nossos próprios sistemas, que estava prevista para daqui a vários anos, para o primeiro semestre de ‌2027, com os sistemas críticos ​concluindo a migração antes”."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Cliver afirmou que o secretário queria saber se os hospitais precisavam de recursos para obras, reformas, novas especialidades médicas ou regularização de leitos. Mais tarde, disse a Leandro que Maneco poderia facilitar a destinação de verbas federais ao Hospital Ana Nery, em Santa Cruz do Sul (RS)."
+            "resposta": "No início desta semana, a Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por ⁠empresas líderes ​em IA ​representavam uma “ameaça significativa” aos sistemas criptográficos que protegem informações confidenciais em ⁠uma ampla gama de ​serviços digitais."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/lula-em-discurso-do-mercosul.jpeg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/lobista-relata-reuniao-com-secretario-de-lula-no-planalto.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/openai-e-anthropic-reforcam-ia-e-antecipam-mudanca-na-seguranca-digital.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "680037c69d78a718",
-      "titulo": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
-      "dataFonte": "2026-12-06T03:00:00.000Z",
-      "resumoFonte": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é um problema\", fez críticas a taxa básica de juros, então em 13,75% ao ano, e pediu \"paciência\" aos críticos da política fiscal do governo. Trabuco deu a declaração durante discurso na…",
-      "imagem": "https://s2-g1.glbimg.com/ZpyPt7FQZWIFbLjY_nCZZOaYkb4=/4720x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/OULBaVQBGfVnnibD9DTA/foto-ricardo-stuckert-pr-discurso-de-trabuco-durante-1a-reuniao-plenaria-em-04052023.jpeg",
-      "descobertaEm": "2026-12-06T03:19:23.508Z"
-    },
-    {
-      "id": "9616da6bb42bfcf1",
-      "titulo": "Primavera Sound transforma baterista brasileiro dos Strokes em protagonista do show",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/cultura/primavera-sound-transforma-baterista-brasileiro-dos-strokes-em-protagonista-do-show/",
-      "dataFonte": "2026-12-06T03:17:57.000Z",
-      "resumoFonte": "Nascido no Rio, Fabrizio Moretti abriu os braços para a plateia e, com um 'viva Lula', puxou um coro de 'olê, olê, olê, olá'",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2296369505.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-06T03:19:23.508Z",
-      "reportagem": {
-        "titulo": "Primavera Sound transforma baterista brasileiro dos Strokes em protagonista do show",
-        "slug": "primavera-sound-transforma-baterista-brasileiro-dos-strokes-em-protagonista-do-show",
-        "categoria": "Cultura",
-        "data": "2026-12-06",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/primavera-sound-transforma-baterista-brasileiro-dos-strokes-em-protagonista-do-show.jpg",
-        "resumo": "Nascido no Rio, Fabrizio Moretti abriu os braços para a plateia e, com um 'viva Lula', puxou um coro de 'olê, olê, olê, olá'",
-        "conteudo": "<p>Fabrizio Moretti não precisou de microfone fixo para virar o centro do show dos Strokes no Primavera Sound São Paulo, neste sábado, 5, no Autódromo de Interlagos.</p><h2>As informações principais do assunto</h2><p>Diante de um público que chamava por ele sem parar, o baterista se levantou de braços abertos, e devolveu em bom português: “E aí, minha gente!”.</p><p>Bastou isso para que a noite, até ali dominada pela figura de Julian Casablancas, ganhasse um segundo protagonista. O momento mais inesperado veio pouco depois.</p><p>Antes de Going Shopping , Moretti soltou um “viva Lula ”, e a plateia respondeu com um coro de “olê, olê, olê, olá, Lula, Lula”.</p><h2>Contexto e informações complementares</h2><p>A banda tinha subido ao palco com quinze minutos de atraso e, como tem sido praxe na turnê, abriu o show na penumbra, com a luz tão baixa que o público enxergava pouco mais que a silhueta de Casablancas, figura que sempre preferiu manter a plateia a certa distância.</p><p>O repertório passou pela maior parte da discografia, mas deixou claro onde está o coração dos fãs.</p><p>Is This It (2001), a estreia que ajudou a ressuscitar o rock de guitarras no começo dos anos 2000, rendeu cinco canções: Last Nite , Hard to Explain , Someday , Take It or Leave It e New York City Cops .</p><p>Room on Fire (2003) entrou com Reptilia , Automatic Stop e Under Control , e First Impressions of Earth (2006) teve quatro faixas: Killing Lies , que abriu a noite, Juicebox , You Only Live Once e Heart in a Cage , apresentada pelo baixista Nikolai Fraiture ao microfone.</p><p>O presente também ocupou espaço. Reality Awaits , sétimo álbum de estúdio, lançado em julho depois de seis anos sem inéditas e produzido mais uma vez por Rick Rubin, apareceu em quatro músicas: Lonely in the Future , Going Shopping , Dine N’Dash e Going to Babble On.</p><p>The New Abnormal (2020), o disco anterior, rendeu The Adults Are Talking e as duas canções do bis, Ode to the Mets e Selfless .</p><p>Só Angles (2011) e Comedown Machine (2013), os discos mais frios da trajetória do grupo, ficaram de fora.</p><p>Headliners do primeiro dia do festival, os Strokes fizeram em São Paulo um show exclusivo no país, a quinta passagem da banda por aqui e a primeira desde o Lollapalooza de 2022.</p><p>O vocalista Julian Casablancas chegou a arranhar um português, agradecendo ao público e declarando “vocês são lindos”. A última palavra, porém, foi de Moretti, que voltou ao microfone para gritar “Obrigado, Brasil!”.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/cultura/primavera-sound-transforma-baterista-brasileiro-dos-strokes-em-protagonista-do-show/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Fabrizio Moretti não precisou de microfone fixo para virar o centro do show dos Strokes no Primavera Sound São Paulo, neste sábado, 5, no Autódromo de Interlagos. Diante de um público que chamava por ele sem parar, o baterista se levantou de braços abertos, e devolveu em bom português: “E aí, minha gente!”."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A banda tinha subido ao palco com quinze minutos de atraso e, como tem sido praxe na turnê, abriu o show na penumbra, com a luz tão baixa que o público enxergava pouco mais que a silhueta de Casablancas, figura que sempre preferiu manter a plateia a certa distância."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presente também ocupou espaço. Reality Awaits , sétimo álbum de estúdio, lançado em julho depois de seis anos sem inéditas e produzido mais uma vez por Rick Rubin, apareceu em quatro músicas: Lonely in the Future , Going Shopping , Dine N’Dash e Going to Babble On."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Headliners do primeiro dia do festival, os Strokes fizeram em São Paulo um show exclusivo no país, a quinta passagem da banda por aqui e a primeira desde o Lollapalooza de 2022. O vocalista Julian Casablancas chegou a arranhar um português, agradecendo ao público e declarando “vocês são lindos”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Headliners do primeiro dia do festival, os Strokes fizeram em São Paulo um show exclusivo no país, a quinta passagem da banda por aqui e a primeira desde o Lollapalooza de 2022. O vocalista Julian Casablancas chegou a arranhar um português, agradecendo ao público e declarando “vocês são lindos”."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2296369505.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/primavera-sound-transforma-baterista-brasileiro-dos-strokes-em-protagonista-do-show.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1a224a4071471c0f",
-      "titulo": "Final da Copa do Brasil vai ter câmera acoplada ao árbitro",
+      "id": "d8509ae3a967c908",
+      "titulo": "Mesmo proibidas, bets podem anunciar na Copa do Mundo Feminina",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/brasil/final-da-copa-do-brasil-vai-ter-camera-acoplada-ao-arbitro/",
-      "dataFonte": "2026-12-06T02:50:00.000Z",
-      "resumoFonte": "A final da Copa do Brasil, que será disputada entre Palmeiras e Grêmio neste domingo, 6, em Brasília, vai contar com uma novidade tecnológica em campo: a utilização da RefCam, câmera corporal que permite acompanhar a partida pela perspectiva do árbitro. A iniciativa foi anunciada pela diretoria de arbitragem da Confederação Brasileira de Futebol…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/flaco-lopez-x-carlos-vinicius-palmeiras-e-gremio-na-final-da-copa-do-brasil-2026.jpg.webp",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina/",
+      "dataFonte": "2026-12-06T02:23:00.000Z",
+      "resumoFonte": "Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil",
+      "imagem": "https://static.poder360.com.br/uploads/2023/03/sites-apostas-online.jpg",
       "descobertaEm": "2026-12-06T03:19:23.508Z",
       "reportagem": {
-        "titulo": "Final da Copa do Brasil vai ter câmera acoplada ao árbitro",
-        "slug": "final-da-copa-do-brasil-vai-ter-camera-acoplada-ao-arbitro",
+        "titulo": "Mesmo proibidas, bets podem anunciar na Copa do Mundo Feminina",
+        "slug": "mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina",
         "categoria": "Esporte",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/final-da-copa-do-brasil-vai-ter-camera-acoplada-ao-arbitro.jpg",
-        "resumo": "Decisão entre Palmeiras e Grêmio será disputada na tarde deste domingo, 6, em Brasília",
-        "conteudo": "<p>• A final da Copa do Brasil entre Palmeiras e Grêmio, marcada para este domingo, 6, em Brasília, contará com a tecnologia RefCam. • Trata-se de câmera corporal que oferece a perspectiva do árbitro. • Anunciada pela CBF, a iniciativa visa a modernizar a arbitragem e proporcionar ao público uma visão em primeira pessoa das decisões em campo. • Segundo a confederação, o objetivo é ampliar a transparência sobre o trabalho dos árbitros.</p><h2>As informações principais do assunto</h2><p>A final da Copa do Brasil, que será disputada entre Palmeiras e Grêmio neste domingo, 6, em Brasília, vai contar com uma novidade tecnológica em campo: a utilização da RefCam, câmera corporal que permite acompanhar a partida pela perspectiva do árbitro.</p><p>A iniciativa foi anunciada pela diretoria de arbitragem da Confederação Brasileira de Futebol (CBF).</p><p>O equipamento será utilizado pelo juiz Bruno Arleu, e ficará acoplado ao sistema de comunicação da equipe de arbitragem.</p><h2>Detalhes e consequências do caso</h2><p>A tecnologia oferece imagens em primeira pessoa, mostrando ao público o que o juiz acompanha durante as jogadas e aproximando o torcedor das decisões tomadas dentro de campo.</p><p>A RefCam também foi utilizada na Copa do Mundo de 2026 e representa uma aposta da CBF na modernização da arbitragem brasileira.</p><p>Para Netto Góes, diretor de arbitragem da entidade, a novidade vai além do aspecto tecnológico e permitirá uma análise mais detalhada da atuação dos profissionais durante as partidas.</p><p>“A utilização da RefCam na final da Copa do Brasil representa um passo muito importante para a arbitragem brasileira”, afirmou Netto Góes, diretor de arbitragem da entidade que comanda o futebol nacional.</p><p>“Estamos falando de um avanço tecnológico, mas, sobretudo, de uma mudança na forma como enxergamos e acompanhamos a arbitragem, trazendo uma perspectiva inédita da visão em primeira pessoa do árbitro.”</p><p>Segundo Góes, a iniciativa também dará ao torcedor uma experiência diferente, com acesso a ângulos inéditos da final da Copa do Brasil.</p><p>A expectativa é que as imagens contribuam para ampliar a transparência e a compreensão sobre o trabalho dos árbitros e os desafios envolvidos na tomada de decisões.</p><p>“Essa tecnologia nos permitirá um acompanhamento ainda mais próximo e qualificado do ponto de vista técnico”, completou o executivo. “É mais um passo da CBF em busca da inovação, transparência e evolução contínua da arbitragem brasileira.”</p><p>O estudo para a utilização do equipamente já estava em andamento Em outubro, durante o 6º Seminário Arbitragem PRO CBF , profissionais da categoria já haviam realizado testes com a RefCam.</p><p>A experiência faz parte da preparação para uma possível implementação a partir de 2027, embora o equipamento ainda não esteja disponível para utilização regular pelos árbitros.</p><p>Ramon Abatti Abel, que trabalhou com a tecnologia na Copa do Mundo de 2026, destacou que a RefCam também pode funcionar como ferramenta de aperfeiçoamento da arbitragem.</p><p>“É uma nova perspectiva de imagem do árbitro e do trabalho realizado em campo”, afirmou Abatti Abel. “Mas também mostra, e transmite, realidade para quem está assistindo a partida. Perspectiva da regra do jogo e da tomada de decisão.”</p><p>A final da Copa do Brasil será entre Grêmio e Palmeiras. O jogo ocorrerá no Estádio Mané Garrincha, em Brasília, a partir das 16h deste domingo.</p><p>A decisão será destaque da edição de segunda-feira 7 do Esporte Sem Firula . A atração irá ao ar das 12h às 14h, pelo canal da Revista Oeste no YouTube .</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/brasil/final-da-copa-do-brasil-vai-ter-camera-acoplada-ao-arbitro/",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina.jpg",
+        "resumo": "Governo manteve artigo de lei que autoriza divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil.",
+        "conteudo": "<p>Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil</p><h2>As informações principais do assunto</h2><p>O governo do presidente Luiz Inácio Lula da Silva (PT) manteve na legislação a autorização para que empresas de apostas esportivas, conhecidas como bets , patrocinem e divulguem suas marcas na Copa do Mundo Feminina de 2027, que será realizada no Brasil.</p><p>A informação foi revelada pela Jovem Pan na 6ª feira (4.dez.2026) e confirmada pelo Poder360 .</p><p>A autorização consta no artigo 69 da lei 15.421 de 2026 , conhecida como Lei Geral da Copa do Mundo Feminina, sancionada por Lula em junho.</p><h2>Contexto e informações complementares</h2><p>O governo, entretanto, preservou o artigo 69 da mesma lei, que trata dos patrocínios. As empresas poderão ter suas marcas expostas nos eventos oficiais da Fifa (Federação Internacional de Futebol), mas não poderão oferecer seus serviços no Brasil.</p><p>“ Art. 69 – ficam autorizadas, no território nacional, nos termos desta Lei, independentemente da autorização de que trata o art.</p><p>68 desta Lei, as atividades de patrocínio e a divulgação de marcas de empresas de jogos e apostas, na qualidade de patrocinadores dos eventos oficiais, realizadas pela FIFA, por parceiros comerciais da FIFA ou por contratadas da FIFA, por qualquer meio, físico, digital ou virtual, desde que não sejam destinadas à oferta de apostas no território nacional ”.</p><p>O artigo 71 da Lei Geral da Copa estabelece ainda que as regras específicas do Mundial prevalecem sobre as normas gerais que tratam dos mesmos temas.</p><p>A MP que proibiu as bets no Brasil tem força de lei desde sua publicação, mas precisa ser aprovada pelo Congresso Nacional para que a proibição se torne definitiva.</p><p>Os congressistas têm até 4 de março de 2027 para deliberar sobre o texto. Caso contrário, a medida perderá a validade.</p><p>O governo articula com o presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), a instalação da comissão mista responsável pela análise da MP.</p><p>A iniciativa enfrenta resistência do presidente do Senado, Davi Alcolumbre (União Brasil-AP), que prorrogou a vigência da medida por 60 dias em novembro.</p><p>Os governistas querem votar o texto ainda em dezembro para evitar que a deliberação fique a cargo da próxima legislatura, que terá uma composição mais à direita. A comissão mista ainda não foi instalada.</p><p>A proibição também é alvo de questionamentos na Justiça. Em novembro, o ministro Luiz Fux, do STF (Supremo Tribunal Federal), determinou a suspensão do andamento de ações que contestam a validade da medida nas instâncias inferiores até a análise do mérito pela Corte.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -200,27 +158,147 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "• A final da Copa do Brasil entre Palmeiras e Grêmio, marcada para este domingo, 6, em Brasília, contará com a tecnologia RefCam. • Trata-se de câmera corporal que oferece a perspectiva do árbitro. • Anunciada pela CBF, a iniciativa visa a modernizar a arbitragem e proporcionar ao público uma visão em primeira pessoa das decisões em campo."
+            "resposta": "Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A final da Copa do Brasil, que será disputada entre Palmeiras e Grêmio neste domingo, 6, em Brasília, vai contar com uma novidade tecnológica em campo: a utilização da RefCam, câmera corporal que permite acompanhar a partida pela perspectiva do árbitro. A iniciativa foi anunciada pela diretoria de arbitragem da Confederação Brasileira de Futebol (CBF)."
+            "resposta": "O governo do presidente Luiz Inácio Lula da Silva (PT) manteve na legislação a autorização para que empresas de apostas esportivas, conhecidas como bets , patrocinem e divulguem suas marcas na Copa do Mundo Feminina de 2027, que será realizada no Brasil. A informação foi revelada pela Jovem Pan na 6ª feira (4.dez.2026) e confirmada pelo Poder360 ."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O equipamento será utilizado pelo juiz Bruno Arleu, e ficará acoplado ao sistema de comunicação da equipe de arbitragem. A tecnologia oferece imagens em primeira pessoa, mostrando ao público o que o juiz acompanha durante as jogadas e aproximando o torcedor das decisões tomadas dentro de campo."
+            "resposta": "A autorização consta no artigo 69 da lei 15.421 de 2026 , conhecida como Lei Geral da Copa do Mundo Feminina, sancionada por Lula em junho."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A RefCam também foi utilizada na Copa do Mundo de 2026 e representa uma aposta da CBF na modernização da arbitragem brasileira. Para Netto Góes, diretor de arbitragem da entidade, a novidade vai além do aspecto tecnológico e permitirá uma análise mais detalhada da atuação dos profissionais durante as partidas."
+            "resposta": "O governo, entretanto, preservou o artigo 69 da mesma lei, que trata dos patrocínios. As empresas poderão ter suas marcas expostas nos eventos oficiais da Fifa (Federação Internacional de Futebol), mas não poderão oferecer seus serviços no Brasil."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“A utilização da RefCam na final da Copa do Brasil representa um passo muito importante para a arbitragem brasileira”, afirmou Netto Góes, diretor de arbitragem da entidade que comanda o futebol nacional."
+            "resposta": "“ Art. 69 – ficam autorizadas, no território nacional, nos termos desta Lei, independentemente da autorização de que trata o art."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/flaco-lopez-x-carlos-vinicius-palmeiras-e-gremio-na-final-da-copa-do-brasil-2026.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/final-da-copa-do-brasil-vai-ter-camera-acoplada-ao-arbitro.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2023/03/sites-apostas-online.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "88a370363e1654ab",
+      "titulo": "Prefeitura pede fim de ação que pode retirar estátua da Havan em São Luís",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis/",
+      "dataFonte": "2026-12-05T19:56:20.000Z",
+      "resumoFonte": "Ação Civil Pública foi ajuizada pelo MPMA (Ministério Público do Maranhão), em abril deste ano, por irregularidades na instalação da réplica da Estátua da Liberdade; empresário Luciano Hang ameaça fechar loja da capital maranhense por &quot;insegurança jurídica&quot;",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/HYvKvykWIAAWdTO.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-06T04:20:27.947Z",
+      "reportagem": {
+        "titulo": "Prefeitura pede fim de ação que pode retirar estátua da Havan em São Luís",
+        "slug": "prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis",
+        "categoria": "Justiça",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis.jpg",
+        "resumo": "Ação Civil Pública foi ajuizada pelo MPMA (Ministério Público do Maranhão), em abril deste ano, por irregularidades na instalação da réplica da Estátua da Liberdade; empresário Luciano Hang ameaça fechar loja da capital maranhense por \"insegurança jurídica\"",
+        "conteudo": "<p>A prefeitura de São Luís informou, em nota publicada neste sábado (5), que pediu à Justiça a extinção de uma Ação Civil Pública , ajuizada pelo MPMA (Ministério Público do Maranhão), que pode culminar na retirada da réplica de 35 metros da Estátua da Liberdade da loja da Havan na capital maranhense.</p><h2>O contexto da decisão judicial</h2><p>A ação do MPMA foi protocolada em abril deste ano, contra a Havan e o Município de São Luís, por supostas irregularidades na instalação da estátua , localizada na avenida Daniel de La Touche.</p><p>De acordo com a promotoria, a estrutura foi colocada no local sem o devido licenciamento, configura poluição visual e descumpre normas urbanísticas e ambientais .</p><p>A prefeitura afirma, no entanto, que o processo de licenciamento encontra-se em andamento e que não há elementos que indiquem risco à segurança da população . Ainda segundo a administração municipal, o empreendimento possui alvará e Habite-se vigentes.</p><h2>Detalhes e consequências do caso</h2><p>Em publicação nas redes sociais, o empresário Luciano Hang, dono da Havan , afirmou que vai fechar a loja de São Luís caso não tenha garantia da manutenção dos alvarás.</p><p>&quot;Não vamos permanecer em um lugar onde não somos bem-vindos, onde somos hostilizados e onde não existe segurança jurídica para quem investe e gera empregos &quot;, escreveu.</p><p>A CNN Brasil questionou o TJMA (Tribunal de Justiça do Maranhão) sobre o pedido da prefeitura, mas ainda não teve retorno.</p><p>No fim de outubro, a Justiça marcou para o dia 28 de janeiro do ano que vem uma audiência de conciliação entre as partes no âmbito da ação movida pelo MPMA.</p><p>De acordo com o promotor de justiça Cláudio Rebêlo, titular da 2ª Promotoria de Justiça de Defesa do Meio Ambiente de São Luís, a ação teve origem em uma representação formalizada em agosto de 2021 pelo &quot;Coletivo #AquiNão&quot;.</p><p>Durante o processo, a Havan alegou que a estátua era parte integrante de sua identidade visual , instalada em propriedade privada, e que não causava poluição visual ou desproporção, visto que o empreendimento possuía alvará de construção válido.</p><p>O MP, contudo, contestou a versão da empresa por meio de um laudo técnico elaborado pelo Departamento de Arquitetura e Urbanismo da Uema (Universidade Estadual do Maranhão), que chegou a conclusão de que o monumento se trata de um “totem autoportante fixo estático de caráter extraordinário” com fins publicitários, uma vez que constitui símbolo comercial da loja.</p><p>O laudo ainda afirma que a instalação dependeria de licenciamento próprio, independente do alvará de construção da loja, e de uma “análise de interferência” a ser realizada por uma comissão técnica específica, conforme determina um decreto municipal.</p><p>A promotoria encaminhou pedidos de esclarecimentos à Secretaria Municipal de Urbanismo de São Luís.</p><p>Em resposta, em abril de 2023, o órgão municipal informou que a Havan havia sido notificada para regularizar a estátua, mas que até aquela data não havia tomado nenhuma providência.</p><p>Segundo a Blitz Urbana, órgão da prefeitura responsável por fiscalizar obras públicas e privadas, desde 2023 foram emitidas três notificações à empresa e aplicado um Auto de Infração em 2025.</p><p>“Após esgotar a fase de apuração e diante da recalcitrância da empresa em se adequar à legislação e da omissão do Município em fazer valer seu poder de polícia, o Ministério Público concluiu que a intervenção judicial torna-se a única alternativa para resguardar o interesse difuso da coletividade”, afirmou o promotor de justiça.</p><p>O Ministério Público pede a condenação da Havan e da prefeitura para retirada da estátua caso a licença seja negada ou a empresa não promova a regularização nos moldes da legislação municipal.</p><p>Também foi solicitado o pagamento de indenização pela empresa e pelo prefeitura por dano moral coletivo a ser revertido ao FDD (Fundo de Defesa de Direitos Difusos).</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A prefeitura de São Luís informou, em nota publicada neste sábado (5), que pediu à Justiça a extinção de uma Ação Civil Pública , ajuizada pelo MPMA (Ministério Público do Maranhão), que pode culminar na retirada da réplica de 35 metros da Estátua da Liberdade da loja da Havan na capital maranhense."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A ação do MPMA foi protocolada em abril deste ano, contra a Havan e o Município de São Luís, por supostas irregularidades na instalação da estátua , localizada na avenida Daniel de La Touche. De acordo com a promotoria, a estrutura foi colocada no local sem o devido licenciamento, configura poluição visual e descumpre normas urbanísticas e ambientais ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A prefeitura afirma, no entanto, que o processo de licenciamento encontra-se em andamento e que não há elementos que indiquem risco à segurança da população . Ainda segundo a administração municipal, o empreendimento possui alvará e Habite-se vigentes."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em publicação nas redes sociais, o empresário Luciano Hang, dono da Havan , afirmou que vai fechar a loja de São Luís caso não tenha garantia da manutenção dos alvarás."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"Não vamos permanecer em um lugar onde não somos bem-vindos, onde somos hostilizados e onde não existe segurança jurídica para quem investe e gera empregos \", escreveu."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/HYvKvykWIAAWdTO.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "73ff842282b3ead4",
+      "titulo": "BMW promete investir no Brasil",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/economia/bmw-promete-investir-no-brasil/",
+      "dataFonte": "2026-12-06T02:00:00.000Z",
+      "resumoFonte": "Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro. BMW no Brasil \"O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2022/07/bmw-1368279-1920.jpg.webp",
+      "descobertaEm": "2026-12-06T02:18:51.180Z",
+      "reportagem": {
+        "titulo": "BMW promete investir no Brasil",
+        "slug": "bmw-promete-investir-no-brasil",
+        "categoria": "Economia",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bmw-promete-investir-no-brasil.jpg",
+        "resumo": "Montadora alemã sinaliza injetar R$ 1,6 bilhão no mercado nacional no decorrer dos próximos 3 anos",
+        "conteudo": "<p>Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro.</p><h2>Dados e contexto do setor</h2><p>“O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado para a fábrica da montadora em ‌Araquari (SC).</p><p>A fabricante ​alemã também planeja ​lançar 15 veículos no ​país ⁠no próximo ano, ⁠incluindo modelos de motocicletas.”</p><h2>Impactos e informações adicionais</h2><p>Essa é uma entre as nove informações que constam na coluna de economia da atual edição de Oeste . O texto “Ataque às agências reguladoras” está disponível aos assinantes da publicação.</p><p>A Edição 352 da Revista Oeste vai além do texto de Carlo Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi &amp; Mateus Conte, Brendan O’Neill, Artur Piva, Elizabeth Nolan Brown e Daniela Giorno.</p><p>Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes.</p><p>Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/economia/bmw-promete-investir-no-brasil/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado para a fábrica da montadora em ‌Araquari (SC). A fabricante ​alemã também planeja ​lançar 15 veículos no ​país ⁠no próximo ano, ⁠incluindo modelos de motocicletas.”"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Essa é uma entre as nove informações que constam na coluna de economia da atual edição de Oeste . O texto “Ataque às agências reguladoras” está disponível aos assinantes da publicação."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A Edição 352 da Revista Oeste vai além do texto de Carlo Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi & Mateus Conte, Brendan O’Neill, Artur Piva, Elizabeth Nolan Brown e Daniela Giorno."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes. Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2022/07/bmw-1368279-1920.jpg.webp",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bmw-promete-investir-no-brasil.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -238,76 +316,208 @@
       "descobertaEm": "2026-12-06T00:18:45.928Z"
     },
     {
-      "id": "4f9502ef74a64669",
-      "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
-      "categoria": "Tecnologia",
+      "id": "fde333f26cb6ea27",
+      "titulo": "Jake Gyllenhaal promete sequência mais ousada de ‘Matador de Aluguel’ com romance, lutas e menos roupa",
+      "categoria": "Cultura",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/",
-      "dataFonte": "2026-12-06T01:20:59.000Z",
-      "resumoFonte": "Agência de inteligência norte-americana e Departamento de Agricultura também teriam sido alvos",
-      "imagem": "https://static.poder360.com.br/uploads/2026/11/ataque-hacker-unsplash-1200x675.jpg",
-      "descobertaEm": "2026-12-06T01:46:27.815Z"
-    },
-    {
-      "id": "6bfd181d6e28d9c5",
-      "titulo": "O melhor conselho de Warren Buffett",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
-      "dataFonte": "2026-12-06T02:00:00.000Z",
-      "resumoFonte": "Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida. Leia mais (12/05/2026 - 23h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/04/17964353136b136d719ba12_1796435313_3x2_rt.jpg",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-menos-roupa/",
+      "dataFonte": "2026-12-06T02:04:31.000Z",
+      "resumoFonte": "Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/ATO20261203104-1.jpg?w=1200&h=630&crop=1",
       "descobertaEm": "2026-12-06T02:18:51.180Z",
       "reportagem": {
-        "titulo": "Opinião - Elio Gaspari: O melhor conselho de Warren Buffett",
-        "slug": "opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett",
-        "categoria": "Justiça",
+        "titulo": "Jake Gyllenhaal promete sequência mais ousada de ‘Matador de Aluguel’ com romance, lutas e menos roupa",
+        "slug": "jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me",
+        "categoria": "Cultura",
         "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett.jpg",
-        "resumo": "Bilionário morre aos 96 anos e deixa lições que vão da bolha da internet à Coca-Cola",
-        "conteudo": "<p>Jornalista, autor de cinco volumes sobre a história do regime militar, entre eles &quot;A Ditadura Encurralada&quot;</p><h2>O contexto da decisão judicial</h2><p>Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida.</p><p>Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de &quot;Oráculo de Omaha&quot;, a cidade do Nebraska onde vivia.</p><p>Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões.</p><h2>Detalhes e consequências do caso</h2><p>Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo. Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor.</p><p>A lição era simples: quando surge uma nova tecnologia, fique fora . Quando surgiu o automóvel, apareceram centenas de empresas e 99% delas quebraram.</p><p>Contudo, havia ali uma lição: se surge uma nova tecnologia, deve-se sair da velha; se apareceram automóveis movidos a gasolina, vendam-se as carruagens, os cavalos e os estábulos.</p><p>Apareceram os computadores conectados a impressoras? Venda as máquinas de escrever. (Quando a Apple virou a Apple, investiu pesado nela.)</p><p>Como Midas, quase tudo em que tocou, virou ouro, menos a sua fé na moeda de Pindorama.</p><p>Em 2008, ele disse: &quot;Se as coisas continuarem no caminho em que estão para os países produtores de matéria-prima, eu não duvidaria que essas moedas [como o real e o dólar canadense] ultrapassassem a cotação do dólar&quot;.</p><p>&quot;Não digo no próximo ano ou dois, mas em dez anos, certamente.&quot;</p><p>Ao final de 2018, US$ 1 valia R$ 3,18. Hoje, vale mais de R$ 5,50. Da vida de Warren Buffett sai um exemplo que os endinheirados podem seguir. Quando lhe ofereciam um vinho caro, pedia: Tragam-me uma Coca-Cola (da qual era acionista) e o troco em dinheiro.</p><p>Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida.</p><p>Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de &quot;Oráculo de Omaha&quot;, a cidade do Nebraska onde vivia.</p><p>Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões. Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo.</p><p>Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me.jpg",
+        "resumo": "Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia",
+        "conteudo": "<p>Jake Gyllenhaal deixou os fãs ainda mais curiosos sobre o futuro de Dalton. Durante o painel da CCXP 2026, neste sábado (5), o ator falou sobre ‘Matador de Aluguel 2’ e prometeu uma sequência mais ousada, com ainda mais cenas de ação, lutas e até um pouco de romance.</p><h2>As informações principais do assunto</h2><p>Sem entregar muitos detalhes da trama, Gyllenhaal resumiu o que o público pode esperar da continuação em três pontos: “Mais ousado, menos roupa, mais lutas e um pouco de romance”, adiantou, arrancando a atenção dos fãs presentes no evento.</p><p>O ator também revelou que o novo longa terá uma proposta bastante diferente do primeiro, com cenários que ampliam o universo da história. Segundo ele, a produção passará por lugares como o Alasca, os Estados Unidos e o Mediterrâneo.</p><p>Mas uma coisa permanece: o retorno de Dalton. Jake demonstrou entusiasmo em voltar a interpretar o personagem e destacou o trabalho da equipe responsável pelas sequências de ação.</p><h2>Contexto e informações complementares</h2><p>“Tivemos um grupo incrível de dublês, um coordenador de lutas maravilhoso e uma equipe realmente sensacional”, afirmou.</p><p>Gyllenhaal também explicou que a continuação terá uma combinação diferente de humor e adrenalina. A ideia é preservar os elementos que conquistaram o público no primeiro filme, mas explorar novas possibilidades para a história.</p><p>“Tem um tom diferente, com humor, mas muita ação”, comentou.</p><p>O astro ainda fez questão de elogiar o diretor, ressaltando que ele conseguiu levar para a sequência tudo aquilo que funcionou no longa original. Para Jake, o cineasta é uma pessoa incrível e teve papel fundamental na construção dessa nova fase de Dalton.</p><p>Com a promessa de mais pancadaria, humor e uma pitada de romance, ‘Matador de Aluguel 2’ chega com a missão de ampliar o sucesso do primeiro filme e mostrar que Dalton ainda tem muita confusão pela frente.</p><p>A sequência estreia dia 31 de março no Prime Video.</p><p>Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia</p><p>Sandy e Junior abrem mais seis datas extras para os shows de 2027 em São Paulo</p><p>Robert Downey Jr. e elenco de ‘Vingadores’ falam sobre novo filme da Marvel: ‘Oportunidade única’</p><p>A Jovem Pan esteve presente no encontro, que contou com Anthony Mackie, Simu Liu, Pedro Pascal, Letitia Wright e Robert Downey Jr</p><p>CCXP 2026: Marvel exibe duas cenas inéditas de “Vingadores: Doutor Destino; confie a descrição</p><p>Letitia Wright faz critica brasileiros e desabafa nas redes sociais: ‘Super-rudes’</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-menos-roupa/",
         "fontesAdicionais": [
           {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Jornalista, autor de cinco volumes sobre a história do regime militar, entre eles \"A Ditadura Encurralada\""
+            "resposta": "Jake Gyllenhaal deixou os fãs ainda mais curiosos sobre o futuro de Dalton. Durante o painel da CCXP 2026, neste sábado (5), o ator falou sobre ‘Matador de Aluguel 2’ e prometeu uma sequência mais ousada, com ainda mais cenas de ação, lutas e até um pouco de romance."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida."
+            "resposta": "Sem entregar muitos detalhes da trama, Gyllenhaal resumiu o que o público pode esperar da continuação em três pontos: “Mais ousado, menos roupa, mais lutas e um pouco de romance”, adiantou, arrancando a atenção dos fãs presentes no evento."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de \"Oráculo de Omaha\", a cidade do Nebraska onde vivia. Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões."
+            "resposta": "O ator também revelou que o novo longa terá uma proposta bastante diferente do primeiro, com cenários que ampliam o universo da história. Segundo ele, a produção passará por lugares como o Alasca, os Estados Unidos e o Mediterrâneo."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo. Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor."
+            "resposta": "Mas uma coisa permanece: o retorno de Dalton. Jake demonstrou entusiasmo em voltar a interpretar o personagem e destacou o trabalho da equipe responsável pelas sequências de ação."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A lição era simples: quando surge uma nova tecnologia, fique fora . Quando surgiu o automóvel, apareceram centenas de empresas e 99% delas quebraram. Contudo, havia ali uma lição: se surge uma nova tecnologia, deve-se sair da velha; se apareceram automóveis movidos a gasolina, vendam-se as carruagens, os cavalos e os estábulos."
+            "resposta": "“Tivemos um grupo incrível de dublês, um coordenador de lutas maravilhoso e uma equipe realmente sensacional”, afirmou."
           }
         ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/04/17964353136b136d719ba12_1796435313_3x2_rt.jpg",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/ATO20261203104-1.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "ad22cd9d5cc12cf4",
+      "titulo": "Bolsonaro recebe alta e deixa hospital em Brasília após 15 dias",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/",
+      "dataFonte": "2026-12-05T22:56:05.000Z",
+      "resumoFonte": "Ex-presidente estava internado desde o dia 20 de novembro, com quadro de distensão abdominal e pneumonia",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2025binary_LYNXMPELB901D-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-06T04:20:27.947Z",
+      "reportagem": {
+        "titulo": "Bolsonaro recebe alta e deixa hospital em Brasília após 15 dias",
+        "slug": "bolsonaro-recebe-alta-e-deixa-hospital-em-brasilia-apos-15-dias",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-recebe-alta-e-deixa-hospital-em-brasilia-apos-15-dias.jpg",
+        "resumo": "Ex-presidente estava internado desde o dia 20 de novembro, com quadro de distensão abdominal e pneumonia",
+        "conteudo": "<p>O ex-presidente Jair Bolsonaro (PL) , recebeu alta hospitalar e deixou o DF Star rumo à sua residência em Brasília neste sábado (5), depois de cerca de 15 dias internado com quadro de distensão abdominal e pneumonia.</p><h2>O contexto do cenário político</h2><p>Um boletim divulgado, informou que o ex-mandatário &quot; deverá seguir acompanhamento domiciliar com a equipe médica assistente &quot;.</p><p>Em coletiva de imprensa logo após a alta, o cardiologista Brasil Caiado - médico de Bolsonaro - informou que o ex-presidente deve seguir com toda a medicação oral e também com a realização de sessões praticamente diárias de fisioterapia.</p><p>&quot;Clinicamente ele saiu bem, tranquilo, percebeu a melhora e está se sentindo bem. Foi ótimo&quot;, afirmou.</p><h2>Informações e repercussões do episódio</h2><p>&quot; Não temos previsão de volta [para o hospital]. Nós prolongamos esses últimos dias justamente para que ele saia em ótimas condições. Ele já vai para casa numa situação bem melhor do que na semana passada &quot;, concluiu o médico.</p><p>Mais cedo, a ex-primeira-dama, Michelle Bolsonaro (PL) , já tinha adiantado - por meio de rede social - que o ex-mandatário deixaria a unidade hospitalar nesta tarde: &quot; Meu amor está bem, graças a Deus! (...) Volto à tarde para levar meu galego para casa.</p><p>Obrigada pelas orações de todos vocês &quot;, publicou.</p><p>Jair Bolsonaro cumpre prisão domiciliar após ter sido condenado no STF ( Supremo Tribunal Federal ) por golpe de Estado.</p><p>Jair Bolsonaro recebe alta hospitalar neste sábado (5), após 15 dias internado | CNN PRIME TIME</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente Jair Bolsonaro (PL) , recebeu alta hospitalar e deixou o DF Star rumo à sua residência em Brasília neste sábado (5), depois de cerca de 15 dias internado com quadro de distensão abdominal e pneumonia."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Um boletim divulgado, informou que o ex-mandatário \" deverá seguir acompanhamento domiciliar com a equipe médica assistente \"."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em coletiva de imprensa logo após a alta, o cardiologista Brasil Caiado - médico de Bolsonaro - informou que o ex-presidente deve seguir com toda a medicação oral e também com a realização de sessões praticamente diárias de fisioterapia."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Clinicamente ele saiu bem, tranquilo, percebeu a melhora e está se sentindo bem. Foi ótimo\", afirmou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\" Não temos previsão de volta [para o hospital]. Nós prolongamos esses últimos dias justamente para que ele saia em ótimas condições. Ele já vai para casa numa situação bem melhor do que na semana passada \", concluiu o médico."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2025binary_LYNXMPELB901D-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-recebe-alta-e-deixa-hospital-em-brasilia-apos-15-dias.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1f1c11a0076aac46",
+      "titulo": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
+      "dataFonte": "2026-12-05T22:25:19.000Z",
+      "resumoFonte": "Presidente da República, Luiz Inácio Lula da Silva (PT). Foto: Ricardo Stuckert \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/55636960030_366447a419_k.jpg?fit=1280%2C853&quality=70&strip=all\" />rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/55636960030_366447a419_k.jpg",
+      "descobertaEm": "2026-12-06T04:18:51.383Z"
+    },
+    {
+      "id": "a4cfca0abad1ec9e",
+      "titulo": "Bolsonaro deixa hospital e seguirá tratamento médico em casa",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Correio Braziliense - Política",
+      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7549825-bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.html",
+      "dataFonte": "2026-12-05T20:08:00.000Z",
+      "resumoFonte": "Ex-presidente seguirá em prisão domiciliar, com acompanhamento médico em casa, após tratamento de obstrução intestinal e pneumonia",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/23/675x450/1_sem-titulo-1e-68286868.jpg",
+      "descobertaEm": "2026-12-06T04:18:51.383Z",
+      "reportagem": {
+        "titulo": "Bolsonaro deixa hospital e seguirá tratamento médico em casa",
+        "slug": "bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa",
+        "categoria": "Política Nacional",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.jpg",
+        "resumo": "Ex-presidente seguirá em prisão domiciliar, com acompanhamento médico em casa, após tratamento de obstrução intestinal e pneumonia",
+        "conteudo": "<p>O ex-presidente da República Jair Bolsonaro recebeu alta hospitalar na noite deste sábado (5/12), após passar 15 dias internado. Ele deixou o hospital acompanhado da esposa, Michelle Bolsonaro (PL), senadora eleita, em um carro oficial.</p><h2>O contexto do cenário político</h2><p>Fique por dentro das notícias que importam para você!</p><p>Segundo o cardiologista Brasil Caiado , responsável pelo acompanhamento médico do ex-presidente, Bolsonaro apresentou boa evolução clínica e dará continuidade ao tratamento em casa.</p><p>Michelle diz que Bolsonaro vai para casa neste sábado (5/12)</p><h2>Informações e repercussões do episódio</h2><p>Jair Bolsonaro apresenta melhora no quadro abdominal, diz boletim médico</p><p>Michelle relata melhora de Bolsonaro e diz que sonda foi retirada</p><p>“A sequência agora é tratamento clínico e fisioterapia em casa. Nós prolongamos esses últimos dias justamente para que ele saia em ótimas condições, boas condições, pelo menos.</p><p>O que foi feito permitiu que ele já vá para casa em uma situação bem melhor do que na semana passada”, afirmou Caiado.</p><p>Durante toda a tarde, apoiadores se reuniram em frente ao hospital e fizeram rodas de oração em apoio ao ex-presidente.</p><p>Em prisão domiciliar, Bolsonaro precisou ser levado ao hospital DF Star, em Brasília, após se queixar de dores abdominais. Uma tomografia apontou comprometimento quase total do intestino grosso.</p><p>Ele foi diagnosticado com suboclusão intestinal e broncopneumonia e passou a receber alimentação pastosa por via oral.</p><p>Saiba Mais Política Lula faz retirada de lesão na pele e cirurgia nas pálpebras Política Após fala de Lula, Sarney defende fortalecimento do Mercosul Política Expectativa pela alta de Bolsonaro reúne apoiadores em frente a hospital Política Cleitinho diz ser alvo de ameaças vindas de penitenciárias Política PEC propõe vetar condenados por agressão contra mulheres no serviço público Política Ciro Gomes tem condenação e inelegibilidade mantidas pelo TRE do Ceará</p><p>Estudante de jornalismo do 8º semestre. Passou pela Rádio Senado, TV Band e atualmente trabalha em Política, Economia e Brasil no Correio Braziliense.</p><p>Maria Beatriz Giusti Repórter da editoria de Política Estudante de jornalismo do 8º semestre. Passou pela Rádio Senado, TV Band e atualmente trabalha em Política, Economia e Brasil no Correio Braziliense. E-mail Instagram</p>",
+        "fonteNome": "Correio Braziliense - Política",
+        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7549825-bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.html",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente da República Jair Bolsonaro recebeu alta hospitalar na noite deste sábado (5/12), após passar 15 dias internado. Ele deixou o hospital acompanhado da esposa, Michelle Bolsonaro (PL), senadora eleita, em um carro oficial."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Fique por dentro das notícias que importam para você!"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o cardiologista Brasil Caiado , responsável pelo acompanhamento médico do ex-presidente, Bolsonaro apresentou boa evolução clínica e dará continuidade ao tratamento em casa."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Michelle diz que Bolsonaro vai para casa neste sábado (5/12)"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Jair Bolsonaro apresenta melhora no quadro abdominal, diz boletim médico"
+          }
+        ],
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/23/675x450/1_sem-titulo-1e-68286868.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/bolsonaro-deixa-hospital-e-seguira-tratamento-medico-em-casa.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "d680bf1ba430446e",
+      "titulo": "Jogadoras da seleção brasileira de futebol vão ganhar documentário",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/jogadoras-da-selecao-brasileira-de-futebol-vao-ganhar-documentario/",
+      "dataFonte": "2026-12-05T21:01:05.000Z",
+      "resumoFonte": "Projeto 'Guerreiras douradas' poderá captar recursos via Lei Rouanet",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2243834135.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-06T04:18:51.383Z"
     },
     {
       "id": "c049451b3579e4e3",
@@ -610,124 +820,16 @@
       }
     },
     {
-      "id": "73ff842282b3ead4",
-      "titulo": "BMW promete investir no Brasil",
+      "id": "680037c69d78a718",
+      "titulo": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/bmw-promete-investir-no-brasil/",
-      "dataFonte": "2026-12-06T02:00:00.000Z",
-      "resumoFonte": "Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro. BMW no Brasil \"O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2022/07/bmw-1368279-1920.jpg.webp",
-      "descobertaEm": "2026-12-06T02:18:51.180Z",
-      "reportagem": {
-        "titulo": "BMW promete investir no Brasil",
-        "slug": "bmw-promete-investir-no-brasil",
-        "categoria": "Economia",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/bmw-promete-investir-no-brasil.jpg",
-        "resumo": "Montadora alemã sinaliza injetar R$ 1,6 bilhão no mercado nacional no decorrer dos próximos 3 anos",
-        "conteudo": "<p>Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro.</p><h2>Dados e contexto do setor</h2><p>“O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado para a fábrica da montadora em ‌Araquari (SC).</p><p>A fabricante ​alemã também planeja ​lançar 15 veículos no ​país ⁠no próximo ano, ⁠incluindo modelos de motocicletas.”</p><h2>Impactos e informações adicionais</h2><p>Essa é uma entre as nove informações que constam na coluna de economia da atual edição de Oeste . O texto “Ataque às agências reguladoras” está disponível aos assinantes da publicação.</p><p>A Edição 352 da Revista Oeste vai além do texto de Carlo Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi &amp; Mateus Conte, Brendan O’Neill, Artur Piva, Elizabeth Nolan Brown e Daniela Giorno.</p><p>Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes.</p><p>Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/bmw-promete-investir-no-brasil/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Na coluna de economia publicada na Edição 352 da Revista Oeste , o jornalista Carlo Cauti informa que a montadora BMW promete investir no mercado brasileiro."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“O grupo automotivo alemão ‌BMW investirá R$ 1,6 ‌bilhão no Brasil até 2029. Segundo Maru ‌Escobedo, ⁠presidente da companhia para a América Latina, R$ 1,1 bilhão será ​destinado para a fábrica da montadora em ‌Araquari (SC). A fabricante ​alemã também planeja ​lançar 15 veículos no ​país ⁠no próximo ano, ⁠incluindo modelos de motocicletas.”"
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Essa é uma entre as nove informações que constam na coluna de economia da atual edição de Oeste . O texto “Ataque às agências reguladoras” está disponível aos assinantes da publicação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Edição 352 da Revista Oeste vai além do texto de Carlo Cauti. A publicação digital conta com reportagens especiais e artigos de Anderson Scardoelli, Augusto Nunes, Alexandre Garcia, Eugênio Esber, Adalberto Piotto, Roberto Motta, Ana Paula Henkel, Cristyan Costa, Rodrigo Constantino, Eliziário Goulart Rocha, Edilson Salgueiro, Flávio Gordon, Almir Pazzianotto, Dagomir Marquezi & Mateus Conte, Brendan O’Neill, Artur Piva, Elizabeth Nolan Brown e Daniela Giorno."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Startup de jornalismo on-line, a Revista Oeste está no ar desde março de 2020. Sem aceitar anúncios de órgãos públicos, o projeto é financiado diretamente por seus assinantes. Para fazer parte da comunidade que apoia a publicação digital que defende a liberdade e o liberalismo econômico, basta clicar aqui , escolher o plano e seguir os passos indicados."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2022/07/bmw-1368279-1920.jpg.webp",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/bmw-promete-investir-no-brasil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fde333f26cb6ea27",
-      "titulo": "Jake Gyllenhaal promete sequência mais ousada de ‘Matador de Aluguel’ com romance, lutas e menos roupa",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-menos-roupa/",
-      "dataFonte": "2026-12-06T02:04:31.000Z",
-      "resumoFonte": "Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/ATO20261203104-1.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-06T02:18:51.180Z",
-      "reportagem": {
-        "titulo": "Jake Gyllenhaal promete sequência mais ousada de ‘Matador de Aluguel’ com romance, lutas e menos roupa",
-        "slug": "jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me",
-        "categoria": "Cultura",
-        "data": "2026-12-05",
-        "imagem": "https://noticiaes.com.br/imagens/lapis/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me.jpg",
-        "resumo": "Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia",
-        "conteudo": "<p>Jake Gyllenhaal deixou os fãs ainda mais curiosos sobre o futuro de Dalton. Durante o painel da CCXP 2026, neste sábado (5), o ator falou sobre ‘Matador de Aluguel 2’ e prometeu uma sequência mais ousada, com ainda mais cenas de ação, lutas e até um pouco de romance.</p><h2>As informações principais do assunto</h2><p>Sem entregar muitos detalhes da trama, Gyllenhaal resumiu o que o público pode esperar da continuação em três pontos: “Mais ousado, menos roupa, mais lutas e um pouco de romance”, adiantou, arrancando a atenção dos fãs presentes no evento.</p><p>O ator também revelou que o novo longa terá uma proposta bastante diferente do primeiro, com cenários que ampliam o universo da história. Segundo ele, a produção passará por lugares como o Alasca, os Estados Unidos e o Mediterrâneo.</p><p>Mas uma coisa permanece: o retorno de Dalton. Jake demonstrou entusiasmo em voltar a interpretar o personagem e destacou o trabalho da equipe responsável pelas sequências de ação.</p><h2>Contexto e informações complementares</h2><p>“Tivemos um grupo incrível de dublês, um coordenador de lutas maravilhoso e uma equipe realmente sensacional”, afirmou.</p><p>Gyllenhaal também explicou que a continuação terá uma combinação diferente de humor e adrenalina. A ideia é preservar os elementos que conquistaram o público no primeiro filme, mas explorar novas possibilidades para a história.</p><p>“Tem um tom diferente, com humor, mas muita ação”, comentou.</p><p>O astro ainda fez questão de elogiar o diretor, ressaltando que ele conseguiu levar para a sequência tudo aquilo que funcionou no longa original. Para Jake, o cineasta é uma pessoa incrível e teve papel fundamental na construção dessa nova fase de Dalton.</p><p>Com a promessa de mais pancadaria, humor e uma pitada de romance, ‘Matador de Aluguel 2’ chega com a missão de ampliar o sucesso do primeiro filme e mostrar que Dalton ainda tem muita confusão pela frente.</p><p>A sequência estreia dia 31 de março no Prime Video.</p><p>Ator participou do painel da CCXP neste sábado (5) e adiantou novidades sobre o segundo filme da franquia</p><p>Sandy e Junior abrem mais seis datas extras para os shows de 2027 em São Paulo</p><p>Robert Downey Jr. e elenco de ‘Vingadores’ falam sobre novo filme da Marvel: ‘Oportunidade única’</p><p>A Jovem Pan esteve presente no encontro, que contou com Anthony Mackie, Simu Liu, Pedro Pascal, Letitia Wright e Robert Downey Jr</p><p>CCXP 2026: Marvel exibe duas cenas inéditas de “Vingadores: Doutor Destino; confie a descrição</p><p>Letitia Wright faz critica brasileiros e desabafa nas redes sociais: ‘Super-rudes’</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-menos-roupa/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Jake Gyllenhaal deixou os fãs ainda mais curiosos sobre o futuro de Dalton. Durante o painel da CCXP 2026, neste sábado (5), o ator falou sobre ‘Matador de Aluguel 2’ e prometeu uma sequência mais ousada, com ainda mais cenas de ação, lutas e até um pouco de romance."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Sem entregar muitos detalhes da trama, Gyllenhaal resumiu o que o público pode esperar da continuação em três pontos: “Mais ousado, menos roupa, mais lutas e um pouco de romance”, adiantou, arrancando a atenção dos fãs presentes no evento."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O ator também revelou que o novo longa terá uma proposta bastante diferente do primeiro, com cenários que ampliam o universo da história. Segundo ele, a produção passará por lugares como o Alasca, os Estados Unidos e o Mediterrâneo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Mas uma coisa permanece: o retorno de Dalton. Jake demonstrou entusiasmo em voltar a interpretar o personagem e destacou o trabalho da equipe responsável pelas sequências de ação."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Tivemos um grupo incrível de dublês, um coordenador de lutas maravilhoso e uma equipe realmente sensacional”, afirmou."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/ATO20261203104-1.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://noticiaes.com.br/imagens/lapis/jake-gyllenhaal-promete-sequencia-mais-ousada-de-matador-de-aluguel-com-romance-lutas-e-me.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
+      "dataFonte": "2026-12-06T03:00:00.000Z",
+      "resumoFonte": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é um problema\", fez críticas a taxa básica de juros, então em 13,75% ao ano, e pediu \"paciência\" aos críticos da política fiscal do governo. Trabuco deu a declaração durante discurso na…",
+      "imagem": "https://s2-g1.glbimg.com/ZpyPt7FQZWIFbLjY_nCZZOaYkb4=/4720x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/OULBaVQBGfVnnibD9DTA/foto-ricardo-stuckert-pr-discurso-de-trabuco-durante-1a-reuniao-plenaria-em-04052023.jpeg",
+      "descobertaEm": "2026-12-06T03:19:23.508Z"
     },
     {
       "id": "2d47b951730c0f45",
@@ -788,6 +890,18 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "4f9502ef74a64669",
+      "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/",
+      "dataFonte": "2026-12-06T01:20:59.000Z",
+      "resumoFonte": "Agência de inteligência norte-americana e Departamento de Agricultura também teriam sido alvos",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/ataque-hacker-unsplash-1200x675.jpg",
+      "descobertaEm": "2026-12-06T01:46:27.815Z"
     },
     {
       "id": "b0a88f3693234b2e",
@@ -932,21 +1046,81 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "6bfd181d6e28d9c5",
+      "titulo": "O melhor conselho de Warren Buffett",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
+      "dataFonte": "2026-12-06T02:00:00.000Z",
+      "resumoFonte": "Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida. Leia mais (12/05/2026 - 23h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/04/17964353136b136d719ba12_1796435313_3x2_rt.jpg",
+      "descobertaEm": "2026-12-06T02:18:51.180Z",
+      "reportagem": {
+        "titulo": "Opinião - Elio Gaspari: O melhor conselho de Warren Buffett",
+        "slug": "opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett",
+        "categoria": "Justiça",
+        "data": "2026-12-05",
+        "imagem": "https://noticiaes.com.br/imagens/lapis/opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett.jpg",
+        "resumo": "Bilionário morre aos 96 anos e deixa lições que vão da bolha da internet à Coca-Cola",
+        "conteudo": "<p>Jornalista, autor de cinco volumes sobre a história do regime militar, entre eles &quot;A Ditadura Encurralada&quot;</p><h2>O contexto da decisão judicial</h2><p>Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida.</p><p>Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de &quot;Oráculo de Omaha&quot;, a cidade do Nebraska onde vivia.</p><p>Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões.</p><h2>Detalhes e consequências do caso</h2><p>Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo. Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor.</p><p>A lição era simples: quando surge uma nova tecnologia, fique fora . Quando surgiu o automóvel, apareceram centenas de empresas e 99% delas quebraram.</p><p>Contudo, havia ali uma lição: se surge uma nova tecnologia, deve-se sair da velha; se apareceram automóveis movidos a gasolina, vendam-se as carruagens, os cavalos e os estábulos.</p><p>Apareceram os computadores conectados a impressoras? Venda as máquinas de escrever. (Quando a Apple virou a Apple, investiu pesado nela.)</p><p>Como Midas, quase tudo em que tocou, virou ouro, menos a sua fé na moeda de Pindorama.</p><p>Em 2008, ele disse: &quot;Se as coisas continuarem no caminho em que estão para os países produtores de matéria-prima, eu não duvidaria que essas moedas [como o real e o dólar canadense] ultrapassassem a cotação do dólar&quot;.</p><p>&quot;Não digo no próximo ano ou dois, mas em dez anos, certamente.&quot;</p><p>Ao final de 2018, US$ 1 valia R$ 3,18. Hoje, vale mais de R$ 5,50. Da vida de Warren Buffett sai um exemplo que os endinheirados podem seguir. Quando lhe ofereciam um vinho caro, pedia: Tragam-me uma Coca-Cola (da qual era acionista) e o troco em dinheiro.</p><p>Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida.</p><p>Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de &quot;Oráculo de Omaha&quot;, a cidade do Nebraska onde vivia.</p><p>Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões. Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo.</p><p>Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Jornalista, autor de cinco volumes sobre a história do regime militar, entre eles \"A Ditadura Encurralada\""
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Sua empresa, a Berkshire Hathaway , tem um valor de mercado de mais de US$ 1 trilhão e sua fortuna pessoal é estimada em mais de US$ 160 bilhões. Apelidaram-no de \"Oráculo de Omaha\", a cidade do Nebraska onde vivia. Pudera, quem botou US$ 100 na Berkshire Hathaway em 1965 tem hoje um patrimônio de mais de US$ 4 milhões."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Deixou muitas lições, mas a melhor pode ter sido o que deu, no século passado, a investidores que foram ouvi-lo. Ele tinha ficado fora da febre de investimentos na internet. Anos depois, a bolha estourou e as ações da bolsa tecnológica perderam cerca de 78% do valor."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A lição era simples: quando surge uma nova tecnologia, fique fora . Quando surgiu o automóvel, apareceram centenas de empresas e 99% delas quebraram. Contudo, havia ali uma lição: se surge uma nova tecnologia, deve-se sair da velha; se apareceram automóveis movidos a gasolina, vendam-se as carruagens, os cavalos e os estábulos."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/04/17964353136b136d719ba12_1796435313_3x2_rt.jpg",
+        "imagemX": "https://noticiaes.com.br/imagens/lapis/opiniao-elio-gaspari-o-melhor-conselho-de-warren-buffett.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     }
   ],
-  "reapuradoEm": "2026-12-06T03:49:52.463Z",
+  "reapuradoEm": "2026-12-06T04:49:32.539Z",
   "diagnosticoReapuracao": {
-    "produzidas": 14,
+    "produzidas": 16,
     "jaProntas": 0,
-    "incompletas": 5,
+    "incompletas": 9,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 14,
+    "geradas": 16,
     "reaproveitadas": 0,
-    "puladas": 5,
+    "puladas": 9,
     "semFoto": 0,
     "falhas": 0
   },
-  "lapisEm": "2026-12-06T03:50:43.553Z"
+  "lapisEm": "2026-12-06T04:51:14.505Z"
 }
