@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023134500 = [
     titulo: "Governadores do Sul reforçam Flávio no último debate",
     categoria: "Política Nacional",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-governadores-do-sul-reforcam-flavio-no-ultimo-debate.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-governadores-do-sul-reforcam-flavio-no-ultimo-debate.jpg",
     resumo: "Jorginho Mello, Sergio Moro e Luciano Zucco foram convidados para acompanhar o confronto presidencial desta sexta-feira no Rio.",
     conteudo: `<p>Os governadores eleitos Jorginho Mello, de Santa Catarina, Sergio Moro, do Paraná, e Luciano Zucco, do Rio Grande do Sul, foram convidados por Flávio Bolsonaro para acompanhar o último debate presidencial antes do segundo turno. O encontro com Luiz Inácio Lula da Silva ocorre nesta sexta-feira (23), no Rio de Janeiro.</p>
 <p>O convite foi noticiado pelo InfoMoney, em reportagem do Estadão Conteúdo. A programação oficial da Globo confirma que o debate será realizado nos Estúdios Globo, depois do Jornal Nacional, com mediação de César Tralli e transmissão ao vivo; a disputa nas urnas está marcada para domingo (25).</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023134500 = [
     titulo: "Receita libera consulta a 184 mil restituições do IR",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-receita-libera-consulta-a-184-mil-restituicoes-do-ir.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-receita-libera-consulta-a-184-mil-restituicoes-do-ir.jpg",
     resumo: "Lote residual soma R$ 531,6 milhões e terá crédito bancário efetuado em 30 de outubro para contribuintes contemplados.",
     conteudo: `<p>A Receita Federal abriu nesta sexta-feira (23), às 9h, a consulta ao lote residual de restituição do Imposto de Renda de 2026. Ao todo, 184.442 restituições serão pagas, somando R$ 531.601.793,51, com crédito bancário previsto para 30 de outubro.</p>
 <p>A informação foi publicada pela Agência Brasil e confirmada em comunicado oficial da Receita Federal e do Ministério da Fazenda. O lote reúne declarações de 2026 transmitidas fora do prazo ou liberadas depois da correção de pendências, além de restituições residuais de exercícios anteriores.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261023134500 = [
     titulo: "MPF cobra revisão humana de bloqueios da Meta",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-mpf-cobra-revisao-humana-de-bloqueios-da-meta.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-mpf-cobra-revisao-humana-de-bloqueios-da-meta.jpg",
     resumo: "Órgão considerou insuficientes as explicações da plataforma e recomendou medidas urgentes de transparência durante as eleições.",
     conteudo: `<p>O Ministério Público Federal recomendou que a Meta adote revisão humana e maior transparência nos bloqueios aplicados ao Facebook, Instagram, Threads e WhatsApp durante as eleições. A plataforma recebeu prazo de 48 horas para informar se cumprirá as medidas voltadas ao segundo turno.</p>
 <p>A cobrança foi noticiada pelo Poder360 nesta sexta-feira (23) e confirmada em comunicado da Procuradoria Federal dos Direitos do Cidadão, órgão do MPF. A recomendação foi expedida na quarta-feira (21), depois de o Ministério Público considerar genéricas e insuficientes as explicações enviadas pela empresa.</p>

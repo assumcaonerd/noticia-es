@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928224016 = [
     titulo: "Zanin garante acesso gratuito a serviços do TSE",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-zanin-garante-acesso-gratuito-servicos-tse.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-zanin-garante-acesso-gratuito-servicos-tse.jpg",
     resumo: "Liminar obriga operadoras a liberar páginas e aplicativos eleitorais para clientes pré-pagos sem franquia de dados durante os dois turnos.",
     conteudo: `<p>O ministro Cristiano Zanin, do Supremo Tribunal Federal, determinou nesta segunda-feira (28) que clientes de telefonia móvel pré-paga possam acessar serviços digitais da Justiça Eleitoral mesmo depois de esgotar a franquia de dados. A medida vale nas horas que cercam os dois turnos das eleições de outubro.</p>
 <p>A CNN Brasil informou que a liminar obriga a Agência Nacional de Telecomunicações a garantir o acesso sem cobrança ao e-Título, à página Fato ou Boato e a outros sites e aplicativos do Tribunal Superior Eleitoral. O g1 confirmou o período definido por Zanin: das 72 horas anteriores até as 24 horas posteriores a cada votação.</p>
@@ -66,7 +66,7 @@ const noticiasAutoRedacao20260928224016 = [
     titulo: "John Oliver critica Flávio em programa sobre eleição brasileira",
     categoria: "Política Nacional",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-john-oliver-critica-flavio-eleicao-brasileira.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-john-oliver-critica-flavio-eleicao-brasileira.jpg",
     resumo: "Apresentador britânico dedicou cerca de 25 minutos do Last Week Tonight à disputa presidencial e manifestou oposição à candidatura do senador.",
     conteudo: `<p>O apresentador britânico John Oliver dedicou cerca de 25 minutos do programa Last Week Tonight, exibido no domingo (27), à eleição presidencial brasileira. No segmento, ele revisou acontecimentos políticos desde 2022 e declarou preocupação com a possibilidade de vitória de Flávio Bolsonaro.</p>
 <p>A Folha de S.Paulo noticiou nesta segunda-feira (28) que Oliver apresentou ao público norte-americano um panorama da disputa entre Flávio e o presidente Luiz Inácio Lula da Silva. O jornal britânico The Guardian também descreveu o episódio e confirmou que o comediante adotou posição abertamente crítica ao candidato do PL.</p>

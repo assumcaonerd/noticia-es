@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008004136 = [
     titulo: "Nunes articula prefeitos da Grande SP com Flávio",
     categoria: "Política Nacional",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-nunes-articula-prefeitos-da-grande-sp-com-flavio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-nunes-articula-prefeitos-da-grande-sp-com-flavio.jpg",
     resumo: "Prefeito de São Paulo prepara encontro regional para ampliar a mobilização da candidatura presidencial de Flávio Bolsonaro.",
     conteudo: `<p>O prefeito de São Paulo, Ricardo Nunes, prepara um encontro com gestores da região metropolitana e Flávio Bolsonaro para o próximo domingo (11). A reunião busca ampliar a mobilização municipal da candidatura do senador no segundo turno da eleição presidencial.</p>
 <p>A articulação foi noticiada pela Folha de S.Paulo e confirmada pelo Diário do Poder, que também registrou a participação prevista de aliados do governador reeleito Tarcísio de Freitas. As duas publicações apontam o almoço como parte da estratégia para aproximar a campanha das bases políticas das cidades paulistas.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261008004136 = [
     titulo: "Corinthians demite Fernando Diniz após sete derrotas",
     categoria: "Esporte",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-corinthians-demite-fernando-diniz-apos-sete-derrotas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-corinthians-demite-fernando-diniz-apos-sete-derrotas.jpg",
     resumo: "Treinador deixa o clube na 16ª posição do Brasileiro; diretoria quer anunciar substituto antes do clássico com o Palmeiras.",
     conteudo: `<p>O Corinthians demitiu Fernando Diniz na noite desta quarta-feira (7), depois da derrota por 2 a 1 para o Internacional, no estádio Beira-Rio. O revés pela 29ª rodada foi o sétimo consecutivo do time no Campeonato Brasileiro.</p>
 <p>A saída foi informada pelo Metrópoles e confirmada pelo UOL Esporte, que detalhou a reunião da diretoria após a partida em Porto Alegre. O clube terminou a rodada na 16ª colocação, apenas um ponto acima da zona de rebaixamento.</p>

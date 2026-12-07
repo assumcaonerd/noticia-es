@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014204223 = [
     categoria: "Esporte",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-sao-paulo-amplia-busca-por-novo-nome-comercial-do-morumbi.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-sao-paulo-amplia-busca-por-novo-nome-comercial-do-morumbi.jpg",
     resumo:
       "Contrato atual termina em dezembro, e clube procura acordo mais longo e rentável para os direitos de nome do estádio.",
     conteudo:
@@ -62,7 +62,7 @@ const noticiasAutoRedacao20261014204223 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-tribunal-libera-restricoes-a-redes-sociais-para-menores-na-florida.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-tribunal-libera-restricoes-a-redes-sociais-para-menores-na-florida.jpg",
     resumo:
       "Corte de apelações derrubou liminar contra lei que barra contas abaixo dos 14 anos e exige consentimento parental aos 14 e 15.",
     conteudo:
@@ -117,7 +117,7 @@ const noticiasAutoRedacao20261014204223 = [
     categoria: "Tecnologia",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-deepmind-pede-testes-isolados-diante-de-riscos-da-ia.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-deepmind-pede-testes-isolados-diante-de-riscos-da-ia.jpg",
     resumo:
       "Demis Hassabis defendeu ambientes sem conexão externa para avaliar modelos e alertou para incidentes graves em até dois anos.",
     conteudo:

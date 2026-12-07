@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927194105 = [
     titulo: "Dados expõem peso das bets no orçamento das famílias",
     categoria: "Economia",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-dados-expoem-peso-bets-orcamento-familias.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-dados-expoem-peso-bets-orcamento-familias.jpg",
     resumo: "Estimativas e números oficiais mostram perdas bilionárias com apostas, enquanto relatos revelam dívida, dependência e ruptura financeira.",
     conteudo: `<p>O dinheiro destinado às apostas on-line passou a pesar de forma mensurável no orçamento das famílias brasileiras. Dados referentes a 2025 apontam perdas de dezenas de bilhões de reais, enquanto apostadores relatam venda de patrimônio, desemprego e dívidas acumuladas para sustentar o jogo.</p>
 <p>A Agência Brasil reuniu neste domingo (27) histórias de pessoas em recuperação e estimativas sobre o impacto financeiro das bets. A Folha de S.Paulo e o Projeto Comprova também confrontaram os valores com informações do Ministério da Fazenda e com o estudo do Comitê Nacional de Secretários de Fazenda e do Centro Internacional Celso Furtado.</p>

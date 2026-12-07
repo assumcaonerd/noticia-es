@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023165024 = [
     titulo: "Gilmar rejeita queixa de Alfredo Gaspar contra parlamentares",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-gilmar-rejeita-queixa-de-alfredo-gaspar-contra-parlamentares.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-gilmar-rejeita-queixa-de-alfredo-gaspar-contra-parlamentares.jpg",
     resumo: "Ministro entendeu que declarações de Lindbergh Farias e Soraya Thronicke estavam ligadas ao exercício dos mandatos.",
     conteudo: `<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal, rejeitou uma queixa-crime apresentada por Alfredo Gaspar contra o deputado Lindbergh Farias e a senadora Soraya Thronicke. A decisão divulgada nesta sexta-feira (23) aplicou a imunidade parlamentar e afastou a abertura de ação penal.</p>
 <p>O caso foi noticiado pelo g1 e confirmado por UOL, CNN Brasil e pelo Diário da Justiça Eletrônico do STF. Gaspar atribuiu a Lindbergh os crimes de injúria e calúnia e a Soraya o crime de calúnia por declarações feitas durante e após um embate na CPMI do INSS.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261023165024 = [
     titulo: "Vacina experimental reduz risco de retorno do melanoma",
     categoria: "Tecnologia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-vacina-experimental-reduz-risco-de-retorno-do-melanoma.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-vacina-experimental-reduz-risco-de-retorno-do-melanoma.jpg",
     resumo: "Terapia personalizada de RNA mensageiro, combinada ao Keytruda, reduziu em 42% o risco de recorrência ou morte.",
     conteudo: `<p>Uma vacina experimental personalizada de RNA mensageiro reduziu em 42% o risco de retorno do melanoma ou de morte quando combinada ao imunoterápico Keytruda. O resultado da fase 3, divulgado nesta semana, envolveu mais de 1.100 pacientes operados por câncer de pele de alto risco.</p>
 <p>Os dados foram publicados pelo InfoMoney e confirmados por comunicados da Merck e da Moderna sobre o estudo INTerpath-001. A terapia, chamada intismeran autogene, atingiu os objetivos de prolongar o período sem recorrência e sem metástase distante.</p>
@@ -89,7 +89,7 @@ const noticiasAutoRedacao20261023165024 = [
     titulo: "LeBron lidera virada de 29 pontos na estreia em casa",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-lebron-lidera-virada-de-29-pontos-na-estreia-em-casa.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-lebron-lidera-virada-de-29-pontos-na-estreia-em-casa.jpg",
     resumo: "Astro marcou 17 pontos e pegou dez rebotes na vitória do Philadelphia 76ers por 114 a 106 sobre o Cleveland Cavaliers.",
     conteudo: `<p>LeBron James viveu uma estreia doméstica marcante pelo Philadelphia 76ers na noite de quinta-feira (22). O time reverteu uma desvantagem de 29 pontos e venceu o Cleveland Cavaliers por 114 a 106, na maior virada da carreira do astro de 41 anos.</p>
 <p>A partida foi destacada pela Veja e confirmada pelo ge e pela NBA. LeBron terminou com 17 pontos, dez rebotes, cinco assistências, três roubos de bola e um bloqueio em 33 minutos, enquanto o Philadelphia conquistou a segunda vitória no início da temporada.</p>

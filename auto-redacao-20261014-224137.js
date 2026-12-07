@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014224137 = [
     categoria: "Política ES",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-pazolini-e-ferraco-divergem-sobre-emendas-obrigatorias.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-pazolini-e-ferraco-divergem-sobre-emendas-obrigatorias.jpg",
     resumo:
       "Candidatos ao governo do Espírito Santo adotam posições diferentes após a Assembleia ampliar e tornar impositivas as emendas estaduais.",
     conteudo:
@@ -58,7 +58,7 @@ const noticiasAutoRedacao20261014224137 = [
     categoria: "Tecnologia",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-apple-fecha-acima-de-us-5-trilhoes-pela-primeira-vez.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-apple-fecha-acima-de-us-5-trilhoes-pela-primeira-vez.jpg",
     resumo:
       "Ação encerrou o pregão em máxima histórica e levou a fabricante do iPhone ao segundo lugar entre as empresas mais valiosas dos Estados Unidos.",
     conteudo:
@@ -109,7 +109,7 @@ const noticiasAutoRedacao20261014224137 = [
     categoria: "Esporte",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-pedrinho-registra-chapa-e-busca-novo-mandato-no-vasco.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-pedrinho-registra-chapa-e-busca-novo-mandato-no-vasco.jpg",
     resumo:
       "Atual presidente oficializa candidatura para o triênio 2027–2029; eleição do clube está marcada para 14 de novembro.",
     conteudo:

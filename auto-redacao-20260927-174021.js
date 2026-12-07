@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927174021 = [
     titulo: "Nunes Marques mantém duas críticas a Flávio e barra uma terceira",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-nunes-marques-mantem-criticas-flavio-campanha-lula.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-nunes-marques-mantem-criticas-flavio-campanha-lula.jpg",
     resumo: "Presidente do TSE preservou duas páginas da campanha de Lula, mas ordenou a retirada de um título que vinculava o adversário à criminalidade.",
     conteudo: `<p>O presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, decidiu manter duas publicações da campanha de Luiz Inácio Lula da Silva contra Flávio Bolsonaro, mas mandou retirar o título de uma terceira página. A liminar, divulgada neste domingo (27), ainda deverá ser examinada pelo plenário da Corte.</p>
 <p>A Revista Oeste noticiou a decisão a partir da representação apresentada por Flávio contra Lula, Geraldo Alckmin e a coligação Brasil Pronto pra Mais. O R7 confirmou os três conteúdos analisados, o resultado parcial do pedido e a publicação da ordem no sábado (26).</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20260927174021 = [
     titulo: "Ancelotti testa Otávio no gol antes de novo duelo com a Austrália",
     categoria: "Esporte",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-ancelotti-testa-otavio-gol-australia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-ancelotti-testa-otavio-gol-australia.jpg",
     resumo: "Treino em Brisbane teve sete mudanças e colocou o goleiro do Cruzeiro entre as opções para o segundo amistoso da Seleção Brasileira.",
     conteudo: `<p>Carlo Ancelotti testou o goleiro Otávio, do Cruzeiro, entre os titulares da Seleção Brasileira no treino realizado neste domingo (27), em Brisbane. A atividade preparou o time para o segundo amistoso contra a Austrália, marcado para terça-feira (29), às 7h, no horário de Brasília.</p>
 <p>A CNN Brasil registrou Otávio no início da formação e informou que Ancelotti fez sete mudanças em relação ao time do empate por 1 a 1 na sexta-feira (25). A Confederação Brasileira de Futebol confirma a data, o horário e o Suncorp Stadium como palco do novo confronto.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928213527 = [
     titulo: "AGU cobra R$ 1 bilhão de 17 bets por danos coletivos",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-agu-cobra-1-bilhao-17-bets-danos-coletivos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-agu-cobra-1-bilhao-17-bets-danos-coletivos.jpg",
     resumo: "Ação civil pública pede indenização, ressarcimento ao SUS e devolução em dobro a apostadores diagnosticados com ludopatia.",
     conteudo: `<p>A Advocacia-Geral da União ajuizou nesta segunda-feira (28) uma ação civil pública contra 17 empresas de apostas on-line. O processo, apresentado à Justiça Federal em Pernambuco, cobra indenização mínima de R$ 1 bilhão por danos morais coletivos e busca responsabilizar as operadoras pelos impactos do jogo problemático sobre consumidores e o Sistema Único de Saúde.</p>
 <p>O Globo informou que a União também pede o ressarcimento das despesas do SUS relacionadas ao tratamento de transtornos provocados ou agravados pelas apostas. O SBT News confirmou o protocolo da ação, o número de empresas acionadas e a inclusão de um pedido de restituição em dobro para apostadores diagnosticados com ludopatia em situações definidas no processo.</p>
@@ -66,7 +66,7 @@ const noticiasAutoRedacao20260928213527 = [
     titulo: "Pastores negam conflito religioso e defendem Flávio",
     categoria: "Fé e Sociedade",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-pastores-negam-conflito-religioso-defendem-flavio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-pastores-negam-conflito-religioso-defendem-flavio.jpg",
     resumo: "Manifesto assinado por 14 líderes evangélicos rejeita disputa com católicos e critica o uso eleitoral de informação falsa sobre Nossa Senhora Aparecida.",
     conteudo: `<p>Quatorze líderes evangélicos divulgaram nesta segunda-feira (28) um manifesto em defesa do candidato à Presidência Flávio Bolsonaro e negaram que exista uma articulação para retirar de Nossa Senhora Aparecida o título de padroeira do Brasil. O documento surgiu a seis dias do primeiro turno, depois de o boato ganhar espaço na campanha eleitoral e nas redes sociais.</p>
 <p>A CNN Brasil noticiou que a manifestação foi organizada pelo Conselho Interdenominacional dos Ministros Evangélicos do Brasil, o Cimeb, que afirma reunir mais de 10 mil pastores. O SBT News confirmou a lista de signatários e registrou que o texto também rejeita qualquer iniciativa para cancelar feriados ou cultos de outras religiões.</p>

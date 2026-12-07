@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927223726 = [
     titulo: "Deltan volta ao Instagram, mas campanha segue suspensa",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-deltan-volta-instagram-campanha-suspensa.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-deltan-volta-instagram-campanha-suspensa.jpg",
     resumo: "Candidato ao Senado reaparece na rede social enquanto decisão do TSE ainda restringe atos e propaganda de campanha.",
     conteudo: `<p>Deltan Dallagnol, candidato do Novo ao Senado pelo Paraná, voltou a publicar no Instagram neste domingo (27), depois de uma nova decisão judicial permitir a reativação do perfil. A retomada da conta não derrubou, porém, a ordem do Tribunal Superior Eleitoral que mantém suspensos seus atos de campanha.</p>
 <p>A Revista Oeste noticiou o retorno e reproduziu a manifestação divulgada por Deltan. O portal Brasil em Folhas confirmou a reativação, as restrições ainda vigentes e a sequência de decisões que levou o candidato a ficar afastado das atividades eleitorais digitais.</p>

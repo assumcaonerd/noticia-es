@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008205031 = [
     titulo: "Flávio admite mandato de cinco anos e remete decisão ao Congresso",
     categoria: "Política Nacional",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-flavio-admite-mandato-de-cinco-anos-e-remete-decisao-ao-congresso.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-flavio-admite-mandato-de-cinco-anos-e-remete-decisao-ao-congresso.jpg",
     resumo: "Candidato do PL diz que duração de um mandato único e alcance da regra dependerão do processo legislativo.",
     conteudo: `<p>O candidato à Presidência Flávio Bolsonaro (PL) admitiu nesta quinta-feira (8) que um eventual mandato único poderia durar cinco anos, mas afirmou que caberá ao Congresso Nacional definir o prazo e o alcance da mudança. A declaração foi feita após o Podemos formalizar apoio à candidatura no segundo turno.</p>
 <p>A Jovem Pan registrou que Flávio vinculou a discussão ao fim da reeleição e disse que pretende usar o capital político de um presidente recém-eleito para tentar aprovar a proposta. A Folha de S.Paulo confirmou a posição e informou que o senador deixou em aberto se a regra valeria apenas para o presidente ou também para governadores e prefeitos.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261008205031 = [
     titulo: "Bancos argentinos voltam aos títulos públicos com crédito fraco",
     categoria: "Economia",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-bancos-argentinos-voltam-aos-titulos-publicos-com-credito-fraco.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-bancos-argentinos-voltam-aos-titulos-publicos-com-credito-fraco.jpg",
     resumo: "Papéis do governo concentram receitas enquanto empréstimos perdem força e inadimplência aumenta no sistema argentino.",
     conteudo: `<p>Os bancos comerciais da Argentina voltaram a obter a maior parte de sua receita operacional com títulos públicos, enquanto o crédito ao setor privado perdeu força. Em julho, os ganhos com papéis do governo responderam por cerca de 56% da receita operacional, mais de três vezes os 17% gerados pela margem líquida dos empréstimos.</p>
 <p>Os percentuais foram publicados pelo InfoMoney nesta quinta-feira (8), com base em dados do Banco Central da República Argentina. O relatório oficial sobre bancos de julho confirma a desaceleração: o saldo real do financiamento ao setor privado em pesos caiu 0,9% no mês e o crédito total, somadas as moedas, recuou 1%.</p>

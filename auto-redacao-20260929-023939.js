@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260929023939 = [
     titulo: "Carlos Bolsonaro evita debates e aposta no elo com Flávio",
     categoria: "Política Nacional",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-carlos-bolsonaro-evita-debates-aposta-elo-flavio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-carlos-bolsonaro-evita-debates-aposta-elo-flavio.jpg",
     resumo: "Candidato ao Senado por Santa Catarina vincula propostas estaduais a uma eventual vitória do irmão na eleição presidencial.",
     conteudo: `<p>Carlos Bolsonaro (PL) chega à última semana da campanha ao Senado por Santa Catarina sem participar de debates ou sabatinas com os adversários. O ex-vereador do Rio tenta compensar a ausência nos confrontos ao associar sua candidatura à disputa presidencial do irmão, Flávio Bolsonaro.</p>
 <p>A Folha de S.Paulo registrou nesta segunda-feira (28) que Carlos promete abrir um canal direto entre o estado e o governo federal caso ele e Flávio sejam eleitos. Reportagens do UOL já haviam mostrado que o candidato usa o nome da família como principal credencial e enfrenta críticas pela relação recente com Santa Catarina.</p>
@@ -70,7 +70,7 @@ const noticiasAutoRedacao20260929023939 = [
     titulo: "Nunes Marques cobra limite para decisões do STF sobre o TSE",
     categoria: "Justiça",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-nunes-marques-cobra-limite-decisoes-stf-tse.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-nunes-marques-cobra-limite-decisoes-stf-tse.jpg",
     resumo: "Presidente da Justiça Eleitoral enviou ofício a Edson Fachin e pediu filtro para ações urgentes capazes de interferir no pleito.",
     conteudo: `<p>O presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, enviou nesta segunda-feira (28) um ofício ao presidente do Supremo Tribunal Federal, Edson Fachin, para reclamar de decisões individuais que interferem em matérias da Justiça Eleitoral.</p>
 <p>A Revista Oeste publicou o teor central do documento, e UOL, SBT News e CNN Brasil confirmaram a iniciativa. Nunes Marques falou em sobreposição de competência, violação ao juiz natural e risco de captura institucional do TSE durante o período mais sensível da eleição.</p>

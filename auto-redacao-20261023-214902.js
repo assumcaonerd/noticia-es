@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023214902 = [
     titulo: "Boca pode ser multado por exibir bet no Maracanã",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-boca-pode-ser-multado-por-exibir-bet-no-maracana.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-boca-pode-ser-multado-por-exibir-bet-no-maracana.jpg",
     resumo: "Clube argentino entrou em campo com patrocínio de casa de apostas após a proibição nacional; especialistas apontam possível sanção administrativa.",
     conteudo: `<p>O Boca Juniors exibiu a marca de uma casa de apostas no uniforme durante a vitória por 3 a 1 sobre o Vasco, na terça-feira (20), no Maracanã. A partida, válida pela semifinal da Copa Sul-Americana, foi realizada depois de entrar em vigor a proibição nacional da publicidade de apostas de quota fixa.</p>
 <p>A ocorrência foi noticiada pela CNN Brasil nesta sexta-feira (23). A redação conferiu o alcance da regra na página oficial do Ministério da Fazenda, que informa que a Medida Provisória nº 1.394, de 25 de setembro de 2026, abrange publicidade em ambientes físicos e virtuais, inclusive quando a oferta parte de agentes sediados no exterior e alcança pessoas localizadas no Brasil.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261023214902 = [
     titulo: "Supermercado lidera pressão sobre orçamento familiar",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-supermercado-lidera-pressao-sobre-orcamento-familiar.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-supermercado-lidera-pressao-sobre-orcamento-familiar.jpg",
     resumo: "Pesquisa da Serasa aponta alimentação como principal peso mensal para 59% dos entrevistados e mostra aperto maior na reta final do mês.",
     conteudo: `<p>Os gastos com alimentação e supermercado estão entre as despesas que mais comprometem o orçamento de 59% dos brasileiros. O resultado vem de pesquisa nacional realizada pela Serasa em parceria com o Instituto Opinion Box e divulgada nesta semana.</p>
 <p>O levantamento foi publicado pelo InfoMoney nesta sexta-feira (23) e confirmado em reportagem do portal Mercado & Consumo, que reproduz os principais percentuais do estudo. Foram ouvidas 1.008 pessoas por meio de entrevistas on-line, entre 29 de setembro e 5 de outubro, com margem de erro de 3,1 pontos percentuais.</p>
@@ -86,7 +86,7 @@ const noticiasAutoRedacao20261023214902 = [
     titulo: "Entidades cobram do TSE proteção contra censura digital",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-entidades-cobram-do-tse-protecao-contra-censura-digital.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-entidades-cobram-do-tse-protecao-contra-censura-digital.jpg",
     resumo: "Documento assinado por 50 organizações pede transparência das plataformas e decisões eleitorais baseadas em prova, devido processo e liberdade de expressão.",
     conteudo: `<p>Cinquenta organizações sociais, movimentos populares e sindicatos entregaram nesta sexta-feira (23) uma nota pública ao Tribunal Superior Eleitoral. O grupo afirma temer bloqueios, redução de alcance e outras decisões opacas das plataformas digitais durante a eleição presidencial.</p>
 <p>A entrega foi noticiada pela Agência Brasil. O cenário foi confirmado em comunicado do próprio TSE, que deu 24 horas para Meta e X explicarem possível tratamento desigual de candidaturas, após ação eleitoral mencionar restrições de alcance, distribuição de propaganda e uso de ferramentas de inteligência artificial.</p>

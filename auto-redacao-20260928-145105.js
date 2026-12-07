@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928145105 = [
     titulo: "Ibovespa oscila sob pressão do petróleo e do dólar",
     categoria: "Economia",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-ibovespa-oscila-pressao-petroleo-dolar.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-ibovespa-oscila-pressao-petroleo-dolar.jpg",
     resumo: "Bolsa começou a segunda-feira em baixa, enquanto câmbio, inflação projetada e cenário eleitoral ampliaram a cautela.",
     conteudo: `<p>O Ibovespa começou esta segunda-feira (28) em queda e o dólar voltou a superar R$ 5,20, num pregão marcado pelo avanço do petróleo, pela piora das expectativas de inflação e pela cautela a menos de uma semana do primeiro turno das eleições.</p>
 <p>A Veja registrou que, por volta das 10h30, o principal índice da B3 recuava 0,58%, aos 182.415 pontos. O InfoMoney confirmou a pressão sobre os ativos brasileiros e mostrou o contrato de dólar para outubro negociado perto de R$ 5,202 na mesma manhã.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20260928145105 = [
     titulo: "Consulta sobre proibição das bets supera 300 mil votos",
     categoria: "Política Nacional",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-consulta-proibicao-bets-supera-300-mil-votos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-consulta-proibicao-bets-supera-300-mil-votos.jpg",
     resumo: "Enquete do Congresso registra maioria favorável à MP 1.394, mas decisão final cabe a deputados e senadores.",
     conteudo: `<p>A consulta pública sobre a Medida Provisória 1.394/2026, que proíbe as apostas de quota fixa no Brasil, ultrapassou 300 mil manifestações nesta segunda-feira (28). Às 13h46, a página oficial registrava 236.797 votos favoráveis e 72.619 contrários.</p>
 <p>O Correio Braziliense noticiou a abertura da votação no Portal e-Cidadania. Os números mais recentes, a ementa e o estágio da proposta foram confirmados na ficha da matéria mantida pelo Congresso Nacional e em reportagem da Agência Senado.</p>

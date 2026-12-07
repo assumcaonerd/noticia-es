@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261018184928 = [
     titulo: "Tarifa zero expõe disputa sobre custo e financiamento",
     categoria: "Política Nacional",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-tarifa-zero-expoe-disputa-sobre-custo-e-financiamento.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-tarifa-zero-expoe-disputa-sobre-custo-e-financiamento.jpg",
     resumo: "Estimativas para a gratuidade do transporte aos fins de semana variam de R$ 10 bilhões a R$ 20 bilhões, enquanto a fonte de recursos ainda depende do Congresso.",
     conteudo: `<p>O governo Lula trabalha para enviar ao Congresso uma proposta de tarifa zero no transporte público aos fins de semana. Anunciada na reta final da eleição presidencial, a medida ainda não tem custo consensual nem fonte de financiamento aprovada.</p>
 <p>A CNN Brasil informou neste domingo (18) que técnicos do governo estimam impacto próximo de R$ 10 bilhões. A reportagem afirma que o texto de uma proposta de emenda à Constituição está concluído e pode chegar ao Legislativo nesta semana, mas a própria base governista prevê discussão efetiva apenas depois do segundo turno.</p>
@@ -45,7 +45,7 @@ const noticiasAutoRedacao20261018184928 = [
     titulo: "TSE fixa prazo para julgar registros sob suspeita",
     categoria: "Justiça",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-tse-fixa-prazo-para-julgar-registros-sob-suspeita.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-tse-fixa-prazo-para-julgar-registros-sob-suspeita.jpg",
     resumo: "Presidência do tribunal quer concluir em 30 dias os processos de candidaturas questionadas por possíveis vínculos com organizações criminosas.",
     conteudo: `<p>O Tribunal Superior Eleitoral pretende concluir em 30 dias os julgamentos de registros de candidatos questionados por suspeita de ligação com o crime organizado. A meta foi confirmada neste domingo (18) pelo presidente da Corte, ministro Kassio Nunes Marques.</p>
 <p>A informação foi publicada pela revista Veja, que descreveu o plano como um esforço concentrado para zerar o estoque desses processos. O anúncio ocorre depois do primeiro turno e antes da diplomação dos eleitos, período em que decisões sobre registros podem alterar a validade dos votos e a composição dos Legislativos.</p>

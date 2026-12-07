@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014183733 = [
     categoria: "Economia",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-vale-reforca-trem-de-carajas-com-30-novos-vagoes.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-vale-reforca-trem-de-carajas-com-30-novos-vagoes.jpg",
     resumo:
       "Primeiro lote chegou a São Luís e integra renovação que prevê viagens diárias entre Maranhão e Pará até o fim de 2027.",
     conteudo:
@@ -67,7 +67,7 @@ const noticiasAutoRedacao20261014183733 = [
     categoria: "Tecnologia",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-decreto-regulamenta-industria-brasileira-de-jogos-eletronicos.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-decreto-regulamenta-industria-brasileira-de-jogos-eletronicos.jpg",
     resumo:
       "Norma detalha políticas para produção nacional, inovação, formação profissional, exportação e propriedade intelectual no setor.",
     conteudo:
@@ -131,7 +131,7 @@ const noticiasAutoRedacao20261014183733 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-carmen-lucia-mantem-bloqueio-ao-mototaxi-da-uber-em-sp.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-carmen-lucia-mantem-bloqueio-ao-mototaxi-da-uber-em-sp.jpg",
     resumo:
       "Ministra rejeitou reclamação por questões processuais, sem decidir o mérito sobre a operação do serviço na capital paulista.",
     conteudo:

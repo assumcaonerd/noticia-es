@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928194220 = [
     titulo: "MPE terá 24 horas para avaliar prisão de servidor da Secom",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-mpe-avalia-prisao-servidor-secom.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-mpe-avalia-prisao-servidor-secom.jpg",
     resumo: "Manifestação do Ministério Público Eleitoral antecede a decisão sobre as medidas cautelares pedidas pela campanha de Flávio Bolsonaro.",
     conteudo: `<p>A Justiça Eleitoral deu 24 horas para o Ministério Público Eleitoral se manifestar sobre o pedido de prisão preventiva de George Marques, coordenador-geral de Estratégia e Informação da Secretaria de Comunicação Social da Presidência. A determinação foi proferida nesta segunda-feira (28), antes de qualquer decisão sobre a medida.</p>
 <p>A CNN Brasil informou que o pedido foi apresentado pela campanha presidencial de Flávio Bolsonaro em uma notícia-crime. O UOL confirmou a iniciativa da campanha e os pedidos de prisão, busca e apreensão contra o servidor, relacionados a publicações sobre Nossa Senhora Aparecida.</p>
@@ -69,7 +69,7 @@ const noticiasAutoRedacao20260928194220 = [
     titulo: "Operação prende dez integrantes da Bamor em Salvador",
     categoria: "Segurança Pública",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-operacao-prende-integrantes-bamor-salvador.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-operacao-prende-integrantes-bamor-salvador.jpg",
     resumo: "Mandados miram a direção da torcida organizada em investigação sobre tortura, roubo, extorsão, ameaça e associação criminosa.",
     conteudo: `<p>Uma operação do Ministério Público da Bahia prendeu dez integrantes da presidência e da diretoria da Bamor, torcida organizada ligada ao Bahia, nesta segunda-feira (28), em Salvador. A investigação apura suspeitas de tortura, roubo, extorsão, ameaça e associação criminosa.</p>
 <p>A Veja noticiou que o Grupo de Atuação Especial de Combate ao Crime Organizado cumpriu as prisões e 15 mandados de busca e apreensão. A CNN Brasil confirmou o número de detidos e informou que as diligências alcançaram a sede da torcida e endereços associados aos investigados.</p>

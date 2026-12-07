@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023125002 = [
     titulo: "Amorim prevê que Trump respeitará resultado eleitoral",
     categoria: "Política Nacional",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-amorim-preve-que-trump-respeitara-resultado-eleitoral.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-amorim-preve-que-trump-respeitara-resultado-eleitoral.jpg",
     resumo: "Assessor de Lula avalia que o governo americano reconhecerá a decisão das urnas brasileiras mesmo em caso de vitória do petista.",
     conteudo: `<p>O assessor especial da Presidência Celso Amorim afirmou que Donald Trump deverá respeitar o resultado do segundo turno da eleição brasileira, marcado para domingo (25), mesmo se Luiz Inácio Lula da Silva vencer. A avaliação foi feita às vésperas da votação que opõe o petista a Flávio Bolsonaro.</p>
 <p>A declaração foi publicada pelo InfoMoney nesta sexta-feira (23), com base em entrevista concedida à Folha de S.Paulo. Folha e Poder360 também registraram a afirmação e o entendimento de Amorim de que uma eventual preferência política do republicano não impediria o reconhecimento institucional do vencedor.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023125002 = [
     titulo: "STJ determina prisão de ex-agente uruguaio no Brasil",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-stj-determina-prisao-de-ex-agente-uruguaio-no-brasil.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-stj-determina-prisao-de-ex-agente-uruguaio-no-brasil.jpg",
     resumo: "Corte autorizou o cumprimento no país de pena imposta pela Justiça italiana por crimes cometidos durante a Operação Condor.",
     conteudo: `<p>A Corte Especial do Superior Tribunal de Justiça determinou a expedição de mandado de prisão contra Pedro Antonio Mato Narbondo, ex-agente da repressão uruguaia conhecido como “El Burro”. A decisão, tomada na quarta-feira (21), permite que ele cumpra no Brasil uma condenação por crimes praticados em 1976.</p>
 <p>O caso foi noticiado pelo g1 nesta sexta-feira (23) e confirmado em comunicado específico do Ministério Público Federal. A Procuradoria-Geral da República informou que o STJ homologou a decisão estrangeira e converteu a prisão perpétua decretada na Itália em 30 anos de reclusão, limite previsto pela legislação brasileira.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261023125002 = [
     titulo: "Cruzeiro recebe Remo em duelo por objetivos opostos",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-cruzeiro-recebe-remo-em-duelo-por-objetivos-opostos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-cruzeiro-recebe-remo-em-duelo-por-objetivos-opostos.jpg",
     resumo: "Mineirão recebe confronto da 32ª rodada entre um time que tenta permanecer no G-4 e outro que luta para escapar do rebaixamento.",
     conteudo: `<p>Cruzeiro e Remo se enfrentam nesta sexta-feira (23), às 20h, no Mineirão, em Belo Horizonte, pela 32ª rodada do Campeonato Brasileiro. O confronto reúne equipes em situações opostas: os mineiros defendem posição no G-4, enquanto os paraenses precisam reagir contra o rebaixamento.</p>
 <p>A programação foi publicada pela CNN Brasil e confirmada pelo ge e pelo serviço oficial de ingressos do Cruzeiro. A partida terá transmissão de sportv e Premiere. Os portões do estádio estão previstos para abrir às 18h, duas horas antes do início do jogo.</p>

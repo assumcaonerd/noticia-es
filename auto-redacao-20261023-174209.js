@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023174209 = [
     titulo: "TSE libera posts de Erika Hilton sobre escala 7x0",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-tse-libera-posts-de-erika-hilton-sobre-escala-7x0.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-tse-libera-posts-de-erika-hilton-sobre-escala-7x0.jpg",
     resumo: "Plenário derrubou por 5 votos a 1 a liminar que havia determinado a retirada das publicações das redes sociais.",
     conteudo: `<p>O Tribunal Superior Eleitoral derrubou, por 5 votos a 1, a liminar que havia mandado retirar publicações da deputada federal Erika Hilton sobre Flávio Bolsonaro e a chamada escala 7x0. O julgamento foi concluído na quinta-feira (22), e os posts podem voltar a circular nas redes sociais.</p>
 <p>A decisão foi noticiada pelo Metrópoles e confirmada por outra publicação específica sobre o julgamento. A redação da PEC 12/2026, citada na disputa, também foi conferida no portal oficial do Senado, que registra a proposta de jornada flexível baseada em horas trabalhadas.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023174209 = [
     titulo: "Carteira da Embraer alcança recorde de US$ 35,7 bilhões",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-carteira-da-embraer-alcanca-recorde-de-us-357-bilhoes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-carteira-da-embraer-alcanca-recorde-de-us-357-bilhoes.jpg",
     resumo: "Volume no terceiro trimestre cresceu 3% ante junho e 14% na comparação anual, com avanço em todas as áreas principais.",
     conteudo: `<p>A Embraer encerrou o terceiro trimestre de 2026 com uma carteira de pedidos de US$ 35,7 bilhões, o maior valor já registrado pela fabricante. O volume divulgado nesta sexta-feira (23) superou em 3% o recorde do trimestre anterior e avançou 14% em um ano.</p>
 <p>O dado foi publicado pelo Poder360 e confirmado no comunicado oficial da Embraer e em reportagem do UOL. A carteira reúne contratos e encomendas ainda não convertidos integralmente em entregas e receitas, por isso funciona como indicador da demanda futura da companhia.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261023174209 = [
     titulo: "Copa do Brasil Feminina define duelos das semifinais",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-copa-do-brasil-feminina-define-duelos-das-semifinais.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-copa-do-brasil-feminina-define-duelos-das-semifinais.jpg",
     resumo: "Flamengo enfrentará o Bahia, enquanto Red Bull Bragantino medirá forças com o Internacional por vagas na decisão.",
     conteudo: `<p>A Copa do Brasil Feminina de 2026 definiu nesta sexta-feira (23) os dois confrontos das semifinais. Flamengo e Bahia disputarão uma vaga na decisão, enquanto Red Bull Bragantino e Internacional formarão o outro duelo do torneio nacional.</p>
 <p>Os confrontos foram publicados pela Veja e confirmados pela Confederação Brasileira de Futebol após o sorteio realizado na sede da entidade. As datas-base são 4 de novembro para as partidas de ida e 8 de novembro para os jogos de volta.</p>

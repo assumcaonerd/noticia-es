@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261002180724 = [
     titulo: "Alcolumbre adia emendas da MP das bets",
     categoria: "Política Nacional",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-alcolumbre-adia-emendas-da-mp-das-bets.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-alcolumbre-adia-emendas-da-mp-das-bets.jpg",
     resumo: "Presidente do Congresso transferiu o prazo para 13 de outubro; texto que proíbe apostas já recebeu 38 sugestões ativas.",
     conteudo: `<p>O presidente do Congresso Nacional, senador Davi Alcolumbre (União-AP), prorrogou nesta sexta-feira (2) o prazo para apresentação de emendas à Medida Provisória 1.394/2026, que proíbe a exploração de apostas de quota fixa no Brasil. Deputados e senadores poderão sugerir mudanças até 13 de outubro, depois do primeiro turno das eleições.</p>
 <p>A Jovem Pan informou a decisão e registrou a justificativa de que o novo calendário preserva a participação plena e igualitária dos parlamentares. O adiamento também foi noticiado por Terra, Folha de Pernambuco e Jornal do Commercio, que confirmaram a data e a quantidade de emendas apresentadas.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20261002180724 = [
     titulo: "Águia Branca renova frota com 45 ônibus",
     categoria: "Cidades",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-aguia-branca-renova-frota-com-45-onibus.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-aguia-branca-renova-frota-com-45-onibus.jpg",
     resumo: "Empresa sediada em Cariacica comprou 35 veículos de dois pisos e dez modelos rodoviários; parte da frota atenderá o Espírito Santo.",
     conteudo: `<p>A Viação Águia Branca, sediada em Cariacica, está incorporando 45 ônibus Marcopolo G8 à frota ao longo de 2026. O pacote reúne 35 veículos de dois pisos e dez ônibus rodoviários de piso único, e parte das novas unidades será usada em rotas que atendem o Espírito Santo.</p>
 <p>A informação foi publicada por A Gazeta. Os dados sobre quantidade, configuração e cronograma também aparecem nos portais especializados Ônibus & Transporte e Diário do Transporte, que ouviram a companhia sobre a renovação feita no ano em que ela completa oito décadas de atividade.</p>
@@ -93,7 +93,7 @@ const noticiasAutoRedacao20261002180724 = [
     titulo: "Foto do e-Título depende da biometria",
     categoria: "Tecnologia",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-foto-do-e-titulo-depende-da-biometria.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-foto-do-e-titulo-depende-da-biometria.jpg",
     resumo: "Aplicativo exibe a imagem validada no cadastro eleitoral e não oferece troca direta como em redes sociais ou mensageiros.",
     conteudo: `<p>A fotografia exibida no e-Título não pode ser trocada diretamente pelo celular como ocorre em aplicativos de mensagens e redes sociais. A imagem do documento digital depende dos dados biométricos coletados e validados pela Justiça Eleitoral.</p>
 <p>A Jovem Pan explicou o funcionamento da trava nesta sexta-feira (2). As páginas oficiais do Tribunal Superior Eleitoral confirmam que a foto aparece para quem possui biometria cadastrada e que o aplicativo apenas sincroniza as informações armazenadas no cadastro eleitoral.</p>
@@ -136,7 +136,7 @@ const noticiasAutoRedacao20261002180724 = [
     titulo: "Embraer entrega 66 aviões no terceiro trimestre",
     categoria: "Economia",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-embraer-entrega-66-avioes-no-terceiro-trimestre.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-embraer-entrega-66-avioes-no-terceiro-trimestre.jpg",
     resumo: "Fabricante alcançou o melhor resultado para o período, com alta anual de 6% e 175 aeronaves entregues desde janeiro.",
     conteudo: `<p>A Embraer entregou 66 aeronaves no terceiro trimestre de 2026, o melhor resultado da companhia para o período. O volume cresceu 6% em relação aos mesmos meses de 2025 e 2% na comparação com o segundo trimestre deste ano.</p>
 <p>A Agência Brasil divulgou os números nesta sexta-feira (2). O desempenho também foi confirmado por UOL Economia e Aero Magazine, que detalharam a distribuição das entregas entre aviação comercial, executiva e defesa.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927213724 = [
     titulo: "Caio Abreu morre após abordagem da PM em Vila Velha",
     categoria: "Segurança Pública",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-caio-abreu-morre-abordagem-policial-vila-velha.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-caio-abreu-morre-abordagem-policial-vila-velha.jpg",
     resumo: "Homem de 33 anos foi baleado durante perseguição no bairro Ilha das Flores; vídeos e versões oficiais serão analisados.",
     conteudo: `<p>Caio Abreu Rodrigues, de 33 anos, morreu na manhã deste domingo (27) depois de ser baleado durante uma abordagem da Polícia Militar no bairro Ilha das Flores, em Vila Velha. Câmeras de segurança registraram o início da ação e parte da perseguição pelas ruas da região.</p>
 <p>A ocorrência foi noticiada por A Gazeta, que obteve uma manifestação da Polícia Militar e imagens do trajeto. O portal DDD27 também confirmou a morte, a identificação da vítima e o protesto realizado por moradores depois do episódio.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20260927213724 = [
     titulo: "Pavanato aciona TSE contra Luísa Sonza por fala em show",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-pavanato-tse-luisa-sonza-show-londrina.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-pavanato-tse-luisa-sonza-show-londrina.jpg",
     resumo: "Representação acusa cantora de pedido explícito de voto durante festival em Londrina; tribunal ainda analisará o caso.",
     conteudo: `<p>O vereador de São Paulo e candidato a deputado federal Lucas Pavanato, do PL, protocolou neste domingo (27) uma representação no Tribunal Superior Eleitoral contra a cantora Luísa Sonza. Ele acusa a artista de fazer propaganda irregular para Lula durante um show realizado no sábado (26), em Londrina, no Paraná.</p>
 <p>A Revista Oeste publicou os termos da representação, e o Portal Papo Aberto confirmou o protocolo, os pedidos e os valores indicados na ação. Segundo as duas fontes, o episódio ocorreu no festival Tropicadelia, durante uma apresentação da turnê Brutal Paraíso, a oito dias do primeiro turno.</p>

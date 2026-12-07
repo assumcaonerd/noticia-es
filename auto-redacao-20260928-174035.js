@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928174035 = [
     titulo: "Carlos Viana rompe com Caiado e apoia Flávio no primeiro turno",
     categoria: "Política Nacional",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-carlos-viana-apoio-flavio-primeiro-turno.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-carlos-viana-apoio-flavio-primeiro-turno.jpg",
     resumo: "Senador do PSD contraria a candidatura presidencial do próprio partido e adere ao voto útil em favor do candidato do PL.",
     conteudo: `<p>O senador Carlos Viana, do PSD de Minas Gerais, declarou apoio a Flávio Bolsonaro no primeiro turno da eleição presidencial. O anúncio foi feito em vídeo publicado no domingo (27) e repercutiu nesta segunda-feira (28), na última semana da campanha.</p>
 <p>A Veja noticiou a adesão de Viana ao movimento pelo voto útil e o rompimento com Ronaldo Caiado, candidato do próprio PSD ao Palácio do Planalto. O Estado de Minas confirmou a manifestação e informou que o senador concorre à reeleição por Minas Gerais.</p>
@@ -50,7 +50,7 @@ const noticiasAutoRedacao20260928174035 = [
     titulo: "Lei sancionada amplia direitos no futebol feminino",
     categoria: "Esporte",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-lei-futebol-feminino-sancionada.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-lei-futebol-feminino-sancionada.jpg",
     resumo: "Norma torna a modalidade prioridade esportiva, amplia obrigações de formação e prevê proteção a atletas e profissionais.",
     conteudo: `<p>O presidente Luiz Inácio Lula da Silva sancionou nesta segunda-feira (28) a Lei 15.522, que estabelece diretrizes permanentes para o desenvolvimento do futebol feminino no Brasil. A norma distribui responsabilidades entre governo, Confederação Brasileira de Futebol e clubes.</p>
 <p>A Agência Brasil informou que o texto transforma a modalidade em prioridade da política esportiva nacional. A TV Sim Brasil confirmou medidas de profissionalização, igualdade de condições, proteção à maternidade e combate à violência contra mulheres no esporte.</p>

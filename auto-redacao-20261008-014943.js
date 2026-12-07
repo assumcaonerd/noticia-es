@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008014943 = [
     titulo: "Clubes adotam patrocínios pontuais após veto às bets",
     categoria: "Esporte",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-clubes-adotam-patrocinios-pontuais-apos-veto-as-bets.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-clubes-adotam-patrocinios-pontuais-apos-veto-as-bets.jpg",
     resumo: "Equipes da Série A recorrem a acordos por partida, programas de sócio e espaços vazios nas camisas após a retirada obrigatória das marcas de apostas.",
     conteudo: `<p>Clubes da Série A passaram a ocupar com acordos pontuais o espaço deixado pelas casas de apostas nos uniformes. A mudança ficou visível nos jogos de quarta-feira (7), dois dias depois do prazo para retirada das marcas previsto na Medida Provisória 1.394 de 2026.</p>
 <p>O Poder360 registrou as soluções adotadas na rodada, e o UOL confirmou o contrato de uma partida fechado pelo Corinthians. As equipes escolheram caminhos diferentes: algumas venderam o espaço principal da camisa, outras divulgaram negócios próprios e parte delas entrou em campo sem patrocinador máster.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261008014943 = [
     titulo: "Eleição de Ney Santos depende de julgamento no TSE",
     categoria: "Justiça",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-eleicao-de-ney-santos-depende-de-julgamento-no-tse.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-eleicao-de-ney-santos-depende-de-julgamento-no-tse.jpg",
     resumo: "Deputado federal eleito por São Paulo teve o registro autorizado pelo TRE, mas recurso do Ministério Público Eleitoral ainda será analisado pelo TSE.",
     conteudo: `<p>O deputado federal eleito Ney Santos (Republicanos-SP) aguarda uma decisão do Tribunal Superior Eleitoral sobre o registro de sua candidatura. Ele recebeu 118.566 votos no domingo (4), mas um recurso do Ministério Público Eleitoral pode impedir a posse caso seja acolhido pela Corte.</p>
 <p>O Poder360 informou a situação do processo nesta quinta-feira (8), e o UOL confirmou a votação, o recurso e a tramitação no TSE. O caso é relatado pelo ministro Floriano de Azevedo Marques e ainda não tem resultado definitivo.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023144930 = [
     titulo: "Segurança marca último debate entre Pazolini e Ricardo",
     categoria: "Política ES",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-seguranca-marca-ultimo-debate-entre-pazolini-e-ricardo.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-seguranca-marca-ultimo-debate-entre-pazolini-e-ricardo.jpg",
     resumo: "Candidatos ao governo do Espírito Santo concentraram o confronto final em segurança, saúde, educação e capacidade de gestão.",
     conteudo: `<p>Lorenzo Pazolini e Ricardo Ferraço fizeram, na noite de quinta-feira (22) e no início desta sexta-feira (23), o último debate televisionado antes do segundo turno para o governo do Espírito Santo. Segurança pública dominou a abertura do confronto, que também passou por saúde, educação, infraestrutura e gestão.</p>
 <p>A cobertura de A Gazeta registrou o embate e detalhou as propostas apresentadas pelos candidatos. Uma segunda reportagem do mesmo veículo confirmou que a votação decisiva será realizada no domingo (25) e que o debate foi a última oportunidade de comparação direta entre os concorrentes na televisão.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023144930 = [
     titulo: "Paraguai adere à aliança americana de infraestrutura para IA",
     categoria: "Tecnologia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-paraguai-adere-a-alianca-americana-de-infraestrutura-para-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-paraguai-adere-a-alianca-americana-de-infraestrutura-para-ia.jpg",
     resumo: "País tornou-se o 26º signatário da Pax Silica, iniciativa dos Estados Unidos voltada a chips, minerais, energia e cadeias de IA.",
     conteudo: `<p>O Paraguai passou a integrar nesta sexta-feira (23) a Pax Silica, iniciativa liderada pelos Estados Unidos para fortalecer cadeias de suprimento ligadas à inteligência artificial. Com a adesão, o país tornou-se o 26º signatário da declaração internacional.</p>
 <p>A entrada paraguaia foi noticiada pela Jovem Pan e confirmada pelo Departamento de Estado norte-americano, que publicou comunicado de boas-vindas ao novo integrante. A página oficial da iniciativa descreve a Pax Silica como um esforço voltado à segurança econômica, tecnológica e das cadeias que sustentam sistemas de IA.</p>
@@ -89,7 +89,7 @@ const noticiasAutoRedacao20261023144930 = [
     titulo: "Cinco países restringem frango após foco sanitário em SC",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-cinco-paises-restringem-frango-apos-foco-sanitario-em-sc.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-cinco-paises-restringem-frango-apos-foco-sanitario-em-sc.jpg",
     resumo: "Malásia, México, Arábia Saudita, China e Chile adotaram suspensões temporárias após foco da doença de Newcastle em perus.",
     conteudo: `<p>Cinco países suspenderam temporariamente compras de produtos avícolas brasileiros depois da confirmação de um foco da doença de Newcastle em uma criação comercial de perus em Nova Itaberaba, Santa Catarina. As medidas atingem o Brasil ou apenas o território catarinense, conforme a regra adotada por cada importador.</p>
 <p>A informação foi publicada pela Veja e confirmada em nota oficial do Ministério da Agricultura e Pecuária, divulgada na quarta-feira (21). O órgão listou Malásia, México, Arábia Saudita, China e Chile entre os mercados que comunicaram restrições e informou que negocia a retomada segura do comércio.</p>

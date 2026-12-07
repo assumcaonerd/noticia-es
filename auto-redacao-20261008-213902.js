@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008213902 = [
     titulo: "Durigan anuncia MP do Imposto Seletivo após segundo turno",
     categoria: "Economia",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-durigan-anuncia-mp-do-imposto-seletivo-apos-segundo-turno.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-durigan-anuncia-mp-do-imposto-seletivo-apos-segundo-turno.jpg",
     resumo: "Governo conclui acordo com setores afetados e deixa definição das alíquotas do novo tributo para depois da eleição.",
     conteudo: `<p>O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (8) que o governo enviará ao Congresso, depois do segundo turno das eleições, uma medida provisória para definir as alíquotas do Imposto Seletivo. Segundo ele, o acordo com os setores econômicos afetados foi concluído nesta semana.</p>
 <p>A Agência Brasil registrou a declaração e informou que uma nova reunião com representantes dos segmentos envolvidos está prevista para a próxima semana. A Folha de S.Paulo confirmou o compromisso de envio após a eleição e acrescentou que o atraso deverá reduzir em R$ 3,82 bilhões a arrecadação estimada pelo governo para 2027.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261008213902 = [
     titulo: "Justiça condena sargento da PMES por excursão em veículo público",
     categoria: "Justiça",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-justica-condena-sargento-da-pmes-por-excursao-em-veiculo-publico.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-justica-condena-sargento-da-pmes-por-excursao-em-veiculo-publico.jpg",
     resumo: "Sentença reconhece improbidade no uso de micro-ônibus de Laranja da Terra em viagem particular realizada em 2021.",
     conteudo: `<p>A Justiça do Espírito Santo condenou o sargento da Polícia Militar Alex Sandro Pereira por improbidade administrativa pelo uso de um micro-ônibus da Prefeitura de Laranja da Terra em uma excursão particular. A sentença foi assinada em 29 de setembro e divulgada no início de outubro.</p>
 <p>A Gazeta noticiou o caso nesta quinta-feira (8) e informou que a defesa prepara recurso ao Tribunal de Justiça do Espírito Santo. O inteiro teor da decisão, processo 5000159-58.2023.8.08.0063, confirma a condenação pela 1ª Vara de Afonso Cláudio e detalha os valores impostos ao militar.</p>

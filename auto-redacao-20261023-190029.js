@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023190029 = [
     titulo: "STF mantém inquérito de Rose de Freitas sob foro",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-stf-mantem-inquerito-de-rose-de-freitas-sob-foro.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-stf-mantem-inquerito-de-rose-de-freitas-sob-foro.jpg",
     resumo: "Maioria ajustou a aplicação do foro privilegiado e manteve no Supremo a investigação relacionada à antiga Codesa.",
     conteudo: `<p>O Supremo Tribunal Federal formou maioria nesta sexta-feira (23) para ajustar a aplicação do foro privilegiado e manter na Corte o Inquérito 4.787, que envolve a ex-senadora capixaba Rose de Freitas. O julgamento trata da competência para conduzir investigações de autoridades depois do término do mandato.</p>
 <p>A decisão foi noticiada por A Gazeta e confrontada com reportagem anterior do Poder360 sobre o mesmo inquérito e a mudança de entendimento do STF. O procedimento apura suspeitas relacionadas à antiga Companhia Docas do Espírito Santo, a Codesa.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023190029 = [
     titulo: "Dólar fecha abaixo de R$ 5 antes do segundo turno",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-dolar-fecha-abaixo-de-r-5-antes-do-segundo-turno.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-dolar-fecha-abaixo-de-r-5-antes-do-segundo-turno.jpg",
     resumo: "Moeda recuou quase 1% no último pregão antes da votação presidencial e acumulou baixa superior a 1,5% na semana.",
     conteudo: `<p>O dólar encerrou esta sexta-feira (23) abaixo de R$ 5 no último pregão antes do segundo turno presidencial. A cotação comercial ficou próxima de R$ 4,99, enquanto o dólar à vista terminou a R$ 4,9896 na venda, com queda de 0,97%.</p>
 <p>O fechamento foi divulgado pelo Metrópoles e confirmado pela Reuters em publicação do UOL. As diferenças de alguns milésimos entre cotações resultam de referências e horários distintos, mas as fontes convergem sobre a queda próxima de 1% e o patamar inferior a R$ 5.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261023190029 = [
     titulo: "Procon cobra explicações sobre estrutura de shows do BTS",
     categoria: "Cultura",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-procon-cobra-explicacoes-sobre-estrutura-de-shows-do-bts.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-procon-cobra-explicacoes-sobre-estrutura-de-shows-do-bts.jpg",
     resumo: "Órgão notificou a Live Nation após reclamações sobre telões, mapa de setores e visibilidade no estádio do Morumbis.",
     conteudo: `<p>O Procon-SP notificou a Live Nation para que explique a estrutura audiovisual dos três shows do BTS marcados para os dias 28, 30 e 31 de outubro, no estádio do Morumbis, em São Paulo. A cobrança foi anunciada nesta quinta-feira (22).</p>
 <p>A notificação foi detalhada pela CNN Brasil e confirmada por reportagem sobre pedido semelhante do Ministério Público de São Paulo. Os órgãos questionam diferenças entre o mapa apresentado aos compradores, o projeto técnico e a estrutura prevista para as apresentações.</p>

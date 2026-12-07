@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023183626 = [
     titulo: "Comércio capixaba negocia trabalho aos domingos",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-comercio-capixaba-negocia-trabalho-aos-domingos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-comercio-capixaba-negocia-trabalho-aos-domingos.jpg",
     resumo: "Fecomércio-ES e Sindicomerciários discutem a continuidade do fechamento dominical dos supermercados e outras cláusulas da convenção coletiva.",
     conteudo: `<p>Representantes dos trabalhadores e dos empresários do comércio do Espírito Santo negociam nesta semana as regras para o trabalho aos domingos. A discussão ocorre antes do fim do período experimental que mantém supermercados fechados nesse dia até 31 de outubro.</p>
 <p>A informação foi publicada por A Gazeta nesta sexta-feira (23) e confirmada em materiais da Fecomércio-ES e do Sindicomerciários. As entidades reconhecem que a negociação está em curso e que ainda não há definição sobre a abertura dominical dos estabelecimentos.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261023183626 = [
     titulo: "iPhone Duo chega ao Brasil por R$ 21.999",
     categoria: "Tecnologia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-iphone-duo-chega-ao-brasil-por-r-21999.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-iphone-duo-chega-ao-brasil-por-r-21999.jpg",
     resumo: "Primeiro celular dobrável da Apple estreia com quatro opções de armazenamento, duas telas e valores que chegam a R$ 30.999.",
     conteudo: `<p>O iPhone Duo começou a ser vendido no Brasil nesta sexta-feira (23) por preços entre R$ 21.999 e R$ 30.999. O aparelho é o primeiro celular dobrável da Apple e chega ao país uma semana depois da abertura da pré-venda.</p>
 <p>Os valores e as especificações foram publicados pela Veja e conferidos na loja e na página oficial da Apple para o Brasil. Reportagem da Folha também confirmou o início das vendas e as faixas de preço praticadas nesta sexta-feira.</p>
@@ -90,7 +90,7 @@ const noticiasAutoRedacao20261023183626 = [
     titulo: "TSE reserva ao plenário decisão sobre canal de Lula",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-tse-reserva-ao-plenario-decisao-sobre-canal-exercito-do-lula.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-tse-reserva-ao-plenario-decisao-sobre-canal-exercito-do-lula.jpg",
     resumo: "Liminar impede nova suspensão monocrática do canal no WhatsApp e exige deliberação colegiada para eventual restrição.",
     conteudo: `<p>O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral, decidiu nesta sexta-feira (23) que uma nova suspensão do canal “Exército do Lula” no WhatsApp só poderá ocorrer por deliberação do plenário. A medida foi tomada dois dias antes do segundo turno presidencial.</p>
 <p>A decisão foi noticiada pelo InfoMoney e confirmada em reportagem específica da Folha de S.Paulo. A Agência Brasil registrou os capítulos anteriores da disputa, incluindo a suspensão do canal e seu posterior restabelecimento após registro na Justiça Eleitoral.</p>

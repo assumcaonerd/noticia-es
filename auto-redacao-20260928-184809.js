@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928184809 = [
     titulo: "Senacon eleva multa contra abuso no preço dos combustíveis",
     categoria: "Economia",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-senacon-multa-abuso-preco-combustiveis.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-senacon-multa-abuso-preco-combustiveis.jpg",
     resumo: "Novo teto administrativo chega a R$ 500 milhões para infrações como alta sem justa causa e recusa de fornecimento na cadeia de combustíveis.",
     conteudo: `<p>O governo federal ampliou nesta segunda-feira (28) o alcance das punições administrativas contra abusos no mercado de combustíveis. A multa para aumento de preço sem justa causa ou recusa de fornecimento poderá chegar a R$ 500 milhões, conforme a gravidade e a apuração de cada caso.</p>
 <p>A CNN Brasil informou que o teto anterior era de R$ 14 milhões e que a mudança alcança importadores, produtores, distribuidoras e revendedores. A CBN confirmou a nova faixa, de R$ 20 mil a R$ 500 milhões, e o reforço da fiscalização conduzida pela Secretaria Nacional do Consumidor, a Senacon, em conjunto com a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, a ANP.</p>
@@ -68,7 +68,7 @@ const noticiasAutoRedacao20260928184809 = [
     titulo: "Jovem é presa após incêndio em casa na Serra",
     categoria: "Segurança Pública",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-jovem-presa-incendio-casa-serra.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-jovem-presa-incendio-casa-serra.jpg",
     resumo: "Ocorrência em Feu Rosa terminou com uma mulher de 18 anos autuada; Polícia Militar e suspeita apresentaram versões diferentes sobre o início do fogo.",
     conteudo: `<p>Uma jovem de 18 anos foi presa em flagrante após um incêndio atingir a casa onde ela morava com o companheiro, no bairro Feu Rosa, na Serra, no domingo (27). Vizinhos controlaram as chamas antes da chegada do Corpo de Bombeiros, e ninguém se feriu em decorrência do fogo.</p>
 <p>A Gazeta publicou que a ocorrência aconteceu depois de o homem comunicar o fim do relacionamento e retornar ao imóvel para retirar pertences. O portal Conexão 067 também confirmou a prisão e informou que o incêndio começou em um quarto da residência, onde uma adolescente não estava naquele momento.</p>

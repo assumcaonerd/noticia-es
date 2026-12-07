@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008004925 = [
     titulo: "TSE julga desistência de Garotinho e eleição no Rio",
     categoria: "Justiça",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-tse-julga-desistencia-de-garotinho-e-eleicao-no-rio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-tse-julga-desistencia-de-garotinho-e-eleicao-no-rio.jpg",
     resumo: "Decisão sobre a retirada do recurso pode anular definitivamente 274 mil votos e encerrar a disputa pelo governo fluminense no primeiro turno.",
     conteudo: `<p>O Tribunal Superior Eleitoral deve analisar nesta quinta-feira (8) o pedido de Anthony Garotinho para desistir do recurso contra o indeferimento de sua candidatura ao governo do Rio de Janeiro. A decisão poderá alterar a totalização do primeiro turno e definir se haverá nova votação no estado.</p>
 <p>O julgamento foi informado pelo g1 e confirmado pela Agência Brasil, que acompanhou a manifestação do Ministério Público Eleitoral. O parecer enviado ao TSE é favorável à desistência, mas a retirada do recurso ainda precisa ser homologada pela Justiça Eleitoral.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261008004925 = [
     titulo: "Cruzeiro vence São Paulo e assume quarto lugar",
     categoria: "Esporte",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-cruzeiro-vence-sao-paulo-e-assume-quarto-lugar.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-cruzeiro-vence-sao-paulo-e-assume-quarto-lugar.jpg",
     resumo: "Kaio Jorge e Zé Lucas marcaram no triunfo por 2 a 0 no Mineirão; equipe mineira chegou aos 48 pontos no Campeonato Brasileiro.",
     conteudo: `<p>O Cruzeiro venceu o São Paulo por 2 a 0 na noite desta quarta-feira (7), no Mineirão, pela 29ª rodada do Campeonato Brasileiro. Kaio Jorge abriu o placar no primeiro tempo e Zé Lucas confirmou a vitória depois do intervalo.</p>
 <p>O resultado foi noticiado pela Jovem Pan e confirmado pelo UOL Esporte, que publicou a ficha técnica e os principais lances da partida. Com os três pontos, o Cruzeiro chegou a 48 e assumiu a quarta colocação da competição.</p>

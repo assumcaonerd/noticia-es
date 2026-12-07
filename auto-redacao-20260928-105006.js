@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928105006 = [
     titulo: "Gilmar cobra pente-fino em precatórios após caso Master",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-gilmar-cobra-pente-fino-precatorios-caso-master.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-gilmar-cobra-pente-fino-precatorios-caso-master.jpg",
     resumo: "Ministro defende correição extraordinária nos tribunais federais e revisão de créditos judiciais sob suspeita.",
     conteudo: `<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal, defendeu na noite de domingo (27) uma correição extraordinária em todos os tribunais regionais federais para localizar precatórios com possíveis irregularidades. O pedido inclui atenção especial ao TRF-1 e aos créditos ligados ao setor sucroalcooleiro e à revisão da tabela do SUS.</p>
 <p>O g1 registrou que a proposta foi divulgada pelo ministro nas redes sociais após novos elementos das investigações do Banco Master. Metrópoles e CNN Brasil confirmaram a cobrança e detalharam que Gilmar também pediu apuração criminal sobre eventual participação de magistrados e advogados.</p>
@@ -50,7 +50,7 @@ const noticiasAutoRedacao20260928105006 = [
     titulo: "Ravens vencem Cowboys no último segundo no Maracanã",
     categoria: "Esporte",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-ravens-vencem-cowboys-ultimo-segundo-maracana.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-ravens-vencem-cowboys-ultimo-segundo-maracana.jpg",
     resumo: "Tyler Loop acerta chute de 56 jardas no estouro do relógio e fecha o primeiro jogo da NFL no Rio em 34 a 31.",
     conteudo: `<p>O Baltimore Ravens venceu o Dallas Cowboys por 34 a 31 neste domingo (27), no Maracanã, com um field goal de 56 jardas de Tyler Loop no último segundo. A partida marcou a estreia de um jogo oficial da NFL no Rio de Janeiro.</p>
 <p>A CNN Brasil informou o placar e a sequência das viradas no segundo tempo. O site oficial dos Ravens confirmou a distância do chute decisivo, a jogada que colocou o time no alcance de Loop e as principais estatísticas da partida.</p>

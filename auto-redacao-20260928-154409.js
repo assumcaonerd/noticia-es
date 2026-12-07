@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928154409 = [
     titulo: "Nvidia combina software e hardware para vigiar agentes de IA",
     categoria: "Tecnologia",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-nvidia-software-hardware-vigiar-agentes-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-nvidia-software-hardware-vigiar-agentes-ia.jpg",
     resumo: "Plataforma anunciada nesta segunda-feira reúne ambiente isolado, regras externas e uma camada independente de monitoramento.",
     conteudo: `<p>A Nvidia anunciou nesta segunda-feira (28) uma plataforma de segurança para agentes de inteligência artificial. A proposta combina software aberto, isolamento de execução e uma camada de hardware capaz de monitorar e interromper ações consideradas perigosas.</p>
 <p>A CNN Brasil noticiou o lançamento das ferramentas OpenShell e Sentry. A página oficial da Nvidia e a documentação técnica do OpenShell confirmam que os componentes formam a Open Agent Safety Platform, criada para acompanhar agentes desde os testes até a implantação em empresas e órgãos públicos.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20260928154409 = [
     titulo: "Nova lei torna futebol feminino prioridade nacional",
     categoria: "Esporte",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-nova-lei-futebol-feminino-prioridade-nacional.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-nova-lei-futebol-feminino-prioridade-nacional.jpg",
     resumo: "Texto sancionado por Lula nesta segunda-feira prevê profissionalização, equidade e plano de legado para a Copa de 2027.",
     conteudo: `<p>O presidente Luiz Inácio Lula da Silva sancionou nesta segunda-feira (28) as novas diretrizes para o desenvolvimento do futebol feminino no Brasil. A norma inclui a modalidade entre as prioridades da política esportiva nacional e vincula a Copa do Mundo de 2027 a um plano de legado duradouro.</p>
 <p>O G1 informou a sanção do projeto a cerca de um ano do torneio. O conteúdo foi confirmado nas páginas oficiais da Câmara dos Deputados e do Senado, que registram como eixos da proposta a profissionalização, a equidade de oportunidades e a elaboração de um plano social, esportivo e financeiro.</p>

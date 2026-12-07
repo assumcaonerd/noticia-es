@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261009004454 = [
     titulo: "Senado pede ao STF sigilo sobre registros de visitantes",
     categoria: "Justiça",
     data: "2026-10-09",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261009-senado-pede-ao-stf-sigilo-sobre-registros-de-visitantes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261009-senado-pede-ao-stf-sigilo-sobre-registros-de-visitantes.jpg",
     resumo: "Advocacia da Casa sustenta que a divulgação individualizada permitiria reconstruir contatos e articulações de parlamentares.",
     conteudo: `<p>O Senado pediu ao Supremo Tribunal Federal que rejeite uma ação destinada a obter registros de entrada e saída de oito pessoas nas dependências da Casa desde fevereiro de 2019. A manifestação foi encaminhada ao ministro Luiz Fux no Mandado de Segurança 41.091 e defende a preservação dos dados.</p>
 <p>O Poder360 informou nesta quinta-feira (8) que a Advocacia do Senado apresentou o documento em 7 de outubro. A existência do processo, o nome das partes, a relatoria de Fux e o tema relacionado ao direito de acesso à informação constam na página oficial de acompanhamento processual do STF.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261009004454 = [
     titulo: "Lyanco salva Atlético-MG em empate com Athletico-PR",
     categoria: "Esporte",
     data: "2026-10-09",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261009-lyanco-salva-atletico-mg-em-empate-com-athletico-pr.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261009-lyanco-salva-atletico-mg-em-empate-com-athletico-pr.jpg",
     resumo: "Zagueiro marcou nos acréscimos e fechou o placar em 2 a 2 depois de o time mineiro atuar com um jogador a menos.",
     conteudo: `<p>Athletico-PR e Atlético-MG empataram por 2 a 2 na noite desta quinta-feira (8), na Arena da Baixada, em Curitiba, pela 29ª rodada do Campeonato Brasileiro. Lyanco marcou nos acréscimos e evitou a derrota mineira poucos minutos depois de participar do lance que colocou os paranaenses em vantagem.</p>
 <p>A CNN Brasil publicou os melhores momentos e a sequência dos gols. O relato foi confirmado pelo UOL, que registrou os autores, a expulsão de Tomás Pérez, as posições na tabela e os próximos compromissos das equipes.</p>

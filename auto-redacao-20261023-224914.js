@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023224914 = [
     titulo: "TSE manda retirar áudio falso sobre atuação de mesários",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-tse-manda-retirar-audio-falso-sobre-atuacao-de-mesarios.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-tse-manda-retirar-audio-falso-sobre-atuacao-de-mesarios.jpg",
     resumo: "Corregedor eleitoral deu duas horas para remoção de conteúdo do canal Tropa do Flávio e fixou multa de R$ 100 mil por hora de descumprimento.",
     conteudo: `<p>O corregedor-geral eleitoral, ministro Ricardo Villas Bôas Cueva, determinou nesta sexta-feira (23) a retirada de um áudio que acusa mesários de registrar votos em nome de eleitores ausentes. O conteúdo foi publicado no canal de WhatsApp “Tropa do Flávio” a dois dias do segundo turno presidencial.</p>
 <p>A decisão foi noticiada pela Jovem Pan e detalhada em comunicado oficial do Tribunal Superior Eleitoral. O prazo para remoção é de duas horas a partir da intimação, sob pena de multa de R$ 100 mil por hora de descumprimento. A ordem recai sobre a Meta, responsável pelo WhatsApp.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261023224914 = [
     titulo: "Plataformas entregam ao TSE análise de canal pró-Lula",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-plataformas-entregam-ao-tse-analise-de-canal-pro-lula.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-plataformas-entregam-ao-tse-analise-de-canal-pro-lula.jpg",
     resumo: "Meta, Google e X responderam à Corte sobre mobilização digital ligada ao Exército do Lula; documentos serão avaliados em investigação eleitoral.",
     conteudo: `<p>Meta, Google e X entregaram nesta sexta-feira (23) ao Tribunal Superior Eleitoral suas análises sobre a atuação digital ligada ao canal de WhatsApp “Exército do Lula”. As respostas foram solicitadas pelo presidente da Corte, ministro Kassio Nunes Marques, após questionamentos da campanha adversária.</p>
 <p>O envio dos documentos foi noticiado pelo g1 e confirmado por reportagens da Folha de S.Paulo e do UOL. As empresas disseram não ter identificado violação suficiente para caracterizar irregularidade geral do canal, mas apresentaram conclusões diferentes sobre contas, hashtags, automação e alcance das ações examinadas.</p>
@@ -87,7 +87,7 @@ const noticiasAutoRedacao20261023224914 = [
     titulo: "Fabrício Bruno decide e Cruzeiro sobe ao terceiro lugar",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-fabricio-bruno-decide-e-cruzeiro-sobe-ao-terceiro-lugar.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-fabricio-bruno-decide-e-cruzeiro-sobe-ao-terceiro-lugar.jpg",
     resumo: "Zagueiro marcou de cabeça nos acréscimos do primeiro tempo, garantiu vitória por 1 a 0 sobre o Remo e levou o time mineiro aos 54 pontos.",
     conteudo: `<p>O Cruzeiro venceu o Remo por 1 a 0 na noite desta sexta-feira (23), no Mineirão, e assumiu provisoriamente a terceira colocação do Campeonato Brasileiro. O zagueiro Fabrício Bruno marcou o único gol da partida, válida pela abertura da 32ª rodada.</p>
 <p>O resultado foi noticiado pelo Metrópoles e confirmado por UOL, CNN Brasil e Rádio Itatiaia. Aos 50 minutos do primeiro tempo, Matheus Pereira cobrou escanteio na segunda trave, e Fabrício Bruno subiu livre para cabecear e superar o goleiro Marcelo Rangel.</p>

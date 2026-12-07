@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023223956 = [
     titulo: "Violência lidera prioridades para próximo presidente",
     categoria: "Política Nacional",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-violencia-lidera-prioridades-para-proximo-presidente.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-violencia-lidera-prioridades-para-proximo-presidente.jpg",
     resumo: "Pesquisa Datafolha mostra que segurança, emprego e impostos concentram as principais cobranças dirigidas ao vencedor da eleição presidencial.",
     conteudo: `<p>O combate à violência aparece como uma das três maiores prioridades para o próximo presidente entre 69% dos eleitores brasileiros. Emprego, citado por 60%, e redução de impostos, com 56%, completam o grupo de cobranças mais frequentes no levantamento divulgado nesta sexta-feira (23).</p>
 <p>Os dados foram publicados pela Folha de S.Paulo a partir de pesquisa do Datafolha realizada de terça-feira (20) a quinta-feira (22). O instituto ouviu 2.520 pessoas em 154 municípios; a margem de erro é de dois pontos percentuais e o levantamento está registrado no Tribunal Superior Eleitoral sob o número BR-09709/2026.</p>
@@ -44,7 +44,7 @@ const noticiasAutoRedacao20261023223956 = [
     titulo: "Maioria vê ganho pessoal com fim da escala 6x1",
     categoria: "Política Nacional",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-maioria-ve-ganho-pessoal-com-fim-da-escala-6x1.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-maioria-ve-ganho-pessoal-com-fim-da-escala-6x1.jpg",
     resumo: "Datafolha aponta avaliação favorável da mudança por 59% dos entrevistados; transição aprovada no Congresso reduz a jornada sem corte salarial.",
     conteudo: `<p>O fim da escala de seis dias de trabalho por um de descanso é visto como bom ou ótimo para a vida pessoal por 59% dos brasileiros. A avaliação foi registrada pelo Datafolha depois de o Congresso aprovar a mudança constitucional que estabelece uma transição para o regime de cinco dias de trabalho por dois de folga.</p>
 <p>O resultado foi divulgado pelo g1 nesta sexta-feira (23). Na mesma pesquisa, 18% avaliaram o impacto pessoal como regular, 19% como ruim ou péssimo e 5% não souberam responder. O instituto ouviu 2.520 pessoas entre terça-feira (20) e quinta-feira (22), em 154 municípios, com margem de erro de dois pontos percentuais.</p>
@@ -85,7 +85,7 @@ const noticiasAutoRedacao20261023223956 = [
     titulo: "Moraes bloqueia até R$ 6 bilhões de Willer Tomaz",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-moraes-bloqueia-ate-r-6-bilhoes-de-willer-tomaz.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-moraes-bloqueia-ate-r-6-bilhoes-de-willer-tomaz.jpg",
     resumo: "Ministro do STF alcança bens do advogado e de empresas relacionadas, suspende atividades empresariais e determina identificação de operadores financeiros.",
     conteudo: `<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal, determinou o bloqueio de até R$ 6 bilhões em bens, contas e ativos do advogado Willer Tomaz e de empresas relacionadas a ele. A decisão também suspendeu atividades empresariais e restringiu passaportes no âmbito de uma investigação sobre movimentações financeiras.</p>
 <p>A ordem foi noticiada pelo g1 nesta sexta-feira (23) e confirmada em reportagem do UOL, que detalhou o alcance patrimonial e as medidas pessoais. Instituições financeiras deverão informar quem são ou foram os operadores autorizados de contas ligadas à Alcazar Holding Ltda., à Alcazar Holdings Unipessoal e à Alcazar Global Holdings.</p>

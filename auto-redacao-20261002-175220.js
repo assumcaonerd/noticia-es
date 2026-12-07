@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261002175220 = [
     titulo: "ANP delimita 11 novos setores na Margem Equatorial",
     categoria: "Economia",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-anp-delimita-11-novos-setores-na-margem-equatorial.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-anp-delimita-11-novos-setores-na-margem-equatorial.jpg",
     resumo: "Agência reguladora configurou 501 blocos em 380 mil quilômetros quadrados, mas a decisão ainda não autoriza ofertas ou contratos.",
     conteudo: `<p>A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis aprovou nesta sexta-feira (2) a delimitação de 11 novos setores exploratórios na Margem Equatorial brasileira. As áreas reúnem 501 blocos e ocupam aproximadamente 380 mil quilômetros quadrados da plataforma continental.</p>
 <p>A Agência Brasil informou a medida a partir da reunião da diretoria da ANP. Em comunicado oficial, a agência reguladora detalhou a localização dos setores, explicou a origem da nova configuração territorial e ressaltou que a aprovação técnica não equivale à abertura imediata das áreas para contratação.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20261002175220 = [
     titulo: "Falso pastor é preso por golpes contra idosas",
     categoria: "Segurança Pública",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-falso-pastor-e-preso-por-golpes-contra-idosas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-falso-pastor-e-preso-por-golpes-contra-idosas.jpg",
     resumo: "Suspeito foi localizado em São Pedro da Aldeia; polícia diz que ele simulava rituais para trocar dinheiro por bilhetes de loteria.",
     conteudo: `<p>Um homem investigado por se apresentar como pastor e aplicar golpes contra mulheres idosas foi preso na quinta-feira (1º), em São Pedro da Aldeia, na Região dos Lagos do Rio de Janeiro. Ele estava foragido e foi alcançado durante o cumprimento de um mandado de recaptura.</p>
 <p>O Metrópoles noticiou a prisão com base nas informações da Polícia Civil. O relato foi confirmado pelo g1 Região dos Lagos e pelo portal RJ Interior, que identificaram o preso como Anad Ilson Prates Ferreira e detalharam o método atribuído a ele pelos investigadores.</p>
@@ -92,7 +92,7 @@ const noticiasAutoRedacao20261002175220 = [
     titulo: "PGE defende candidatura de Deltan ao Senado",
     categoria: "Justiça",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-pge-defende-candidatura-de-deltan-ao-senado.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-pge-defende-candidatura-de-deltan-ao-senado.jpg",
     resumo: "Parecer enviado ao TSE pede a rejeição do recurso contra o registro, enquanto a suspensão dos atos de campanha continua vigente.",
     conteudo: `<p>A Procuradoria-Geral Eleitoral defendeu nesta sexta-feira (2) que o Tribunal Superior Eleitoral mantenha o registro da candidatura de Deltan Dallagnol (Novo) ao Senado pelo Paraná. O parecer pede que seja rejeitado o recurso apresentado contra a decisão do tribunal regional.</p>
 <p>O g1 divulgou a manifestação do Ministério Público Eleitoral. A Tribuna do Paraná e o Metrópoles confirmaram que o documento foi assinado pelo vice-procurador-geral eleitoral, Alexandre Espinosa Bravo Barbosa, e encaminhado ao relator, ministro Floriano de Azevedo Marques.</p>

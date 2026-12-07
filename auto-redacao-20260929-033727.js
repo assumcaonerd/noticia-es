@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260929033727 = [
     titulo: "Petróleo fecha acima de US$ 105 após impasse entre EUA e Irã",
     categoria: "Economia",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-petroleo-fecha-acima-105-impasse-eua-ira.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-petroleo-fecha-acima-105-impasse-eua-ira.jpg",
     resumo: "Brent avançou com receio de novas restrições no Estreito de Ormuz, enquanto bolsas recuaram diante do risco de inflação persistente.",
     conteudo: `<p>O petróleo Brent encerrou a segunda-feira (28) a US$ 105,28 por barril, em alta de 0,9%, depois que o presidente dos Estados Unidos, Donald Trump, rejeitou uma proposta iraniana para reabrir o Estreito de Ormuz e reduzir as hostilidades.</p>
 <p>A CNN Brasil relacionou o movimento ao aumento da tensão geopolítica. MarketWatch e UOL confirmaram o fechamento acima de US$ 105 e registraram a reação negativa das bolsas diante do risco de interrupção do fluxo de energia e de nova pressão inflacionária.</p>
@@ -70,7 +70,7 @@ const noticiasAutoRedacao20260929033727 = [
     titulo: "Verba pública chega a campanhas questionadas por elo criminoso",
     categoria: "Justiça",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-verba-publica-campanhas-questionadas-elo-criminoso.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-verba-publica-campanhas-questionadas-elo-criminoso.jpg",
     resumo: "Levantamento identificou R$ 21,6 milhões destinados a 20 candidatos citados em ações do Ministério Público ou decisões eleitorais.",
     conteudo: `<p>Nove partidos destinaram ao menos R$ 21,6 milhões de recursos públicos a campanhas de 20 candidatos apontados pelo Ministério Público Eleitoral ou por tribunais regionais em processos que mencionam vínculos com organizações criminosas.</p>
 <p>A Folha de S.Paulo publicou o levantamento nesta segunda-feira (28). Decisões divulgadas pelo TRE-RJ confirmam indeferimentos por associação com organizações criminosas, enquanto o Ministério Público Federal já havia orientado os partidos a criar filtros contra a infiltração desses grupos.</p>

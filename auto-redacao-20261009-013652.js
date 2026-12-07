@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261009013652 = [
     titulo: "TSE ordena retirada de vídeos de Flávio sobre Lula",
     categoria: "Justiça",
     data: "2026-10-09",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261009-tse-ordena-retirada-de-videos-de-flavio-sobre-lula.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261009-tse-ordena-retirada-de-videos-de-flavio-sobre-lula.jpg",
     resumo: "Corte deu prazo de 24 horas para excluir três publicações e proibiu a redistribuição dos conteúdos examinados.",
     conteudo: `<p>O Tribunal Superior Eleitoral determinou por unanimidade, nesta quinta-feira (8), que Flávio Bolsonaro retire três publicações feitas em seu perfil no X. O ministro André Mendonça, relator do processo, fixou prazo de 24 horas e previu multa diária em caso de descumprimento.</p>
 <p>A CNN Brasil informou que a decisão atende a uma ação da Federação Brasil da Esperança, liderada pelo PT. A determinação e seus fundamentos também foram noticiados pelo Congresso em Foco, que registrou a reversão de entendimento anterior contrário à retirada.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261009013652 = [
     titulo: "Neymar marca duas vezes e Santos busca empate",
     categoria: "Esporte",
     data: "2026-10-09",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261009-neymar-marca-duas-vezes-e-santos-busca-empate.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261009-neymar-marca-duas-vezes-e-santos-busca-empate.jpg",
     resumo: "Atacante voltou após cinco semanas afastado, converteu dois pênaltis e comandou a reação contra o líder Flamengo.",
     conteudo: `<p>Santos e Flamengo empataram por 2 a 2 na noite desta quinta-feira (8), na Vila Belmiro, pela 29ª rodada do Campeonato Brasileiro. O time carioca abriu dois gols no primeiro tempo, mas Neymar entrou após o intervalo e converteu dois pênaltis na reação santista.</p>
 <p>A CNN Brasil publicou a sequência da partida, confirmada pela ficha oficial da CBF e pelas coberturas da Folha de S.Paulo e do UOL. Os relatos coincidem sobre o placar, os autores dos gols, a expulsão de Jorginho e o impacto do retorno de Neymar.</p>

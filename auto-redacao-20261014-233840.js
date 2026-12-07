@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014233840 = [
     categoria: "Política Nacional",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-senado-conclui-pec-da-escala-6x1-e-texto-vai-a-promulgacao.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-senado-conclui-pec-da-escala-6x1-e-texto-vai-a-promulgacao.jpg",
     resumo:
       "Proposta foi aprovada por 75 votos a um nos dois turnos, reduz a jornada semanal em etapas e não depende de sanção presidencial.",
     conteudo:
@@ -62,7 +62,7 @@ const noticiasAutoRedacao20261014233840 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-stf-afasta-correcao-extra-de-depositos-dos-planos-economicos.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-stf-afasta-correcao-extra-de-depositos-dos-planos-economicos.jpg",
     resumo:
       "Por sete votos a dois, Corte determina aplicação dos índices legais da época e fixa orientação para processos semelhantes no país.",
     conteudo:

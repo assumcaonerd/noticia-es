@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261007194913 = [
     titulo: "Estudo aponta Brasil na liderança do uso avançado de IA",
     categoria: "Tecnologia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-estudo-aponta-brasil-na-lideranca-do-uso-avancado-de-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-estudo-aponta-brasil-na-lideranca-do-uso-avancado-de-ia.jpg",
     resumo: "Levantamento da Microsoft com trabalhadores de dez países indica maior proporção de usuários avançados de inteligência artificial no Brasil.",
     conteudo: `<p>O Brasil aparece na liderança do uso avançado de inteligência artificial entre dez mercados avaliados em um estudo divulgado pela Microsoft nesta quarta-feira (7). O levantamento classificou 27% dos participantes brasileiros como usuários capazes de aplicar a tecnologia em tarefas complexas de trabalho.</p>
 <p>A informação foi publicada inicialmente pela revista Veja e consta do Work Trend Index 2026, relatório da Microsoft elaborado com pesquisa da Edelman Data x Intelligence. A apuração oficial informa que foram ouvidos 20 mil profissionais que trabalham em tempo integral ou por conta própria e usam IA em suas atividades.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261007194913 = [
     titulo: "TRE-MG pede dados a plataformas em caso sobre postagem de Nikolas",
     categoria: "Justiça",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-tre-mg-pede-dados-a-plataformas-em-caso-sobre-postagem-de-nikolas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-tre-mg-pede-dados-a-plataformas-em-caso-sobre-postagem-de-nikolas.jpg",
     resumo: "Determinação judicial busca preservar registros digitais ligados a uma publicação que atribuiu à Polícia Federal um documento negado pela corporação.",
     conteudo: `<p>O Tribunal Regional Eleitoral de Minas Gerais divulgou nesta quarta-feira (7) uma determinação para que Meta e X forneçam registros relacionados a uma publicação feita pelo deputado federal Nikolas Ferreira. A medida integra uma apuração sobre a circulação de um documento que foi atribuído à Polícia Federal, mas cuja autoria foi negada pela corporação.</p>
 <p>A decisão foi noticiada pela Jovem Pan e confirmada em reportagem do Estado de Minas, que detalhou o pedido dirigido às plataformas. A Meta recebeu prazo de três dias para compartilhar informações vinculadas ao perfil usado no Instagram, enquanto o X também foi incluído na ordem de preservação e entrega de dados.</p>

@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001103637 = [
     titulo: "Marcos do Val anuncia apoio a Pazolini no Espírito Santo",
     categoria: "Política ES",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-marcos-do-val-anuncia-apoio-a-pazolini-no-espirito-santo.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-marcos-do-val-anuncia-apoio-a-pazolini-no-espirito-santo.jpg",
     resumo: "Senador declarou voto no candidato ao governo capixaba, mas o apoio é pessoal e não altera a posição formal do Avante na disputa estadual.",
     conteudo: `<p>O senador Marcos do Val anunciou na quarta-feira, 30 de setembro, apoio à candidatura de Lorenzo Pazolini ao governo do Espírito Santo. A declaração foi feita a quatro dias do primeiro turno e representa uma escolha pessoal do parlamentar, sem adesão formal do Avante à coligação do candidato.</p>
 <p>A informação foi publicada por A Gazeta após entrevista do senador à CBN Vitória e confirmada por reportagem específica de O Gazebo sobre os nomes apoiados por Do Val. Presidente estadual do Avante, ele havia indicado que apresentaria sua posição no sábado, 3 de outubro, mas antecipou durante a entrevista que votará em Pazolini.</p>
@@ -44,7 +44,7 @@ const noticiasAutoRedacao20261001103637 = [
     titulo: "TSE manda Nikolas apagar publicação sobre Lula",
     categoria: "Justiça",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-tse-manda-nikolas-apagar-publicacao-sobre-lula.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-tse-manda-nikolas-apagar-publicacao-sobre-lula.jpg",
     resumo: "Liminar determina a retirada, em 24 horas, de postagem que associou uma fala do presidente sobre exames de saúde a conteúdo sexual envolvendo crianças.",
     conteudo: `<p>A ministra Estela Aranha, do Tribunal Superior Eleitoral, determinou na quarta-feira, 30 de setembro, que o deputado federal Nikolas Ferreira retire em até 24 horas uma publicação sobre o presidente Luiz Inácio Lula da Silva. A decisão também proíbe a republicação de conteúdo substancialmente idêntico enquanto a liminar estiver em vigor.</p>
 <p>O caso foi noticiado pelo g1 e confirmado por UOL e InfoMoney, em reportagem distribuída pelo Estadão Conteúdo. A ordem foi concedida em ação apresentada pela coligação de Lula, que acusou o deputado de descontextualizar uma fala sobre prevenção ao câncer de próstata e associá-la a conteúdo sexual envolvendo crianças.</p>
@@ -84,7 +84,7 @@ const noticiasAutoRedacao20261001103637 = [
     titulo: "China aplica sobretaxa de 55% à carne brasileira",
     categoria: "Economia",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-china-aplica-sobretaxa-de-55-a-carne-brasileira.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-china-aplica-sobretaxa-de-55-a-carne-brasileira.jpg",
     resumo: "Exportações que ultrapassarem a cota anual ficam sujeitas à cobrança adicional, elevando o custo para frigoríficos no maior mercado da carne bovina brasileira.",
     conteudo: `<p>A China passou a aplicar em outubro uma sobretaxa adicional de 55% à carne bovina brasileira enviada acima da cota anual. O limite de cerca de 1,1 milhão de toneladas foi alcançado no fim de setembro, o que muda o custo dos novos embarques destinados ao principal mercado externo do produto brasileiro.</p>
 <p>A medida foi informada pela coluna Faria Lima News, da Veja, e confirmada pela Folha de S.Paulo e por estudo do Instituto de Pesquisa Econômica Aplicada sobre a salvaguarda chinesa. A cobrança extra se soma à tarifa de importação já incidente sobre o produto, reduzindo a competitividade das vendas realizadas fora da cota.</p>

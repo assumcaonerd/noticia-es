@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001154425 = [
     titulo: "Paulinho pede impeachment de três ministros do STF",
     categoria: "Justiça",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-paulinho-pede-impeachment-de-tres-ministros-do-stf.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-paulinho-pede-impeachment-de-tres-ministros-do-stf.jpg",
     resumo: "Deputado apresentou ao Senado denúncias contra André Mendonça, Kassio Nunes Marques e Luiz Fux por supostos crimes de responsabilidade.",
     conteudo: `<p>O deputado federal Paulinho da Força (Solidariedade-SP) apresentou ao Senado pedidos de impeachment contra os ministros do Supremo Tribunal Federal André Mendonça, Kassio Nunes Marques e Luiz Fux. As denúncias atribuem aos magistrados supostos crimes de responsabilidade e aguardam análise no Senado.</p>
 <p>O protocolo foi noticiado pela Folha de S.Paulo na quarta-feira, 30 de setembro, e confirmado em reportagens da Gazeta do Povo e do Poder360. Duas petições foram apresentadas na terça-feira, 29, enquanto o pedido referente a Mendonça havia sido protocolado em 24 de setembro.</p>

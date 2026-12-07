@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261002184103 = [
     titulo: "Fachin abre reunião sobre menções no caso Master",
     categoria: "Justiça",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-fachin-abre-reuniao-sobre-mencoes-no-caso-master.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-fachin-abre-reuniao-sobre-mencoes-no-caso-master.jpg",
     resumo: "Presidente do STF receberá a cúpula da Polícia Federal para tratar do encaminhamento de achados que citam integrantes da Corte.",
     conteudo: `<p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, receberá a cúpula da Polícia Federal na segunda semana de outubro para discutir o tratamento de informações que citam ministros da Corte na investigação sobre o Banco Master. O encontro foi solicitado pela direção da PF.</p>
 <p>A Revista Oeste noticiou a agenda nesta sexta-feira (2). CNN Brasil, Folha de S.Paulo e UOL também confirmaram a reunião e informaram que a corporação busca definir como apresentar os achados extraídos do material apreendido na investigação.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20261002184103 = [
     titulo: "Saques reduzem saldo das bets em R$ 652 milhões",
     categoria: "Economia",
     data: "2026-10-02",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261002-saques-reduzem-saldo-das-bets-em-652-milhoes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261002-saques-reduzem-saldo-das-bets-em-652-milhoes.jpg",
     resumo: "Usuários ainda têm R$ 1,45 bilhão a retirar; prazo para solicitar o saque termina às 23h59 de segunda-feira, 5 de outubro.",
     conteudo: `<p>O saldo mantido por usuários em plataformas de apostas caiu R$ 652,6 milhões desde 26 de setembro, após a medida provisória que proibiu as bets no país. O valor recuou de aproximadamente R$ 2,1 bilhões para R$ 1,453 bilhão, redução de 31%.</p>
 <p>A Agência Brasil publicou o balanço nesta sexta-feira (2), com dados apresentados pelos ministros da Fazenda, Dario Durigan, e da Justiça e Segurança Pública, Wellington César Lima e Silva. O UOL confirmou os valores, o número de usuários e o calendário de restituição.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008193034 = [
     titulo: "Datafolha põe Flávio com 52% e Lula com 48%",
     categoria: "Política Nacional",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-datafolha-poe-flavio-com-52-e-lula-com-48.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-datafolha-poe-flavio-com-52-e-lula-com-48.jpg",
     resumo: "Primeira pesquisa do segundo turno aponta vantagem numérica de Flávio Bolsonaro, mas a diferença permanece no limite da margem de erro.",
     conteudo: `<p>Flávio Bolsonaro (PL) aparece com 52% dos votos válidos, contra 48% de Luiz Inácio Lula da Silva (PT), na primeira pesquisa Datafolha sobre o segundo turno da eleição presidencial de 2026. O levantamento foi divulgado nesta quinta-feira (8), a 17 dias da votação marcada para 25 de outubro.</p>
 <p>Os números foram publicados pela Jovem Pan e confirmados em reportagem da Folha de S.Paulo. A pesquisa ouviu presencialmente 2.520 eleitores em 153 municípios entre terça-feira (6) e quarta-feira (7), tem margem de erro de dois pontos percentuais e está registrada na Justiça Eleitoral sob o código BR-02949/2026.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261008193034 = [
     titulo: "Split payment vira centro de disputa sobre fraude e caixa",
     categoria: "Economia",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-split-payment-vira-centro-de-disputa-sobre-fraude-e-caixa.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-split-payment-vira-centro-de-disputa-sobre-fraude-e-caixa.jpg",
     resumo: "Dario Durigan defende mecanismo da reforma tributária e contesta que implantação gradual atinja o pequeno varejo.",
     conteudo: `<p>O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (8) que o split payment não prejudicará o caixa das empresas incluídas na fase inicial e ajudará a reduzir a sonegação. O mecanismo da reforma tributária separa automaticamente a parcela do imposto no momento em que uma operação é liquidada.</p>
 <p>A declaração foi registrada pelo g1 e confirmada em reportagem do Congresso em Foco, após a campanha de Flávio Bolsonaro prometer extinguir o sistema. Durigan disse que a implantação será gradual, começará nas transações entre empresas e deixará de fora o pequeno negócio que opera no varejo.</p>

@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014193807 = [
     categoria: "Política ES",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-pazolini-abre-nove-pontos-sobre-ferraco-em-pesquisa-quaest.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-pazolini-abre-nove-pontos-sobre-ferraco-em-pesquisa-quaest.jpg",
     resumo:
       "Levantamento do segundo turno mostra o candidato do Republicanos com 47% e o governador do MDB com 38% no Espírito Santo.",
     conteudo:
@@ -66,7 +66,7 @@ const noticiasAutoRedacao20261014193807 = [
     categoria: "Política Nacional",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-oposicao-propoe-maioridade-penal-aos-16-na-pec-da-seguranca.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-oposicao-propoe-maioridade-penal-aos-16-na-pec-da-seguranca.jpg",
     resumo:
       "Emenda de Rogério Marinho prevê regra geral aos 16 anos e responsabilização a partir dos 14 em crimes graves.",
     conteudo:
@@ -126,7 +126,7 @@ const noticiasAutoRedacao20261014193807 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-psd-leva-ao-stf-disputa-sobre-segundo-turno-no-rio.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-psd-leva-ao-stf-disputa-sobre-segundo-turno-no-rio.jpg",
     resumo:
       "Partido contesta a retirada dos votos de Anthony Garotinho do cálculo que levou Douglas Ruas à vitória no primeiro turno.",
     conteudo:

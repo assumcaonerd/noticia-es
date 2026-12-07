@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001114004 = [
     titulo: "Rayssa Furlan lidera pesquisa para o Senado no Amapá",
     categoria: "Política Nacional",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-rayssa-furlan-lidera-pesquisa-para-o-senado-no-amapa.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-rayssa-furlan-lidera-pesquisa-para-o-senado-no-amapa.jpg",
     resumo: "Candidata do Podemos aparece com 30%, enquanto Randolfe Rodrigues e Lucas Barreto empatam com 20% na disputa pelas duas vagas do estado.",
     conteudo: `<p>Rayssa Furlan, do Podemos, lidera a pesquisa Real Time Big Data para o Senado no Amapá divulgada na quarta-feira, 30 de setembro. Ela alcançou 30% das intenções de voto no resultado consolidado, enquanto a disputa pela segunda cadeira permanece aberta entre candidatos tecnicamente próximos.</p>
 <p>Os números foram publicados pela CNN Brasil e confirmados por Exame e Poder360, que consultaram o mesmo levantamento registrado na Justiça Eleitoral. Randolfe Rodrigues, do PT, e Lucas Barreto, do PSD, aparecem empatados com 20% cada, dez pontos atrás da primeira colocada.</p>
@@ -44,7 +44,7 @@ const noticiasAutoRedacao20261001114004 = [
     titulo: "Gilmar critica vazamentos durante homenagem a Fachin",
     categoria: "Justiça",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-gilmar-critica-vazamentos-durante-homenagem-a-fachin.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-gilmar-critica-vazamentos-durante-homenagem-a-fachin.jpg",
     resumo: "Decano elogiou o primeiro ano de Edson Fachin na presidência do STF e voltou a condenar divulgação seletiva e uso eleitoral de investigações.",
     conteudo: `<p>O ministro Gilmar Mendes criticou vazamentos seletivos e o uso político-eleitoral de investigações durante sessão do Supremo Tribunal Federal na quarta-feira, 30 de setembro. A manifestação ocorreu no discurso que marcou o primeiro ano de Edson Fachin na presidência da Corte.</p>
 <p>A fala foi noticiada pelo g1 e confirmada pela Agência Brasil e pela CNN Brasil. Como decano, Gilmar participou da homenagem tradicional ao presidente do tribunal e comparou a condução atual do STF com o período em que Fachin relatou processos da Operação Lava Jato.</p>

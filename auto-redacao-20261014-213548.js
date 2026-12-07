@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014213548 = [
     categoria: "Política ES",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-pazolini-abre-nove-pontos-sobre-ferraco-no-segundo-turno-do-es.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-pazolini-abre-nove-pontos-sobre-ferraco-no-segundo-turno-do-es.jpg",
     resumo:
       "Pesquisa aponta 47% para o candidato do Republicanos e 38% para o governador; margem de erro é de três pontos.",
     conteudo:
@@ -58,7 +58,7 @@ const noticiasAutoRedacao20261014213548 = [
     categoria: "Política Nacional",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-camara-aprova-novo-teto-do-mei-e-remissao-de-dividas.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-camara-aprova-novo-teto-do-mei-e-remissao-de-dividas.jpg",
     resumo:
       "Texto eleva limite anual para R$ 110 mil em 2027 e R$ 140 mil em 2028, mas ainda depende do Senado.",
     conteudo:
@@ -109,7 +109,7 @@ const noticiasAutoRedacao20261014213548 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-stf-forma-maioria-para-assumir-disputa-bilionaria-da-tabela-sus.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-stf-forma-maioria-para-assumir-disputa-bilionaria-da-tabela-sus.jpg",
     resumo:
       "Seis ministros reconhecem repercussão geral, mas mérito sobre pagamentos a hospitais ainda será julgado.",
     conteudo:

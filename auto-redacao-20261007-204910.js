@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261007204910 = [
     titulo: "Fachin dá cinco dias para PGR reavaliar inquérito da pandemia",
     categoria: "Justiça",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-fachin-da-cinco-dias-para-pgr-reavaliar-inquerito-da-pandemia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-fachin-da-cinco-dias-para-pgr-reavaliar-inquerito-da-pandemia.jpg",
     resumo: "Presidente do STF quer saber se a Procuradoria mantém o pedido de arquivamento após a chegada de informação obtida por cooperação com os Estados Unidos.",
     conteudo: `<p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, deu prazo de cinco dias para que a Procuradoria-Geral da República informe se mantém o pedido de arquivamento de um inquérito sobre informações divulgadas por Jair Bolsonaro durante a pandemia. A determinação foi assinada na terça-feira, 6 de outubro.</p>
 <p>A CNN Brasil noticiou a decisão nesta quarta-feira (7), e o relato foi confirmado por reportagem do UOL baseada no despacho. O procedimento nasceu de um requerimento da CPI da Pandemia e apura condutas que, em tese, poderiam se enquadrar nos crimes de epidemia, infração de medida sanitária preventiva e incitação ao crime.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261007204910 = [
     titulo: "Operação em Aracruz prende dois suspeitos de homicídio",
     categoria: "Segurança Pública",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-operacao-em-aracruz-prende-dois-suspeitos-de-homicidio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-operacao-em-aracruz-prende-dois-suspeitos-de-homicidio.jpg",
     resumo: "Polícia Civil cumpriu prisões na Operação Desolação e afirma ter colocado sob custódia os seis investigados pela morte de Fagner Santos Brito.",
     conteudo: `<p>Dois homens de 29 anos foram presos nesta quarta-feira (7) em Aracruz, no Norte do Espírito Santo, durante uma nova fase da Operação Desolação. Eles são investigados pela morte de Fagner Santos Brito, cujo corpo foi localizado em maio na região de Vila do Riacho.</p>
 <p>A informação foi publicada por A Gazeta e confirmada em reportagem específica do Tribuna Online, ambas com base em dados da Polícia Civil do Espírito Santo. Segundo o delegado Vicente Pellegrino, titular da DHPP de Aracruz, seis pessoas foram identificadas como participantes do homicídio e todas estão agora presas.</p>
@@ -86,7 +86,7 @@ const noticiasAutoRedacao20261007204910 = [
     titulo: "Faturamento da indústria recua 3,5% em agosto",
     categoria: "Economia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-faturamento-da-industria-recua-35-em-agosto.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-faturamento-da-industria-recua-35-em-agosto.jpg",
     resumo: "Indicadores da CNI mostram segunda queda mensal consecutiva da receita industrial, redução das horas trabalhadas e menor uso da capacidade instalada.",
     conteudo: `<p>O faturamento real da indústria de transformação caiu 3,5% em agosto na comparação com julho, já descontados os efeitos sazonais. Foi a segunda retração mensal consecutiva, depois do recuo de 2,2% registrado em julho.</p>
 <p>Os dados foram divulgados nesta quarta-feira (7) pela Confederação Nacional da Indústria e repercutidos pela Agência Brasil. No acumulado de janeiro a agosto de 2026, o faturamento ficou 0,2% abaixo do observado no mesmo período de 2025.</p>
@@ -127,7 +127,7 @@ const noticiasAutoRedacao20261007204910 = [
     titulo: "Vitinho marca em 43 segundos e Inter vence Corinthians",
     categoria: "Esporte",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-vitinho-marca-em-43-segundos-e-inter-vence-corinthians.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-vitinho-marca-em-43-segundos-e-inter-vence-corinthians.jpg",
     resumo: "Colorado venceu por 2 a 1 no Beira-Rio; o gol mais rápido do Brasileirão abriu uma partida marcada por três bolas do Corinthians na trave.",
     conteudo: `<p>O Internacional venceu o Corinthians por 2 a 1 nesta quarta-feira (7), no Beira-Rio, pela 29ª rodada do Campeonato Brasileiro. Vitinho abriu o placar aos 43 segundos e marcou o gol mais rápido da edição de 2026.</p>
 <p>A CNN Brasil destacou o recorde do atacante, e a partida foi confirmada por relatos do UOL e da Folha de S.Paulo. Alan Patrick ampliou para o Inter no segundo tempo, enquanto André descontou para o Corinthians poucos minutos depois.</p>

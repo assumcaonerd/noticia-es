@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261018194044 = [
     titulo: "Abrasel prevê alta de custos com fim da escala 6×1",
     categoria: "Política Nacional",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-abrasel-preve-alta-de-custos-com-fim-da-escala-6x1.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-abrasel-preve-alta-de-custos-com-fim-da-escala-6x1.jpg",
     resumo: "Entidade que representa bares e restaurantes estima pressão de 20% sobre despesas trabalhistas; emenda prevê redução gradual da jornada sem corte salarial.",
     conteudo: `<p>O Congresso promulgou na sexta-feira (16) a emenda constitucional que encerra a escala de seis dias de trabalho por um de descanso e reduz gradualmente a jornada semanal. A mudança garante dois dias de folga por semana e preserva os salários, mas abriu uma disputa sobre custos e prazo de adaptação.</p>
 <p>A CNN Brasil publicou neste domingo (18) a avaliação de Paulo Solmucci, presidente da Associação Brasileira de Bares e Restaurantes (Abrasel). Ele classificou a aprovação como eleitoreira e estimou alta de cerca de 20% nas despesas trabalhistas do setor, sobretudo pela necessidade de contratar mais funcionários.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261018194044 = [
     titulo: "Santos vira no Maracanã com gols de Gabigol e Coutinho",
     categoria: "Esporte",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-santos-vira-no-maracana-com-gols-de-gabigol-e-coutinho.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-santos-vira-no-maracana-com-gols-de-gabigol-e-coutinho.jpg",
     resumo: "Peixe venceu o Fluminense por 2 a 1 neste domingo, chegou a 45 pontos e ganhou fôlego na disputa por vaga continental.",
     conteudo: `<p>O Santos venceu o Fluminense por 2 a 1, de virada, neste domingo (18), no Maracanã, pela 31ª rodada do Campeonato Brasileiro. Gabigol empatou a partida e Philippe Coutinho marcou de cabeça o gol que definiu o resultado.</p>
 <p>O Metrópoles informou que o Fluminense abriu o placar aos quatro minutos do primeiro tempo, com Castillo. A equipe carioca aproveitou o início mais agressivo, mas não sustentou a vantagem depois do intervalo e viu o visitante crescer em precisão.</p>

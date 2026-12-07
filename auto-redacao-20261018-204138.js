@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261018204138 = [
     titulo: "PF pede inquérito ao STF sobre Flávio e advogado",
     categoria: "Justiça",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-pf-pede-inquerito-ao-stf-sobre-flavio-e-advogado.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-pf-pede-inquerito-ao-stf-sobre-flavio-e-advogado.jpg",
     resumo: "Pedido cita suspeita de lavagem de dinheiro envolvendo Flávio Bolsonaro e Willer Tomaz; abertura formal ainda depende de decisão de Alexandre de Moraes.",
     conteudo: `<p>A Polícia Federal enviou ao Supremo Tribunal Federal um pedido de abertura de inquérito sobre o senador e candidato à Presidência Flávio Bolsonaro (PL-RJ) e o advogado Willer Tomaz. A apuração proposta envolve suspeita de lavagem de dinheiro e ainda não foi formalmente autorizada pela Corte.</p>
 <p>A Folha de S.Paulo informou neste domingo (18) que o ministro Alexandre de Moraes foi sorteado relator. Caberá a ele decidir se há elementos para instaurar o inquérito e, depois, analisar medidas que dependam de autorização judicial, como quebras de sigilo ou buscas.</p>
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261018204138 = [
     titulo: "Pesquisa aponta dívidas para custear shows e festivais",
     categoria: "Economia",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-pesquisa-aponta-dividas-para-custear-shows-e-festivais.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-pesquisa-aponta-dividas-para-custear-shows-e-festivais.jpg",
     resumo: "Levantamento com 930 frequentadores mostra planejamento prévio, mas indica que despesas de transporte, alimentação e hospedagem pressionam o orçamento.",
     conteudo: `<p>Um levantamento com frequentadores de shows e festivais indica que 33% já contraíram dívidas para participar de eventos musicais. A pesquisa ouviu 930 pessoas entre 7 e 17 de agosto de 2026 e aponta que o custo total da experiência frequentemente supera o valor do ingresso.</p>
 <p>O InfoMoney publicou os resultados neste domingo (18). O estudo foi realizado pela Serasa em parceria com o Mapa dos Festivais e o Instituto Opinion Box, com margem de erro informada de 3,2 pontos percentuais.</p>
@@ -86,7 +86,7 @@ const noticiasAutoRedacao20261018204138 = [
     titulo: "Kaio Jorge marca três em virada do Cruzeiro",
     categoria: "Esporte",
     data: "2026-10-18",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261018-kaio-jorge-marca-tres-em-virada-do-cruzeiro.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261018-kaio-jorge-marca-tres-em-virada-do-cruzeiro.jpg",
     resumo: "Atacante comandou a vitória por 4 a 2 sobre o Grêmio em Porto Alegre; resultado colocou o Cruzeiro no G4 e manteve o rival na zona de rebaixamento.",
     conteudo: `<p>Kaio Jorge marcou três gols e comandou a vitória do Cruzeiro por 4 a 2 sobre o Grêmio, de virada, neste domingo (18), na Arena do Grêmio. O jogo valeu pela 31ª rodada do Campeonato Brasileiro e terminou com os mineiros no grupo dos quatro primeiros.</p>
 <p>O Metrópoles relatou que o Grêmio abriu o placar com Carlos Vinícius, em cobrança de pênalti. Kaio Jorge empatou aos 22 minutos, mas Pavón recolocou a equipe gaúcha à frente antes do intervalo.</p>

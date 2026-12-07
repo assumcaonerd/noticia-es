@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261007204106 = [
     titulo: "PF arquiva pedido sobre suposta interferência nas eleições",
     categoria: "Justiça",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-pf-arquiva-pedido-sobre-suposta-interferencia-nas-eleicoes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-pf-arquiva-pedido-sobre-suposta-interferencia-nas-eleicoes.jpg",
     resumo: "Polícia Federal não abriu inquérito após concluir que a solicitação da AGU não apresentava indícios mínimos de ilícito.",
     conteudo: `<p>A Polícia Federal arquivou nesta quarta-feira (7) o pedido da Advocacia-Geral da União para apurar uma possível interferência dos Estados Unidos nas eleições presidenciais brasileiras. A análise preliminar concluiu que não havia indícios mínimos de ilícito que justificassem a abertura de um inquérito.</p>
 <p>A decisão foi noticiada pela CBN e confirmada pelo UOL, que informou que a solicitação havia sido encaminhada à Diretoria de Inteligência da PF. Como o exame inicial não encontrou elementos suficientes, uma investigação formal não chegou a ser instaurada.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261007204106 = [
     titulo: "Cade aprova aporte de US$ 100 milhões da American na Azul",
     categoria: "Economia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-cade-aprova-aporte-de-us-100-milhoes-da-american-na-azul.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-cade-aprova-aporte-de-us-100-milhoes-da-american-na-azul.jpg",
     resumo: "Operação dá à companhia norte-americana participação minoritária na Azul e impõe salvaguardas para informações concorrenciais.",
     conteudo: `<p>O Conselho Administrativo de Defesa Econômica aprovou nesta quarta-feira (7) o investimento de US$ 100 milhões da American Airlines na Azul. A operação dará à empresa norte-americana uma participação minoritária de aproximadamente 8% na companhia aérea brasileira.</p>
 <p>A aprovação foi informada inicialmente pela Azul ao mercado e confirmada pela Reuters e pelo UOL. O aval ficou condicionado ao cumprimento de um Acordo em Controle de Concentrações, instrumento que transforma salvaguardas concorrenciais em obrigações fiscalizáveis pelo Cade.</p>

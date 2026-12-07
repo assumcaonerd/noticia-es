@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260929014224 = [
     titulo: "Fux restabelece remoção de posts sobre padroeira",
     categoria: "Justiça",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-fux-restabelece-remocao-postagens-padroeira.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-fux-restabelece-remocao-postagens-padroeira.jpg",
     resumo: "Ministro suspendeu os efeitos de decisão de Flávio Dino e deu 24 horas para retirada de conteúdos considerados falsos pela Justiça Eleitoral.",
     conteudo: `<p>O ministro Luiz Fux, do Supremo Tribunal Federal, determinou nesta segunda-feira (28) a retirada de publicações que associam Flávio Bolsonaro à suposta intenção de eliminar o título de Padroeira do Brasil de Nossa Senhora Aparecida. A decisão deu prazo de 24 horas para cumprimento.</p>
 <p>A Folha de S.Paulo informou que Fux suspendeu os efeitos de uma ordem anterior de Flávio Dino e pediu análise do caso pelo plenário do STF. A Agência Brasil e a CNN Brasil haviam confirmado o recurso apresentado pela campanha de Flávio e a sequência de decisões opostas envolvendo STF e Tribunal Superior Eleitoral.</p>
@@ -70,7 +70,7 @@ const noticiasAutoRedacao20260929014224 = [
     titulo: "Flamengo prevê impacto milionário com veto às bets",
     categoria: "Esporte",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-flamengo-preve-impacto-veto-bets.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-flamengo-preve-impacto-veto-bets.jpg",
     resumo: "Presidente do clube relacionou a perda de patrocínio ao pagamento de contratos e admitiu revisão de despesas no futebol e em modalidades olímpicas.",
     conteudo: `<p>O presidente do Flamengo, Luiz Eduardo Baptista, afirmou nesta segunda-feira (28) que a proibição das casas de apostas ameaça compromissos financeiros assumidos pelo clube. Durante participação no MengoCast, o dirigente citou o pagamento da contratação de Lucas Paquetá como exemplo da pressão sobre o caixa.</p>
 <p>A CNN Brasil registrou a declaração e o UOL detalhou os contratos envolvidos. Segundo os dois veículos, o Flamengo recebe R$ 250 milhões fixos por ano da Betano em um acordo de 40 meses, com valor anual que pode chegar a R$ 268 milhões quando as metas são incluídas.</p>

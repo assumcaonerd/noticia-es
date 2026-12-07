@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023195050 = [
     titulo: "BC cria bloqueio de ofertas e painel de dívidas",
     categoria: "Economia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-bc-cria-bloqueio-de-ofertas-e-painel-de-dividas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-bc-cria-bloqueio-de-ofertas-e-painel-de-dividas.jpg",
     resumo: "Três resoluções ampliam o controle do cliente sobre publicidade de crédito, reúnem dívidas e disciplinam empréstimos ligados ao Pix.",
     conteudo: `<p>O Banco Central aprovou nesta sexta-feira (23) três resoluções para aumentar a proteção de consumidores na oferta e na contratação de crédito. As normas criam um mecanismo de bloqueio de publicidade, um painel consolidado de dívidas e novas exigências para empréstimos oferecidos durante transações pelo Pix.</p>
 <p>A medida foi divulgada pela Agência Brasil e confirmada em publicação baseada no comunicado do Banco Central, com a identificação das Resoluções BCB 601, 602 e 603. A implementação será gradual ao longo de 2027, dando prazo para bancos e instituições de pagamento adaptarem sistemas, avisos e canais de consentimento.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261023195050 = [
     titulo: "Mulher Segura alerta vítimas sobre aproximação de agressores",
     categoria: "Segurança Pública",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-mulher-segura-alerta-vitimas-sobre-aproximacao-de-agressores.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-mulher-segura-alerta-vitimas-sobre-aproximacao-de-agressores.jpg",
     resumo: "Sistema do Espírito Santo combina tornozeleira, aparelho entregue à vítima e monitoramento policial permanente para fiscalizar distâncias fixadas pela Justiça.",
     conteudo: `<p>O Programa Mulher Segura usa tornozeleira eletrônica e um aparelho portátil para avisar mulheres protegidas e a Central de Monitoramento quando um agressor se aproxima. No Espírito Santo, o funcionamento depende de decisão judicial e da avaliação do risco em cada caso.</p>
 <p>A dinâmica foi detalhada por A Gazeta nesta sexta-feira (23) e confrontada com informações oficiais do Governo do Espírito Santo e do Ministério da Justiça. O modelo estadual acompanha tanto endereços protegidos quanto os deslocamentos da vítima, sem divulgar sua identidade ou rotina.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261023195050 = [
     titulo: "MPT registra 1.773 denúncias de assédio eleitoral",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-mpt-registra-1773-denuncias-de-assedio-eleitoral.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-mpt-registra-1773-denuncias-de-assedio-eleitoral.jpg",
     resumo: "Órgão contabilizou 782 queixas entre os dois turnos e manterá unidades de plantão para receber relatos no fim de semana eleitoral.",
     conteudo: `<p>O Ministério Público do Trabalho contabilizou 1.773 denúncias de assédio eleitoral no país em 2026 até as 17 horas desta sexta-feira (23). Desse total, 782 queixas foram apresentadas no período entre o primeiro e o segundo turnos.</p>
 <p>Os números foram publicados pela CBN e confirmados em levantamento divulgado pela CartaCapital com dados do MPT. São Paulo lidera a lista estadual, com 317 registros, seguido por Minas Gerais, com 200, e Rio de Janeiro, com 142.</p>

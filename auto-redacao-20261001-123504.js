@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001123504 = [
     titulo: "Marina JHC lidera pesquisa ao Senado em Alagoas",
     categoria: "Política Nacional",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-marina-jhc-lidera-pesquisa-ao-senado-em-alagoas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-marina-jhc-lidera-pesquisa-ao-senado-em-alagoas.jpg",
     resumo: "Levantamento do Paraná Pesquisas coloca a candidata do PSDB à frente de Arthur Lira e Renan Calheiros na disputa pelas duas cadeiras do estado.",
     conteudo: `<p>Marina JHC, do PSDB, aparece na liderança numérica da disputa pelas duas vagas de Alagoas no Senado em pesquisa divulgada na quarta-feira, 30 de setembro. A candidata alcançou 45,6% das intenções de voto a quatro dias da eleição.</p>
 <p>O levantamento do Paraná Pesquisas foi publicado pela CNN Brasil e confirmado por CartaCapital e Gazeta do Povo. Arthur Lira, do PP, aparece com 41,6%, enquanto Renan Calheiros, do MDB, registra 36,9%. Os percentuais indicam a ordem numérica da rodada, mas não definem antecipadamente os eleitos.</p>

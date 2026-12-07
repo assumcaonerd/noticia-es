@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928034006 = [
     titulo: "Lula propõe conselho e mandatos para ministros do STF",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-lula-propoe-conselho-mandatos-stf.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-lula-propoe-conselho-mandatos-stf.jpg",
     resumo: "Presidente defende dividir a seleção de ministros com um conselho e limitar o tempo de permanência na Corte.",
     conteudo: `<p>O presidente Luiz Inácio Lula da Silva defendeu neste domingo (27) uma mudança no sistema de escolha dos ministros do Supremo Tribunal Federal. Em entrevista ao programa Canal Livre, da Band, ele propôs que um conselho participe da seleção dos nomes e que os integrantes da Corte passem a cumprir mandatos.</p>
 <p>O g1 relatou que Lula disse não querer mais deixar a indicação exclusivamente nas mãos do presidente da República. A Folha de S.Paulo confirmou a declaração e informou que o conselho imaginado pelo petista reuniria juristas e representantes da sociedade civil. A duração dos mandatos não foi especificada.</p>

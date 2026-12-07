@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261007223839 = [
     titulo: "Samsung projeta lucro recorde com demanda de chips para IA",
     categoria: "Tecnologia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-samsung-projeta-lucro-recorde-com-demanda-de-chips-para-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-samsung-projeta-lucro-recorde-com-demanda-de-chips-para-ia.jpg",
     resumo: "Fabricante sul-coreana estima lucro operacional de 107,4 trilhões de wons no terceiro trimestre, impulsionado por memórias usadas em inteligência artificial.",
     conteudo: `<p>A Samsung Electronics projetou nesta quarta-feira (7) lucro operacional de 107,4 trilhões de wons no terceiro trimestre de 2026, equivalente a cerca de US$ 80 bilhões. A estimativa representa um salto de 783% sobre o mesmo período do ano passado.</p>
 <p>A projeção foi noticiada pelo InfoMoney e confirmada pela Reuters, que consultou o comunicado regulatório da fabricante sul-coreana. O valor ficou ligeiramente acima da estimativa de 106,1 trilhões de wons calculada pela LSEG a partir das previsões de analistas.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261007223839 = [
     titulo: "Leilão da ANP arrecada R$ 3 bilhões com 49 blocos",
     categoria: "Economia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-leilao-da-anp-arrecada-r-3-bilhoes-com-49-blocos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-leilao-da-anp-arrecada-r-3-bilhoes-com-49-blocos.jpg",
     resumo: "Sexto ciclo da Oferta Permanente de Concessão vendeu 49 dos 308 blocos ofertados e registrou ágio de 3.511% sobre os bônus mínimos.",
     conteudo: `<p>O sexto ciclo da Oferta Permanente de Concessão arrecadou R$ 3 bilhões em bônus de assinatura nesta quarta-feira (7), com a venda de 49 blocos para exploração de petróleo e gás. A Agência Nacional do Petróleo havia colocado 308 blocos à disposição das empresas.</p>
 <p>O resultado foi publicado pela Agência Brasil e confirmado por cobertura da Agência Estado reproduzida pelo O Povo. As informações divulgadas após o certame apontam ágio total de 3.511% sobre os valores mínimos previstos para os bônus.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261007223839 = [
     titulo: "Justiça condena Marcelo de Carvalho por post discriminatório",
     categoria: "Justiça",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-justica-condena-marcelo-de-carvalho-por-post-discriminatorio.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-justica-condena-marcelo-de-carvalho-por-post-discriminatorio.jpg",
     resumo: "Decisão da Justiça paulista fixou indenização de R$ 100 mil por danos morais coletivos e determinou retratação pública; cabe recurso.",
     conteudo: `<p>A Justiça de São Paulo condenou o apresentador Marcelo de Carvalho a pagar R$ 100 mil por danos morais coletivos por uma publicação que associou criminalidade à imigração africana e muçulmana. A decisão também determinou uma retratação pública na mesma rede social.</p>
 <p>O caso foi noticiado pelo Metrópoles nesta quarta-feira (7) e confirmado pela Folha de S.Paulo. A ação foi apresentada pela Educafro Brasil, que sustentou haver conteúdo racista e xenófobo na mensagem publicada em julho de 2025.</p>

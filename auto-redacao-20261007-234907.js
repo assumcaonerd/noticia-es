@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261007234907 = [
     titulo: "Trump vai entregar medalha científica a Elon Musk",
     categoria: "Tecnologia",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-trump-vai-entregar-medalha-cientifica-a-elon-musk.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-trump-vai-entregar-medalha-cientifica-a-elon-musk.jpg",
     resumo: "Cerimônia na Casa Branca também reconhecerá executivos do Google, Nvidia e AMD com a principal honraria científica dos Estados Unidos.",
     conteudo: `<p>O presidente dos Estados Unidos, Donald Trump, entregará nesta quinta-feira (8) a Medalha Nacional de Ciência a Elon Musk, Sergey Brin, Jensen Huang e Lisa Su. A cerimônia ocorrerá durante um encontro sobre pesquisa e inovação na Casa Branca.</p>
 <p>A programação foi noticiada pela Jovem Pan e confirmada pela Fox News e pela rede norte-americana ABC 33/40, que tiveram acesso aos nomes anunciados. Musk dirige a SpaceX; Brin cofundou o Google; Huang comanda a Nvidia; e Su é presidente-executiva da AMD.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261007234907 = [
     titulo: "Raquel Lyra mantém neutralidade no segundo turno",
     categoria: "Política Nacional",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-raquel-lyra-mantem-neutralidade-no-segundo-turno.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-raquel-lyra-mantem-neutralidade-no-segundo-turno.jpg",
     resumo: "Governadora reeleita de Pernambuco afirma que não apoiará Lula nem Flávio Bolsonaro e priorizará a relação institucional com o próximo governo.",
     conteudo: `<p>A governadora reeleita de Pernambuco, Raquel Lyra, afirmou nesta quarta-feira (7) que não declarará apoio a Lula nem a Flávio Bolsonaro no segundo turno presidencial. Ela disse ter sido procurada pelas duas campanhas e manterá a posição adotada desde 2022.</p>
 <p>A declaração foi dada em entrevista à Folha de S.Paulo e confirmada em manifestação pública registrada pelo Jornal do Commercio. Raquel associou a neutralidade à responsabilidade de negociar obras e recursos federais em favor de Pernambuco.</p>
@@ -88,7 +88,7 @@ const noticiasAutoRedacao20261007234907 = [
     titulo: "Vasco vence Botafogo e chega aos 34 pontos",
     categoria: "Esporte",
     data: "2026-10-07",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261007-vasco-vence-botafogo-e-chega-aos-34-pontos.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261007-vasco-vence-botafogo-e-chega-aos-34-pontos.jpg",
     resumo: "Lescano e David marcaram na vitória por 2 a 1 no Nilton Santos; Alex Telles descontou de falta para o Botafogo.",
     conteudo: `<p>O Vasco venceu o Botafogo por 2 a 1 nesta quarta-feira (7), no estádio Nilton Santos, pela 29ª rodada do Campeonato Brasileiro. Lescano e David marcaram para o time cruz-maltino, enquanto Alex Telles descontou para os donos da casa.</p>
 <p>O resultado foi publicado pela CNN Brasil e confirmado pelo relato e pela ficha técnica do UOL. A vitória levou o Vasco aos 34 pontos e à 14ª posição, um ponto atrás do Botafogo, que ocupa o 13º lugar e disputou uma partida a mais.</p>

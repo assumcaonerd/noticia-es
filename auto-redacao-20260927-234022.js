@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927234022 = [
     titulo: "Mensagens indicam que BRB manteve negócios com Master após alertas",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-mensagens-brb-master-alertas-operacoes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-mensagens-brb-master-alertas-operacoes.jpg",
     resumo: "Diálogos obtidos pela Polícia Federal reforçam suspeitas sobre carteiras de crédito negociadas entre BRB e Banco Master.",
     conteudo: `<p>Mensagens obtidas pela Polícia Federal indicam que Daniel Vorcaro e Paulo Henrique Costa, então presidentes do Banco Master e do BRB, discutiram em maio de 2025 como manter operações de crédito mesmo diante de pendências documentais. Os diálogos integram a investigação sobre as carteiras transferidas entre as duas instituições.</p>
 <p>A Veja revelou neste domingo (27) novos trechos das conversas e do relatório policial. Uma apuração anterior da Folha de S.Paulo, baseada em documentos do caso tornados públicos pelo Supremo Tribunal Federal, já havia apontado que o BRB transferiu cerca de R$ 17 bilhões ao Master para comprar créditos e que a PF classificou R$ 12,2 bilhões desse montante como títulos falsos ou sem valor.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261023154303 = [
     titulo: "TSE nega ordem para retirar canais do WhatsApp",
     categoria: "Justiça",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-tse-nega-ordem-para-retirar-canais-do-whatsapp.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-tse-nega-ordem-para-retirar-canais-do-whatsapp.jpg",
     resumo: "Tribunal afirmou que não determinou bloqueios e cobrou tratamento isonômico das plataformas durante a campanha eleitoral.",
     conteudo: `<p>O Tribunal Superior Eleitoral afirmou nesta sexta-feira (23) que não mandou retirar do ar canais políticos mantidos no WhatsApp. A manifestação veio após a circulação de informações sobre possíveis suspensões e em meio à cobrança da Corte por tratamento isonômico das plataformas durante a campanha.</p>
 <p>A negativa foi registrada pelo g1 e confirmada por Band e R7. Em paralelo, uma decisão divulgada pelo próprio TSE deu prazo para Meta e X explicarem indícios de tratamento desigual entre campanhas, o que ajuda a separar uma apuração judicial de uma ordem efetiva de bloqueio.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261023154303 = [
     titulo: "Investimento em data centers pode chegar a US$ 2,1 trilhões",
     categoria: "Tecnologia",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-investimento-em-data-centers-pode-chegar-a-us-2-1-trilhoes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-investimento-em-data-centers-pode-chegar-a-us-2-1-trilhoes.jpg",
     resumo: "Projeção do BofA aponta salto até 2028, puxado pela demanda de inteligência artificial, energia e equipamentos de refrigeração.",
     conteudo: `<p>O investimento mundial em data centers pode superar US$ 1 trilhão em 2026 e alcançar US$ 2,1 trilhões em 2028, segundo projeção do BofA Global Research divulgada nesta sexta-feira (23). A expansão é impulsionada pela corrida por capacidade para inteligência artificial.</p>
 <p>Os números foram publicados pelo InfoMoney e também reproduzidos pelo Terra a partir da análise do banco. Estimativas do Goldman Sachs sobre a forte alta do consumo elétrico desses centros reforçam a dimensão física do movimento, que envolve prédios, servidores, refrigeração, redes e geração de energia.</p>
@@ -89,7 +89,7 @@ const noticiasAutoRedacao20261023154303 = [
     titulo: "Atlético-MG e Palmeiras mantêm disputa em três frentes",
     categoria: "Esporte",
     data: "2026-10-23",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261023-atletico-mg-e-palmeiras-mantem-disputa-em-tres-frentes.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261023-atletico-mg-e-palmeiras-mantem-disputa-em-tres-frentes.jpg",
     resumo: "Clubes são os únicos brasileiros ainda envolvidos no Brasileiro, na Copa do Brasil e em uma final continental nesta temporada.",
     conteudo: `<p>Atlético-MG e Palmeiras chegaram a esta sexta-feira (23) como os únicos clubes brasileiros ainda vivos em três competições de peso na temporada de 2026. As equipes seguem no Campeonato Brasileiro, avançaram na Copa do Brasil e garantiram presença em finais continentais.</p>
 <p>O levantamento foi publicado pela CNN Brasil e confirmado por reportagens de Folha e UOL que acompanharam a sequência decisiva dos dois clubes. O Atlético disputará o título da Copa Sul-Americana, enquanto o Palmeiras buscará a taça da Libertadores.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928163650 = [
     titulo: "Flávio recorre a Fux contra decisão de Dino sobre padroeira",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-flavio-fux-decisao-dino-padroeira.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-flavio-fux-decisao-dino-padroeira.jpg",
     resumo: "Defesa do candidato pede que o STF suspenda decisão que restabeleceu publicações sobre Nossa Senhora Aparecida.",
     conteudo: `<p>A defesa do senador e candidato à Presidência Flávio Bolsonaro pediu nesta segunda-feira (28) ao ministro Luiz Fux, do Supremo Tribunal Federal, que suspenda os efeitos da decisão de Flávio Dino que restabeleceu publicações sobre Nossa Senhora Aparecida.</p>
 <p>A Folha de S.Paulo informou que o requerimento foi apresentado no processo do Marco Civil da Internet relatado por Fux. CNN Brasil, SBT News e Poder360 confirmaram o pedido e a sequência de decisões envolvendo Dino e André Mendonça, que também integra o Tribunal Superior Eleitoral.</p>
@@ -50,7 +50,7 @@ const noticiasAutoRedacao20260928163650 = [
     titulo: "Gasto de turistas estrangeiros bate recorde em agosto",
     categoria: "Economia",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-gasto-turistas-estrangeiros-recorde-agosto.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-gasto-turistas-estrangeiros-recorde-agosto.jpg",
     resumo: "Visitantes internacionais movimentaram R$ 4,8 bilhões no mês e elevaram o acumulado do ano para R$ 38,7 bilhões.",
     conteudo: `<p>Os turistas internacionais gastaram R$ 4,8 bilhões no Brasil em agosto, o maior valor já registrado para o mês. Os dados divulgados nesta segunda-feira (28) apontam crescimento de 17% em relação ao mesmo período de 2025.</p>
 <p>A CNN Brasil apresentou os números compilados pelo Ministério do Turismo a partir das estatísticas do Banco Central. O portal especializado Brasilturis confirmou o valor mensal de US$ 932 milhões e o avanço sobre os R$ 4,1 bilhões registrados em agosto do ano passado.</p>

@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928234037 = [
     titulo: "TRE-RJ devolve quadro de Bolsonaro a candidato",
     categoria: "Justiça",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-tre-rj-devolve-quadro-bolsonaro-candidato.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-tre-rj-devolve-quadro-bolsonaro-candidato.jpg",
     resumo: "Juiz concluiu que a fotografia emoldurada não poderia ser tratada automaticamente como material gráfico irregular de campanha.",
     conteudo: `<p>A Justiça Eleitoral do Rio de Janeiro determinou a devolução de um quadro com a imagem do ex-presidente Jair Bolsonaro ao vereador e candidato a deputado federal Rafael Satiê (PL-RJ). O objeto havia sido recolhido por fiscais durante um ato de campanha em Teresópolis, na Região Serrana.</p>
 <p>A Revista Oeste informou que Satiê recuperou o quadro nesta segunda-feira (28), uma semana depois da apreensão. O portal MundoBA confirmou a decisão do juiz Rafael Carneiro e detalhou que também foram liberados um telefone celular e uma caixa de som retidos na fiscalização.</p>
@@ -66,7 +66,7 @@ const noticiasAutoRedacao20260928234037 = [
     titulo: "Renan Santos propõe reforma do STF em Vitória",
     categoria: "Política Nacional",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-renan-santos-propoe-reforma-stf-vitoria.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-renan-santos-propoe-reforma-stf-vitoria.jpg",
     resumo: "Candidato do Missão defendeu mudanças no Judiciário e a retomada da execução da pena após condenação em segunda instância.",
     conteudo: `<p>O candidato à Presidência Renan Santos (Missão) defendeu uma reforma no Judiciário e a retomada da prisão após condenação em segunda instância durante uma agenda de campanha em Vitória. As declarações foram dadas na noite desta segunda-feira (28), a seis dias do primeiro turno.</p>
 <p>O g1 registrou que Renan prometeu “resolver o problema” do Supremo Tribunal Federal e apresentou a execução da pena depois da segunda instância como uma de suas propostas. Em entrevista anterior ao SBT News, o candidato já havia classificado o STF como “hiperpoderoso” e dito que a Corte ultrapassou limites.</p>

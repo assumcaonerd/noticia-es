@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261019053922 = [
     titulo: "Baterias de carros elétricos desafiam logística reversa",
     categoria: "Tecnologia",
     data: "2026-10-19",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261019-baterias-de-carros-eletricos-desafiam-logistica-reversa.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261019-baterias-de-carros-eletricos-desafiam-logistica-reversa.jpg",
     resumo: "Vida útil pode chegar a dez anos, mas expansão da frota exige rastreabilidade, reaproveitamento e destino seguro para módulos de alta tensão.",
     conteudo: "<p>A expansão dos carros elétricos e híbridos recolocou nesta segunda-feira (19) uma pergunta prática para consumidores, oficinas e fabricantes: o que acontecerá com as baterias de alta tensão quando elas perderem capacidade para mover o veículo? O equipamento pode durar muitos anos, mas exige coleta especializada no fim do uso automotivo.</p>" +
       "<p>A pauta foi levantada em reportagem do Metrópoles, que ouviu especialistas sobre vida útil, riscos do descarte irregular e alternativas ao lítio. A apuração indica que conjuntos bem cuidados podem chegar a cerca de dez anos de operação, prazo que varia conforme química, temperatura, recarga, manutenção e intensidade de uso.</p>" +
@@ -46,7 +46,7 @@ const noticiasAutoRedacao20261019053922 = [
     titulo: "Maioridade penal adia votação da PEC da Segurança",
     categoria: "Política Nacional",
     data: "2026-10-19",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261019-maioridade-penal-adia-votacao-da-pec-da-seguranca.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261019-maioridade-penal-adia-votacao-da-pec-da-seguranca.jpg",
     resumo: "Senado tenta construir acordo após emendas com idades e alcances diferentes retirarem a proposta do plenário.",
     conteudo: "<p>A PEC da Segurança Pública chega à semana desta segunda-feira (19) sem data assegurada para votação no plenário do Senado. O impasse não está no texto principal, mas em emendas que tentam incluir a redução da maioridade penal e divergem sobre idade mínima e crimes alcançados.</p>" +
       "<p>O podcast O Assunto, do g1, retomou a discussão depois que o presidente do Senado, Davi Alcolumbre, retirou a proposta da pauta por falta de acordo. O episódio ouviu especialistas sobre a repartição de competências na segurança pública e sobre os efeitos de alterar a responsabilização penal de adolescentes.</p>" +
@@ -86,7 +86,7 @@ const noticiasAutoRedacao20261019053922 = [
     titulo: "Flávio Venturini defende renovação da MPB antes de show",
     categoria: "Cultura",
     data: "2026-10-19",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261019-flavio-venturini-defende-renovacao-da-mpb-antes-de-show.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261019-flavio-venturini-defende-renovacao-da-mpb-antes-de-show.jpg",
     resumo: "Músico celebra 50 anos de carreira, elogia novos compositores e prepara encontro com Samuel Rosa em Brasília.",
     conteudo: "<p>Flávio Venturini chega à segunda-feira (19) preparando um encontro com Samuel Rosa marcado para 13 de novembro, no Ulysses Centro de Convenções, em Brasília. Às vésperas da apresentação, o compositor mineiro defendeu a renovação da música brasileira e destacou a força da melodia.</p>" +
       "<p>Em entrevista ao Metrópoles, Venturini afirmou que os jovens criadores trabalham hoje sob um volume de informação muito maior, mas avaliou que há muita gente boa em atividade. O músico evitou transformar a análise em uma lista de nomes e preferiu apontar a qualidade das canções como medida de permanência.</p>" +

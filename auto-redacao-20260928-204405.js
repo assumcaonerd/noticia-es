@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260928204405 = [
     titulo: "Ronaldo Fonseca deixa disputa e apoia chapa do PL no DF",
     categoria: "Política Nacional",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-ronaldo-fonseca-deixa-senado-apoia-pl-df.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-ronaldo-fonseca-deixa-senado-apoia-pl-df.jpg",
     resumo: "Candidato do PSD renunciou à corrida pelo Senado e declarou apoio a Michelle Bolsonaro e Bia Kicis na reta final da campanha.",
     conteudo: `<p>Ronaldo Fonseca, do PSD, renunciou nesta segunda-feira (28) à candidatura ao Senado pelo Distrito Federal e anunciou apoio a Michelle Bolsonaro e Bia Kicis, ambas do PL. A mudança ocorreu a seis dias do primeiro turno e altera a composição da disputa pelas duas vagas da unidade federativa.</p>
 <p>A Revista Oeste publicou que Fonseca justificou a saída pela intenção de evitar a divisão dos votos de direita. O Correio Braziliense confirmou a renúncia e o apoio às duas candidatas durante encontro político da coligação liderada pela governadora e candidata à reeleição Celina Leão.</p>
@@ -66,7 +66,7 @@ const noticiasAutoRedacao20260928204405 = [
     titulo: "Arena MRV terá rede de dados e IA em acordo de cinco anos",
     categoria: "Tecnologia",
     data: "2026-09-28",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260928-arena-mrv-rede-dados-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260928-arena-mrv-rede-dados-ia.jpg",
     resumo: "Atlético-MG firmou parceria com a Huawei para modernizar conectividade, armazenamento, monitoramento e análise de dados do estádio.",
     conteudo: `<p>O Atlético-MG anunciou nesta segunda-feira (28) uma parceria de cinco anos com a Huawei para modernizar a infraestrutura tecnológica da Arena MRV, em Belo Horizonte. O projeto prevê nova rede de dados, armazenamento, sistemas de backup e recursos de inteligência artificial no estádio.</p>
 <p>A CNN Brasil informou que a implantação deverá começar em novembro e que a Arena MRV passará a operar sua rede de dados com a tecnologia da empresa chinesa. A Máquina do Esporte confirmou o prazo do acordo e detalhou o fornecimento de servidores, armazenamento e proteção das informações.</p>

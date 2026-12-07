@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260929004118 = [
     titulo: "Mensagens ligam Motta a negócio com Vorcaro",
     categoria: "Justiça",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-mensagens-ligam-motta-negocio-vorcaro.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-mensagens-ligam-motta-negocio-vorcaro.jpg",
     resumo: "Diálogos extraídos do celular do ex-banqueiro citam sociedade, crédito imobiliário e pedidos relacionados a temas legislativos.",
     conteudo: `<p>Mensagens extraídas pela Polícia Federal do celular de Daniel Vorcaro, ex-controlador do Banco Master, mostram conversas com o presidente da Câmara, Hugo Motta (Republicanos-PB), sobre um empreendimento imobiliário na Paraíba. O material veio a público nesta segunda-feira (28) e menciona um “formato de sociedade” entre os dois.</p>
 <p>A Folha de S.Paulo confirmou os diálogos originalmente divulgados pelo site Fatos Online. O Correio Braziliense também noticiou o conteúdo e registrou a resposta de Motta, que negou qualquer irregularidade, repudiou interpretações de favorecimento e afirmou manter diálogo regular com representantes do empresariado.</p>
@@ -70,7 +70,7 @@ const noticiasAutoRedacao20260929004118 = [
     titulo: "Lei amplia profissionalização do futebol feminino",
     categoria: "Esporte",
     data: "2026-09-29",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260929-lei-profissionaliza-futebol-feminino.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260929-lei-profissionaliza-futebol-feminino.jpg",
     resumo: "Nova legislação transforma a modalidade em prioridade esportiva e cria regras para formação, maternidade e calendário de competições.",
     conteudo: `<p>O presidente Luiz Inácio Lula da Silva sancionou nesta segunda-feira (28) a Lei 15.522/2026, que estabelece diretrizes nacionais para o desenvolvimento e a profissionalização do futebol feminino. A norma coloca a modalidade entre as prioridades permanentes das políticas públicas esportivas.</p>
 <p>A Revista Oeste registrou a sanção e destacou os limites previstos para atletas não profissionais nas competições. O ge confirmou a cerimônia realizada na Base Aérea de Brasília e detalhou medidas de combate à discriminação, proteção à maternidade e formação de jogadoras.</p>

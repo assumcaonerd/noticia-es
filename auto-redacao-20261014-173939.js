@@ -7,7 +7,7 @@ const noticiasAutoRedacao20261014173939 = [
     categoria: "Economia",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-confianca-da-industria-melhora-mas-pessimismo-chega-a-22-meses.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-confianca-da-industria-melhora-mas-pessimismo-chega-a-22-meses.jpg",
     resumo:
       "Indicador da CNI subiu para 46,2 pontos em outubro, porém permanece abaixo da linha que separa confiança e falta de confiança.",
     conteudo:
@@ -63,7 +63,7 @@ const noticiasAutoRedacao20261014173939 = [
     categoria: "Esporte",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-vini-jr-recebe-suspensao-de-quatro-jogos-e-perde-classico.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-vini-jr-recebe-suspensao-de-quatro-jogos-e-perde-classico.jpg",
     resumo:
       "Comitê disciplinar aplicou dois jogos pelo lance contra Nathan Saliba e outros dois pelos protestos posteriores à expulsão.",
     conteudo:
@@ -123,7 +123,7 @@ const noticiasAutoRedacao20261014173939 = [
     categoria: "Justiça",
     data: "2026-10-14",
     imagem:
-      "https://noticiaes.com.br/imagens/lapis/20261014-zanin-cobra-anatel-por-falhas-no-acesso-gratuito-ao-tse.jpg",
+      "https://img.noticiaes.com.br/lapis/20261014-zanin-cobra-anatel-por-falhas-no-acesso-gratuito-ao-tse.jpg",
     resumo:
       "Ministro deu 48 horas para agência detalhar problemas do primeiro turno e apresentar providências antes da nova votação.",
     conteudo:

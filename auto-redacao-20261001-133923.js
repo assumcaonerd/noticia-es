@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001133923 = [
     titulo: "Primeiro turno das eleições será neste domingo",
     categoria: "Política Nacional",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-primeiro-turno-das-eleicoes-sera-neste-domingo.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-primeiro-turno-das-eleicoes-sera-neste-domingo.jpg",
     resumo: "Eleitores escolherão deputados, dois senadores, governador e presidente em votação marcada para 4 de outubro, das 8h às 17h.",
     conteudo: `<p>O primeiro turno das eleições gerais de 2026 será realizado neste domingo, 4 de outubro. Os eleitores escolherão deputados federais, estaduais ou distritais, dois senadores, governador e presidente da República, com votação das 8h às 17h pelo horário de Brasília.</p>
 <p>As datas e a sequência de votação foram publicadas pela CNN Brasil e confirmadas pelo Tribunal Superior Eleitoral e pelo Senado Federal. O eventual segundo turno está marcado para 25 de outubro e será restrito às disputas para presidente e governador em que ninguém alcançar a maioria dos votos válidos.</p>

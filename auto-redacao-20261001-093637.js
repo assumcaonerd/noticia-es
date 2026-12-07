@@ -5,7 +5,7 @@ const noticiasAutoRedacao20261001093637 = [
     titulo: "Brasil e EUA abrem negociação para reduzir tarifas",
     categoria: "Economia",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-brasil-e-eua-abrem-negociacao-para-reduzir-tarifas.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-brasil-e-eua-abrem-negociacao-para-reduzir-tarifas.jpg",
     resumo: "Representantes dos dois governos criaram um grupo de trabalho para discutir um acordo comercial, mas as sobretaxas sobre produtos brasileiros continuam em vigor.",
     conteudo: `<p>Brasil e Estados Unidos decidiram nesta quarta-feira, 30 de setembro, criar um grupo de trabalho dedicado à negociação de um possível acordo comercial. A medida foi acertada em Milwaukee, nos Estados Unidos, durante encontro entre ministros brasileiros e o representante comercial norte-americano, sem redução imediata das tarifas que atingem exportações do país.</p>
 <p>A informação foi publicada pela Veja e confirmada pela Agência Brasil e pela Folha de S.Paulo. Participaram da conversa o chanceler Mauro Vieira, o ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, e o representante comercial dos Estados Unidos, Jamieson Greer, à margem da reunião de ministros do Comércio do G20.</p>
@@ -44,7 +44,7 @@ const noticiasAutoRedacao20261001093637 = [
     titulo: "Institutos questionam novas exigências para pesquisas no TSE",
     categoria: "Justiça",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-institutos-questionam-novas-exigencias-para-pesquisas-no-tse.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-institutos-questionam-novas-exigencias-para-pesquisas-no-tse.jpg",
     resumo: "A Abep acionou o TSE para pedir transição e preenchimento facultativo de novos campos do PesqEle durante o período eleitoral de outubro.",
     conteudo: `<p>A Associação Brasileira de Empresas de Pesquisa acionou o Tribunal Superior Eleitoral na terça-feira, 29 de setembro, contra a aplicação imediata de novos campos no registro de pesquisas eleitorais. A entidade pede uma regra de transição e quer que o preenchimento seja facultativo durante o período eleitoral de outubro.</p>
 <p>O processo foi noticiado pelo g1 e confirmado pela Folha de S.Paulo, enquanto o próprio TSE publicou a descrição técnica das mudanças. O pedido foi distribuído à ministra Estela Aranha e contesta a forma de implementação do formulário, não o objetivo declarado de ampliar a transparência dos levantamentos.</p>
@@ -83,7 +83,7 @@ const noticiasAutoRedacao20261001093637 = [
     titulo: "Disputa entre Gugu e Faustão vira documentário",
     categoria: "Cultura",
     data: "2026-10-01",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261001-disputa-entre-gugu-e-faustao-vira-documentario.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261001-disputa-entre-gugu-e-faustao-vira-documentario.jpg",
     resumo: "Produção do Globoplay começou a ser gravada no Rio e revisitará a concorrência que moldou os programas dominicais de Gugu e Faustão.",
     conteudo: `<p>O Globoplay começou na segunda-feira, 28 de setembro, a gravar um documentário sobre a disputa de audiência entre Gugu Liberato e Fausto Silva. A produção revisitará a concorrência que marcou a televisão aberta brasileira nas décadas de 1990 e 2000, ainda sem data de estreia anunciada.</p>
 <p>A pauta foi publicada pela Veja e confirmada pela Tribuna do Norte, que registrou o início das filmagens nos Estúdios Globo, no Rio de Janeiro. A série pretende reunir depoimentos de participantes dos programas e recuperar atrações que ajudaram a transformar as tardes de domingo em um dos horários mais disputados da TV.</p>

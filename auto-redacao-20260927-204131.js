@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927204131 = [
     titulo: "Mapa estadual revela três blocos na disputa presidencial",
     categoria: "Política Nacional",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-mapa-estadual-tres-blocos-disputa-presidencial.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-mapa-estadual-tres-blocos-disputa-presidencial.jpg",
     resumo: "Pesquisas estaduais mostram Lula à frente em dez unidades, Flávio Bolsonaro em oito e empate técnico nas nove restantes.",
     conteudo: `<p>O conjunto mais recente de pesquisas estaduais desenha uma eleição presidencial dividida em três blocos a uma semana do primeiro turno. Lula aparece numericamente à frente em dez unidades da Federação, Flávio Bolsonaro lidera em oito e as nove restantes registram empate técnico dentro das margens de erro.</p>
 <p>A síntese foi apresentada neste domingo (27) pelo diretor da Quaest, Felipe Nunes, e reproduzida pelo g1. Ela reúne levantamentos do instituto em 26 estados e uma pesquisa Datafolha no Piauí; os relatórios estaduais publicados pela Quaest e uma análise independente do mesmo material confirmam a distribuição geral.</p>
@@ -49,7 +49,7 @@ const noticiasAutoRedacao20260927204131 = [
     titulo: "Avaliação negativa do STF chega a 47% e bate recorde",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-avaliacao-negativa-stf-recorde-47.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-avaliacao-negativa-stf-recorde-47.jpg",
     resumo: "Datafolha registra pior avaliação do Supremo desde 2019 e mostra forte divisão entre eleitores de Lula e Flávio Bolsonaro.",
     conteudo: `<p>A parcela dos brasileiros que considera ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal chegou a 47%, o maior índice da série histórica iniciada em 2019. O resultado representa avanço de sete pontos sobre os 40% registrados em maio.</p>
 <p>A Revista Oeste divulgou o recorte neste domingo (27), com base na pesquisa Datafolha publicada no sábado. Folha de S.Paulo e CNN Brasil confirmam que 18% avaliam o trabalho da Corte como ótimo ou bom, 31% o classificam como regular e 4% não souberam responder.</p>

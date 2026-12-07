@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008233623 = [
     titulo: "Relato à PF aponta tentativa de apagar dados de celular de Vorcaro",
     categoria: "Justiça",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-relato-a-pf-aponta-tentativa-de-apagar-dados-de-celular-de-vorcaro.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-relato-a-pf-aponta-tentativa-de-apagar-dados-de-celular-de-vorcaro.jpg",
     resumo: "Ação atribuída ao ex-banqueiro teria buscado excluir informações armazenadas no iCloud antes da extração pericial do aparelho apreendido.",
     conteudo: `<p>Um relato prestado à Polícia Federal atribui a Daniel Vorcaro a ordem para tentar apagar, em janeiro, dados armazenados na nuvem de um celular que já estava apreendido. A iniciativa teria ocorrido quando o ex-banqueiro cumpria prisão domiciliar em São Paulo e não teria alcançado o objetivo.</p>
 <p>A Jovem Pan noticiou o caso nesta quinta-feira (8), com base em apuração publicada originalmente pela revista piauí e confirmada pelo Estadão. Segundo essas reportagens, o profissional de segurança digital Thiago Santos descreveu aos investigadores como a tentativa teria sido organizada e informou que a PF detectou e interrompeu o acesso.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20261008233623 = [
     titulo: "Flamengo protesta contra veto às bets antes de jogo na Vila",
     categoria: "Esporte",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-flamengo-protesta-contra-veto-as-bets-antes-de-jogo-na-vila.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-flamengo-protesta-contra-veto-as-bets-antes-de-jogo-na-vila.jpg",
     resumo: "Jogadores entraram em campo com mensagem contrária à proibição das apostas de quota fixa antes da partida contra o Santos.",
     conteudo: `<p>O Flamengo entrou em campo nesta quinta-feira (8), antes da partida contra o Santos na Vila Belmiro, com uma mensagem de protesto contra a medida provisória que proibiu a operação e a publicidade das apostas de quota fixa no Brasil. A frase ocupou o espaço central das camisas usadas na apresentação da equipe.</p>
 <p>O Poder360 registrou a ação, confirmada em reportagens do Lance! e do UOL feitas no estádio. Os veículos mostraram os jogadores perfilados antes do jogo e identificaram a campanha como uma iniciativa apoiada por entidades do setor de apostas, em reação à Medida Provisória nº 1.394/2026.</p>

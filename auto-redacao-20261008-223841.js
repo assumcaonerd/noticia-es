@@ -6,7 +6,7 @@ const noticiasAutoRedacao20261008223841 = [
     titulo: "TSE cria núcleo para periciar conteúdo manipulado por IA",
     categoria: "Tecnologia",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-tse-cria-nucleo-para-periciar-conteudo-manipulado-por-ia.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-tse-cria-nucleo-para-periciar-conteudo-manipulado-por-ia.jpg",
     resumo: "Estrutura especializada apoiará a Justiça Eleitoral na verificação de imagens, áudios, vídeos e outros arquivos digitais suspeitos.",
     conteudo: `<p>O Tribunal Superior Eleitoral instituiu nesta quinta-feira (8) o Núcleo de Forense Digital, estrutura técnica voltada à análise de conteúdos suspeitos de fabricação ou manipulação por inteligência artificial. O grupo apoiará a Justiça Eleitoral na verificação de imagens, áudios, vídeos, arquivos e metadados.</p>
 <p>A CNN Brasil informou a criação do núcleo e destacou que ferramentas automatizadas terão função auxiliar. A confirmação consta em notícia oficial do TSE e na Portaria nº 667/2026, publicada no Diário da Justiça Eletrônico, que define as atribuições, a coordenação e os critérios de atuação da nova estrutura.</p>
@@ -47,7 +47,7 @@ const noticiasAutoRedacao20261008223841 = [
     titulo: "Flávio Bolsonaro visita arcebispo e recebe imagem de Nossa Senhora",
     categoria: "Fé e Sociedade",
     data: "2026-10-08",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20261008-flavio-bolsonaro-visita-arcebispo-e-recebe-imagem-de-nossa-senhora.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20261008-flavio-bolsonaro-visita-arcebispo-e-recebe-imagem-de-nossa-senhora.jpg",
     resumo: "Candidato à Presidência e seu vice foram recebidos pelo cardeal Paulo Cezar Costa em encontro institucional na capital federal.",
     conteudo: `<p>O senador e candidato à Presidência Flávio Bolsonaro e seu vice, Alfredo Gaspar, foram recebidos nesta quinta-feira (8) pelo cardeal Paulo Cezar Costa, arcebispo metropolitano de Brasília. A visita institucional ocorreu na capital federal, e o candidato recebeu uma imagem de Nossa Senhora Aparecida.</p>
 <p>O Metrópoles noticiou o encontro no início da noite. Em publicação oficial, a Arquidiocese de Brasília confirmou a agenda e informou que a conversa tratou de liberdade religiosa, laicidade do Estado, proteção da vida e da família, justiça social, pobreza e cooperação entre poder público e instituições religiosas.</p>

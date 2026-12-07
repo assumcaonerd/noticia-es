@@ -6,7 +6,7 @@ const noticiasAutoRedacao20260927184212 = [
     titulo: "Dino derruba remoção de posts sobre Nossa Senhora e Flávio",
     categoria: "Justiça",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-dino-restabelece-posts-tabet-nossa-senhora.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-dino-restabelece-posts-tabet-nossa-senhora.jpg",
     resumo: "Ministro do STF anulou ordem de André Mendonça e permitiu o retorno de publicações que não citavam nominalmente o candidato do PL.",
     conteudo: `<p>O ministro Flávio Dino, do Supremo Tribunal Federal, anulou neste domingo (27) uma decisão do Tribunal Superior Eleitoral que havia mandado retirar publicações sobre Nossa Senhora Aparecida e Flávio Bolsonaro. A nova ordem restabelece o post do humorista Antônio Tabet e alcança outros conteúdos excluídos pelo mesmo fundamento.</p>
 <p>A Folha de S.Paulo informou que Dino atendeu a um pedido de Tabet contra a decisão de André Mendonça, então proferida no TSE. A Veja e o Correio Braziliense também confirmaram a derrubada da ordem e o entendimento de que, nesta etapa do processo, não havia certeza suficiente sobre a ilicitude para restringir a manifestação.</p>
@@ -48,7 +48,7 @@ const noticiasAutoRedacao20260927184212 = [
     titulo: "Flávio leva crítica às bets para comício e ironiza Lula",
     categoria: "Política Nacional",
     data: "2026-09-27",
-    imagem: "https://noticiaes.com.br/imagens/lapis/20260927-flavio-lula-pai-tigrinho-comicio-aracaju.jpg",
+    imagem: "https://img.noticiaes.com.br/lapis/20260927-flavio-lula-pai-tigrinho-comicio-aracaju.jpg",
     resumo: "Candidato do PL transformou a disputa judicial sobre propaganda eleitoral em provocação durante ato realizado em Aracaju.",
     conteudo: `<p>O candidato à Presidência Flávio Bolsonaro usou um comício em Aracaju, no sábado (26), para renovar a acusação de que Lula seria o responsável político pela expansão dos cassinos on-line. Diante de apoiadores, o senador simulou um “chá revelação”, mostrou um envelope e ironizou o adversário como “pai do Tigrinho”.</p>
 <p>A Veja registrou que Flávio também afirmou que a política adotada pelo governo petista teria jogado famílias pobres na miséria. O Metrópoles confirmou a encenação no comício, a referência a um suposto exame de DNA e o vínculo feito pelo candidato entre a fala e uma ação apresentada pela coligação de Lula no Tribunal Superior Eleitoral.</p>
