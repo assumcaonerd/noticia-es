@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T03:19:31.812Z",
+  "atualizadoEm": "2026-12-07T04:19:42.096Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 64,
+  "novasPautas": 63,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -250,9 +250,11 @@
     },
     {
       "fonte": "STF Notícias",
-      "ok": false,
-      "erro": "https://portal.stf.jus.br/noticias/ -> 403 Forbidden",
-      "capa": false
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://portal.stf.jus.br/noticias/",
+      "fallback": false
     },
     {
       "fonte": "Senado Notícias",
@@ -299,7 +301,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 3,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -378,7 +380,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-07T03:22:15.716Z",
+    "atualizadoEm": "2026-12-07T04:21:45.879Z",
     "novas": 5,
     "fontes": [
       {
@@ -439,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-07T03:22:17.399Z",
+    "atualizadoEm": "2026-12-07T04:21:47.127Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-07T03:22:18.278Z",
+    "atualizadoEm": "2026-12-07T04:21:47.875Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-07T03:22:28.836Z",
+    "atualizadoEm": "2026-12-07T04:21:58.436Z",
     "novas": 0,
     "fontes": [
       {
