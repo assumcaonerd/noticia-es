@@ -21,6 +21,9 @@ jobs:
   coletar:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    # O coletor não envia imagens; só precisa saber qual é o domínio público do R2 para validar.
+    env:
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -73,6 +76,9 @@ jobs:
           node --check scripts/coletar-dioes.mjs
           node --check scripts/enriquecer-imagens-pautas.mjs
           node --check scripts/fiscal-imagens.mjs
+          node --check scripts/upload-r2.mjs
+          node --check scripts/validar-imagens-r2.mjs
+          node --check scripts/migrar-imagens-antigas-r2.mjs
           node scripts/validar-coletor.mjs
 
       - name: Coletar pautas, manchetes e imagens originais
@@ -98,6 +104,8 @@ jobs:
             echo "Nenhuma novidade para registrar."
             exit 0
           fi
+          # Nenhum commit pode publicar link de capa quebrado (local ou R2).
+          node scripts/validar-imagens-r2.mjs
           git commit -m "pautas: atualiza fila e imagens do motor"
           # Outras rotinas também atualizam pautas.json durante a coleta.
           # Se houver conflito, nunca escolher unilateralmente um dos lados:
@@ -150,5 +158,6 @@ jobs:
               echo "Nenhuma novidade para registrar após sincronizar com a main."
               exit 0
             fi
+            node scripts/validar-imagens-r2.mjs
             git commit -m "pautas: atualiza fila e imagens do motor"
           done

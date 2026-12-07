@@ -2,6 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { desenharLapis } from './lapis-filtro.mjs';
+import { existeLocal, publicarCapaLapis } from './upload-r2.mjs';
 
 const RAIZ = process.cwd();
 const DESTINO = path.join(RAIZ, 'imagens', 'lapis');
@@ -28,7 +29,7 @@ await fs.mkdir(DESTINO, { recursive: true });
 await fs.mkdir(TMP, { recursive: true });
 const mapa = JSON.parse(await fs.readFile(MAPA, 'utf8'));
 const nomes = Object.keys(mapa);
-const diag = { geradas: 0, falhas: 0 };
+const diag = { geradas: 0, falhas: 0, r2: 0 };
 
 for (const nome of nomes) {
   const url = String(mapa[nome] || '').trim();
@@ -41,9 +42,14 @@ for (const nome of nomes) {
   const saida = path.join(DESTINO, nome);
   try {
     await baixar(url, entrada);
+    const jaExistia = await existeLocal(saida);
     await desenharLapis(entrada, saida);
     const st = await fs.stat(saida);
     if (st.size < 25000) throw new Error(`capa final pequena demais (${st.size} bytes)`);
+    // Atualiza também a cópia do R2 (capas migradas são lidas de lá).
+    // Se a capa não existia localmente, a cópia local só fica se o R2 falhar.
+    const { r2 } = await publicarCapaLapis(saida, nome, { jaExistia });
+    if (r2) diag.r2++;
     diag.geradas++;
     console.log(`[regen] ${nome}`);
   } catch (erro) {
@@ -53,5 +59,5 @@ for (const nome of nomes) {
 }
 
 await fs.rm(TMP, { recursive: true, force: true });
-console.log(`[regen] geradas=${diag.geradas} falhas=${diag.falhas}`);
+console.log(`[regen] geradas=${diag.geradas} falhas=${diag.falhas} r2=${diag.r2}`);
 if (diag.geradas === 0) process.exit(1);

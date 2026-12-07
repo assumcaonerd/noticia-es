@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { confirmarPublico, ehUrlR2 } from './upload-r2.mjs';
 
 const RAIZ = process.cwd();
 const SITE = 'https://noticiaes.com.br';
@@ -25,6 +26,7 @@ function mimePelaUrl(url) {
 const dir = path.join(RAIZ, 'm');
 const arquivos = (await fs.readdir(dir)).filter(x => x.endsWith('.html'));
 let erros = 0;
+const cacheR2 = new Map();
 
 for (const arquivo of arquivos) {
   const html = await fs.readFile(path.join(dir, arquivo), 'utf8');
@@ -47,6 +49,14 @@ for (const arquivo of arquivos) {
 
   for (const url of new Set([og, tw].filter(Boolean))) {
     const u = new URL(url);
+    if (ehUrlR2(url)) {
+      // Capa no R2: o WhatsApp e o X precisam conseguir baixar a imagem de verdade.
+      if (!cacheR2.has(url)) cacheR2.set(url, await confirmarPublico(url, 0));
+      const conf = cacheR2.get(url);
+      if (!conf.ok) falhas.push(`imagem do R2 indisponível (${conf.motivo}): ${url}`);
+      else if (conf.tamanho > LIMITE_X) falhas.push(`imagem acima de 5 MB: ${url}`);
+      continue;
+    }
     if (u.hostname !== 'noticiaes.com.br') continue;
     const local = path.join(RAIZ, decodeURIComponent(u.pathname).replace(/^\//, ''));
     try {

@@ -2,6 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { paragrafosResiduo, residuoDaFonte, TRECHOS_RESIDUO } from './residuos-fonte.mjs';
+import { ehCapaPropria } from './upload-r2.mjs';
 
 const raiz = process.cwd();
 const lotePath = path.join(raiz, 'lote-redacao.json');
@@ -48,7 +49,8 @@ function contarPalavras(html = '') {
 }
 function imagemValida(url = '') {
   const u = String(url || '').trim();
-  return /^https:\/\/noticiaes\.com\.br\/imagens\/lapis\/[a-z0-9._-]+\.(?:jpg|jpeg|png)(?:\?.*)?$/i.test(u);
+  // Capa própria: img.noticiaes.com.br/lapis/ (R2) ou o legado noticiaes.com.br/imagens/lapis/.
+  return ehCapaPropria(u);
 }
 function fontesValidas(fontes = []) {
   if (!Array.isArray(fontes)) return [];
@@ -158,7 +160,7 @@ function validarReportagem(p) {
   if (/blogs-cnn-brasil|cnn-brasil$/i.test(String(r.slug || ''))) return 'slug ainda contém marca da fonte';
   if (!resumo || resumo.length < 80) return 'resumo/subtítulo insuficiente';
   if (/\bLeia no (?:Poder360|InfoMoney|G1|CNN Brasil|UOL)\b/i.test(resumo)) return 'resumo contém divulgação do portal de origem';
-  if (!imagemValida(imagem)) return 'imagem inválida: exige arte própria em noticiaes.com.br/imagens/lapis/';
+  if (!imagemValida(imagem)) return 'imagem inválida: exige arte própria em img.noticiaes.com.br/lapis/ ou noticiaes.com.br/imagens/lapis/';
   if (r.redacaoPropria !== true) return 'redacaoPropria precisa ser true';
   if (String(r.origemTexto || '') !== 'redacao-noticia-es') return 'origemTexto inválida';
   if (!/^https:\/\//i.test(fonteUrl)) return 'fonte principal inválida';
