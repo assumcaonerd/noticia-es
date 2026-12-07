@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T09:19:41.198Z",
+  "atualizadoEm": "2026-12-07T10:19:33.040Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 76,
+  "novasPautas": 75,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -250,11 +250,9 @@
     },
     {
       "fonte": "STF Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "capa": false,
-      "rota": "https://portal.stf.jus.br/noticias/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://portal.stf.jus.br/noticias/ -> 403 Forbidden",
+      "capa": false
     },
     {
       "fonte": "Senado Notícias",
@@ -294,14 +292,14 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 3,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 2,
+      "encontrados": 4,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -327,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 13,
+      "encontrados": 7,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -380,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-07T09:22:16.833Z",
-    "novas": 5,
+    "atualizadoEm": "2026-12-07T10:21:37.306Z",
+    "novas": 6,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -441,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-07T09:22:17.971Z",
+    "atualizadoEm": "2026-12-07T10:21:38.704Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-07T09:22:18.855Z",
+    "atualizadoEm": "2026-12-07T10:21:39.522Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-07T09:22:29.425Z",
+    "atualizadoEm": "2026-12-07T10:21:50.087Z",
     "novas": 0,
     "fontes": [
       {
