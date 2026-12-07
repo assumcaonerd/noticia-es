@@ -1,0 +1,126 @@
+name: Migrar capas antigas para o Cloudflare R2
+
+# Leva o acervo de imagens/lapis/ para o R2 em lotes, sem 404:
+# envia, confirma pela URL pública, troca as referências e só remove o arquivo
+# do repositório depois da carência e com o redirecionamento 301 ativo.
+# Detalhes em scripts/migrar-imagens-antigas-r2.mjs.
+
+on:
+  schedule:
+    # UTC. Fora dos horários do coletor (:17) e da redação (:47).
+    - cron: '37 * * * *'
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: 'Capas enviadas nesta execução'
+        default: '300'
+        required: false
+      apenas:
+        description: 'Migrar só este arquivo (ex.: slug.jpg) para testar o card'
+        default: ''
+        required: false
+      dry_run:
+        description: 'Só relatar, sem enviar nem alterar'
+        type: boolean
+        default: false
+      sem_remover:
+        description: 'Não apagar arquivos locais nesta execução'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  # Mesma fila das rotinas que regeneram m/ (gerar-paginas-og, ai-discovery-infra, miniaturas-sociais).
+  group: noticia-es-paginas
+  cancel-in-progress: false
+
+jobs:
+  migrar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Validar sintaxe
+        run: |
+          node --check scripts/upload-r2.mjs
+          node --check scripts/migrar-imagens-antigas-r2.mjs
+          node --check scripts/validar-imagens-r2.mjs
+
+      - name: Conferir acesso ao bucket
+        if: env.R2_ACCOUNT_ID != ''
+        run: node scripts/upload-r2.mjs --verificar
+
+      - name: Migrar lote
+        shell: bash
+        env:
+          LOTE: ${{ github.event.inputs.lote || '300' }}
+          APENAS: ${{ github.event.inputs.apenas || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          SEM_REMOVER: ${{ github.event.inputs.sem_remover || 'false' }}
+        run: |
+          set -euo pipefail
+          args=(--lote "$LOTE")
+          if [ -n "$APENAS" ]; then args+=(--apenas "$APENAS"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$SEM_REMOVER" = "true" ]; then args+=(--sem-remover); fi
+          printf '%s\n' "${args[@]}" > "$RUNNER_TEMP/migrar-args"
+          node scripts/migrar-imagens-antigas-r2.mjs "${args[@]}"
+
+      - name: Gravar lote migrado
+        if: github.event.inputs.dry_run != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Notícia ES Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mapfile -t args < "$RUNNER_TEMP/migrar-args"
+          msg="imagens: migra lote de capas para o Cloudflare R2"
+
+          gravar() {
+            git add -A
+            if git diff --cached --quiet; then
+              echo "Nada novo para gravar."
+              return 1
+            fi
+            # Trava final: nenhuma referência quebrada, nenhuma remoção sem cópia no R2.
+            # `exit` explícito: dentro de `gravar || ...` o set -e do bash não vale.
+            node scripts/validar-imagens-r2.mjs || { echo "::error::Validação de imagens bloqueou o commit."; exit 8; }
+            git commit -q -m "$msg" || { echo "::error::Commit falhou."; exit 1; }
+          }
+
+          gravar || exit 0
+          for tentativa in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "Lote gravado na tentativa $tentativa."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            if [ "$tentativa" -eq 5 ]; then
+              echo "::error::Não foi possível gravar o lote após cinco tentativas."
+              exit 1
+            fi
+            echo "::warning::A main mudou; refazendo a troca de referências a partir dela (tentativa $tentativa de 5)."
+            # O status é escrito só por este workflow: preservá-lo evita reenviar o que já está no R2.
+            cp migracao-r2-status.json "$RUNNER_TEMP/migracao-r2-status.json"
+            sleep "$((tentativa * 3))"
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/migracao-r2-status.json" migracao-r2-status.json
+            node scripts/migrar-imagens-antigas-r2.mjs "${args[@]}"
+            gravar || exit 0
+          done

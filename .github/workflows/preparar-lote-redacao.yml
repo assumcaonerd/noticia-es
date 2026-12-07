@@ -13,6 +13,8 @@ on:
       - 'scripts/reapurar-lote-redacao.mjs'
       - 'scripts/gerar-capa-lapis.mjs'
       - 'scripts/redator-automatico.mjs'
+      - 'scripts/upload-r2.mjs'
+      - 'scripts/validar-imagens-r2.mjs'
       - '.github/workflows/preparar-lote-redacao.yml'
 
 permissions:
@@ -41,11 +43,20 @@ jobs:
           node --check scripts/reapurar-lote-redacao.mjs
           node --check scripts/gerar-capa-lapis.mjs
           node --check scripts/redator-automatico.mjs
+          node --check scripts/upload-r2.mjs
+          node --check scripts/validar-imagens-r2.mjs
 
   redigir:
     if: github.event_name != 'push'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
+    # Capas novas vão para o Cloudflare R2; sem os secrets, seguem em imagens/lapis/.
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -94,6 +105,8 @@ jobs:
             echo "Nada novo para gravar."
             exit 0
           fi
+          # Bloqueia o commit se alguma capa referenciada não abrir (local ou R2).
+          node scripts/validar-imagens-r2.mjs
           if ls auto-redacao-*.js >/dev/null 2>&1 && git diff --cached --name-only | grep -q '^auto-redacao-'; then
             msg="motor: publica redação própria com capa a lápis"
           else

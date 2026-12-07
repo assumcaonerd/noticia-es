@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import { ehCapaPropria } from './upload-r2.mjs';
 
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, 'redacao-pronta');
@@ -34,7 +35,8 @@ function extraiObjetosJS(codigo, arquivo) {
 
 function imagensInvalidas(url='') {
   const u = String(url).trim();
-  return !/^https:\/\/noticiaes\.com\.br\/imagens\/lapis\/[a-z0-9._-]+\.(?:jpg|jpeg|png)(?:\?.*)?$/i.test(u);
+  // Capa própria: img.noticiaes.com.br/lapis/ (R2) ou o legado noticiaes.com.br/imagens/lapis/.
+  return !ehCapaPropria(u);
 }
 
 const manifest = fs.existsSync(path.join(ROOT,'auto-manifest.js')) ? texto('auto-manifest.js') : '';

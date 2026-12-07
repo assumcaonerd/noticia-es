@@ -34,6 +34,8 @@ on:
       - 'scripts/garantir-padrao-publicacao.mjs'
       - 'scripts/consertar-cabecalho-noticias.mjs'
       - 'scripts/validar-cards-sociais.mjs'
+      - 'scripts/upload-r2.mjs'
+      - 'scripts/validar-imagens-r2.mjs'
       - '.github/workflows/gerar-paginas-og.yml'
       - '.github/workflows/publicar-proseg-temp.yml'
 
@@ -51,6 +53,12 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -185,6 +193,7 @@ jobs:
             echo "Nenhuma página estática nova."
             exit 0
           fi
+          node scripts/validar-imagens-r2.mjs
           git commit -m "seo: hospeda capas OG, conserta noticias.js e atualiza páginas"
           # Outras rotinas publicam na main ao mesmo tempo. Sem conflito, o rebase
           # simples basta. Com conflito, NÃO impomos a versão desta execução
@@ -217,6 +226,7 @@ jobs:
               echo "Nada novo a publicar depois de sincronizar com a main."
               exit 0
             fi
+            node scripts/validar-imagens-r2.mjs
             git commit -m "seo: hospeda capas OG, conserta noticias.js e atualiza páginas"
           done
 

@@ -7,6 +7,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import vm from 'node:vm';
 import { spawn } from 'node:child_process';
+import { ehUrlR2, existeLocal, publicarCapaLapis } from './upload-r2.mjs';
 
 const RAIZ = process.cwd();
 const DESTINO = path.join(RAIZ, 'm');
@@ -47,6 +48,7 @@ async function corrigirCapasLapis() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       await fs.writeFile(entrada, Buffer.from(await res.arrayBuffer()));
+      const jaExistia = await existeLocal(saida);
       await executar('convert', [
         entrada, '-auto-orient',
         '-resize', '1200x630^',
@@ -57,6 +59,8 @@ async function corrigirCapasLapis() {
         '-brightness-contrast', '4x8',
         '-quality', '88', saida
       ]);
+      // Mantém a cópia do R2 igual à redesenhada; sem R2, segue só a local.
+      await publicarCapaLapis(saida, `${item.slug}.jpg`, { jaExistia });
       console.log(`[lapis-og] capa redesenhada: ${item.slug}.jpg`);
     } catch (erro) {
       console.warn(`[lapis-og] falha em ${item.slug}: ${erro.message}`);
@@ -110,7 +114,7 @@ function versionarImagemLocal(url = '', n = {}) {
   if (!absoluta) return '';
   try {
     const u = new URL(absoluta);
-    if (u.hostname === 'noticiaes.com.br' && !u.searchParams.has('v')) {
+    if ((u.hostname === 'noticiaes.com.br' || ehUrlR2(u.href)) && !u.searchParams.has('v')) {
       const versao = String(n.publicadoEm || n.id || n.data || Date.now()).replace(/\D/g, '').slice(0, 14);
       u.searchParams.set('v', versao || '1');
     }
