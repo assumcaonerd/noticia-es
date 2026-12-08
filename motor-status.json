@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T01:19:29.554Z",
+  "atualizadoEm": "2026-12-08T02:16:08.161Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
   "novasPautas": 73,
   "pautasPendentes": 80,
@@ -22,14 +22,16 @@
     },
     {
       "fonte": "Tribuna Online - Capa",
-      "ok": false,
-      "erro": "https://tribunaonline.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://tribunaonline.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -290,7 +292,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 8,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -309,7 +311,7 @@
     {
       "fonte": "g1 - Política",
       "ok": true,
-      "encontrados": 28,
+      "encontrados": 27,
       "rota": "https://g1.globo.com/rss/g1/politica/",
       "fallback": false
     },
@@ -351,7 +353,7 @@
     {
       "fonte": "BBC Brasil",
       "ok": true,
-      "encontrados": 21,
+      "encontrados": 20,
       "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
       "fallback": false
     },
@@ -376,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-08T01:21:37.112Z",
+    "atualizadoEm": "2026-12-08T02:19:16.293Z",
     "novas": 8,
     "fontes": [
       {
@@ -437,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-08T01:21:38.540Z",
+    "atualizadoEm": "2026-12-08T02:19:18.339Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-08T01:21:39.365Z",
+    "atualizadoEm": "2026-12-08T02:19:19.391Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-08T01:21:49.938Z",
+    "atualizadoEm": "2026-12-08T02:19:29.950Z",
     "novas": 0,
     "fontes": [
       {
