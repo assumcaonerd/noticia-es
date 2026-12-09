@@ -70,6 +70,7 @@ async function corrigirCapasLapis() {
 }
 
 const PAGINAS_ESPECIAIS = new Set([
+  'passagem-de-comando-18-companhia-pm-jaguare-vila-valerio',
   'igreja-crista-maranata-comemora-50-anos-em-sao-mateus',
   'folha-moraes-evangelicos-capitao-assumcao-multa-ales'
 ]);
