@@ -5,12 +5,12 @@ const materiasEditoriais56 = [{
   categoria: "Segurança Pública",
   data: "2026-12-09",
   publicadoEm: "2026-12-09T10:00:00-03:00",
-  imagem: "https://noticiaes.com.br/assets/og/passagem-comando-18-companhia-scardua.jpg",
+  imagem: "https://noticiaes.com.br/assets/og/passagem-comando-18-companhia-scardua.jpg?v=059f40f",
   imagemLargura: 1200,
   imagemAltura: 630,
   imagemXLargura: 1200,
   imagemXAltura: 630,
-  legendaImagem: "O capitão Vinícius Scardua Rocha segura uma placa durante a solenidade de passagem de comando em Jaguaré.",
+  legendaImagem: "O capitão Vinícius Scardua Rocha segura uma placa durante a solenidade de passagem de comando em Jaguaré. Foto de Danúbia Jordão.",
   resumo: "Tenente-coronel Fabrício Pereira Rocha deixa a unidade de Jaguaré e Vila Valério após quase quatro anos no comando. Segundo o balanço apresentado, a queda nos roubos em transportes coletivos foi de 100% de 2024 para 2025. Capitão Vinícius Scardua Rocha assume com a missão de manter o modelo e diz que vai trabalhar para impedir que grupos dos grandes centros se instalem na região.",
   autor: "Autoria em confirmação",
   editorial: true,
@@ -24,7 +24,7 @@ const materiasEditoriais56 = [{
 <p>A presença de Danúbia Jordão, conhecida como a “madrinha dos policiais”, abrilhantou a cerimônia. Representando o deputado estadual Capitão Assumção, Danúbia fez questão de cumprimentar pessoalmente a maioria dos policiais presentes e transmitir à tropa os cumprimentos do parlamentar.</p>
 <h2>O momento que parou a sala</h2>
 <p>O ponto alto não foi a leitura do boletim ou o aperto de mão protocolar. Foi a homenagem prestada ao tenente-coronel Fabrício. O subcomandante, capitão Lee, leu uma mensagem elaborada pelos integrantes da própria unidade. Fabrício não segurou as lágrimas. Recebeu presentes. Entre eles, um quadro que registra a passagem pela companhia. As esposas dos oficiais também foram reconhecidas: Sthefany Scardua e Carla Aparecida Badialli Dalmora receberam flores.</p>
-<figure><img class="materia-capa" src="/assets/og/passagem-comando-18-companhia-fabricio.jpg" alt="Tenente-coronel Fabrício, fardado e de óculos, segura uma placa ao lado de uma mulher." width="750" height="750" loading="lazy"><figcaption>O tenente-coronel Fabrício Pereira Rocha segura a placa de homenagem durante a solenidade.</figcaption></figure>
+<figure><img class="materia-capa" src="/assets/og/passagem-comando-18-companhia-fabricio.jpg?v=059f40f" alt="Tenente-coronel Fabrício, fardado e de óculos, segura uma placa ao lado de uma mulher." width="750" height="750" loading="lazy"><figcaption>O tenente-coronel Fabrício Pereira Rocha segura a placa de homenagem durante a solenidade. Foto de Danúbia Jordão.</figcaption></figure>
 <p>Fabrício permaneceu à frente da 18ª Companhia de 2023 até a cerimônia. Quase quatro anos, segundo o relato da solenidade. No início de 2026, ele próprio apresentou o balanço de 2025. Segundo o balanço, em comparação com 2024, os roubos caíram 77,8% contra pessoas em via pública, 100% em transportes coletivos, 55,6% em residências e 51,6% em veículos. A companhia realizou 1.972 operações. Abordou 13.500 pessoas e quase 8.800 veículos. Apreendeu 22.590 unidades de drogas, 27 kg de entorpecentes, 75 armas de fogo e 629 munições. Cumpriu 36 mandados e deteve 224 pessoas. O trabalho preventivo também foi intenso: milhares de ações, cercos táticos, visitas rurais e atendimentos vinculados à Lei Maria da Penha.</p>
 <h2>De onde vieram os resultados</h2>
 <p>Esses números não surgiram por acaso. Vieram de presença ostensiva contínua, de integração entre a Polícia Militar, a Polícia Civil, o Ministério Público e o Judiciário, e de uma tropa que operou com consistência ao longo dos meses. A própria criação da 18ª Companhia Independente, em 2021, já tinha sido uma resposta direta à necessidade de uma estrutura mais dedicada a Jaguaré e Vila Valério. O município e a região deixaram de depender apenas de deslocamentos de unidades maiores e passaram a contar com uma companhia com comando local e responsabilidade específica sobre os dois territórios.</p>
@@ -38,7 +38,7 @@ const materiasEditoriais56 = [{
 <p>A solenidade encerrou um ciclo com lágrimas e números. Abriu outro com a responsabilidade de não deixar que a expansão de grupos organizados apontada por Scardua apague o que a 18ª Companhia construiu em quase quatro anos. A tropa permanece. O território é o mesmo. O que se espera agora é que a liderança nova consiga sustentar o ritmo que já se mostrou capaz de reduzir crimes de forma mensurável.</p>
 `,
   fontesAdicionais: [{"nome": "PMES — página da 18ª Companhia, criação e área atendida", "url": "https://pm.es.gov.br/18a-companhia-independente"}, {"nome": "PMES — registro de Fabrício Pereira Rocha no comando em 2023", "url": "https://pm.es.gov.br/Noticia/18a-companhia-independente-da-pmes-comemora-aniversario-e-realiza-homenagens-em-jaguare"}, {"nome": "PMES — registro de Vinícius Scardua Rocha no 13º Batalhão", "url": "https://pm.es.gov.br/Noticia/13o-batalhao-se-reune-com-comunidade-em-braco-do-rio-e-realiza-operacao-forca-tarefa-vi"}],
-  imagemX: "https://noticiaes.com.br/assets/og/passagem-comando-18-companhia-scardua.jpg"
+  imagemX: "https://noticiaes.com.br/assets/og/passagem-comando-18-companhia-scardua.jpg?v=059f40f"
 }];
 
 if (typeof noticias !== "undefined" && Array.isArray(noticias)) {
