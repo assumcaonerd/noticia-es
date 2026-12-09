@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-09T17:18:46.032Z",
+  "atualizadoEm": "2026-12-09T18:19:03.306Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 75,
+  "novasPautas": 84,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -214,11 +214,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -271,7 +269,7 @@
     {
       "fonte": "Agência Brasil - Política",
       "ok": true,
-      "encontrados": 7,
+      "encontrados": 6,
       "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
       "fallback": false
     },
@@ -292,7 +290,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 8,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -325,7 +323,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 7,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -378,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-09T17:21:04.664Z",
+    "atualizadoEm": "2026-12-09T18:22:57.810Z",
     "novas": 2,
     "fontes": [
       {
@@ -389,7 +387,7 @@
       {
         "fonte": "YouTube Folha Vitória",
         "ok": true,
-        "encontrados": 1
+        "encontrados": 2
       },
       {
         "fonte": "YouTube ALES",
@@ -399,7 +397,7 @@
       {
         "fonte": "YouTube Polícia Civil ES",
         "ok": true,
-        "encontrados": 0
+        "encontrados": 1
       },
       {
         "fonte": "YouTube PM Ambiental ES",
@@ -439,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-09T17:21:06.011Z",
+    "atualizadoEm": "2026-12-09T18:23:00.475Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +453,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-09T17:21:07.278Z",
+    "atualizadoEm": "2026-12-09T18:23:01.514Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-09T17:21:17.839Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-09T18:23:12.067Z",
+    "novas": 1,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
