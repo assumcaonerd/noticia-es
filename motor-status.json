@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-09T18:19:03.306Z",
+  "atualizadoEm": "2026-12-09T19:18:33.383Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 84,
+  "novasPautas": 83,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -63,7 +63,7 @@
     {
       "fonte": "A Gazeta - Polícia",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 4,
       "capa": false,
       "rota": "https://www.agazeta.com.br/es/policia",
       "fallback": false
@@ -214,9 +214,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -323,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 7,
+      "encontrados": 8,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -351,7 +353,7 @@
     {
       "fonte": "BBC Brasil",
       "ok": true,
-      "encontrados": 21,
+      "encontrados": 20,
       "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
       "fallback": false
     },
@@ -376,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-09T18:22:57.810Z",
-    "novas": 2,
+    "atualizadoEm": "2026-12-09T19:20:43.905Z",
+    "novas": 3,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -397,7 +399,7 @@
       {
         "fonte": "YouTube Polícia Civil ES",
         "ok": true,
-        "encontrados": 1
+        "encontrados": 2
       },
       {
         "fonte": "YouTube PM Ambiental ES",
@@ -437,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-09T18:23:00.475Z",
+    "atualizadoEm": "2026-12-09T19:20:45.338Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,14 +455,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-09T18:23:01.514Z",
+    "atualizadoEm": "2026-12-09T19:20:46.074Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-09T18:23:12.067Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-09T19:20:56.626Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
