@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-10T19:18:37.719Z",
+  "atualizadoEm": "2026-12-10T19:54:12.648Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 86,
+  "novasPautas": 83,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,11 +142,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -200,11 +198,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 5,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -325,7 +321,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 10,
+      "encontrados": 9,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -378,8 +374,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-10T19:21:49.597Z",
-    "novas": 4,
+    "atualizadoEm": "2026-12-10T19:57:04.357Z",
+    "novas": 5,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -439,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-10T19:21:51.393Z",
+    "atualizadoEm": "2026-12-10T19:57:05.454Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +451,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-10T19:21:52.256Z",
+    "atualizadoEm": "2026-12-10T19:57:06.229Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-10T19:22:02.835Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-10T19:57:16.779Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
