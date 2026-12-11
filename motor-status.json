@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T00:18:26.825Z",
+  "atualizadoEm": "2026-12-11T01:18:30.829Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 78,
+  "novasPautas": 69,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -142,11 +142,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -200,11 +198,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 5,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -256,10 +252,8 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
@@ -299,7 +293,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 7,
+      "encontrados": 5,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -325,7 +319,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 18,
+      "encontrados": 17,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -353,7 +347,7 @@
     {
       "fonte": "BBC Brasil",
       "ok": true,
-      "encontrados": 22,
+      "encontrados": 21,
       "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
       "fallback": false
     },
@@ -378,7 +372,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-11T00:20:32.631Z",
+    "atualizadoEm": "2026-12-11T01:21:06.674Z",
     "novas": 6,
     "fontes": [
       {
@@ -439,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-11T00:20:34.014Z",
+    "atualizadoEm": "2026-12-11T01:21:08.032Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +449,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-11T00:20:34.783Z",
+    "atualizadoEm": "2026-12-11T01:21:08.809Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-11T00:20:45.345Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-11T01:21:19.367Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
