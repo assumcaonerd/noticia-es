@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T01:18:30.829Z",
+  "atualizadoEm": "2026-12-11T02:18:25.897Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 69,
+  "novasPautas": 62,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,9 +142,11 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": false,
-      "erro": "https://ipbvit.org.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,9 +200,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 5,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -252,8 +256,10 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
@@ -372,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-11T01:21:06.674Z",
-    "novas": 6,
+    "atualizadoEm": "2026-12-11T02:20:23.414Z",
+    "novas": 5,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -433,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-11T01:21:08.032Z",
+    "atualizadoEm": "2026-12-11T02:20:24.892Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-11T01:21:08.809Z",
+    "atualizadoEm": "2026-12-11T02:20:25.669Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-11T01:21:19.367Z",
+    "atualizadoEm": "2026-12-11T02:20:36.247Z",
     "novas": 0,
     "fontes": [
       {
