@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2026-12-11T21:26:43.320Z",
+  "geradoEm": "2026-12-11T21:49:26.164Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
-    "totalPendentes": 80,
+    "totalPendentes": 69,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 4,
     "semImagem": 0,
@@ -12,52 +12,293 @@
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "bdd961bb885bbaaf": 1797022158566,
-    "7949978c9cba5ab8": 1797022158566,
-    "1cc33d7e8fd0b0b6": 1797022158566,
-    "77e19b64b48c937b": 1797024403320,
-    "740114f9c0fe576b": 1797022158566,
-    "ea150e522e6bec5d": 1797022158566,
-    "d0e6abb752104bf3": 1797022158566,
-    "cc24ceb08dc5e6d9": 1797022158566,
-    "507c8e252ca7c4d9": 1797022158566,
-    "2c7c95f86df196aa": 1797022158566,
-    "a1e59cda72c944c5": 1797022158566,
-    "dfe36bf1df5d2a8e": 1797022158566,
-    "3d00d4849e50e71d": 1797024403320,
-    "94c7c6d66723042d": 1797024403320,
-    "fb570989ea9d6a01": 1797024403320,
-    "bdea01e1ba006c0f": 1797024403320,
-    "1f5228fad9d1d8e2": 1797024403320,
-    "cde04666de6274dd": 1797024403320,
-    "ee335fadb008b3f7": 1797024403320,
-    "eca066a6b52283e3": 1797024403320,
-    "4d669caf33c126ea": 1797024403320,
-    "275ffb07e33a668f": 1797024403320,
-    "ee5bb9ee5dad946d": 1797024403320,
-    "5dc48acef2b24bc1": 1797024403320,
-    "2d93df9cbeb8bf8e": 1797024403320,
-    "15d7fa26f3495018": 1797024403320,
-    "5bc3acf16b87a58a": 1797024403320,
-    "656c7d997847eff8": 1797024403320,
-    "d7e1fbda00efd25b": 1797024403320,
-    "9acfc461b4a27534": 1797024403320,
-    "c80aa800a3463c6e": 1797024403320,
-    "d31e8ac1ed755065": 1797024403320,
-    "10f77cb1dd1487f8": 1797024403320,
-    "38aa8f6f02adc9d1": 1797024403320,
-    "73c6b154fb4db78f": 1797024403320,
-    "93260bc3c5b4cee2": 1797024403320,
-    "b109675505e59c77": 1797024403320,
-    "dde36fedabc3afec": 1797024403320,
-    "576876d9730d46aa": 1797024403320,
-    "33e2e2c3f6905e5b": 1797024403320,
-    "77783a9ba562049b": 1797024403320,
-    "847c445e8a45a1b7": 1797024403320,
-    "d80c2539e7489f78": 1797024403320,
-    "1ecade9f63adf82f": 1797024403320
+    "bdd961bb885bbaaf": 1797025766164,
+    "7949978c9cba5ab8": 1797025766164,
+    "1cc33d7e8fd0b0b6": 1797025766164,
+    "77e19b64b48c937b": 1797025766164,
+    "740114f9c0fe576b": 1797025766164,
+    "ea150e522e6bec5d": 1797025766164,
+    "d0e6abb752104bf3": 1797025766164,
+    "cc24ceb08dc5e6d9": 1797025766164,
+    "507c8e252ca7c4d9": 1797025766164,
+    "2c7c95f86df196aa": 1797025766164,
+    "a1e59cda72c944c5": 1797025766164,
+    "dfe36bf1df5d2a8e": 1797025766164,
+    "3d00d4849e50e71d": 1797025766164,
+    "94c7c6d66723042d": 1797025766164,
+    "fb570989ea9d6a01": 1797025766164,
+    "1f5228fad9d1d8e2": 1797025766164,
+    "eca066a6b52283e3": 1797025766164,
+    "4d669caf33c126ea": 1797025766164,
+    "5dc48acef2b24bc1": 1797025766164,
+    "2d93df9cbeb8bf8e": 1797025766164,
+    "5bc3acf16b87a58a": 1797025766164,
+    "9acfc461b4a27534": 1797025766164,
+    "d31e8ac1ed755065": 1797025766164,
+    "10f77cb1dd1487f8": 1797025766164,
+    "38aa8f6f02adc9d1": 1797025766164,
+    "73c6b154fb4db78f": 1797025766164,
+    "93260bc3c5b4cee2": 1797025766164,
+    "dde36fedabc3afec": 1797025766164,
+    "576876d9730d46aa": 1797025766164,
+    "33e2e2c3f6905e5b": 1797025766164,
+    "77783a9ba562049b": 1797025766164,
+    "847c445e8a45a1b7": 1797025766164,
+    "1ecade9f63adf82f": 1797025766164
   },
   "candidatas": [
+    {
+      "id": "740114f9c0fe576b",
+      "titulo": "LCI, LCA, CRI, CRA, FII, Fiagro: veja tributação antes e depois da mudança em isentos",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/onde-investir/lci-lca-cri-cra-fii-fiagro-veja-como-fica-a-tributacao-de-isentos-apos-mudancas/",
+      "dataFonte": "2026-12-11T19:52:26.000Z",
+      "resumoFonte": "(Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/01/towfiqu-barbhuiya-nApaSgkzaxg-unsplash.jpg?fit=1280%2C854&quality=70&strip=all\" />Projeto aprovado pelo Congresso cria IR de 5% para novas emissões a partir de 2027, preserva o estoque e muda a regra para fundos imobiliários e Fiagros The post LCI, LCA, CRI, CRA,…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/01/towfiqu-barbhuiya-nApaSgkzaxg-unsplash.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "LCI, LCA, CRI, CRA, FII, Fiagro: veja tributação antes e depois da mudança em isentos",
+        "slug": "lci-lca-cri-cra-fii-fiagro-veja-tributacao-antes-e-depois-da-mudanca-em-isentos",
+        "categoria": "Política Nacional",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/lci-lca-cri-cra-fii-fiagro-veja-tributacao-antes-e-depois-da-mudanca-em-isentos.jpg",
+        "resumo": "Projeto aprovado pelo Congresso cria IR de 5% para novas emissões a partir de 2027, preserva o estoque e muda a regra para fundos imobiliários e Fiagros",
+        "conteudo": "<p>O projeto do pacote fiscal, que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda depende de sanção presidencial, cria uma alíquota de 5% de Imposto de Renda sobre os rendimentos de novas emissões de LCI, LCA, CRI, CRA e LIG a partir de 2027.</p><h2>O contexto do cenário político</h2><p>A cobrança também passa a valer para os rendimentos que fundos imobiliários e Fiagros recebem desses títulos.</p><p>Os papéis emitidos e integralizados até 31 de dezembro mantêm a isenção, e as debêntures incentivadas , as LCDs e as CPRs ficaram fora da cobrança. Para quem aplica em CDB ou no Tesouro Direto, nada muda.</p><p>“Não existe razão econômica para tributar o CRA e manter a CPR isenta. Os dois financiam o mesmo setor, e o CRA ainda oferece muito mais segurança ao investidor, com securitização, regime fiduciário e uma estrutura de garantias mais robusta”, pontua Amanda Martins, cofundadora e Co-CEO da Canal Securitizadora.</p><h2>Informações e repercussões do episódio</h2><p>“O mesmo vale para as debêntures incentivadas, que estavam no anúncio original e ficaram de fora sem uma justificativa clara.”</p><p>As letras de crédito imobiliário (LCIs) e do agronegócio (LCAs) , as letras imobiliárias garantidas (LIGs) e os certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs) deixam de ser isentos para pessoas físicas nos títulos emitidos a partir de 1º de janeiro de 2027.</p><p>Os rendimentos desses papéis passam a ter IR de 5% retido na fonte, com alíquota fixa, sem a tabela regressiva aplicada a outros investimentos de renda fixa.</p><p>O retorno das novas emissões vai depender de quanto bancos e empresas repassarem às taxas. Luis Wulff, CEO do Tax Group, calcula que uma LCA que paga 90% do CDI passaria a render 85,5% com o imposto.</p><p>“Para manter o mesmo ganho, o banco vai ter que pagar mais, e com os juros onde estão, dificilmente ele absorve essa diferença sozinho”, diz.</p><p>A isenção continua valendo para os papéis emitidos e integralizados até 31 de dezembro de 2026, o que significa que eles seguem isentos normalmente até o vencimento.</p><p>Emitido quer dizer criado e colocado à venda pelo emissor, e integralizado é o momento em que o investidor efetivamente paga pela aplicação.</p><p>Quem já tem esses títulos não é afetado, e a isenção se mantém mesmo se os papéis forem vendidos no mercado secundário, inclusive para quem comprar de outro investidor.</p><p>Hoje, os FIIs (Fundos de Investimento Imobiliário) não pagam IR sobre os rendimentos de títulos como LCI e CRI, e os Fiagros , sobre os de LCA e CRA.</p><p>Com a mudança incluída pelo Senado e mantida pela Câmara , esses rendimentos passam a ter IR de 5% retido na fonte, de forma definitiva, nos títulos emitidos a partir de 2027.</p><p>Para o cotista pessoa física, a tributação não muda. Os rendimentos distribuídos continuam isentos nos fundos negociados em Bolsa e com pelo menos 100 cotistas.</p><p>Como o imposto recai sobre o que o fundo ganha com os novos títulos, porém, é possível que a cobrança tenha impacto nos dividendos.</p><p>As debêntures incentivadas, que financiam projetos de infraestrutura, continuam isentas de IR para pessoas físicas. Elas estavam na proposta inicial do governo , mas ficaram fora do texto aprovado. As LCDs (Letras de Crédito do Desenvolvimento) também seguem isentas.</p><p>A Cédula de Produto Rural (CPR), título usado por produtores e empresas do agronegócio para captar recursos, também ficou fora da cobrança.</p><p>Nas emissões com liquidação financeira, ou seja, pagas em dinheiro e não com a entrega do produto, a CPR continua isenta de IR para pessoas físicas quando é distribuída em oferta pública e o tomador dos recursos atua diretamente na cadeia do agronegócio.</p><p>Com a discussão sobre o fim da isenção de LCAs e CRAs, bancos passaram a oferecer mais CPRs aos investidores, inclusive com garantia bancária . Diferentemente da LCA, porém, a CPR não tem cobertura do FGC (Fundo Garantidor de Créditos).</p><p>Nada muda para CDB, Tesouro Direto e outros títulos de renda fixa que já pagam imposto. Eles continuam sujeitos à tabela regressiva, com alíquotas de 22,5% a 15% conforme o prazo, acima dos 5% fixados para os novos títulos.</p><p>Para quem está sujeito ao imposto mínimo de até 10% , criado pela Lei 15.270/2025 para rendas anuais acima de R$ 600 mil, os rendimentos de LCI, LCA, CRI e CRA isentos ficam fora da base de cálculo.</p><p>A explicação foi dada por Priscila Carmona Maya, sócia de tributário do Bichara Advogados, em painel do Onde Investir InfoMoney 2027.</p><p>Os títulos isentos, por outro lado, não geram crédito para abater o imposto devido , como fazem as aplicações tributadas.</p><p>O texto aprovado não define como a nova retenção de 5% se relaciona com o imposto mínimo, o que pode gerar dúvidas de interpretação, aponta Eric Visini, sócio da área tributária do TozziniFreire Advogados.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/onde-investir/lci-lca-cri-cra-fii-fiagro-veja-como-fica-a-tributacao-de-isentos-apos-mudancas/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O projeto do pacote fiscal, que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda depende de sanção presidencial, cria uma alíquota de 5% de Imposto de Renda sobre os rendimentos de novas emissões de LCI, LCA, CRI, CRA e LIG a partir de 2027."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os papéis emitidos e integralizados até 31 de dezembro mantêm a isenção, e as debêntures incentivadas , as LCDs e as CPRs ficaram fora da cobrança. Para quem aplica em CDB ou no Tesouro Direto, nada muda."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Não existe razão econômica para tributar o CRA e manter a CPR isenta. Os dois financiam o mesmo setor, e o CRA ainda oferece muito mais segurança ao investidor, com securitização, regime fiduciário e uma estrutura de garantias mais robusta”, pontua Amanda Martins, cofundadora e Co-CEO da Canal Securitizadora."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "As letras de crédito imobiliário (LCIs) e do agronegócio (LCAs) , as letras imobiliárias garantidas (LIGs) e os certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs) deixam de ser isentos para pessoas físicas nos títulos emitidos a partir de 1º de janeiro de 2027."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O retorno das novas emissões vai depender de quanto bancos e empresas repassarem às taxas. Luis Wulff, CEO do Tax Group, calcula que uma LCA que paga 90% do CDI passaria a render 85,5% com o imposto. “Para manter o mesmo ganho, o banco vai ter que pagar mais, e com os juros onde estão, dificilmente ele absorve essa diferença sozinho”, diz."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/01/towfiqu-barbhuiya-nApaSgkzaxg-unsplash.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/lci-lca-cri-cra-fii-fiagro-veja-tributacao-antes-e-depois-da-mudanca-em-isentos.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "bdd961bb885bbaaf",
+      "titulo": "Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+      "dataFonte": "2026-12-11T20:18:40.000Z",
+      "resumoFonte": "Dólar (Foto: Frederick Warren / Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg?fit=1104%2C615&quality=70&strip=all\" />Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74% appeared first on InfoMoney…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%",
+        "slug": "dolar-hoje-cai-a-r-5-75-seguindo-queda-no-exterior-na-semana-alta-e-de-0-74",
+        "categoria": "Economia",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/dolar-hoje-cai-a-r-5-75-seguindo-queda-no-exterior-na-semana-alta-e-de-0-74.jpg",
+        "resumo": "Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada",
+        "conteudo": "<p>Após o avanço firme da véspera, o dólar fechou a sexta-feira em baixa ante o real, em sintonia com o recuo da moeda norte-americana ante boa parte das demais divisas no exterior.</p><h2>Dados e contexto do setor</h2><p>O movimento na sessão, no entanto, não foi suficiente para evitar a alta acumulada da divisa na semana, marcada pela desconfiança do mercado em relação ao pacote fiscal do governo Lula.</p><p>Para o Bank of America, apesar do modesto esfriamento em novembro em relação aos três meses anteriores, o quadro subjacente da inflação continua preocupante</p><p>O dólar à vista encerrou a sessão no Brasil com baixa de 0,54%, aos R$5,7503. Na semana, a divida acumulou alta de 0,74% e, no ano, elevação de 4,76%.</p><h2>Impactos e informações adicionais</h2><p>Às 17h05, o dólar futuro para janeiro — atualmente o mais líquido no mercado brasileiro — cedia 0,54%, a R$5,7680.</p><p>Na quinta-feira o dólar à vista havia encerrado a sessão com uma alta firme, em um dia marcado pelo avanço firme da moeda norte-americana em todo o mundo na esteira do aumento de juros pelo Federal Reserve.</p><p>Nesta sexta-feira o movimento foi contrário, com o dólar devolvendo um pouco da alta em relação a boa parte das demais divisas, inclusive o real, em um dia também marcado pela queda dos rendimentos dos Treasuries.</p><p>Assim, após marcar a cotação máxima de R$5,7588 (-0,39%) às 10h33, o dólar à vista atingiu a mínima de R$5,7234 (-1,01%) às 13h23, mantendo-se todo o dia no território negativo.</p><p>No Brasil, parte das atenções também seguiu voltada para o Congresso. A Câmara dos Deputados concluiu durante a tarde a votação da proposta de emenda à Constituição (PEC) que limita o crescimento das despesas públicas.</p><p>Como a proposta já havia passado pelo Senado, ela deverá ser promulgada no fim da tarde.</p><p>Na quinta-feira a Câmara já havia concluído a votação do projeto de lei que eleva a arrecadação do governo. O texto vai agora para sanção presidencial.</p><p>A PEC e o projeto de lei formam o pacote de ajuste fiscal proposto pelo governo e que vem sendo alvo de críticas de boa parte dos investidores e dos analistas.</p><p>Uma avaliação recorrente é a de que as medidas — algumas delas desidratadas pelos parlamentares — não serão suficientes para controlar a dívida pública.</p><p>Pela manhã, o Instituto Brasileiro de Geografia e Estatística informou que o IPCA, o índice oficial de inflação, subiu 0,36% em novembro, ante 0,14% em outubro. Economistas ouvidos pela Reuters esperavam alta de 0,35%.</p><p>No acumulado de 12 meses, a inflação passou de 4,63% para 4,82%.</p><p>Já o Banco Central informou que seu Índice de Atividade Econômica (IBC-Br), um sinalizador para o Produto Interno Bruto, subiu 0,1% em outubro ante o mês anterior, conforme dados com ajustes sazonais.</p><p>A expectativa dos economistas era de alta de 0,2%. Na comparação com outubro de 2025, o IBC-Br teve queda de 0,7% e, no acumulado em 12 meses, alta de 1,3%, conforme a série sem ajustes.</p><p>Tanto o IPCA quanto o IBC-Br tiveram efeitos limitados sobre as cotações no Brasil.</p><p>No exterior, às 17h16 o índice do dólar =USD — que mede o desempenho da moeda norte-americana frente a uma cesta de seis divisas — caía 0,18%, a 105,500.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Após o avanço firme da véspera, o dólar fechou a sexta-feira em baixa ante o real, em sintonia com o recuo da moeda norte-americana ante boa parte das demais divisas no exterior."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O movimento na sessão, no entanto, não foi suficiente para evitar a alta acumulada da divisa na semana, marcada pela desconfiança do mercado em relação ao pacote fiscal do governo Lula."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Para o Bank of America, apesar do modesto esfriamento em novembro em relação aos três meses anteriores, o quadro subjacente da inflação continua preocupante"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O dólar à vista encerrou a sessão no Brasil com baixa de 0,54%, aos R$5,7503. Na semana, a divida acumulou alta de 0,74% e, no ano, elevação de 4,76%."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Às 17h05, o dólar futuro para janeiro — atualmente o mais líquido no mercado brasileiro — cedia 0,54%, a R$5,7680."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/dolar-hoje-cai-a-r-5-75-seguindo-queda-no-exterior-na-semana-alta-e-de-0-74.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7949978c9cba5ab8",
+      "titulo": "Golfinhos dão show de saltos aos pés do Convento da Penha; veja vídeo",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/meio-ambiente/golfinhos-dao-show-de-saltos-aos-pes-do-convento-da-penha-veja-video-1226",
+      "dataFonte": "2026-12-11T19:52:30.000Z",
+      "resumoFonte": "Segundo o coordenador do Projeto Golfinhos do Brasil, Sandro Firmino, os mamíferos são da espécie boto-cinza, comum no litoral do Espírito Santo e que pode até ser considerada capixaba",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797017102059_template_radar_a_gazeta_28.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "Golfinhos dão show de saltos aos pés do Convento da Penha; veja vídeo",
+        "slug": "golfinhos-dao-show-de-saltos-aos-pes-do-convento-da-penha-veja-video",
+        "categoria": "Cultura",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/golfinhos-dao-show-de-saltos-aos-pes-do-convento-da-penha-veja-video.jpg",
+        "resumo": "Segundo o coordenador do Projeto Golfinhos do Brasil, Sandro Firmino, os mamíferos são da espécie boto-cinza, comum no litoral do Espírito Santo e que pode até ser considerada capixaba",
+        "conteudo": "<p>Imagina você sair de casa em plena sexta-feira (11) e se deparar com golfinhos dando lindo espetáculo aos pés de um dos monumentos mais icônicos do Espírito Santo ?</p><h2>As informações principais do assunto</h2><p>Foi o que aconteceu com o instrutor de caiaques Luiz Felipe Fernandes, que viu a cena ao vivo, próximo ao Cais das Artes, na Enseada do Suá, em Vitória.</p><p>Em um vídeo registrado por ele ao meio-dia, golfinhos realizam diversas acrobacias, parecendo se divertir na Baía de Vitória, aos pés do Convento da Penha.</p><p>&quot;Eram tantos pulos, que estava díficil acompanhar todo o show pelo celular. E stavam muito agitados e animados, pulando e brincando demais. Foi lindo de ver&quot;, contou o instrutor à reportagem de A Gazeta .</p><h2>Contexto e informações complementares</h2><p>Luiz destacou que nunca tinha visto de perto animais tão &quot;animados&quot; como os flagrados no Cais das Artes. E se emocionou ao presenciar o espetáculo da natureza.</p><p>Me sinto bastante gratificado e agraciado por ter sido escolhido para ver essa cena tão linda da natureza. Quase ninguém tem essa chance</p><p>Segundo o coordenador do Projeto Golfinhos do Brasil, Sandro Firmino, os mamíferos são da espécie boto-cinza, comum no litoral do Espírito Santo e que pode até ser considerada capixaba.</p><p>&quot;Diferentemente das baleias, essa espécie não é migratória, ou seja, os animais são residentes: nascem, vivem e se reproduzem na costa capixaba&quot;, explicou.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/meio-ambiente/golfinhos-dao-show-de-saltos-aos-pes-do-convento-da-penha-veja-video-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Imagina você sair de casa em plena sexta-feira (11) e se deparar com golfinhos dando lindo espetáculo aos pés de um dos monumentos mais icônicos do Espírito Santo ? Foi o que aconteceu com o instrutor de caiaques Luiz Felipe Fernandes, que viu a cena ao vivo, próximo ao Cais das Artes, na Enseada do Suá, em Vitória."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em um vídeo registrado por ele ao meio-dia, golfinhos realizam diversas acrobacias, parecendo se divertir na Baía de Vitória, aos pés do Convento da Penha. \"Eram tantos pulos, que estava díficil acompanhar todo o show pelo celular. E stavam muito agitados e animados, pulando e brincando demais. Foi lindo de ver\", contou o instrutor à reportagem de A Gazeta ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Luiz destacou que nunca tinha visto de perto animais tão \"animados\" como os flagrados no Cais das Artes. E se emocionou ao presenciar o espetáculo da natureza."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Me sinto bastante gratificado e agraciado por ter sido escolhido para ver essa cena tão linda da natureza. Quase ninguém tem essa chance"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Segundo o coordenador do Projeto Golfinhos do Brasil, Sandro Firmino, os mamíferos são da espécie boto-cinza, comum no litoral do Espírito Santo e que pode até ser considerada capixaba."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797017102059_template_radar_a_gazeta_28.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/golfinhos-dao-show-de-saltos-aos-pes-do-convento-da-penha-veja-video.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1cc33d7e8fd0b0b6",
+      "titulo": "Arthur Elias analisa grupo da Seleção Brasileira na Copa do Mundo Feminina",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/arthur-elias-analisa-grupo-da-selecao-brasileira-na-copa-do-mundo-feminina",
+      "dataFonte": "2026-12-11T20:17:55.000Z",
+      "resumoFonte": "A Seleção Brasileira terá Coreia do Norte, Nova Zelândia e o vencedor do cofronto entre El Salvador ou Áustria na fase de grupos",
+      "imagem": "https://i.metroimg.com/tzdTVdcMCrLVyOXcZJh7WMrqAS5ZwJpbFyQL9oY2-eo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/arthur-elias-copa-feminina.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z"
+    },
+    {
+      "id": "a1e59cda72c944c5",
+      "titulo": "STF inaugura retrato de Barroso na Galeria dos Presidentes",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/stf-inaugura-retrato-de-barroso-na-galeria-dos-presidentes/",
+      "dataFonte": "2026-12-11T19:35:18.000Z",
+      "resumoFonte": "O Supremo Tribunal Federal (STF) inaugurou, nesta quinta-feira, 10, o retrato do ministro aposentado Luís Roberto Barroso na Galeria dos Presidentes da Corte. A homenagem marca o reconhecimento institucional da passagem do magistrado pelo comando do Tribunal, que presidiu entre 2023 e 2025. A cerimônia contou com a presença dos ministros Flávio…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/09/Barroso.jpg.webp",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "STF inaugura retrato de Barroso na Galeria dos Presidentes",
+        "slug": "stf-inaugura-retrato-de-barroso-na-galeria-dos-presidentes",
+        "categoria": "Justiça",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/stf-inaugura-retrato-de-barroso-na-galeria-dos-presidentes.jpg",
+        "resumo": "Ministro aposentado comandou a Corte entre 2023 e 2025 e permaneceu 12 anos no Tribunal",
+        "conteudo": "<p>O Supremo Tribunal Federal (STF) homenageou o ministro aposentado Luís Roberto Barroso com a inauguração de seu retrato na Galeria dos Presidentes, em 10 de dezembro de 2026.</p><h2>O contexto da decisão judicial</h2><p>Barroso presidiu a Corte entre 2023 e 2025 e, durante a cerimônia, destacou sua trajetória e a atuação do Tribunal em desafios enfrentados.</p><p>Ele tomou posse no STF em 26 de junho de 2013, indicado por Dilma Rousseff, e se aposentou antecipadamente em 18 de outubro de 2025, aos 67 anos.</p><p>O Supremo Tribunal Federal (STF) inaugurou, nesta quinta-feira, 10, o retrato do ministro aposentado Luís Roberto Barroso na Galeria dos Presidentes da Corte.</p><h2>Detalhes e consequências do caso</h2><p>A homenagem marca o reconhecimento institucional da passagem do magistrado pelo comando do Tribunal, que presidiu entre 2023 e 2025.</p><p>A cerimônia contou com a presença dos ministros Flávio Dino, André Mendonça, Dias Toffoli, Gilmar Mendes, Alexandre de Moraes e Cristiano Zanin, além do procurador-geral da República, Paulo Gonet.</p><p>Durante a solenidade, Barroso relembrou sua trajetória no Supremo e defendeu a atuação da Corte diante dos desafios enfrentados ao longo de sua permanência no Tribunal.</p><p>“Por 12 anos fui juiz aqui e entregamos muitas questões difíceis, muitos momentos complexos, mas acho que o Tribunal cumpriu bem seu papel”, declarou o ex-ministro.</p><p>Indicado pela então presidente Dilma Rousseff (PT), Barroso tomou posse no Supremo em 26 de junho de 2013, na vaga aberta pela aposentadoria do ministro Ayres Britto. Antes de ingressar na Corte, atuou como advogado constitucionalista e procurador do Estado do Rio de Janeiro.</p><p>Em setembro de 2022, assumiu a vice-presidência do STF. Um ano depois, sucedeu a ministra Rosa Weber no comando do Tribunal e do Conselho Nacional de Justiça (CNJ).</p><p>Durante sua gestão, o plenário analisou temas como a descriminalização do porte de maconha para consumo pessoal e ações relacionadas às políticas ambientais do governo federal.</p><p>Ao longo de sua passagem pelo Supremo, Barroso também foi relator de processos sobre o piso salarial da enfermagem, candidaturas sem filiação partidária e a proteção de terras indígenas. Supremo Tribunal Federal</p><p>Em 9 de outubro de 2025, poucos dias depois de transmitir a presidência da Corte ao ministro Edson Fachin , Barroso anunciou sua aposentadoria antecipada durante uma sessão plenária.</p><p>A saída foi oficializada em 18 de outubro, quando o magistrado tinha 67 anos, oito a menos que a idade prevista para a aposentadoria compulsória.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/stf-inaugura-retrato-de-barroso-na-galeria-dos-presidentes/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Supremo Tribunal Federal (STF) homenageou o ministro aposentado Luís Roberto Barroso com a inauguração de seu retrato na Galeria dos Presidentes, em 10 de dezembro de 2026. Barroso presidiu a Corte entre 2023 e 2025 e, durante a cerimônia, destacou sua trajetória e a atuação do Tribunal em desafios enfrentados."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Supremo Tribunal Federal (STF) inaugurou, nesta quinta-feira, 10, o retrato do ministro aposentado Luís Roberto Barroso na Galeria dos Presidentes da Corte. A homenagem marca o reconhecimento institucional da passagem do magistrado pelo comando do Tribunal, que presidiu entre 2023 e 2025."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A cerimônia contou com a presença dos ministros Flávio Dino, André Mendonça, Dias Toffoli, Gilmar Mendes, Alexandre de Moraes e Cristiano Zanin, além do procurador-geral da República, Paulo Gonet."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Durante a solenidade, Barroso relembrou sua trajetória no Supremo e defendeu a atuação da Corte diante dos desafios enfrentados ao longo de sua permanência no Tribunal."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Por 12 anos fui juiz aqui e entregamos muitas questões difíceis, muitos momentos complexos, mas acho que o Tribunal cumpriu bem seu papel”, declarou o ex-ministro."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2025/09/Barroso.jpg.webp",
+        "imagemX": "https://img.noticiaes.com.br/lapis/stf-inaugura-retrato-de-barroso-na-galeria-dos-presidentes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
     {
       "id": "3d00d4849e50e71d",
       "titulo": "Análise: Ajuste fiscal desfigurado é vitória do fisiologismo",
@@ -69,6 +310,234 @@
       "resumoFonte": "11 anos depois de proibidas, as doações privadas para campanhas eleitorais foram totalmente liberadas, sem teto, gatilho ou justificativa",
       "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/1-CONGRESSO-NACIONAL-12-11-25.jpg?w=1200&h=630&crop=1",
       "descobertaEm": "2026-12-11T21:21:04.415Z"
+    },
+    {
+      "id": "73c6b154fb4db78f",
+      "titulo": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
+      "dataFonte": "2026-12-11T20:37:56.000Z",
+      "resumoFonte": "Imagem de Milei rindo de Lula em cúpula do Mercosul foi feita com IA g1 Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula, durante a fala do presidente brasileiro durante a reunião do Mercosul. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como são os posts? Desde 6 de dezembro, publicações no…",
+      "imagem": "https://s2-g1.glbimg.com/XrkfEUTv8G6ok_K26nUZF1w8S4U=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/G/4sXbkHT3iVMZrZg61bKw/abre-materia-fof-80-.png",
+      "descobertaEm": "2026-12-11T21:18:36.232Z",
+      "reportagem": {
+        "titulo": "Foto de Milei rindo de Lula em cúpula do Mercosul é feita por IA",
+        "slug": "foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia",
+        "categoria": "Tecnologia",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia.jpg",
+        "resumo": "Conteúdo falso apresenta uma imagem criada por inteligência artificial como se fosse um registro da cúpula do Mercosul, realizada em 5 de dezembro, em Montevidéu. Ao contrário do que mostra a imagem, Lula e Milei não estavam lado a lado durante o encontro, mas em lados opostos da mesa.",
+        "conteudo": "<p>Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula , durante a fala do presidente brasileiro durante a reunião do Mercosul . É #FAKE .</p><h2>Dados e contexto do setor</h2><p>Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei sentado ao lado de Lula e do chanceler brasileiro Mauro Viera, durante reunião do Mercosul.</p><p>Milei aparece rindo do presidente brasileiro, enquanto ele gesticula. Veja um exemplo de legenda que acompanha a publicação: &quot;MILEI FAZ LULA PERDER A CABEÇA.</p><p>Na cúpula de chefes de Estado do Mercosul, Lula ficou muito nervoso e bateu na mesa como uma criança mimada. Quer impedir que Argentina e Uruguai sejam livres para firmarem acordos comerciais fora do Mercosul.</p><h2>Impactos e informações adicionais</h2><p>Mas isso não é verdade. A foto foi gerada por inteligência artificial. Ao Fato ou Fake , o repórter da &quot;TV Globo&quot; Ricardo Abreu, que cobriu a cúpula em Montevidéu, disse: &quot; A foto é falsa.</p><p>Javier Milei estava de frente para Lula -- não de lado. Em nenhum momento, o presidente argentino fez menção a Lula ou ao Brasil&quot;.</p><p>O Fato ou Fake também verificou fotos oficiais do encontro, publicadas pelo Mercosul em seu &quot;Flickr&quot;. No site, é possível constatar que os presidentes brasileiro e argentino estão de lados diametralmente opostos na mesa - Leia mais detalhes abaixo</p><p>Em 5 de dezembro, Javier Milei e Lula participaram da cúpula do Mercosul, em Montevidéu.</p><p>Sem citar diretamente o presidente argentino, Lula fez um discurso duro em defesa da união aduaneira do bloco e criticou as tentativas da Argentina e do Uruguai de negociar acordos comerciais individualmente.</p><p>Fora do &quot;script&quot; do discurso, Lula chegou a bater na mesa para enfatizar que os países têm mais a ganhar quando atuam juntos.</p>",
+        "fonteNome": "g1 - Política",
+        "fonteUrl": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula , durante a fala do presidente brasileiro durante a reunião do Mercosul . É #FAKE ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei sentado ao lado de Lula e do chanceler brasileiro Mauro Viera, durante reunião do Mercosul. Milei aparece rindo do presidente brasileiro, enquanto ele gesticula. Veja um exemplo de legenda que acompanha a publicação: \"MILEI FAZ LULA PERDER A CABEÇA."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Mas isso não é verdade. A foto foi gerada por inteligência artificial. Ao Fato ou Fake , o repórter da \"TV Globo\" Ricardo Abreu, que cobriu a cúpula em Montevidéu, disse: \" A foto é falsa. Javier Milei estava de frente para Lula -- não de lado. Em nenhum momento, o presidente argentino fez menção a Lula ou ao Brasil\"."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O Fato ou Fake também verificou fotos oficiais do encontro, publicadas pelo Mercosul em seu \"Flickr\". No site, é possível constatar que os presidentes brasileiro e argentino estão de lados diametralmente opostos na mesa - Leia mais detalhes abaixo"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Em 5 de dezembro, Javier Milei e Lula participaram da cúpula do Mercosul, em Montevidéu. Sem citar diretamente o presidente argentino, Lula fez um discurso duro em defesa da união aduaneira do bloco e criticou as tentativas da Argentina e do Uruguai de negociar acordos comerciais individualmente."
+          }
+        ],
+        "imagemOriginal": "https://s2-g1.glbimg.com/XrkfEUTv8G6ok_K26nUZF1w8S4U=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/G/4sXbkHT3iVMZrZg61bKw/abre-materia-fof-80-.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "ea150e522e6bec5d",
+      "titulo": "Dólar fecha em queda após sessões com estresse fiscal",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-apos-sessoes-com-estresse-fiscal/",
+      "dataFonte": "2026-12-11T20:13:12.000Z",
+      "resumoFonte": "Além da PEC de ajuste fiscal, investidores repercutiram dados de inflação e PIB",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/valor-dolar-trajetoria-diaria-11-dez-2026-02-1200x675.png",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "Dólar fecha em queda e Bolsa cai 024 % com estresse fiscal",
+        "slug": "dolar-fecha-em-queda-e-bolsa-cai-024-com-estresse-fiscal",
+        "categoria": "Economia",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/dolar-fecha-em-queda-e-bolsa-cai-024-com-estresse-fiscal.jpg",
+        "resumo": "Além da PEC de ajuste fiscal, investidores repercutiram dados de inflação e PIB.",
+        "conteudo": "<p>Além da PEC de ajuste fiscal, investidores repercutiram dados de inflação e PIB; Ibovespa foi a 165.174 pontos</p><h2>Os números do levantamento</h2><p>O dólar comercial caiu 0,56% e fechou em R$ 5,750 nesta 6ª feira (11.dez.2026). O Ibovespa –principal índice da B3– caiu 0,.24% aos 165.1 74,38 pontos.</p><p>No cenário doméstico, investidores acompanharam o avanço do pacote de ajuste fiscal no Congresso.</p><p>A aprovação da PEC (proposta de emenda à Constituição) pelo Senado e do projeto de taxação das big techs pela Câmara manteve as contas públicas no centro das atenções.</p><h2>Impactos e informações adicionais</h2><p>As mudanças feitas pelos congressistas na proposta de contenção de despesas, especialmente a redução do corte nas emendas parlamentares, porém, causaram preocupações sobre a perda de efetividade das medidas e seus efeitos para o equilíbrio fiscal.</p><p>Os indicadores de inflação e atividade econômica também influenciaram os negócios.</p><p>O IPCA (Índice Nacional de Preços ao Consumidor Amplo) subiu 0,36% em novembro , acelerando em relação à alta de 0,14% registrada em outubro.</p><p>O resultado reforçou as preocupações com a trajetória dos preços e a possibilidade de manutenção dos juros em patamar elevado por mais tempo.</p><p>O IBC-Br, considerado uma prévia do PIB, também ficou no radar dos investidores. O indicador cresceu 0,1% em outubro.</p><p>No exterior, a queda dos preços do petróleo e as declarações de integrantes do Federal Reserve sobre a persistência da inflação nos Estados Unidos compuseram o cenário internacional.</p><p>A possibilidade de uma política monetária mais restritiva pelo banco central norte-americano pode influenciar o fluxo de recursos para mercados emergentes, como o Brasil.</p><p>Às 17h19, o Brent estava cotada a R$ 84,44, em queda de 6,37%.</p><p>Apesar dos temores com a política monetária, as Bolsas em Wall Street operam em alta.</p><p>O dólar comercial caiu 0,56% e fechou em R$ 5,750 nesta 6ª feira (11.dez.2026).</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-apos-sessoes-com-estresse-fiscal/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Além da PEC de ajuste fiscal, investidores repercutiram dados de inflação e PIB; Ibovespa foi a 165.174 pontos"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O dólar comercial caiu 0,56% e fechou em R$ 5,750 nesta 6ª feira (11.dez.2026). O Ibovespa –principal índice da B3– caiu 0,.24% aos 165.1 74,38 pontos."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "No cenário doméstico, investidores acompanharam o avanço do pacote de ajuste fiscal no Congresso. A aprovação da PEC (proposta de emenda à Constituição) pelo Senado e do projeto de taxação das big techs pela Câmara manteve as contas públicas no centro das atenções."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Os indicadores de inflação e atividade econômica também influenciaram os negócios. O IPCA (Índice Nacional de Preços ao Consumidor Amplo) subiu 0,36% em novembro , acelerando em relação à alta de 0,14% registrada em outubro."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "No exterior, a queda dos preços do petróleo e as declarações de integrantes do Federal Reserve sobre a persistência da inflação nos Estados Unidos compuseram o cenário internacional. A possibilidade de uma política monetária mais restritiva pelo banco central norte-americano pode influenciar o fluxo de recursos para mercados emergentes, como o Brasil."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/valor-dolar-trajetoria-diaria-11-dez-2026-02-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/dolar-fecha-em-queda-e-bolsa-cai-024-com-estresse-fiscal.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "d0e6abb752104bf3",
+      "titulo": "Fiuk apela para Nossa Senhora após críticas por conteúdo adulto",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/deixa-baixo/fiuk-apela-para-nossa-senhora-apos-criticas-por-conteudo-adulto",
+      "dataFonte": "2026-12-11T20:10:56.000Z",
+      "resumoFonte": "O ator e cantor Fiuk compartilhou uma imagem de Nossa Senhora Aparecida em meio a críticas por gravar vídeo erótico com Andressa Urach",
+      "imagem": "https://i.metroimg.com/bf_2JqUUrluh9YLTdSpo8wTFmDLzNpZGAiCJX0gmpKU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/fiuk-andressa.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z"
+    },
+    {
+      "id": "cc24ceb08dc5e6d9",
+      "titulo": "Jeff Bezos foi alvo de ação de indenização na Justiça brasileira",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/jeff-bezos-foi-alvo-de-acao-de-indenizacao-na-justica-brasileira/",
+      "dataFonte": "2026-12-11T20:09:00.000Z",
+      "resumoFonte": "Fundador da Amazon e um dos homens mais ricos do mundo foi processado por escritor que reivindicava direitos sobre a comercialização de um livro digital",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2022/11/GettyImages-1032942514.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "Jeff Bezos foi alvo de ação de indenização na Justiça brasileira",
+        "slug": "jeff-bezos-foi-alvo-de-acao-de-indenizacao-na-justica-brasileira",
+        "categoria": "Cultura",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/jeff-bezos-foi-alvo-de-acao-de-indenizacao-na-justica-brasileira.jpg",
+        "resumo": "Fundador da Amazon e um dos homens mais ricos do mundo foi processado por escritor que reivindicava direitos sobre a comercialização de um livro digital",
+        "conteudo": "<p>Um dos homens mais ricos do mundo, o empresário americano Jeff Bezos , fundador da Amazon, foi alvo de uma ação de indenização por danos materiais e morais na Justiça brasileira.</p><h2>As informações principais do assunto</h2><p>O processo, de 30.000 reais, foi movido por Silvio Dagoberto Orsatto Filho , autor de um livro digital comercializado pela plataforma da gigante do comércio eletrônico.</p><p>Além do bilionário, figuraram como réus Andy Jassy , CEO global da Amazon, e Juliana Sztrajinan .</p><p>(A coluna GENTE também está no Instagram. Siga o perfil @veja.gente )</p><h2>Detalhes e consequências do caso</h2><p>A ação foi protocolada no Juizado Especial Cível da Comarca da Capital, em Florianópolis, Santa Catarina.</p><p>O escritor alegou que teve sua conta bloqueada na plataforma e reivindicou o direito de receber 70% do valor das vendas de sua obra, intitulada “A solução está na informação para combater a desinformação.</p><p>Na documentação apresentada à Justiça, o autor procurou demonstrar o desempenho comercial de seu livro, que, segundo ele, alternava entre a 28ª e a 29ª posição no ranking dos mais vendidos da Amazon na categoria de decisões e resolução de problemas.</p><p>O escritor chegou a mencionar que sua publicação aparecia à frente de uma obra do educador Paulo Freire .</p><p>A ofensiva judicial contra Bezos, entretanto, durou apenas uma semana. O juiz Ruy Fernando Falk indeferiu a petição inicial por considerar que o escritor não conseguiu estabelecer uma relação entre os prejuízos alegados e a responsabilidade individual dos três réus.</p><p>O autor pleiteava 15.000 reais por danos materiais e outros 15.000 reais por danos morais.</p><p>“A petição inicial deixa de delinear as circunstâncias fáticas que constituem a causa de pedir, não especificando elementos essenciais, nem individualizando a conduta dos alegados réus, além de faltar nexo entre os fatos narrados e os alegados danos”, afirmou o magistrado.</p><p>O juiz também considerou que os documentos apresentados pelo escritor eram insuficientes para esclarecer a controvérsia.</p><p>Na avaliação do magistrado, as deficiências da petição ultrapassavam a possibilidade de uma simples correção do documento.</p><p>“Os fatos narrados são desconexos, não apresentando conclusão lógica ou encadeamento de ideias aptos a demonstrarem a sua ligação com os pedidos realizados”, destacou na sentença.</p><p>O processo foi extinto sem julgamento do mérito e sem condenação ao pagamento de custas processuais ou honorários advocatícios. A decisão transitou em julgado portanto sem impetração de recursos.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/brasil/jeff-bezos-foi-alvo-de-acao-de-indenizacao-na-justica-brasileira/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Um dos homens mais ricos do mundo, o empresário americano Jeff Bezos , fundador da Amazon, foi alvo de uma ação de indenização por danos materiais e morais na Justiça brasileira. O processo, de 30.000 reais, foi movido por Silvio Dagoberto Orsatto Filho , autor de um livro digital comercializado pela plataforma da gigante do comércio eletrônico."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "(A coluna GENTE também está no Instagram. Siga o perfil @veja.gente )"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A ação foi protocolada no Juizado Especial Cível da Comarca da Capital, em Florianópolis, Santa Catarina. O escritor alegou que teve sua conta bloqueada na plataforma e reivindicou o direito de receber 70% do valor das vendas de sua obra, intitulada “A solução está na informação para combater a desinformação. Como se prevenir de 50 golpes”."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na documentação apresentada à Justiça, o autor procurou demonstrar o desempenho comercial de seu livro, que, segundo ele, alternava entre a 28ª e a 29ª posição no ranking dos mais vendidos da Amazon na categoria de decisões e resolução de problemas. O escritor chegou a mencionar que sua publicação aparecia à frente de uma obra do educador Paulo Freire ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A ofensiva judicial contra Bezos, entretanto, durou apenas uma semana. O juiz Ruy Fernando Falk indeferiu a petição inicial por considerar que o escritor não conseguiu estabelecer uma relação entre os prejuízos alegados e a responsabilidade individual dos três réus. O autor pleiteava 15.000 reais por danos materiais e outros 15.000 reais por danos morais."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2022/11/GettyImages-1032942514.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/jeff-bezos-foi-alvo-de-acao-de-indenizacao-na-justica-brasileira.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "507c8e252ca7c4d9",
+      "titulo": "Fluminense anuncia a saída de Ganso após sete anos no clube",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/fluminense-anuncia-a-saida-de-ganso-apos-sete-anos-no-clube",
+      "dataFonte": "2026-12-11T20:17:54.000Z",
+      "resumoFonte": "O Tricolor das Laranjeiras anunciou, nesta sexta-feira (11/12), o fim da passagem de Paulo Henrique Ganso pelo clube",
+      "imagem": "https://i.metroimg.com/Z7Tb-xQkP8ebawLmbkXh6J6-WuLSNufSyYLfnfgv2Z0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/ph-ganso-fluminense.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z"
+    },
+    {
+      "id": "2c7c95f86df196aa",
+      "titulo": "Goleada sobre o Chile foi o último jogo da Seleção Feminina em Brasília",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/goleada-sobre-o-chile-foi-o-ultimo-jogo-da-selecao-feminina-em-brasilia",
+      "dataFonte": "2026-12-11T20:06:37.000Z",
+      "resumoFonte": "O Brasil voltará a jogar no Distrito Federal durante a Copa do Mundo Feminina em 2027",
+      "imagem": "https://i.metroimg.com/Rqf_lKcXbrUT6Xa8i0iKtimiRwMG0YzJji1VLs52xL8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-1384574862.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z"
+    },
+    {
+      "id": "dfe36bf1df5d2a8e",
+      "titulo": "Cão ganha ação de R$ 9,6 mil após ser autor em processo contra ex-tutora",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/e-o-bicho/cao-ganha-acao-de-r-96-mil-apos-ser-autor-em-processo-contra-ex-tutora",
+      "dataFonte": "2026-12-11T20:09:32.000Z",
+      "resumoFonte": "Em 2024, o cão foi submetido a uma castração clandestina. Ex-tutora foi condenada a pagar R$ 9,6 mil por maus-tratos ao animal",
+      "imagem": "https://i.metroimg.com/Fl0p6e9fNk_adtC6v6-lMQwNxsxkM72FgezEyS0MD14/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/theo.jpg",
+      "descobertaEm": "2026-12-11T20:19:22.726Z"
     },
     {
       "id": "94c7c6d66723042d",
@@ -131,6 +600,150 @@
       }
     },
     {
+      "id": "77e19b64b48c937b",
+      "titulo": "Alckmin cobra Congresso por votação de MP que proíbe bets",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-ibets-i/",
+      "dataFonte": "2026-12-11T20:02:03.000Z",
+      "resumoFonte": "O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil. “Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/Alckmin-Dirceu-1.webp",
+      "descobertaEm": "2026-12-11T20:19:22.726Z",
+      "reportagem": {
+        "titulo": "Alckmin cobra Congresso por votação de MP que proíbe bets",
+        "slug": "alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets",
+        "categoria": "Política Nacional",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets.jpg",
+        "resumo": "Texto foi prorrogado por 60 dias e precisa passar pelo Legislativo para continuar em vigor",
+        "conteudo": "<p>• O vice-presidente Geraldo Alckmin solicitou ao Congresso Nacional, nesta quinta-feira,10, a votação da medida provisória que proíbe as casas de apostas on-line no Brasil. • Durante a 8ª reunião do Conselhão em Brasília, ele destacou que a proibição pode aumentar o consumo em setores como o de alimentos, já que o dinheiro que iria para as apostas está sendo direcionado para outros serviços. • A MP 1.394/2026, editada pelo presidente Luiz Inácio Lula da Silva em 25 de setembro, já está em vigor, mas ainda depende da aprovação do Congresso.</p><h2>O contexto do cenário político</h2><p>O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil.</p><p>“Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as comissões, aprovar a medida provisória e encerrar.”</p><p>Alckimin fez a declaração durante a oitava reunião plenária do Conselho de Desenvolvimento Econômico Social Sustentável , o Conselhão, em Brasília.</p><h2>Informações e repercussões do episódio</h2><p>Alckmin também relacionou a proibição das apostas esportivas on-line ao crescimento do consumo das famílias brasileiras.</p><p>Segundo o vice-presidente, o dinheiro que antes seguia para as bets passou a movimentar outros setores da economia, especialmente o de alimentos. Alckmin afirmou que o consumo nos supermercados cresceu quase 7% desde a entrada em vigor da medida.</p><p>Ele também argumentou que as casas de apostas não geram empregos para o país. Na avaliação dele, a interrupção das atividades do setor pode direcionar os recursos das famílias para o consumo de produtos e serviços.</p><p>A MP n° 1.394/2026, editada pelo presidente Luiz Inácio Lula da Silva, em 25 de setembro, já está em vigor, mas ainda depende da aprovação da Câmara dos Deputados e do Senado para se transformar em lei.</p><p>O Congresso prorrogou a validade da medida por mais 60 dias em novembro. Com isso, o prazo para análise termina em março de 2027.</p><p>O texto também estabelece regras para a devolução dos valores mantidos pelos apostadores nas contas das empresas. A proposta ainda revoga a legislação que regulamentava o funcionamento das bets no território nacional.</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-ibets-i/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "• O vice-presidente Geraldo Alckmin solicitou ao Congresso Nacional, nesta quinta-feira,10, a votação da medida provisória que proíbe as casas de apostas on-line no Brasil."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as comissões, aprovar a medida provisória e encerrar.”"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Alckimin fez a declaração durante a oitava reunião plenária do Conselho de Desenvolvimento Econômico Social Sustentável , o Conselhão, em Brasília."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Alckmin também relacionou a proibição das apostas esportivas on-line ao crescimento do consumo das famílias brasileiras."
+          }
+        ],
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/Alckmin-Dirceu-1.webp",
+        "imagemX": "https://img.noticiaes.com.br/lapis/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4d669caf33c126ea",
+      "titulo": "Flávio culpa Michelle por “problemas” na campanha: “Não falei mais com ela”",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela",
+      "dataFonte": "2026-12-11T21:15:06.000Z",
+      "resumoFonte": "Senador afirmou que não conversa com a ex-primeira-dama e atribuiu a eleição dela ao Senado ao sobrenome Bolsonaro e à estrutura do PL",
+      "imagem": "https://i.metroimg.com/ZP3M6kYGNCwFZEAehLCCcIT_J3LjPvnyCFAZP2IqkPw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/flavio-e-michelle-bolsonaro.jpeg",
+      "descobertaEm": "2026-12-11T21:18:36.232Z",
+      "reportagem": {
+        "titulo": "Flávio culpa Michelle por “problemas” na campanha: “Não falei mais com ela”",
+        "slug": "flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela",
+        "categoria": "Política Nacional",
+        "data": "2026-12-11",
+        "imagem": "https://img.noticiaes.com.br/lapis/flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela.jpg",
+        "resumo": "Senador afirmou que não conversa com a ex-primeira-dama e atribuiu a eleição dela ao Senado ao sobrenome Bolsonaro e à estrutura do PL",
+        "conteudo": "<p>Depois dos meses de “cessar-fogo” dentro da família Bolsonaro, o senador Flávio Bolsonaro (PL-RJ) voltou a criticar a ex-primeira-dama Michelle Bolsonaro nesta sexta-feira (11/12).</p><h2>O contexto do cenário político</h2><p>O parlamentar afirmou que ela foi “incoerente” e disse que Michelle lhe trouxe problemas durante a campanha eleitoral.</p><p>Em entrevista ao canal Cláudio Dantas, Flávio declarou que não mantém contato com a ex-primeira-dama e afirmou que ela não o procurou para saber como ele está após a derrota nas eleições. Apesar das críticas, o senador disse que cabe ao eleitor avaliar a postura de Michelle.</p><h2>Informações e repercussões do episódio</h2><p>“Quem vai julgá-la não vou ser eu. Quem vai julgá-la será sempre o eleitor. Meu pai já está sofrendo tanto com a situação em que está, e ela é a pessoa que está lá, mais próxima dele, cuidando dele. A gente tem que enaltecer isso”, afirmou.</p><p>Na sequência, porém, Flávio disse que a relação entre os dois ficou distante. “ Durante a campanha, ela me trouxe problemas. Não falei mais com ela, ela não me ligou e acho que não se interessa em saber como eu estou. Então, vida que segue” , declarou.</p><p>Críticas de Flávio: o senador Flávio Bolsonaro afirmou que a ex-primeira-dama Michelle Bolsonaro foi incoerente e causou problemas durante a campanha eleitoral; Relação familiar: o parlamentar declarou não manter contato com Michelle e disse que ela não o procurou para saber como ele está; Posição política: Flávio Bolsonaro afirmou que cabe ao eleitor julgar a postura da ex-primeira-dama e enalteceu o cuidado dela com o ex-presidente Jair Bolsonaro.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/brasil/flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Depois dos meses de “cessar-fogo” dentro da família Bolsonaro, o senador Flávio Bolsonaro (PL-RJ) voltou a criticar a ex-primeira-dama Michelle Bolsonaro nesta sexta-feira (11/12). O parlamentar afirmou que ela foi “incoerente” e disse que Michelle lhe trouxe problemas durante a campanha eleitoral."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em entrevista ao canal Cláudio Dantas, Flávio declarou que não mantém contato com a ex-primeira-dama e afirmou que ela não o procurou para saber como ele está após a derrota nas eleições. Apesar das críticas, o senador disse que cabe ao eleitor avaliar a postura de Michelle."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Quem vai julgá-la não vou ser eu. Quem vai julgá-la será sempre o eleitor. Meu pai já está sofrendo tanto com a situação em que está, e ela é a pessoa que está lá, mais próxima dele, cuidando dele. A gente tem que enaltecer isso”, afirmou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na sequência, porém, Flávio disse que a relação entre os dois ficou distante. “ Durante a campanha, ela me trouxe problemas. Não falei mais com ela, ela não me ligou e acho que não se interessa em saber como eu estou. Então, vida que segue” , declarou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Críticas de Flávio: o senador Flávio Bolsonaro afirmou que a ex-primeira-dama Michelle Bolsonaro foi incoerente e causou problemas durante a campanha eleitoral; Relação familiar: o parlamentar declarou não manter contato com Michelle e disse que ela não o procurou para saber como ele está; Posição política: Flávio Bolsonaro afirmou que cabe ao eleitor julgar a postura da ex-primeira-dama e enalteceu o cuidado dela com o ex-presidente Jair Bolsonaro."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/ZP3M6kYGNCwFZEAehLCCcIT_J3LjPvnyCFAZP2IqkPw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/flavio-e-michelle-bolsonaro.jpeg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5dc48acef2b24bc1",
+      "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
+      "dataFonte": "2026-12-11T20:58:46.000Z",
+      "resumoFonte": "O Congresso promulgou nesta sexta-feira (11) a proposta de emenda à Constituição (PEC) que faz parte das medidas de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva. A PEC, que prevê um corte de até R$ 70 bilhões em despesas, é um dos pilares da segunda etapa do ajuste fiscal promovido pelo governo e que já contou com a participação…",
+      "imagem": "https://s2-g1.glbimg.com/2NkSkFJna_uXDHqVjQqvd9krilY=/3984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/t/XqtL8yS6asgD3w00KtlA/img20261211110124930.jpg",
+      "descobertaEm": "2026-12-11T21:18:36.232Z"
+    },
+    {
+      "id": "2d93df9cbeb8bf8e",
+      "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
+      "dataFonte": "2026-12-11T20:45:22.000Z",
+      "resumoFonte": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as contas públicas. A equipe econômica apresentou dois textos: uma Proposta de Emenda à Constituição (PEC), com…",
+      "imagem": "https://s2-g1.glbimg.com/jmQ81rHFzo8_rVx8JPxM0KFIeVo=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/73/38/15323873",
+      "descobertaEm": "2026-12-11T21:18:36.232Z"
+    },
+    {
       "id": "fb570989ea9d6a01",
       "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
       "categoria": "Economia",
@@ -191,522 +804,6 @@
       }
     },
     {
-      "id": "bdea01e1ba006c0f",
-      "titulo": "Greve dos rodoviários da Grande Vitória em julgamento no TRT-17",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/greve-dos-rodoviarios-grande-vitoria/",
-      "dataFonte": "2026-12-11T21:14:34.000Z",
-      "resumoFonte": "Greve dos rodoviários da Grande Vitória chega ao quinto dia enquanto o TRT-17 julga o dissídio coletivo que define jornada, reajuste salarial e benefícios.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/greve-dos-rodoviarios-og.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Greve dos rodoviários da Grande Vitória em julgamento no TRT-17",
-        "slug": "greve-dos-rodoviarios-da-grande-vitoria-em-julgamento-no-trt-17",
-        "categoria": "Cidades",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/greve-dos-rodoviarios-da-grande-vitoria-em-julgamento-no-trt-17.jpg",
-        "resumo": "Greve dos rodoviários da Grande Vitória chega ao quinto dia enquanto o TRT-17 julga o dissídio coletivo que define jornada, reajuste salarial e benefícios.",
-        "conteudo": "<p>A greve dos rodoviários da Grande Vitória chega nesta sexta-feira (11) ao quinto dia, com expectativa de uma definição sobre os rumos do movimento.</p><h2>O contexto da decisão judicial</h2><p>O Tribunal Regional do Trabalho da 17ª Região (TRT-17) realiza, nesta sexta, o julgamento do dissídio coletivo da categoria. Acompanhe a sessão ao vivo na transmissão acima.</p><p>Inicialmente previsto para a próxima segunda-feira, o julgamento foi antecipado pelo TRT-17 diante da situação emergencial envolvendo o transporte coletivo na Grande Vitória .</p><p>O presidente do Sindicato dos Trabalhadores em Transportes Rodoviários do Estado do Espírito Santo (Sindirodoviários-ES) , Marquinhos Jiló , afirmou que a categoria segue mobilizada e confiante em um resultado favorável aos trabalhadores.</p><h2>Contexto e diferenças locais</h2><p>“Nossa expectativa é que a Justiça reconheça a importância da manutenção da jornada diária de sete horas e dos demais direitos da categoria. Não estamos pedindo privilégios, estamos defendendo conquistas de anos de luta.”</p><p>O advogado do Sindirodoviários-ES, Elton Borges , também demonstrou expectativa de que o julgamento contribua para solucionar o impasse.</p><p>“São trabalhadores que estão expostos a jornadas desumanas, com salários defasados e que precisam de uma atenção especial. A gente confia que a Justiça dará um julgamento justo para resolver a situação desses trabalhadores.”</p><p>Segundo o advogado, caso uma das partes não concorde com a decisão, existe a possibilidade de recurso.</p><p>O Sindirodoviários-ES afirmou ainda que aguarda a formalização, por parte do governo do Estado e das empresas, de uma proposta que assegure a manutenção dos direitos da categoria.</p><p>No quarto dia de greve, na quinta-feira (10), o Sindicato das Empresas de Transporte Metropolitano da Grande Vitória (GVBus) afirmou que o Sindirodoviários-ES dificultou a saída dos ônibus das garagens nas primeiras horas da manhã.</p><p>De acordo com a entidade, o percentual mínimo de 70% da frota nos horários de pico, determinado pela Justiça, só foi alcançado a partir das 6h50 .</p><p>Já o Sindirodoviários-ES declarou que cumpriu a determinação judicial e que não registrou intercorrências ao longo do dia.</p><p>Atualmente, os rodoviários cumprem jornada de sete horas diárias, totalizando 42 horas semanais , distribuídas em seis dias de trabalho.</p><p>Com a implantação da escala 5×2 , a proposta das empresas é distribuir essas mesmas 42 horas em cinco dias, com jornada diária de oito horas e 24 minutos.</p><p>A categoria reivindica a manutenção das sete horas diárias, o que resultaria em uma jornada semanal de 35 horas .</p><p>Segundo a diretoria do Sindirodoviários-ES, os empresários apresentaram uma proposta de reajuste salarial de 1% , percentual abaixo da inflação, segundo a entidade.</p><p>O sindicato também aponta possíveis perdas de benefícios, como plano de saúde e tíquete-alimentação, entre os pontos de preocupação da categoria.</p>",
-        "fonteNome": "Tribuna Online - Capa",
-        "fonteUrl": "https://tribunaonline.com.br/cotidiano/greve-dos-rodoviarios-grande-vitoria/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A greve dos rodoviários da Grande Vitória chega nesta sexta-feira (11) ao quinto dia, com expectativa de uma definição sobre os rumos do movimento. O Tribunal Regional do Trabalho da 17ª Região (TRT-17) realiza, nesta sexta, o julgamento do dissídio coletivo da categoria. Acompanhe a sessão ao vivo na transmissão acima."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Inicialmente previsto para a próxima segunda-feira, o julgamento foi antecipado pelo TRT-17 diante da situação emergencial envolvendo o transporte coletivo na Grande Vitória ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presidente do Sindicato dos Trabalhadores em Transportes Rodoviários do Estado do Espírito Santo (Sindirodoviários-ES) , Marquinhos Jiló , afirmou que a categoria segue mobilizada e confiante em um resultado favorável aos trabalhadores."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Nossa expectativa é que a Justiça reconheça a importância da manutenção da jornada diária de sete horas e dos demais direitos da categoria. Não estamos pedindo privilégios, estamos defendendo conquistas de anos de luta.”"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O advogado do Sindirodoviários-ES, Elton Borges , também demonstrou expectativa de que o julgamento contribua para solucionar o impasse."
-          }
-        ],
-        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/greve-dos-rodoviarios-og.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/greve-dos-rodoviarios-da-grande-vitoria-em-julgamento-no-trt-17.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1f5228fad9d1d8e2",
-      "titulo": "SBT encerra ‘A Praça é Nossa’ após Carlos Alberto de Nóbrega decidir se aposentar",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar/",
-      "dataFonte": "2026-12-11T20:52:52.000Z",
-      "resumoFonte": "Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/Carlos-Alberto-de-Nobre-e-esposa-Renata-de-Nobrega.jpg?w=1000&h=600&crop=1",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "SBT encerra ‘A Praça é Nossa’ após Carlos Alberto de Nóbrega decidir se aposentar",
-        "slug": "sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar",
-        "categoria": "Cultura",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar.jpg",
-        "resumo": "Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises",
-        "conteudo": "<p>O SBT informou nesta sexta-feira (11) que o programa “A Praça é Nossa” será encerrado . A decisão se deu depois de o apresentador Carlos Alberto de Nóbrega comunicar que iria se aposentar para priorizar os cuidados com a saúde .</p><h2>As informações principais do assunto</h2><p>“Ao longo de mais de 70 anos de carreira, o apresentador dedicou sua vida ao humor e ao entretenimento, conquistando o carinho e a admiração de milhões de brasileiros.</p><p>Sua trajetória se confunde com a própria história da televisão brasileira e deixa uma contribuição inestimável para o gênero humorístico no país”, disse o SBT em comunicado.</p><p>A emissora destacou que Carlos Alberto, por meio de “A Praça é Nossa”, deu continuidade ao legado do pai , Manoel de Nóbrega, que criou “A Praça da Alegria”.</p><h2>Contexto e informações complementares</h2><p>“Com seu talento, carisma e dedicação, transformou a atração em um dos programas mais queridos e tradicionais da televisão brasileira, atravessando gerações e levando alegria a milhões de famílias”, declarou o SBT.</p><p>Também no comunicado, o SBT afirmou ter “um carinho e gratidão imensa” pelo apresentador . Disse que a história de Carlos Alberto “enche de orgulho” e continuará a fazer “parte da memória afetiva da emissora e de seus telespectadores”.</p><p>A emissora também relatou que o programa continuará na programação com a exibição de reprises .</p><p>Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises</p><p>‘Harry Potter’: Daniel Rigby revela que novo Tio Válter será mais assustador na série da HBO</p><p>Em entrevista à Jovem Pan, ator britânico fala sobre a construção do personagem, adianta o que os fãs podem esperar da adaptação e revela sua casa de Hogwarts</p><p>Prime Video divulga trailer de ‘Bloodaxe’, nova série dos criadores de ‘Vikings’</p><p>Harry Potter: HBO divulga trailer final da série e revela Voldemort pela primeira vez</p><p>The New York Times compra plataforma de filmes Letterboxd por US$ 330 milhões</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O SBT informou nesta sexta-feira (11) que o programa “A Praça é Nossa” será encerrado . A decisão se deu depois de o apresentador Carlos Alberto de Nóbrega comunicar que iria se aposentar para priorizar os cuidados com a saúde ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Ao longo de mais de 70 anos de carreira, o apresentador dedicou sua vida ao humor e ao entretenimento, conquistando o carinho e a admiração de milhões de brasileiros. Sua trajetória se confunde com a própria história da televisão brasileira e deixa uma contribuição inestimável para o gênero humorístico no país”, disse o SBT em comunicado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A emissora destacou que Carlos Alberto, por meio de “A Praça é Nossa”, deu continuidade ao legado do pai , Manoel de Nóbrega, que criou “A Praça da Alegria”."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Também no comunicado, o SBT afirmou ter “um carinho e gratidão imensa” pelo apresentador . Disse que a história de Carlos Alberto “enche de orgulho” e continuará a fazer “parte da memória afetiva da emissora e de seus telespectadores”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A emissora também relatou que o programa continuará na programação com a exibição de reprises ."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/Carlos-Alberto-de-Nobre-e-esposa-Renata-de-Nobrega.jpg?w=1000&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "cde04666de6274dd",
-      "titulo": "Cide-digital vai deixar delivery, Netflix, Uber e outros serviços mais caros? Entenda",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/minhas-financas/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda/",
-      "dataFonte": "2026-12-11T20:38:43.000Z",
-      "resumoFonte": "Motorista de aplicativo (Ravena Rosa/Agência Brasil) \" data-image-caption=\" Motorista de aplicativo (Foto: Rovena Rosa/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/02/motorista-de-aplicativo.png?fit=1170%2C700&quality=70&strip=all\" />Embora o tamanho do impacto da legislação seja motivo de debate,…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/02/motorista-de-aplicativo.png",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Cide-digital vai deixar delivery, Netflix, Uber e outros serviços mais caros? Entenda",
-        "slug": "cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda",
-        "categoria": "Tecnologia",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda.jpg",
-        "resumo": "Embora o tamanho do impacto da legislação seja motivo de debate, especialistas afirmam que haverá algum nível de transferência de custo ao consumidor",
-        "conteudo": "<p>Embora o tamanho desse impacto seja motivo de debate, especialistas afirmam que a experiência internacional e a teoria econômica apontam para algum nível de transferência do custo .</p><h2>Dados e contexto do setor</h2><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>Embora as empresas do setor afirmem que a nova tributação tende a encarecer serviços digitais, economistas avaliam que o efeito sobre os preços não é automático nem uniforme.</p><p>Para a economista Juliana Inhasz, coordenadora do curso de graduação do Insper, a questão central é que empresas precisam equilibrar o desejo de repassar custos com a capacidade dos consumidores de absorver esses aumentos, para que a demanda pelo produto ou serviço não seja impactada.</p><h2>Impactos e informações adicionais</h2><p>“Se essa taxação começa a elevar muito o custo de uma assinatura, por exemplo, isso pode levar a cancelamentos, ou seja, a empresa continuará com seus custos, mas passará a ter menos assinantes. Em determinado momento, pode deixar de fazer sentido repassar esse aumento”, afirma.</p><p>Essa equação vale especialmente para serviços de assinatura, como plataformas de streaming, que já convivem com um mercado cada vez mais competitivo e consumidores mais atentos aos gastos recorrentes.</p><p>Em vez de simplesmente elevar mensalidades, empresas podem optar por absorver parte dos custos para evitar perda de usuários.</p><p>Um dos efeitos mais prováveis da tributação pode ocorrer longe das etiquetas e dos reajustes anunciados pelas empresas, na visão de Inhasz.</p><p>A economista explica que as plataformas digitais, como o Mercado Livre e apps de delivery, construíram parte de seu crescimento apoiadas em cupons, descontos, cashback e subsídios ao frete, e um aumento de custos poderia justamente reduzir o espaço para esse tipo de incentivo.</p><p>“Quando falamos de plataformas de delivery de comida, por exemplo, estamos falando de agentes internos que já trabalham muito próximos do seu limite de preço, para ganhar volume de vendas.</p><p>Com uma taxação adicional, essas empresas perdem parte da possibilidade de operar com descontos e subsídios.</p><p>Talvez o efeito não venha como um aumento de preço direto, mas como uma redução de promoções, cupons e benefícios oferecidos ao consumidor”, afirma.</p><p>Para João Ricardo Costa Filho, líder do núcleo de economia aplicada do Reglab, plataformas de transporte, delivery e hospedagem – como Uber, iFood, Airbnb e Booking – têm maior capacidade de repassar custos aos consumidores devido ao chamado efeito de rede.</p><p>Esse fenômeno ocorre quando um serviço se torna mais atrativo à medida que aumenta o número de usuários. Em aplicativos de transporte, por exemplo, mais motoristas significam menor tempo de espera, enquanto mais passageiros atraem novos motoristas.</p><p>Essa dinâmica pode dificultar a migração para concorrentes e reduzir a sensibilidade dos consumidores aos reajustes. Segundo Costa Filho, estudos internacionais identificaram casos em que o repasse de tributos sobre serviços digitais chegou a 100% e até superou esse percentual.</p><p>“As plataformas digitais têm uma característica peculiar, que é o que chamamos de externalidade de rede.</p><p>Isso faz com que a sensibilidade dos consumidores ao preço diminua um pouco, porque, se os preços de algo que todo mundo usa ficarem mais caros, mas não há uma alternativa, porque todo mundo está no mesmo lugar, fica mais difícil trocar”, explica.</p><p>“A legislação não prevê que essa cobrança seja explicitada ao consumidor. Ela vai estar embutida no preço de um anúncio, de uma corrida, de um delivery ou de uma reserva de hotel.</p><p>O consumidor vai pagar mais caro pelo serviço, mas não necessariamente vai identificar que parte desse aumento decorre da carga tributária”, afirma.</p><p>Os especialistas afirmam que a tributação também pode produzir efeitos indiretos sobre os preços de produtos e serviços, já que plataformas como Google e Meta comercializam anúncios utilizados por empresas de diferentes portes para atrair clientes.</p><p>O lógica seria: se anunciar ficar mais caro, parte desse custo poderá chegar ao consumidor final.</p><p>Costa Filho ressalta, porém, que empresas de setores mais competitivos, como o varejo de roupas e outros produtos vendidos pela internet, podem ter dificuldade para repassar custos.</p><p>Para Costa Filho, as projeções de arrecadação da proposta precisam ser analisadas com cautela.</p><p>Segundo o especialista, estimativas fiscais costumam partir do pressuposto de que o volume de consumo permanecerá estável após a criação do tributo, algo que nem sempre acontece na prática.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/minhas-financas/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Embora o tamanho desse impacto seja motivo de debate, especialistas afirmam que a experiência internacional e a teoria econômica apontam para algum nível de transferência do custo ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Embora as empresas do setor afirmem que a nova tributação tende a encarecer serviços digitais, economistas avaliam que o efeito sobre os preços não é automático nem uniforme."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Para a economista Juliana Inhasz, coordenadora do curso de graduação do Insper, a questão central é que empresas precisam equilibrar o desejo de repassar custos com a capacidade dos consumidores de absorver esses aumentos, para que a demanda pelo produto ou serviço não seja impactada."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Se essa taxação começa a elevar muito o custo de uma assinatura, por exemplo, isso pode levar a cancelamentos, ou seja, a empresa continuará com seus custos, mas passará a ter menos assinantes. Em determinado momento, pode deixar de fazer sentido repassar esse aumento”, afirma."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/02/motorista-de-aplicativo.png",
-        "imagemX": "https://img.noticiaes.com.br/lapis/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ee335fadb008b3f7",
-      "titulo": "Grupo do Brasil na Copa feminina tem Nova Zelândia e Coreia do Norte",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/grupo-do-brasil-na-copa-feminina-tem-nova-zelandia-e-coreia-do-norte/",
-      "dataFonte": "2026-12-11T21:01:19.000Z",
-      "resumoFonte": "Seleção estreia contra a Nova Zelândia no Maracanã, encara norte-coreanas em São Paulo e fecha 1ª fase em Brasília diante de Áustria ou El Salvador",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/formiga-sorteio-copa-feminina-fifa-rio-11dez2026-1200x675.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Grupo do Brasil na Copa feminina tem Nova Zelândia e Coreia do Norte",
-        "slug": "grupo-do-brasil-na-copa-feminina-tem-nova-zelandia-e-coreia-do-norte",
-        "categoria": "Esporte",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/grupo-do-brasil-na-copa-feminina-tem-nova-zelandia-e-coreia-do-norte.jpg",
-        "resumo": "Seleção estreia contra a Nova Zelândia no Maracanã, encara norte-coreanas em São Paulo e fecha 1ª fase em Brasília.",
-        "conteudo": "<p>Seleção estreia contra a Nova Zelândia no Maracanã, encara norte-coreanas em São Paulo e fecha 1ª fase em Brasília diante de Áustria ou El Salvador</p><h2>As informações principais do assunto</h2><p>O Brasil terá pela frente Nova Zelândia, Coreia do Norte e o ganhador de uma repescagem entre Áustria e El Salvador no Grupo A da Copa do Mundo Feminina de 2027.</p><p>Os adversários foram definidos no sorteio realizado pela Fifa (Federação Internacional de Futebol) nesta 6ª feira (11.dez.2026), no Museu de Arte Moderna, no Rio.</p><p>A estreia brasileira será contra as neozelandesas, no jogo que também abrirá o Mundial no dia 24 de junho, no Maracanã, na capital carioca.</p><h2>Contexto e informações complementares</h2><p>Cinco dias depois, o duelo será com as norte-coreanas, na Neo Química Arena (que, durante a competição, terá o nome Arena Itaquera), em São Paulo.</p><p>A participação na 1ª fase chega ao fim no dia 4 de julho, no Mané Garrincha (Estádio Nacional), em Brasília, diante de austríacas ou salvadorenhas.</p><p>Para o sorteio, as seleções, representadas por bolinhas, foram separadas em 4 potes, separados conforme as posições no ranking da Fifa . O pote 1 reuniu –além do anfitrião Brasil– os países mais bem colocados da lista. Os 8 seguintes ficaram no pote 2 e assim sucessivamente.</p><p>O pote 4, além das 5 equipes de pior ranqueamento, abrigou também as 3 bolinhas representando as vagas ainda em aberto à Copa, que serão definidas em uma repescagem prevista para ocorrer entre 23 de fevereiro e 6 de março de 2027.</p><p>Serão 3 confrontos em jogo único e campo neutro: Venezuela x África do Sul, Haiti x Gana e justamente Áustria x El Salvador.</p><p>Líder do ranking da Fifa e atual campeã mundial, a Espanha foi sorteada no Grupo C para enfrentar Austrália, Argentina e Malawi. Os Estados Unidos, maiores vencedores da Copa Feminina, com quatro títulos, estão no Grupo H, ao lado de Suécia, México e Filipinas.</p><p>A cerimônia foi marcada por homenagens às pioneiras, como são conhecidas as jogadoras que representaram o Brasil nas primeiras Copa do Mundo, em 1991, na China, e 1995, na Suécia.</p><p>Estiveram presentes no evento ex-atletas como Fanta, Michael Jackson, Pelezinha, Pretinha, Elane, Roseli e Meg, além da técnica Helena Pacheco, que revelou a craque Marta.</p><p>O sorteio teve a condução da ex-zagueira Julie Ertz, bicampeã mundial pelos Estados Unidos, e da neozelandesa Dame Sarai Bareman, diretora de futebol feminino da Fifa.</p><p>A retirada das bolinhas, por sua vez, teve somente representantes brasileiros: a ex-volante Formiga, o ex-meio-campista Kaká, a ginasta Rebeca Andrade e a influenciadora Jade Picon.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/grupo-do-brasil-na-copa-feminina-tem-nova-zelandia-e-coreia-do-norte/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Seleção estreia contra a Nova Zelândia no Maracanã, encara norte-coreanas em São Paulo e fecha 1ª fase em Brasília diante de Áustria ou El Salvador"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Brasil terá pela frente Nova Zelândia, Coreia do Norte e o ganhador de uma repescagem entre Áustria e El Salvador no Grupo A da Copa do Mundo Feminina de 2027. Os adversários foram definidos no sorteio realizado pela Fifa (Federação Internacional de Futebol) nesta 6ª feira (11.dez.2026), no Museu de Arte Moderna, no Rio."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A estreia brasileira será contra as neozelandesas, no jogo que também abrirá o Mundial no dia 24 de junho, no Maracanã, na capital carioca. Cinco dias depois, o duelo será com as norte-coreanas, na Neo Química Arena (que, durante a competição, terá o nome Arena Itaquera), em São Paulo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Para o sorteio, as seleções, representadas por bolinhas, foram separadas em 4 potes, separados conforme as posições no ranking da Fifa . O pote 1 reuniu –além do anfitrião Brasil– os países mais bem colocados da lista. Os 8 seguintes ficaram no pote 2 e assim sucessivamente."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O pote 4, além das 5 equipes de pior ranqueamento, abrigou também as 3 bolinhas representando as vagas ainda em aberto à Copa, que serão definidas em uma repescagem prevista para ocorrer entre 23 de fevereiro e 6 de março de 2027. Serão 3 confrontos em jogo único e campo neutro: Venezuela x África do Sul, Haiti x Gana e justamente Áustria x El Salvador."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/formiga-sorteio-copa-feminina-fifa-rio-11dez2026-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/grupo-do-brasil-na-copa-feminina-tem-nova-zelandia-e-coreia-do-norte.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "eca066a6b52283e3",
-      "titulo": "Lula diz que subestimou Flávio no 1° tuno",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/lula-diz-que-subestimou-flavio-no-1-tuno/",
-      "dataFonte": "2026-12-11T20:46:24.000Z",
-      "resumoFonte": "O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) . \"Fui um pouco soberbo\", admitiu Lula. \"Eu não acreditava no cidadão que disputou a eleição comigo. Não…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/kassio-nunes-marques-e-lula-tse-falas-sobre-flavio-bolsonaro.jpg.webp",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Lula diz que subestimou Flávio no 1° tuno",
-        "slug": "lula-diz-que-subestimou-flavio-no-1-tuno",
-        "categoria": "Justiça",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/lula-diz-que-subestimou-flavio-no-1-tuno.jpg",
-        "resumo": "Na parte inicial da disputa pela Presidência da República, petista ficou quase 2 pontos porcentuais atrás do senador",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva reconheceu, em 10 de dezembro de 2026, que subestimou a força eleitoral do senador Flávio Bolsonaro durante a diplomação no Tribunal Superior Eleitoral (TSE).</p><h2>O contexto da decisão judicial</h2><p>Lula admitiu sua &quot;soberba&quot; ao não acreditar que Flávio poderia ser um adversário forte, especialmente após terminar o primeiro turno com 45,16% dos votos, quase dois pontos atrás de Flávio, que obteve 47,03%.</p><p>O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) .</p><p>“Fui um pouco soberbo”, admitiu Lula. “Eu não acreditava no cidadão que disputou a eleição comigo. Não acreditava, porque ele não tem tamanho para ser presidente da República. Eu não levei a sério, porque eu achava que a eleição estava garantida.”</p><h2>Detalhes e consequências do caso</h2><p>A diplomação é o evento que serve, em termos institucionais, para a Justiça Eleitoral confirmar a reeleição de Lula na Presidência da República. O vice Geraldo Alckmin também recebeu o diploma de êxito eleitoral nesta quinta-feira.</p><p>No mesmo evento, o petista citou a primeira-dama Janja da Silva e se colocou como o responsável por sair atrás de Flávio no primeiro turno. “Falei para a Janja: eu não vou culpar ninguém”, observou.</p><p>“O único culpado sou eu. Não tem culpa de ninguém, eu sou o culpado e vou mudar essa história. E aconteceu o fenômeno.”</p><p>Mesmo com a máquina pública na mão, Lula terminou o primeiro turno da disputa presidencial deste ano quase 2 pontos porcentuais atrás de Flávio. Enquanto o senador obteve 47,03% dos votos válidos, o petista ficou com 45,16%.</p><p>No segundo turno, contudo, o cenário se inverteu. De acordo com o TSE, Lula conquistou a reeleição ao alcançar 51,79% dos votos válidos. Flávio, por sua vez, registrou 48,21%.</p><p>Foi a primeira vez que um candidato a presidente conseguiu virar o jogo do primeiro para o segundo turno. Dessa forma, Lula exercerá o quarto mandato à frente do Palácio do Planalto .</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/lula-diz-que-subestimou-flavio-no-1-tuno/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva reconheceu, em 10 de dezembro de 2026, que subestimou a força eleitoral do senador Flávio Bolsonaro durante a diplomação no Tribunal Superior Eleitoral (TSE)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Fui um pouco soberbo”, admitiu Lula. “Eu não acreditava no cidadão que disputou a eleição comigo. Não acreditava, porque ele não tem tamanho para ser presidente da República. Eu não levei a sério, porque eu achava que a eleição estava garantida.”"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A diplomação é o evento que serve, em termos institucionais, para a Justiça Eleitoral confirmar a reeleição de Lula na Presidência da República. O vice Geraldo Alckmin também recebeu o diploma de êxito eleitoral nesta quinta-feira."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No mesmo evento, o petista citou a primeira-dama Janja da Silva e se colocou como o responsável por sair atrás de Flávio no primeiro turno. “Falei para a Janja: eu não vou culpar ninguém”, observou. “O único culpado sou eu. Não tem culpa de ninguém, eu sou o culpado e vou mudar essa história. E aconteceu o fenômeno.”"
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/kassio-nunes-marques-e-lula-tse-falas-sobre-flavio-bolsonaro.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lula-diz-que-subestimou-flavio-no-1-tuno.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "4d669caf33c126ea",
-      "titulo": "Flávio culpa Michelle por “problemas” na campanha: “Não falei mais com ela”",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/brasil/flavio-culpa-michelle-por-problemas-na-campanha-nao-falei-mais-com-ela",
-      "dataFonte": "2026-12-11T21:15:06.000Z",
-      "resumoFonte": "Senador afirmou que não conversa com a ex-primeira-dama e atribuiu a eleição dela ao Senado ao sobrenome Bolsonaro e à estrutura do PL",
-      "imagem": "https://i.metroimg.com/ZP3M6kYGNCwFZEAehLCCcIT_J3LjPvnyCFAZP2IqkPw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/flavio-e-michelle-bolsonaro.jpeg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z"
-    },
-    {
-      "id": "275ffb07e33a668f",
-      "titulo": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula/",
-      "dataFonte": "2026-12-11T21:13:35.000Z",
-      "resumoFonte": "Texto corta de emendas e limita de gastos dos poderes; congresssistas incluíram autorização para doações empresariais. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/dinheiro_real-1200x675.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
-        "slug": "entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula",
-        "categoria": "Política Nacional",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula.jpg",
-        "resumo": "Texto corta de emendas e limita de gastos dos poderes; congresssistas incluíram autorização para doações empresariais.",
-        "conteudo": "<p>Texto corta de emendas e limita de gastos dos poderes; congressistas incluíram autorização para doações empresariais a campanhas</p><h2>O contexto do cenário político</h2><p>O Congresso Nacional promulgou nesta 6ª feira (11.dez.2026) a PEC (Proposta de Emenda à Constituição) 26 de 2026 , que reúne as medidas de contenção de despesas do novo pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT).</p><p>A cerimônia foi realizada no plenário do Senado Federal.</p><p>O texto estabelece mecanismos de redução de gastos públicos a partir de 2027, com cortes nas emendas parlamentares, no custeio administrativo, nos benefícios fiscais e no fundo eleitoral caso a dívida pública cresça em relação ao PIB (Produto Interno Bruto).</p><h2>Informações e repercussões do episódio</h2><p>Durante a tramitação, o Congresso reduziu de 30% para 10% o corte nas emendas parlamentares proposto pelo governo, autorizou a retomada do financiamento empresarial de campanhas eleitorais e retirou o limite aos repasses da União a Estados e municípios .</p><p>Além da PEC, integra o pacote fiscal o PL (Projeto de Lei) 6.155 de 2026 , que reúne medidas de aumento da arrecadação federal. O projeto foi aprovado pelas duas Casas do Congresso e segue para sanção presidencial.</p><p>O ministro do Planejamento e Orçamento, Bruno Moretti, estimou na 5ª feira (10.dez) que as mudanças feitas pelo Senado reduziriam de R$ 100 bilhões para cerca de R$ 92 bilhões o impacto fiscal do pacote anunciado pelo governo.</p><p>A economia anual estimada exclusivamente com as medidas de contenção de despesas da PEC caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões. Para 2027, a previsão é de R$ 66 bilhões, em razão da aplicação gradual das restrições aos gastos com pessoal.</p><p>A estimativa de aumento da arrecadação com as medidas do PL seguiu em R$ 22 bilhões para 2027. O ministério fará um novo cálculo do impacto fiscal do pacote depois das alterações feitas pela Câmara.</p><p>Os gatilhos de contenção de gastos públicos serão acionados quando o BC (Banco Central) identificar crescimento anual da dívida bruta em relação ao PIB.</p><p>Nessa hipótese, o crescimento real das despesas sujeitas ao arcabouço fiscal ficará limitado a 1,8%, ante o teto geral de 2,5%.</p><p>Leia as principais medidas de contenção de despesas estabelecidas quando os gatilhos fiscais forem acionados:</p><p>O texto também estabelece mecanismos de revisão de benefícios sociais, assistenciais e previdenciários para combater fraudes e pagamentos indevidos, além de criar instrumentos para revisar precatórios e negociar descontos no pagamento dessas dívidas judiciais.</p><p>No Senado, o relator da PEC, Camilo Santana (PT-CE), fez acordos e reduziu de 30% para 10% o corte nas emendas parlamentares e retirou cortes previstos no fundo partidário.</p><p>Em contrapartida, estendeu aos demais Poderes o limite de 1,8% para o crescimento real das despesas sujeitas ao arcabouço fiscal quando os gatilhos forem acionados.</p><p>Na proposta original do governo, a restrição se aplicava só ao Executivo.</p><p>Os senadores discutiram outras medidas, que ficaram de fora do texto final, dentre elas a flexibilização das regras do fim da escala 6 X 1, a autorização para destinar até 10% da complementação federal ao Fundeb (Fundo de Manutenção e Desenvolvimento da Educação Básica) à alimentação e ao transporte escolar e a utilização de receitas do pré-sal para financiar investimentos.</p><p>Na Câmara, os deputados retiraram o limite que impedia, até 2030, que os repasses da União a Estados e municípios ultrapassassem os valores estimados no Orçamento de cada ano.</p><p>Também foi retirado um dispositivo sobre o encerramento de disputas judiciais relativas a precatórios de elevado valor.</p><p>O Congresso autorizou a retomada do financiamento empresarial de campanhas eleitorais, proibido desde 2015 por decisão do STF (Supremo Tribunal Federal). A medida não constava na proposta original do governo.</p><p>O Senado incluiu, mas condicionou as doações ao corte de 30% no fundo eleitoral e limitou a soma das contribuições empresariais ao equivalente ao montante cortado.</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Texto corta de emendas e limita de gastos dos poderes; congressistas incluíram autorização para doações empresariais a campanhas"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Congresso Nacional promulgou nesta 6ª feira (11.dez.2026) a PEC (Proposta de Emenda à Constituição) 26 de 2026 , que reúne as medidas de contenção de despesas do novo pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A cerimônia foi realizada no plenário do Senado Federal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O texto estabelece mecanismos de redução de gastos públicos a partir de 2027, com cortes nas emendas parlamentares, no custeio administrativo, nos benefícios fiscais e no fundo eleitoral caso a dívida pública cresça em relação ao PIB (Produto Interno Bruto)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Durante a tramitação, o Congresso reduziu de 30% para 10% o corte nas emendas parlamentares proposto pelo governo, autorizou a retomada do financiamento empresarial de campanhas eleitorais e retirou o limite aos repasses da União a Estados e municípios ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Além da PEC, integra o pacote fiscal o PL (Projeto de Lei) 6.155 de 2026 , que reúne medidas de aumento da arrecadação federal. O projeto foi aprovado pelas duas Casas do Congresso e segue para sanção presidencial."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/dinheiro_real-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ee5bb9ee5dad946d",
-      "titulo": "Congresso promulga emenda do governo Lula com limite de gastos",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/congresso-promulga-pec-fiscal-com-corte-de-emendas-e-limite-de-gastos/",
-      "dataFonte": "2026-12-11T21:02:16.000Z",
-      "resumoFonte": "Congresssistas reduziram cortes em emendas, pouparam repasses a estados e incluíram autorização para doações empresariais a campanhas. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/senado-ajuste-fiscal-pec-9dez2026-1200x675.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Congresso promulga emenda do governo Lula com limite de gastos",
-        "slug": "congresso-promulga-emenda-do-governo-lula-com-limite-de-gastos",
-        "categoria": "Política Nacional",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/congresso-promulga-emenda-do-governo-lula-com-limite-de-gastos.jpg",
-        "resumo": "Congresssistas reduziram cortes em emendas, pouparam repasses a estados e incluíram autorização para doações empresariais a campanhas.",
-        "conteudo": "<p>Congresssistas reduziram cortes em emendas, pouparam repasses a estados e incluíram autorização para doações empresariais a campanhas</p><h2>O contexto do cenário político</h2><p>O Congresso Nacional promulgou nesta 6ª feira (11.dez.2026) a PEC (Proposta de Emenda à Constituição) 26 de 2026 , que reúne as medidas de contenção de despesas do novo pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT).</p><p>A cerimônia foi realizada no plenário do Senado Federal.</p><p>O texto estabelece mecanismos de redução de gastos públicos a partir de 2027, com cortes nas emendas parlamentares, no custeio administrativo, nos benefícios fiscais e no fundo eleitoral caso a dívida pública cresça em relação ao PIB (Produto Interno Bruto).</p><h2>Informações e repercussões do episódio</h2><p>Durante a tramitação, o Congresso reduziu de 30% para 10% o corte nas emendas parlamentares proposto pelo governo, autorizou a retomada do financiamento empresarial de campanhas eleitorais e retirou o limite aos repasses da União a Estados e municípios .</p><p>Além da PEC, integra o pacote fiscal o PL (Projeto de Lei) 6.155 de 2026 , que reúne medidas de aumento da arrecadação federal. O projeto foi aprovado pelas duas Casas do Congresso e segue para sanção presidencial.</p><p>O ministro do Planejamento e Orçamento, Bruno Moretti, estimou na 5ª feira (10.dez) que as mudanças feitas pelo Senado reduziriam de R$ 100 bilhões para cerca de R$ 92 bilhões o impacto fiscal do pacote anunciado pelo governo.</p><p>A economia anual estimada exclusivamente com as medidas de contenção de despesas da PEC caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões. Para 2027, a previsão é de R$ 66 bilhões, em razão da aplicação gradual das restrições aos gastos com pessoal.</p><p>A estimativa de aumento da arrecadação com as medidas do PL seguiu em R$ 22 bilhões para 2027. O ministério fará um novo cálculo do impacto fiscal do pacote depois das alterações feitas pela Câmara.</p><p>Os gatilhos de contenção de gastos públicos serão acionados quando o BC (Banco Central) identificar crescimento anual da dívida bruta em relação ao PIB.</p><p>Nessa hipótese, o crescimento real das despesas sujeitas ao arcabouço fiscal ficará limitado a 1,8%, ante o teto geral de 2,5%.</p><p>Leia as principais medidas de contenção de despesas estabelecidas quando os gatilhos fiscais forem acionados:</p><p>O texto também estabelece mecanismos de revisão de benefícios sociais, assistenciais e previdenciários para combater fraudes e pagamentos indevidos, além de criar instrumentos para revisar precatórios e negociar descontos no pagamento dessas dívidas judiciais.</p><p>No Senado, o relator da PEC, Camilo Santana (PT-CE), fez acordos e reduziu de 30% para 10% o corte nas emendas parlamentares e retirou cortes previstos no fundo partidário.</p><p>Em contrapartida, estendeu aos demais Poderes o limite de 1,8% para o crescimento real das despesas sujeitas ao arcabouço fiscal. Na proposta original do governo, a restrição se aplicava só ao Executivo.</p><p>Os senadores discutiram outras medidas, que ficaram de fora do texto final, dentre elas a flexibilização das regras do fim da escala 6 X 1, a autorização para destinar até 10% da complementação federal ao Fundeb (Fundo de Manutenção e Desenvolvimento da Educação Básica) à alimentação e ao transporte escolar e a utilização de receitas do pré-sal para financiar investimentos.</p><p>Na Câmara, os deputados retiraram o limite que impedia, até 2030, que os repasses da União a Estados e municípios ultrapassassem os valores estimados no Orçamento de cada ano.</p><p>Também foi retirado um dispositivo sobre o encerramento de disputas judiciais relativas a precatórios de elevado valor.</p><p>O Congresso autorizou a retomada do financiamento empresarial de campanhas eleitorais, proibido desde 2015 por decisão do STF (Supremo Tribunal Federal). A medida não constava na proposta original do governo.</p><p>O Senado incluiu, mas condicionou as doações ao corte de 30% no fundo eleitoral e limitou a soma das contribuições empresariais ao equivalente ao montante cortado.</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/congresso-promulga-pec-fiscal-com-corte-de-emendas-e-limite-de-gastos/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Congresssistas reduziram cortes em emendas, pouparam repasses a estados e incluíram autorização para doações empresariais a campanhas"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Congresso Nacional promulgou nesta 6ª feira (11.dez.2026) a PEC (Proposta de Emenda à Constituição) 26 de 2026 , que reúne as medidas de contenção de despesas do novo pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A cerimônia foi realizada no plenário do Senado Federal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O texto estabelece mecanismos de redução de gastos públicos a partir de 2027, com cortes nas emendas parlamentares, no custeio administrativo, nos benefícios fiscais e no fundo eleitoral caso a dívida pública cresça em relação ao PIB (Produto Interno Bruto)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Durante a tramitação, o Congresso reduziu de 30% para 10% o corte nas emendas parlamentares proposto pelo governo, autorizou a retomada do financiamento empresarial de campanhas eleitorais e retirou o limite aos repasses da União a Estados e municípios ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Além da PEC, integra o pacote fiscal o PL (Projeto de Lei) 6.155 de 2026 , que reúne medidas de aumento da arrecadação federal. O projeto foi aprovado pelas duas Casas do Congresso e segue para sanção presidencial."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/senado-ajuste-fiscal-pec-9dez2026-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/congresso-promulga-emenda-do-governo-lula-com-limite-de-gastos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5dc48acef2b24bc1",
-      "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
-      "dataFonte": "2026-12-11T20:58:46.000Z",
-      "resumoFonte": "O Congresso promulgou nesta sexta-feira (11) a proposta de emenda à Constituição (PEC) que faz parte das medidas de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva. A PEC, que prevê um corte de até R$ 70 bilhões em despesas, é um dos pilares da segunda etapa do ajuste fiscal promovido pelo governo e que já contou com a participação…",
-      "imagem": "https://s2-g1.glbimg.com/2NkSkFJna_uXDHqVjQqvd9krilY=/3984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/t/XqtL8yS6asgD3w00KtlA/img20261211110124930.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z"
-    },
-    {
-      "id": "2d93df9cbeb8bf8e",
-      "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
-      "dataFonte": "2026-12-11T20:45:22.000Z",
-      "resumoFonte": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as contas públicas. A equipe econômica apresentou dois textos: uma Proposta de Emenda à Constituição (PEC), com…",
-      "imagem": "https://s2-g1.glbimg.com/jmQ81rHFzo8_rVx8JPxM0KFIeVo=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/73/38/15323873",
-      "descobertaEm": "2026-12-11T21:18:36.232Z"
-    },
-    {
-      "id": "15d7fa26f3495018",
-      "titulo": "Câmara retira limite de repasses a Estados e municípios do pacote fiscal",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal/",
-      "dataFonte": "2026-12-11T20:23:36.000Z",
-      "resumoFonte": "Deputados também excluíram trechos sobre financiamento eleitoral e pagamento de precatórios; texto segue para promulgação. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/plenario-camara-10dez2026-1200x675.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Câmara retira limite de repasses a Estados e municípios do pacote fiscal",
-        "slug": "camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal",
-        "categoria": "Política Nacional",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal.jpg",
-        "resumo": "Deputados também excluíram trechos sobre financiamento eleitoral e pagamento de precatórios; texto segue para promulgação.",
-        "conteudo": "<p>Deputados também excluíram trechos sobre financiamento eleitoral e pagamento de precatórios; texto segue para promulgação</p><h2>O contexto do cenário político</h2><p>A Câmara dos Deputados retirou nesta 6ª feira (11.dez.2026) 3 dispositivos da PEC (Proposta de Emenda à Constituição) 26 de 2026, conhecida como PEC do ajuste fiscal.</p><p>As mudanças envolvem repasses de recursos federais a Estados e municípios, financiamento de campanhas eleitorais e pagamento de precatórios.</p><p>As alterações foram feitas durante a votação dos destaques ao texto aprovado pelo Senado. A PEC foi aprovada em 2º turno por 362 votos a 121 e segue para promulgação.</p><h2>Informações e repercussões do episódio</h2><p>Por 446 votos a 10, os deputados retiraram o dispositivo que limitava os repasses do FPE (Fundo de Participação dos Estados) e do FPM (Fundo de Participação dos Municípios), além da complementação da União ao Fundeb (Fundo de Manutenção e Desenvolvimento da Educação Básica).</p><p>O texto aprovado pelo Senado estabelecia que, até 2030, essas transferências ficariam restritas aos valores previstos no Orçamento de cada ano.</p><p>A Câmara também excluiu o dispositivo que limitava o volume de doações de empresas a campanhas eleitorais.</p><p>O texto do Senado estabelecia um teto equivalente a 30% dos recursos destinados ao Fundo Especial de Financiamento de Campanha em 2026, corrigidos pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo).</p><p>Foram 212 votos pela manutenção do trecho, 174 contrários e 1 abstenção. Eram necessários pelo menos 308 votos favoráveis para manter o dispositivo.</p><p>A PEC mantém a previsão de financiamento de campanhas eleitorais por pessoas físicas e jurídicas, nos termos da lei, mas sem estabelecer um limite diretamente na Constituição.</p><p>Atualmente, a legislação eleitoral proíbe doações de empresas a campanhas. A proibição decorre de uma decisão do STF (Supremo Tribunal Federal) de 2015 e foi incorporada à legislação eleitoral.</p><p>Por 418 votos a 14, os deputados retiraram o dispositivo que previa a submissão de decisões judiciais transitadas em julgado, contra as quais não cabem mais recursos, a uma futura câmara de conciliação de precatórios.</p><p>Os precatórios são ordens de pagamento de dívidas do poder público reconhecidas definitivamente pela Justiça.</p><p>A PEC integra a 2ª etapa do pacote de ajuste fiscal apresentado pelo governo federal. Estabelece mecanismos de contenção de despesas públicas quando houver aumento da dívida pública em relação ao PIB (Produto Interno Bruto).</p><p>Nessas situações, o crescimento real das despesas ficará limitado a 1,8%, enquanto os gastos com pessoal serão corrigidos somente pela inflação.</p><p>A estimativa inicial do governo era de uma economia de aproximadamente R$ 78 bilhões por ano a partir de 2027 com o conjunto das medidas.</p><p>Este texto foi originalmente publicado pela Agência Brasil, em 11 de dezembro de 2026. O conteúdo é livre para republicação, citada a fonte, e foi adaptado para o padrão do Poder360 .</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Deputados também excluíram trechos sobre financiamento eleitoral e pagamento de precatórios; texto segue para promulgação"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Câmara dos Deputados retirou nesta 6ª feira (11.dez.2026) 3 dispositivos da PEC (Proposta de Emenda à Constituição) 26 de 2026, conhecida como PEC do ajuste fiscal. As mudanças envolvem repasses de recursos federais a Estados e municípios, financiamento de campanhas eleitorais e pagamento de precatórios."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "As alterações foram feitas durante a votação dos destaques ao texto aprovado pelo Senado. A PEC foi aprovada em 2º turno por 362 votos a 121 e segue para promulgação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Por 446 votos a 10, os deputados retiraram o dispositivo que limitava os repasses do FPE (Fundo de Participação dos Estados) e do FPM (Fundo de Participação dos Municípios), além da complementação da União ao Fundeb (Fundo de Manutenção e Desenvolvimento da Educação Básica)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O texto aprovado pelo Senado estabelecia que, até 2030, essas transferências ficariam restritas aos valores previstos no Orçamento de cada ano."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/plenario-camara-10dez2026-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "5bc3acf16b87a58a",
       "titulo": "Bitcoin cai 0,83% no dia e é negociado a US$ 46.488,84 nesta sexta-feira (11/12)",
       "categoria": "Economia",
@@ -717,126 +814,6 @@
       "resumoFonte": "O bitcoin cai 0,83% no dia e é negociado a US$ 46.488,84.",
       "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/o-bitcoin-dourado-nas-maos-do-correio.jpg?w=1000&h=630&crop=1",
       "descobertaEm": "2026-12-11T21:18:36.232Z"
-    },
-    {
-      "id": "656c7d997847eff8",
-      "titulo": "AO VIVO: XP e Patria debatem oportunidades em imóveis para 2027 após taxação de FIIs",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
-      "dataFonte": "2026-12-11T21:00:44.000Z",
-      "resumoFonte": "Rodrigo Abbud, do Patria, Bruno Gargiolli, do XP Banco de Atacado, e Felipe Teatini, da XP Asset, falam sobre FIIs, Reits, imóvel direto e ações do setor The post AO VIVO: XP e Patria debatem oportunidades em imóveis para 2027 após taxação de FIIs appeared first on InfoMoney .",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Onde-Investir-2027-%C2%B7-Thumbs-diarias-das-lives-%C2%B7-Atualizadas-1.jpg",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "AO VIVO: XP e Patria debatem oportunidades em imóveis para 2027 após taxação de FIIs",
-        "slug": "ao-vivo-xp-e-patria-debatem-oportunidades-em-imoveis-para-2027-apos-taxacao-de-fiis",
-        "categoria": "Economia",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/ao-vivo-xp-e-patria-debatem-oportunidades-em-imoveis-para-2027-apos-taxacao-de-fiis.jpg",
-        "resumo": "Rodrigo Abbud, do Patria, Bruno Gargiolli, do XP Banco de Atacado, e Felipe Teatini, da XP Asset, falam sobre FIIs, Reits, imóvel direto e ações do setor",
-        "conteudo": "<p>O Onde Investir InfoMoney 2027 chega à última noite com dois temas: onde estão as oportunidades no mercado imobiliário e quais forças devem mexer com a economia e os mercados nos próximos anos, a partir do olhar da gestão de recursos.</p><h2>Dados e contexto do setor</h2><p>A programação do evento online e gratuito começa às 18h30, no vídeo acima.</p><p>Às 18h30, Rodrigo Abbud, sócio e head de Real Estate Brasil do Patria, Bruno Gargiolli, head de Real Estate do XP Banco de Atacado, e Felipe Teatini, sócio da XP Asset, mostram onde estão as oportunidades em fundos imobiliários, Reits, imóvel direto e ações e ETFs do setor, justamente após a aprovação do Imposto de Renda da 5% sobre rendimentos auferidos por fundos na aplicação em papéis até então isentos.</p><p>Às 19h15, a noite segue com uma edição especial do Stock Pickers, podcast do InfoMoney apresentado por Lucas Collazo.</p><h2>Impactos e informações adicionais</h2><p>O convidado é André Raduan, cofundador e gestor da Genoa Capital, que analisa as forças que podem transformar a economia global e os mercados: a guerra no Oriente Médio, a inteligência artificial, o quarto mandato de Lula e os desafios fiscais do Brasil.</p><p>A conversa também passa pelos juros globais, pelos mercados emergentes e pelas oportunidades em títulos atrelados à inflação.</p><p>Raduan ainda conta como a Genoa estrutura suas estratégias e usa inteligência artificial na gestão.</p><p>Leia mais Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo</p><p>Sócio e head de Real Estate Brasil do Patria, lidera desde 2024 a estratégia de expansão imobiliária da gestora. Tem mais de 30 anos de experiência nos mercados imobiliário e de capitais. Passou pela CBRE e foi um dos fundadores da VBI Real Estate.</p><p>Head de Real Estate do XP Banco de Atacado, começou a carreira na Ágora, em 2008. No ano seguinte, foi para o Banco BBM, onde se tornou sócio.</p><p>Depois, trabalhou na área de corporate banking do Banco Brasil Plural e, em 2019, entrou no banco de investimento da XP. É engenheiro de produção pela UFRJ.</p><p>Sócio da XP Asset, faz parte da equipe de gestão do fundo imobiliário XP Malls ( XPML11 ). Começou a carreira na SDA Gestão de Recursos e também passou pela Vinci Partners e pela BRMalls. Está na XP Asset desde 2018.</p><p>Cofundador e gestor da Genoa Capital, criada em 2020 com Emerson Codogno, Mariano Steinert e Rodrigo Noel. Antes, passou 13 anos no Itaú, onde atuou na gestão dos fundos Itaú Hedge e Itaú Hedge Plus.</p><p>Também foi sócio da Nobel Asset Management, responsável por renda fixa e câmbio, e começou a carreira no Banco Modal.</p><p>É engenheiro civil pela UFRJ, mestre em Economia pelo Insper, tem pós-graduação em risco e gestão pela Yale School of Management e a certificação CFA.</p><p>O Onde Investir InfoMoney 2027 é o evento online e gratuito do InfoMoney sobre onde investir no próximo ano. De 7 a 11 de dezembro, são dez lives em cinco noites, além de uma edição especial do podcast Stock Pickers.</p><p>Economistas, estrategistas, gestores e representantes do governo discutem o cenário econômico, bolsa, renda fixa, dólar, mercado imobiliário, tributação e investimentos para alta renda.</p><p>Veja a programação completa e inscreva-se gratuitamente para acessar os materiais exclusivos.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Onde Investir InfoMoney 2027 chega à última noite com dois temas: onde estão as oportunidades no mercado imobiliário e quais forças devem mexer com a economia e os mercados nos próximos anos, a partir do olhar da gestão de recursos. A programação do evento online e gratuito começa às 18h30, no vídeo acima."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Às 18h30, Rodrigo Abbud, sócio e head de Real Estate Brasil do Patria, Bruno Gargiolli, head de Real Estate do XP Banco de Atacado, e Felipe Teatini, sócio da XP Asset, mostram onde estão as oportunidades em fundos imobiliários, Reits, imóvel direto e ações e ETFs do setor, justamente após a aprovação do Imposto de Renda da 5% sobre rendimentos auferidos por fundos na aplicação em papéis até então isentos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Às 19h15, a noite segue com uma edição especial do Stock Pickers, podcast do InfoMoney apresentado por Lucas Collazo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Leia mais Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Sócio e head de Real Estate Brasil do Patria, lidera desde 2024 a estratégia de expansão imobiliária da gestora. Tem mais de 30 anos de experiência nos mercados imobiliário e de capitais. Passou pela CBRE e foi um dos fundadores da VBI Real Estate."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Onde-Investir-2027-%C2%B7-Thumbs-diarias-das-lives-%C2%B7-Atualizadas-1.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/ao-vivo-xp-e-patria-debatem-oportunidades-em-imoveis-para-2027-apos-taxacao-de-fiis.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "d7e1fbda00efd25b",
-      "titulo": "Governo amplia exceções às regras de concessão de folgas na escala 5×2",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/",
-      "dataFonte": "2026-12-11T20:52:52.000Z",
-      "resumoFonte": "Nova portaria do Ministério do Trabalho permite que mais categorias profissionais negociem a compensação de descansos semanais durante período de transição",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/02/fachada-ministerio_mcamgo_abr_100420231818-11-e1708132642851.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Governo amplia exceções às regras de concessão de folgas na escala 5x2",
-        "slug": "governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2",
-        "categoria": "Economia",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2.jpg",
-        "resumo": "Nova portaria do Ministério do Trabalho permite que mais categorias profissionais negociem a compensação de descansos semanais durante período de transição",
-        "conteudo": "<p>O governo federal publicou nesta sexta-feira (11) uma nova portaria que amplia as possibilidades de flexibilização da concessão de folgas na escala 5x2, a cinco dias do início da transição para a nova jornada de trabalho.</p><h2>Dados e contexto do setor</h2><p>A medida permite que categorias profissionais que não estavam contempladas nas regulamentações anteriores adotem, excepcionalmente, regimes de compensação de horários e de repousos semanais durante um período de 180 dias.</p><p>A flexibilização dependerá de acordo ou convenção coletiva de trabalho e será permitida quando as condições técnicas ou operacionais da atividade inviabilizarem, temporariamente, a concessão de dois dias de descanso na mesma semana.</p><p>Na prática, trabalhadores poderão cumprir jornadas distribuídas em seis dias em determinadas semanas, desde que usufruam posteriormente das folgas acumuladas e sejam respeitados os limites constitucionais de jornada.</p><h2>Impactos e informações adicionais</h2><p>A portaria, assinada pelo ministro do Trabalho e Emprego, Luiz Marinho, foi publicada em edição extra do DOU (Diário Oficial da União) e altera outras duas normas editadas pela pasta para regulamentar o fim da escala 6x1.</p><p>Até então, a possibilidade de acumular folgas para além do mês-calendário estava restrita a cinco grupos de trabalhadores que, pelas características de suas atividades, permanecem por períodos prolongados fora de casa ou da base contratual.</p><p>Com a nova portaria, o governo abre a possibilidade de adesão temporária ao regime de compensação por outras categorias profissionais, sem delimitar os setores econômicos que poderão ser contemplados.</p><p>A medida poderá alcançar, por exemplo, trabalhadores do comércio, da hotelaria, de bares e restaurantes, da indústria e do agronegócio , desde que atendidas as condições previstas na regulamentação.</p><p>O enquadramento, no entanto, não será automático. A adoção do regime dependerá de negociação coletiva e da existência de condições técnicas ou operacionais que impeçam temporariamente a concessão das duas folgas na mesma semana.</p><p>O governo também ampliou a possibilidade de compensação de folgas para trabalhadores que permanecem em alojamentos, independentemente de estarem submetidos a regimes especiais de trabalho.</p><p>Nesses casos, a compensação será restrita a um dos dois descansos semanais e aos períodos em que o trabalhador permanecer continuamente fora de seu domicílio ou da base contratual.</p><p>Diferentemente da autorização para as demais categorias, a portaria não estabelece um prazo de encerramento para essa medida.</p><p>Os acordos ou convenções coletivas que estabelecerem os regimes de compensação deverão prever:</p><p>A flexibilização não autoriza a supressão de intervalos, pausas e descansos obrigatórios previstos na legislação trabalhista.</p><p>Em portaria publicada na semana passada, o Ministério do Trabalho já havia estabelecido regras diferenciadas para a compensação da jornada de outras sete categorias profissionais :</p><p>Para esses profissionais, a distribuição da jornada poderá ser adaptada mediante negociação coletiva, desde que respeitados os limites de trabalho e de descanso previstos na regulamentação.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo federal publicou nesta sexta-feira (11) uma nova portaria que amplia as possibilidades de flexibilização da concessão de folgas na escala 5x2, a cinco dias do início da transição para a nova jornada de trabalho."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A medida permite que categorias profissionais que não estavam contempladas nas regulamentações anteriores adotem, excepcionalmente, regimes de compensação de horários e de repousos semanais durante um período de 180 dias."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A flexibilização dependerá de acordo ou convenção coletiva de trabalho e será permitida quando as condições técnicas ou operacionais da atividade inviabilizarem, temporariamente, a concessão de dois dias de descanso na mesma semana."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Na prática, trabalhadores poderão cumprir jornadas distribuídas em seis dias em determinadas semanas, desde que usufruam posteriormente das folgas acumuladas e sejam respeitados os limites constitucionais de jornada."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A portaria, assinada pelo ministro do Trabalho e Emprego, Luiz Marinho, foi publicada em edição extra do DOU (Diário Oficial da União) e altera outras duas normas editadas pela pasta para regulamentar o fim da escala 6x1."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/02/fachada-ministerio_mcamgo_abr_100420231818-11-e1708132642851.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     },
     {
       "id": "9acfc461b4a27534",
@@ -894,66 +871,6 @@
         ],
         "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Laboratorio-Elicit-Plant-Credito-Divulgacao.jpg?w=1200&h=630&crop=1",
         "imagemX": "https://img.noticiaes.com.br/lapis/biotecnologia-agricola-entra-no-radar-de-investidores-franceses-no-brasil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "c80aa800a3463c6e",
-      "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-      "dataFonte": "2026-12-11T20:31:00.000Z",
-      "resumoFonte": "Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários. É o que mostra o Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11). Em dezembro, o indicador avançou dois…",
-      "imagem": "https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-        "slug": "confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-        "categoria": "Economia",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa.jpg",
-        "resumo": "Em dezembro, o indicador avançou dois pontos, alcançando 42,2 pontos, porém permanece abaixo do nível considerado positivo.",
-        "conteudo": "<p>Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários.</p><h2>Os números do levantamento</h2><p>É o que mostra o Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11).</p><p>Em dezembro, o indicador avançou dois pontos, alcançando 42,2 pontos. Apesar da recuperação, o resultado permanece abaixo do nível considerado positivo.</p><p>A última vez que o setor demonstrou otimismo foi em dezembro de 2024, quando o Icei chegou a 50,1 pontos. Desde então, o indicador perdeu 7,9 pontos, refletindo a percepção negativa dos empresários sobre as condições econômicas e as perspectivas para os negócios.</p><h2>Impactos e informações adicionais</h2><p>O Icei varia de zero a 100 pontos. A marca de 50 pontos funciona como referência para avaliar o sentimento do setor: resultados acima desse patamar indicam confiança, enquanto números inferiores sinalizam falta de confiança.</p><p>Na avaliação da CNI, a permanência dos juros elevados é um dos principais fatores que explicam o pessimismo da indústria. O custo do crédito dificulta o financiamento das empresas, desestimula investimentos e reduz o consumo.</p><p>O gerente de Análise Econômica da entidade, Marcelo Azevedo, também aponta outros fatores que prejudicam a confiança empresarial.</p><p>&quot;A indústria completa dois anos sem confiança porque enfrenta juros muito altos há muito tempo.</p><p>A Selic ficou em 15% por quase nove meses e, mesmo com os cortes deste ano, segue em 13,75%, o que encarece o crédito, adia investimentos e enfraquece a demanda&quot;, afirma o especialista da CNI em nota.</p><p>Azevedo ressalta que a melhora registrada em dezembro ainda não representa uma mudança consistente no cenário.</p><p>&quot;A alta de dezembro não muda o quadro geral de falta de confiança forte e disseminada. E com os cortes de juros interrompidos e um cenário externo adverso, a confiança dificilmente terá uma recuperação firme no início de 2027&quot;, completa.</p><p>O levantamento também avalia como os empresários enxergam a situação econômica do país e o desempenho de suas próprias empresas.</p><p>O Índice de Condições Atuais subiu um ponto em dezembro, passando de 37,7 para 38,7 pontos. Mesmo com a melhora, continua distante dos 50 pontos, indicando que a percepção predominante ainda é de deterioração em comparação com os últimos seis meses.</p><p>Os dois componentes do indicador apresentaram avanço:</p><p>O resultado mostra que os empresários estão menos pessimistas do que no mês anterior, mas ainda avaliam negativamente tanto o ambiente econômico nacional quanto às condições de seus próprios negócios.</p><p>O Índice de Expectativas, que mede a percepção dos empresários sobre os próximos seis meses, apresentou uma recuperação maior. O indicador avançou 2,5 pontos, passando de 41,5 para 44 pontos.</p><p>Apesar da alta, o resultado também permanece abaixo da linha de 50 pontos, o que demonstra que o pessimismo continua predominante em relação ao futuro.</p><p>O dado sobre as empresas ficou mais próximo da faixa de confiança, mas ainda não ultrapassou os 50 pontos. Já as perspectivas para a economia brasileira continuam mais negativas.</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-        "fontesAdicionais": [
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          },
-          {
-            "nome": "Ministério da Fazenda",
-            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários. É o que mostra o Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em dezembro, o indicador avançou dois pontos, alcançando 42,2 pontos. Apesar da recuperação, o resultado permanece abaixo do nível considerado positivo."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A última vez que o setor demonstrou otimismo foi em dezembro de 2024, quando o Icei chegou a 50,1 pontos. Desde então, o indicador perdeu 7,9 pontos, refletindo a percepção negativa dos empresários sobre as condições econômicas e as perspectivas para os negócios."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O Icei varia de zero a 100 pontos. A marca de 50 pontos funciona como referência para avaliar o sentimento do setor: resultados acima desse patamar indicam confiança, enquanto números inferiores sinalizam falta de confiança."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Na avaliação da CNI, a permanência dos juros elevados é um dos principais fatores que explicam o pessimismo da indústria. O custo do crédito dificulta o financiamento das empresas, desestimula investimentos e reduz o consumo."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF",
-        "imagemX": "https://img.noticiaes.com.br/lapis/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1036,7 +953,7 @@
         "data": "2026-12-11",
         "imagem": "https://img.noticiaes.com.br/lapis/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026.jpg",
         "resumo": "As ações foram intensificadas após a edição da Medida Provisória 1.394/2026 que proibiu as bets no Brasil, em setembro.",
-        "conteudo": "<p>O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11).</p><h2>Dados e contexto do setor</h2><p>As ações foram conduzidas pelo Ministério da Justiça e Segurança Pública (MJSP) e também envolveram medidas contra a movimentação financeira de operações clandestinas.</p><p>De 25 de setembro a 7 de dezembro, foram bloqueados 87.692 endereços eletrônicos e removidos 183 aplicativos . Antes desse período, as autoridades haviam retirado do ar mais de 39 mil sites e 200 aplicativos.</p><p>O combate ao mercado ilegal também alcançou instituições financeiras. Foram encaminhadas aproximadamente 1,6 mil notificações sobre operações suspeitas, além do encerramento de centenas de contas bancárias ligadas a atividades irregulares.</p><h2>Impactos e informações adicionais</h2><p>Esse modelo corresponde às apostas em que o jogador conhece previamente a proporção do prêmio que poderá receber caso acerte o resultado.</p><p>A medida estabeleceu mecanismos para interromper o funcionamento das plataformas e a circulação de dinheiro relacionado às operações. Entre as determinações estão:</p><p>A Agência Nacional de Telecomunicações (Anatel) é responsável por distribuir às empresas de telecomunicações as ordens de bloqueio dos endereços eletrônicos.</p><p>A Polícia Federal também realizou a Operação Véu de Maia, que investiga um suposto esquema de lavagem de dinheiro e evasão de divisas relacionado à exploração ilegal de apostas.</p><p>Deflagrada em julho deste ano, a investigação começou após informações encaminhadas pela Secretaria de Prêmios e Apostas do Ministério da Fazenda. Foram cumpridos nove mandados de busca e apreensão em municípios de Goiás, São Paulo e Rio Grande do Sul.</p><p>Segundo as apurações, 87 empresas são suspeitas de participar da movimentação de recursos de operadores irregulares. A Polícia Federal também investiga possíveis remessas de dinheiro ao exterior por meio de criptoativos.</p><p>Outra iniciativa foi a publicação da portaria conjunta que estabelece novas regras de transparência para anúncios digitais .</p><p>A norma determina que plataformas com mais de 1 milhão de usuários ativos mensais no Brasil mantenham repositórios públicos, gratuitos e pesquisáveis de anúncios, com informações sobre os conteúdos e seus anunciantes.</p><p>Os registros devem permanecer disponíveis por pelo menos um ano após o encerramento das campanhas publicitárias.</p><p>A regulamentação também prevê a verificação da identidade de anunciantes de produtos e serviços financeiros e da autorização para exercer suas atividades.</p><p>Meio Ambiente Homem morre após ser atingido por raio em Praia Grande, litoral de SP sex, 11/12/2026 - 17:38</p><p>Economia Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa sex, 11/12/2026 - 17:31</p>",
+        "conteudo": "<p>O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11).</p><h2>Dados e contexto do setor</h2><p>As ações foram conduzidas pelo Ministério da Justiça e Segurança Pública (MJSP) e também envolveram medidas contra a movimentação financeira de operações clandestinas.</p><p>De 25 de setembro a 7 de dezembro, foram bloqueados 87.692 endereços eletrônicos e removidos 183 aplicativos . Antes desse período, as autoridades haviam retirado do ar mais de 39 mil sites e 200 aplicativos.</p><p>O combate ao mercado ilegal também alcançou instituições financeiras. Foram encaminhadas aproximadamente 1,6 mil notificações sobre operações suspeitas, além do encerramento de centenas de contas bancárias ligadas a atividades irregulares.</p><h2>Impactos e informações adicionais</h2><p>Esse modelo corresponde às apostas em que o jogador conhece previamente a proporção do prêmio que poderá receber caso acerte o resultado.</p><p>A medida estabeleceu mecanismos para interromper o funcionamento das plataformas e a circulação de dinheiro relacionado às operações. Entre as determinações estão:</p><p>A Agência Nacional de Telecomunicações (Anatel) é responsável por distribuir às empresas de telecomunicações as ordens de bloqueio dos endereços eletrônicos.</p><p>A Polícia Federal também realizou a Operação Véu de Maia, que investiga um suposto esquema de lavagem de dinheiro e evasão de divisas relacionado à exploração ilegal de apostas.</p><p>Deflagrada em julho deste ano, a investigação começou após informações encaminhadas pela Secretaria de Prêmios e Apostas do Ministério da Fazenda. Foram cumpridos nove mandados de busca e apreensão em municípios de Goiás, São Paulo e Rio Grande do Sul.</p><p>Segundo as apurações, 87 empresas são suspeitas de participar da movimentação de recursos de operadores irregulares. A Polícia Federal também investiga possíveis remessas de dinheiro ao exterior por meio de criptoativos.</p><p>Outra iniciativa foi a publicação da portaria conjunta que estabelece novas regras de transparência para anúncios digitais .</p><p>A norma determina que plataformas com mais de 1 milhão de usuários ativos mensais no Brasil mantenham repositórios públicos, gratuitos e pesquisáveis de anúncios, com informações sobre os conteúdos e seus anunciantes.</p><p>Os registros devem permanecer disponíveis por pelo menos um ano após o encerramento das campanhas publicitárias.</p><p>A regulamentação também prevê a verificação da identidade de anunciantes de produtos e serviços financeiros e da autorização para exercer suas atividades.</p><p>Economia CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão sex, 11/12/2026 - 18:32</p><p>Economia Aneel aprova tarifa por horário para unidades com alto consumo sex, 11/12/2026 - 18:16</p>",
         "fonteNome": "Agência Brasil - Economia",
         "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026",
         "fontesAdicionais": [
@@ -1139,61 +1056,61 @@
       }
     },
     {
-      "id": "73c6b154fb4db78f",
-      "titulo": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
-      "categoria": "Tecnologia",
+      "id": "1f5228fad9d1d8e2",
+      "titulo": "SBT encerra ‘A Praça é Nossa’ após Carlos Alberto de Nóbrega decidir se aposentar",
+      "categoria": "Cultura",
       "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
-      "dataFonte": "2026-12-11T20:37:56.000Z",
-      "resumoFonte": "Imagem de Milei rindo de Lula em cúpula do Mercosul foi feita com IA g1 Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula, durante a fala do presidente brasileiro durante a reunião do Mercosul. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como são os posts? Desde 6 de dezembro, publicações no…",
-      "imagem": "https://s2-g1.glbimg.com/XrkfEUTv8G6ok_K26nUZF1w8S4U=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/G/4sXbkHT3iVMZrZg61bKw/abre-materia-fof-80-.png",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar/",
+      "dataFonte": "2026-12-11T20:52:52.000Z",
+      "resumoFonte": "Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/Carlos-Alberto-de-Nobre-e-esposa-Renata-de-Nobrega.jpg?w=1000&h=600&crop=1",
       "descobertaEm": "2026-12-11T21:18:36.232Z",
       "reportagem": {
-        "titulo": "Foto de Milei rindo de Lula em cúpula do Mercosul é feita por IA",
-        "slug": "foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia",
-        "categoria": "Tecnologia",
+        "titulo": "SBT encerra ‘A Praça é Nossa’ após Carlos Alberto de Nóbrega decidir se aposentar",
+        "slug": "sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar",
+        "categoria": "Cultura",
         "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia.jpg",
-        "resumo": "Conteúdo falso apresenta uma imagem criada por inteligência artificial como se fosse um registro da cúpula do Mercosul, realizada em 5 de dezembro, em Montevidéu. Ao contrário do que mostra a imagem, Lula e Milei não estavam lado a lado durante o encontro, mas em lados opostos da mesa.",
-        "conteudo": "<p>Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula , durante a fala do presidente brasileiro durante a reunião do Mercosul . É #FAKE .</p><h2>Dados e contexto do setor</h2><p>Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei sentado ao lado de Lula e do chanceler brasileiro Mauro Viera, durante reunião do Mercosul.</p><p>Milei aparece rindo do presidente brasileiro, enquanto ele gesticula. Veja um exemplo de legenda que acompanha a publicação: &quot;MILEI FAZ LULA PERDER A CABEÇA.</p><p>Na cúpula de chefes de Estado do Mercosul, Lula ficou muito nervoso e bateu na mesa como uma criança mimada. Quer impedir que Argentina e Uruguai sejam livres para firmarem acordos comerciais fora do Mercosul.</p><h2>Impactos e informações adicionais</h2><p>Mas isso não é verdade. A foto foi gerada por inteligência artificial. Ao Fato ou Fake , o repórter da &quot;TV Globo&quot; Ricardo Abreu, que cobriu a cúpula em Montevidéu, disse: &quot; A foto é falsa.</p><p>Javier Milei estava de frente para Lula -- não de lado. Em nenhum momento, o presidente argentino fez menção a Lula ou ao Brasil&quot;.</p><p>O Fato ou Fake também verificou fotos oficiais do encontro, publicadas pelo Mercosul em seu &quot;Flickr&quot;. No site, é possível constatar que os presidentes brasileiro e argentino estão de lados diametralmente opostos na mesa - Leia mais detalhes abaixo</p><p>Em 5 de dezembro, Javier Milei e Lula participaram da cúpula do Mercosul, em Montevidéu.</p><p>Sem citar diretamente o presidente argentino, Lula fez um discurso duro em defesa da união aduaneira do bloco e criticou as tentativas da Argentina e do Uruguai de negociar acordos comerciais individualmente.</p><p>Fora do &quot;script&quot; do discurso, Lula chegou a bater na mesa para enfatizar que os países têm mais a ganhar quando atuam juntos.</p>",
-        "fonteNome": "g1 - Política",
-        "fonteUrl": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
+        "imagem": "https://img.noticiaes.com.br/lapis/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar.jpg",
+        "resumo": "Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises",
+        "conteudo": "<p>O SBT informou nesta sexta-feira (11) que o programa “A Praça é Nossa” será encerrado . A decisão se deu depois de o apresentador Carlos Alberto de Nóbrega comunicar que iria se aposentar para priorizar os cuidados com a saúde .</p><h2>As informações principais do assunto</h2><p>“Ao longo de mais de 70 anos de carreira, o apresentador dedicou sua vida ao humor e ao entretenimento, conquistando o carinho e a admiração de milhões de brasileiros.</p><p>Sua trajetória se confunde com a própria história da televisão brasileira e deixa uma contribuição inestimável para o gênero humorístico no país”, disse o SBT em comunicado.</p><p>A emissora destacou que Carlos Alberto, por meio de “A Praça é Nossa”, deu continuidade ao legado do pai , Manoel de Nóbrega, que criou “A Praça da Alegria”.</p><h2>Contexto e informações complementares</h2><p>“Com seu talento, carisma e dedicação, transformou a atração em um dos programas mais queridos e tradicionais da televisão brasileira, atravessando gerações e levando alegria a milhões de famílias”, declarou o SBT.</p><p>Também no comunicado, o SBT afirmou ter “um carinho e gratidão imensa” pelo apresentador . Disse que a história de Carlos Alberto “enche de orgulho” e continuará a fazer “parte da memória afetiva da emissora e de seus telespectadores”.</p><p>A emissora também relatou que o programa continuará na programação com a exibição de reprises .</p><p>Em comunicado, a emissora informou que o programa continuará na programação com a exibição de reprises</p><p>‘Harry Potter’: Daniel Rigby revela que novo Tio Válter será mais assustador na série da HBO</p><p>Em entrevista à Jovem Pan, ator britânico fala sobre a construção do personagem, adianta o que os fãs podem esperar da adaptação e revela sua casa de Hogwarts</p><p>Prime Video divulga trailer de ‘Bloodaxe’, nova série dos criadores de ‘Vikings’</p><p>Harry Potter: HBO divulga trailer final da série e revela Voldemort pela primeira vez</p><p>The New York Times compra plataforma de filmes Letterboxd por US$ 330 milhões</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula , durante a fala do presidente brasileiro durante a reunião do Mercosul . É #FAKE ."
+            "resposta": "O SBT informou nesta sexta-feira (11) que o programa “A Praça é Nossa” será encerrado . A decisão se deu depois de o apresentador Carlos Alberto de Nóbrega comunicar que iria se aposentar para priorizar os cuidados com a saúde ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei sentado ao lado de Lula e do chanceler brasileiro Mauro Viera, durante reunião do Mercosul. Milei aparece rindo do presidente brasileiro, enquanto ele gesticula. Veja um exemplo de legenda que acompanha a publicação: \"MILEI FAZ LULA PERDER A CABEÇA."
+            "resposta": "“Ao longo de mais de 70 anos de carreira, o apresentador dedicou sua vida ao humor e ao entretenimento, conquistando o carinho e a admiração de milhões de brasileiros. Sua trajetória se confunde com a própria história da televisão brasileira e deixa uma contribuição inestimável para o gênero humorístico no país”, disse o SBT em comunicado."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Mas isso não é verdade. A foto foi gerada por inteligência artificial. Ao Fato ou Fake , o repórter da \"TV Globo\" Ricardo Abreu, que cobriu a cúpula em Montevidéu, disse: \" A foto é falsa. Javier Milei estava de frente para Lula -- não de lado. Em nenhum momento, o presidente argentino fez menção a Lula ou ao Brasil\"."
+            "resposta": "A emissora destacou que Carlos Alberto, por meio de “A Praça é Nossa”, deu continuidade ao legado do pai , Manoel de Nóbrega, que criou “A Praça da Alegria”."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O Fato ou Fake também verificou fotos oficiais do encontro, publicadas pelo Mercosul em seu \"Flickr\". No site, é possível constatar que os presidentes brasileiro e argentino estão de lados diametralmente opostos na mesa - Leia mais detalhes abaixo"
+            "resposta": "Também no comunicado, o SBT afirmou ter “um carinho e gratidão imensa” pelo apresentador . Disse que a história de Carlos Alberto “enche de orgulho” e continuará a fazer “parte da memória afetiva da emissora e de seus telespectadores”."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em 5 de dezembro, Javier Milei e Lula participaram da cúpula do Mercosul, em Montevidéu. Sem citar diretamente o presidente argentino, Lula fez um discurso duro em defesa da união aduaneira do bloco e criticou as tentativas da Argentina e do Uruguai de negociar acordos comerciais individualmente."
+            "resposta": "A emissora também relatou que o programa continuará na programação com a exibição de reprises ."
           }
         ],
-        "imagemOriginal": "https://s2-g1.glbimg.com/XrkfEUTv8G6ok_K26nUZF1w8S4U=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/G/4sXbkHT3iVMZrZg61bKw/abre-materia-fof-80-.png",
-        "imagemX": "https://img.noticiaes.com.br/lapis/foto-de-milei-rindo-de-lula-em-cupula-do-mercosul-e-feita-por-ia.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/Carlos-Alberto-de-Nobre-e-esposa-Renata-de-Nobrega.jpg?w=1000&h=600&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/sbt-encerra-a-praca-e-nossa-apos-carlos-alberto-de-nobrega-decidir-se-aposentar.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1259,26 +1176,26 @@
       }
     },
     {
-      "id": "b109675505e59c77",
-      "titulo": "Café de La Musique Vila Velha: Justiça suspende shows",
+      "id": "eca066a6b52283e3",
+      "titulo": "Lula diz que subestimou Flávio no 1° tuno",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/cafe-de-la-musique-vila-velha-shows/",
-      "dataFonte": "2026-12-11T20:54:56.000Z",
-      "resumoFonte": "Café de La Musique Vila Velha tem shows e eventos com som amplificado suspensos pela Justiça após ação do Ministério Público do Espírito Santo (MPES).",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/cafe-de-la-musique-og.jpg",
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/lula-diz-que-subestimou-flavio-no-1-tuno/",
+      "dataFonte": "2026-12-11T20:46:24.000Z",
+      "resumoFonte": "O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) . \"Fui um pouco soberbo\", admitiu Lula. \"Eu não acreditava no cidadão que disputou a eleição comigo. Não…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/kassio-nunes-marques-e-lula-tse-falas-sobre-flavio-bolsonaro.jpg.webp",
       "descobertaEm": "2026-12-11T21:18:36.232Z",
       "reportagem": {
-        "titulo": "Café de La Musique Vila Velha: Justiça suspende shows",
-        "slug": "cafe-de-la-musique-vila-velha-justica-suspende-shows",
+        "titulo": "Lula diz que subestimou Flávio no 1° tuno",
+        "slug": "lula-diz-que-subestimou-flavio-no-1-tuno",
         "categoria": "Justiça",
         "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/cafe-de-la-musique-vila-velha-justica-suspende-shows.jpg",
-        "resumo": "Café de La Musique Vila Velha tem shows e eventos com som amplificado suspensos pela Justiça após ação do Ministério Público do Espírito Santo (MPES).",
-        "conteudo": "<p>A Justiça determinou a suspensão imediata dos shows e eventos com som amplificado realizados pelo Café de La Musique Vila Velha , localizado na orla de Itaparica , em Vila Velha .</p><h2>O contexto da decisão judicial</h2><p>A decisão, assinada na quarta-feira (10) , atende parcialmente a um pedido do Ministério Público do Espírito Santo (MPES) e atinge as apresentações anunciadas para os dias 11, 18, 19 e 31 de dezembro, incluindo a festa de Réveillon.</p><p>Entre os shows marcados para esses dias e que pode ser afetado pela decisão está o da cantora Ludmilla, cuja apresentação está marcada para o próximo dia 19.</p><p>A determinação estabelece que a casa de eventos interrompa qualquer apresentação musical que utilize sonorização eletrônica, música ao vivo, som mecânico ou instrumentos de percussão amplificados.</p><h2>Detalhes e consequências do caso</h2><p>A suspensão deverá ser mantida até que o estabelecimento obtenha uma nova licença ambiental e comprove a implantação de isolamento acústico eficiente, com aprovação da Secretaria Municipal de Meio Ambiente (Seamma) .</p><p>Na decisão, o juiz Marcos Antônio Barbosa de Souza , da 2ª Vara da Fazenda Pública Estadual, Municipal, Registros Públicos, Meio Ambiente e Execuções Fiscais de Vila Velha, considerou que o estabelecimento não possui licença ambiental válida nem tratamento acústico adequado para impedir que o som alcance os imóveis vizinhos.</p><p>O magistrado também destacou que a realização dos eventos anunciados poderia provocar prejuízos imediatos ao sossego, à saúde e ao bem-estar dos moradores da região.</p><p>A ação civil pública foi ajuizada pelo MPES após a instauração de um inquérito civil para apurar denúncias de poluição sonora relacionadas às atividades da casa de shows, inaugurada em julho de 2024 .</p><p>Segundo o Ministério Público, moradores do Jockey de Itaparica e de bairros vizinhos relatam problemas com o barulho desde o início das atividades do estabelecimento.</p><p>Entre as reclamações estão som em volume elevado até a madrugada, vibração nas residências e dificuldades para dormir.</p><p>A Prefeitura de Vila Velha recebeu mais de 30 reclamações formais sobre a situação, além de um abaixo-assinado com mais de 200 assinaturas .</p><p>De acordo com os documentos apresentados pelo MPES, a licença ambiental concedida ao estabelecimento em julho de 2024 estabelecia condicionantes, entre elas a implantação de isolamento acústico e a limitação do horário dos eventos até a meia-noite.</p><p>Entretanto, relatórios de fiscalização da Secretaria Municipal de Meio Ambiente apontaram que o tratamento acústico não foi implementado. O estabelecimento também foi autuado e interditado pelo município.</p><p>A licença ambiental de regularização, que tinha validade de 730 dias a partir de 11 de julho de 2024 , foi suspensa administrativamente em julho de 2026 e expirou em 10 de julho do mesmo ano , sem que houvesse pedido regular de renovação dentro do prazo.</p><p>A decisão também considera o histórico de disputas judiciais envolvendo o funcionamento da casa de shows.</p><p>Em outro processo, um mandado de segurança permitiu excepcionalmente a realização de eventos que já estavam programados até 22 de agosto deste ano . Posteriormente, a Justiça negou pedidos de ampliação dessa autorização para datas posteriores.</p><p>De acordo com o MPES, mesmo sem licença ambiental válida e sem autorização judicial para continuar promovendo os eventos, o estabelecimento seguiu divulgando apresentações e comercializando ingressos para dezembro.</p><p>Além de suspender os eventos, a Justiça determinou que a empresa Entreter Produções e Eventos Ltda. , responsável pela casa de shows, interrompa imediatamente a divulgação e a venda de ingressos para as apresentações atingidas pela decisão.</p><p>A organizadora deverá publicar, no prazo de 24 horas, um comunicado de cancelamento em seus canais oficiais e redes sociais.</p><p>Também deverá informar aos consumidores que compraram ingressos sobre a possibilidade de solicitar a rescisão do contrato e o reembolso integral, com atualização monetária, dos valores pagos.</p>",
-        "fonteNome": "Tribuna Online - Capa",
-        "fonteUrl": "https://tribunaonline.com.br/cotidiano/cafe-de-la-musique-vila-velha-shows/",
+        "imagem": "https://img.noticiaes.com.br/lapis/lula-diz-que-subestimou-flavio-no-1-tuno.jpg",
+        "resumo": "Na parte inicial da disputa pela Presidência da República, petista ficou quase 2 pontos porcentuais atrás do senador",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva reconheceu, em 10 de dezembro de 2026, que subestimou a força eleitoral do senador Flávio Bolsonaro durante a diplomação no Tribunal Superior Eleitoral (TSE).</p><h2>O contexto da decisão judicial</h2><p>Lula admitiu sua &quot;soberba&quot; ao não acreditar que Flávio poderia ser um adversário forte, especialmente após terminar o primeiro turno com 45,16% dos votos, quase dois pontos atrás de Flávio, que obteve 47,03%.</p><p>O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) .</p><p>“Fui um pouco soberbo”, admitiu Lula. “Eu não acreditava no cidadão que disputou a eleição comigo. Não acreditava, porque ele não tem tamanho para ser presidente da República. Eu não levei a sério, porque eu achava que a eleição estava garantida.”</p><h2>Detalhes e consequências do caso</h2><p>A diplomação é o evento que serve, em termos institucionais, para a Justiça Eleitoral confirmar a reeleição de Lula na Presidência da República. O vice Geraldo Alckmin também recebeu o diploma de êxito eleitoral nesta quinta-feira.</p><p>No mesmo evento, o petista citou a primeira-dama Janja da Silva e se colocou como o responsável por sair atrás de Flávio no primeiro turno. “Falei para a Janja: eu não vou culpar ninguém”, observou.</p><p>“O único culpado sou eu. Não tem culpa de ninguém, eu sou o culpado e vou mudar essa história. E aconteceu o fenômeno.”</p><p>Mesmo com a máquina pública na mão, Lula terminou o primeiro turno da disputa presidencial deste ano quase 2 pontos porcentuais atrás de Flávio. Enquanto o senador obteve 47,03% dos votos válidos, o petista ficou com 45,16%.</p><p>No segundo turno, contudo, o cenário se inverteu. De acordo com o TSE, Lula conquistou a reeleição ao alcançar 51,79% dos votos válidos. Flávio, por sua vez, registrou 48,21%.</p><p>Foi a primeira vez que um candidato a presidente conseguiu virar o jogo do primeiro para o segundo turno. Dessa forma, Lula exercerá o quarto mandato à frente do Palácio do Planalto .</p>",
+        "fonteNome": "Revista Oeste - Feed",
+        "fonteUrl": "https://revistaoeste.com/politica/lula-diz-que-subestimou-flavio-no-1-tuno/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -1293,27 +1210,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A Justiça determinou a suspensão imediata dos shows e eventos com som amplificado realizados pelo Café de La Musique Vila Velha , localizado na orla de Itaparica , em Vila Velha ."
+            "resposta": "O presidente Luiz Inácio Lula da Silva reconheceu, em 10 de dezembro de 2026, que subestimou a força eleitoral do senador Flávio Bolsonaro durante a diplomação no Tribunal Superior Eleitoral (TSE)."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Entre os shows marcados para esses dias e que pode ser afetado pela decisão está o da cantora Ludmilla, cuja apresentação está marcada para o próximo dia 19."
+            "resposta": "O presidente Luiz Inácio Lula da Silva afirmou que subestimou a força eleitoral do senador Flávio Bolsonaro (PL-RJ). A declaração do petista se deu nesta quinta-feira, 10, durante o ato de diplomação no Tribunal Superior Eleitoral (TSE) ."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A determinação estabelece que a casa de eventos interrompa qualquer apresentação musical que utilize sonorização eletrônica, música ao vivo, som mecânico ou instrumentos de percussão amplificados."
+            "resposta": "“Fui um pouco soberbo”, admitiu Lula. “Eu não acreditava no cidadão que disputou a eleição comigo. Não acreditava, porque ele não tem tamanho para ser presidente da República. Eu não levei a sério, porque eu achava que a eleição estava garantida.”"
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Na decisão, o juiz Marcos Antônio Barbosa de Souza , da 2ª Vara da Fazenda Pública Estadual, Municipal, Registros Públicos, Meio Ambiente e Execuções Fiscais de Vila Velha, considerou que o estabelecimento não possui licença ambiental válida nem tratamento acústico adequado para impedir que o som alcance os imóveis vizinhos."
+            "resposta": "A diplomação é o evento que serve, em termos institucionais, para a Justiça Eleitoral confirmar a reeleição de Lula na Presidência da República. O vice Geraldo Alckmin também recebeu o diploma de êxito eleitoral nesta quinta-feira."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O magistrado também destacou que a realização dos eventos anunciados poderia provocar prejuízos imediatos ao sossego, à saúde e ao bem-estar dos moradores da região."
+            "resposta": "No mesmo evento, o petista citou a primeira-dama Janja da Silva e se colocou como o responsável por sair atrás de Flávio no primeiro turno. “Falei para a Janja: eu não vou culpar ninguém”, observou. “O único culpado sou eu. Não tem culpa de ninguém, eu sou o culpado e vou mudar essa história. E aconteceu o fenômeno.”"
           }
         ],
-        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/cafe-de-la-musique-og.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/cafe-de-la-musique-vila-velha-justica-suspende-shows.jpg",
+        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/kassio-nunes-marques-e-lula-tse-falas-sobre-flavio-bolsonaro.jpg.webp",
+        "imagemX": "https://img.noticiaes.com.br/lapis/lula-diz-que-subestimou-flavio-no-1-tuno.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1523,66 +1440,6 @@
       "descobertaEm": "2026-12-11T21:18:36.232Z"
     },
     {
-      "id": "d80c2539e7489f78",
-      "titulo": "Mendonça nega irregularidades e vê tentativa de intimidação em pedido de apuração",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/mendonca-nega-irregularidades-e-ve-tentativa-de-intimidacao-em-pedido-de-apuracao/",
-      "dataFonte": "2026-12-11T20:46:57.000Z",
-      "resumoFonte": "(Carlos Moura/SCO/STF) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/04/52441529977_f3565b5d7d_o.webp?fit=1170%2C700&quality=70&strip=all\" />Polícia Federal e Procuradoria-Geral da República defenderam investigação sobre relações entre parlamentar investigado por suposto tráfico de influência e o Instituto Iter, que foi…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/04/52441529977_f3565b5d7d_o.webp",
-      "descobertaEm": "2026-12-11T21:18:36.232Z",
-      "reportagem": {
-        "titulo": "Mendonça nega irregularidades e vê tentativa de intimidação em pedido de apuração",
-        "slug": "mendonca-nega-irregularidades-e-ve-tentativa-de-intimidacao-em-pedido-de-apuracao",
-        "categoria": "Justiça",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/mendonca-nega-irregularidades-e-ve-tentativa-de-intimidacao-em-pedido-de-apuracao.jpg",
-        "resumo": "Polícia Federal e Procuradoria-Geral da República defenderam investigação sobre relações entre parlamentar investigado por suposto tráfico de influência e o Instituto Iter, que foi fundado pelo relator do caso Master",
-        "conteudo": "<p>O ministro André Mendonça, do Supremo Tribunal Federal, classificou como “mais uma tentativa de intimidação” o pedido de apuração sobre as relações entre o deputado Cezinha de Madureira, investigado por suposto tráfico de influência, e o Instituto Iter, que foi fundado pelo relator da Operação Compliance Zero.</p><h2>O contexto da decisão judicial</h2><p>Em nota pública divulgada após o caso ter sido enviado à presidência do STF, Mendonça diz ter certeza da “correção e seriedade de tudo o que foi feito” no instituto.</p><p>O ministro diz que nunca recebeu valores a título de lucros e dividendos do instituto e lembrou que deixou a sociedade no segundo semestre desse ano.</p><p>Pedido foi encaminhado ao presidente do STF, Edson Fachin</p><h2>Detalhes e consequências do caso</h2><p>O ministro afirmou que “boa parte” de sua carreira “foi construída na luta contra a corrupção” e afirmou que “insurgir-se contra poderosos implica arriscar a própria vida e a própria imagem”. Também disse não ter “preocupação” com sua conduta.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>O posicionamento é divulgado após o ministro Flávio Dino, relator de uma investigação sobre suposto tráfico de influência envolvendo o deputado Cezinha de Madureira, enviar a Fachin o pedido de investigação sobre a relação entre o parlamentar e o Instituto Iter, do qual Mendonça era sócio.</p><p>Citando trecho da lei da Magistratura que trata de “indícios de crimes” contra integrantes do Judiciário, Dino encaminhou o caso a Fachin por “dizer respeito a integrante” do STF.</p><p>Foram encaminhados a Fachin relatórios elaborados pela Polícia Federal sobre as relações entre o Iter com os principais alvos do inquérito, Cezinha e sua mulher, assim como o parecer em que o procurador-geral da República, Paulo Gonet, considerou ser importante que o Instituto também fosse objeto de investigação.</p><p>Mendonça deixou a sociedade do instituto, do qual foi fundador, em setembro de 2026.</p><p>A saída foi anunciada em meio a divulgação sobre um encontro entre o ministro e o ex-banqueiro Daniel Vorcaro na sede do Instituto, em São Paulo. O encontro foi intermediado justamente por Cezinha de Madureira.</p><p>Proposta foi feita pelo decano da Corte, ministro Gilmar Mendes</p><p>Segundo os investigadores, o deputado buscou influência junto a ministros de tribunais superiores para tentar obter decisões favoráveis em processos de interesse das advogadas Valéria Rodrigues Linhares e Mariângela Fialek, conhecida como Tuca, ex-assessora do deputado Arthur Lira (PP-AL) apontada como responsável por operar o Orçamento Secreto.</p><p>As suspeitas foram identificadas a partir de mensagens extraídas do celular de Fialek.</p><p>Nesse contexto, a PGR apontou a necessidade de apurar a relação entre Cezinha e o instituto.</p><p>O órgão apontou que, durante as investigações, foi identificado um documento que abria a possibilidade de o parlamentar comprar ações correspondentes a 4% do capital social da entidade.</p><p>Segundo o parecer, o ajuste ocorreu em abril de 2025, um mês depois do encontro entre Vorcaro e Mendonça na sede do Iter.</p><p>Em nota, o Instituto afirmou não ter sido notificado sobre a manifestação da Procuradoria-Geral da República.</p><p>“O Iter reafirma a integridade de todos os seus atos e contratos, firmados nos termos da lei e disponíveis aos órgãos de controle, e prestará os esclarecimentos que vierem a ser solicitados”, frisou a entidade.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/mendonca-nega-irregularidades-e-ve-tentativa-de-intimidacao-em-pedido-de-apuracao/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro André Mendonça, do Supremo Tribunal Federal, classificou como “mais uma tentativa de intimidação” o pedido de apuração sobre as relações entre o deputado Cezinha de Madureira, investigado por suposto tráfico de influência, e o Instituto Iter, que foi fundado pelo relator da Operação Compliance Zero."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em nota pública divulgada após o caso ter sido enviado à presidência do STF, Mendonça diz ter certeza da “correção e seriedade de tudo o que foi feito” no instituto. O ministro diz que nunca recebeu valores a título de lucros e dividendos do instituto e lembrou que deixou a sociedade no segundo semestre desse ano."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Pedido foi encaminhado ao presidente do STF, Edson Fachin"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O ministro afirmou que “boa parte” de sua carreira “foi construída na luta contra a corrupção” e afirmou que “insurgir-se contra poderosos implica arriscar a própria vida e a própria imagem”. Também disse não ter “preocupação” com sua conduta."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/04/52441529977_f3565b5d7d_o.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/mendonca-nega-irregularidades-e-ve-tentativa-de-intimidacao-em-pedido-de-apuracao.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "1ecade9f63adf82f",
       "titulo": "Mendonça fala em ‘tentativa de intimidação’ após Dino encaminhar pedido de investigação a Fachin",
       "categoria": "Justiça",
@@ -1641,83 +1498,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "77e19b64b48c937b",
-      "titulo": "Alckmin cobra Congresso por votação de MP que proíbe bets",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-ibets-i/",
-      "dataFonte": "2026-12-11T20:02:03.000Z",
-      "resumoFonte": "O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil. “Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/Alckmin-Dirceu-1.webp",
-      "descobertaEm": "2026-12-11T20:19:22.726Z",
-      "reportagem": {
-        "titulo": "Alckmin cobra Congresso por votação de MP que proíbe bets",
-        "slug": "alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets",
-        "categoria": "Política Nacional",
-        "data": "2026-12-11",
-        "imagem": "https://img.noticiaes.com.br/lapis/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets.jpg",
-        "resumo": "Texto foi prorrogado por 60 dias e precisa passar pelo Legislativo para continuar em vigor",
-        "conteudo": "<p>• O vice-presidente Geraldo Alckmin solicitou ao Congresso Nacional, nesta quinta-feira,10, a votação da medida provisória que proíbe as casas de apostas on-line no Brasil. • Durante a 8ª reunião do Conselhão em Brasília, ele destacou que a proibição pode aumentar o consumo em setores como o de alimentos, já que o dinheiro que iria para as apostas está sendo direcionado para outros serviços. • A MP 1.394/2026, editada pelo presidente Luiz Inácio Lula da Silva em 25 de setembro, já está em vigor, mas ainda depende da aprovação do Congresso.</p><h2>O contexto do cenário político</h2><p>O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil.</p><p>“Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as comissões, aprovar a medida provisória e encerrar.”</p><p>Alckimin fez a declaração durante a oitava reunião plenária do Conselho de Desenvolvimento Econômico Social Sustentável , o Conselhão, em Brasília.</p><h2>Informações e repercussões do episódio</h2><p>Alckmin também relacionou a proibição das apostas esportivas on-line ao crescimento do consumo das famílias brasileiras.</p><p>Segundo o vice-presidente, o dinheiro que antes seguia para as bets passou a movimentar outros setores da economia, especialmente o de alimentos. Alckmin afirmou que o consumo nos supermercados cresceu quase 7% desde a entrada em vigor da medida.</p><p>Ele também argumentou que as casas de apostas não geram empregos para o país. Na avaliação dele, a interrupção das atividades do setor pode direcionar os recursos das famílias para o consumo de produtos e serviços.</p><p>A MP n° 1.394/2026, editada pelo presidente Luiz Inácio Lula da Silva, em 25 de setembro, já está em vigor, mas ainda depende da aprovação da Câmara dos Deputados e do Senado para se transformar em lei.</p><p>O Congresso prorrogou a validade da medida por mais 60 dias em novembro. Com isso, o prazo para análise termina em março de 2027.</p><p>O texto também estabelece regras para a devolução dos valores mantidos pelos apostadores nas contas das empresas. A proposta ainda revoga a legislação que regulamentava o funcionamento das bets no território nacional.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-ibets-i/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "• O vice-presidente Geraldo Alckmin solicitou ao Congresso Nacional, nesta quinta-feira,10, a votação da medida provisória que proíbe as casas de apostas on-line no Brasil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O vice-presidente da República, Geraldo Alckmin, cobrou nesta quinta-feira, 10, que o Congresso Nacional avance na votação da medida provisória (MP) que proíbe o funcionamento das casas de apostas on-line, conhecidas como bets , no Brasil."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Precisamos votar a medida provisória”, afirmou o vice-presidente. “Vamos fazer um esforço para instalar as comissões, aprovar a medida provisória e encerrar.”"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Alckimin fez a declaração durante a oitava reunião plenária do Conselho de Desenvolvimento Econômico Social Sustentável , o Conselhão, em Brasília."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Alckmin também relacionou a proibição das apostas esportivas on-line ao crescimento do consumo das famílias brasileiras."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/Alckmin-Dirceu-1.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/alckmin-cobra-congresso-por-votacao-de-mp-que-proibe-bets.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-11T21:26:48.557Z",
+  "reapuradoEm": "2026-12-11T21:49:36.142Z",
   "diagnosticoReapuracao": {
-    "produzidas": 26,
+    "produzidas": 22,
     "jaProntas": 0,
-    "incompletas": 7,
+    "incompletas": 11,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 26,
+    "geradas": 22,
     "reaproveitadas": 0,
-    "puladas": 7,
+    "puladas": 11,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 26,
+    "r2": 22,
     "locais": 0
   },
-  "lapisEm": "2026-12-11T21:28:55.231Z"
+  "lapisEm": "2026-12-11T21:51:13.546Z"
 }
