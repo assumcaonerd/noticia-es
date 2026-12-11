@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T03:18:31.157Z",
+  "atualizadoEm": "2026-12-11T04:18:25.244Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 61,
+  "novasPautas": 60,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,9 +142,11 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": false,
-      "erro": "https://ipbvit.org.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,9 +200,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 5,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -288,7 +292,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 10,
+      "encontrados": 7,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -321,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 17,
+      "encontrados": 12,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -374,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-11T03:20:44.179Z",
+    "atualizadoEm": "2026-12-11T04:20:43.180Z",
     "novas": 5,
     "fontes": [
       {
@@ -435,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-11T03:20:45.447Z",
+    "atualizadoEm": "2026-12-11T04:20:44.880Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-11T03:20:46.150Z",
+    "atualizadoEm": "2026-12-11T04:20:45.772Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-11T03:20:56.704Z",
+    "atualizadoEm": "2026-12-11T04:20:56.352Z",
     "novas": 0,
     "fontes": [
       {
