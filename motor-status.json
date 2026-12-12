@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-12T20:18:36.768Z",
+  "atualizadoEm": "2026-12-12T20:50:41.999Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 66,
+  "novasPautas": 63,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -254,13 +254,17 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": false,
-      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
+      "fallback": false
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -319,7 +323,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 10,
+      "encontrados": 9,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -372,8 +376,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-12T20:21:52.725Z",
-    "novas": 3,
+    "atualizadoEm": "2026-12-12T20:53:32.132Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -433,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-12T20:21:54.115Z",
+    "atualizadoEm": "2026-12-12T20:53:34.331Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-12T20:21:55.003Z",
+    "atualizadoEm": "2026-12-12T20:53:35.419Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-12T20:22:05.578Z",
+    "atualizadoEm": "2026-12-12T20:53:45.980Z",
     "novas": 0,
     "fontes": [
       {
