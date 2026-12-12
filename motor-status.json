@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-12T04:18:19.968Z",
+  "atualizadoEm": "2026-12-12T04:23:15.358Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 53,
+  "novasPautas": 55,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -214,9 +214,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -376,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-12T04:21:47.554Z",
-    "novas": 5,
+    "atualizadoEm": "2026-12-12T04:25:17.347Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -437,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-12T04:21:50.001Z",
+    "atualizadoEm": "2026-12-12T04:25:18.661Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-12T04:21:51.064Z",
+    "atualizadoEm": "2026-12-12T04:25:19.527Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-12T04:22:01.616Z",
+    "atualizadoEm": "2026-12-12T04:25:30.103Z",
     "novas": 0,
     "fontes": [
       {
