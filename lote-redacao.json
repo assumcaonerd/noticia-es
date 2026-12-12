@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T18:49:34.983Z",
+  "geradoEm": "2026-12-12T19:49:34.555Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
@@ -7,49 +7,289 @@
     "bloqueadasEditoriais": 1,
     "semImagem": 0,
     "duplicadasBasicas": 1,
-    "duplicadasSemanticas": 1,
-    "foraCategorias": 41
+    "duplicadasSemanticas": 0,
+    "foraCategorias": 42
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "f8d621211e963ffa": 1797101374983,
-    "6e73cd9af3f6b44f": 1797101374983,
-    "109b234e942560a3": 1797101374983,
-    "eccf57ac8186b1e3": 1797101374983,
-    "b2d28bb378e7cb1b": 1797101374983,
-    "d5270daa8564d6eb": 1797101374983,
-    "38e9fbcfe8b20354": 1797101374983,
-    "b6c185237f377223": 1797101374983,
-    "47339cb51f54a486": 1797101374983,
-    "9abb06bb66884d00": 1797101374983,
-    "a351b6161e5c9458": 1797101374983,
-    "5e59071b4320751e": 1797101374983,
-    "cb867c069dd71eab": 1797101374983,
-    "9a7cb4b2118bf333": 1797101374983,
-    "e672cd2a6b454d5e": 1797101374983,
-    "df95a4174e669614": 1797097740636,
-    "f87dbcfed87ad93f": 1797101374983,
-    "828b400b4514c432": 1797101374983,
-    "bb20a48dfd220028": 1797101374983,
-    "9d073503f4d0dbf0": 1797101374983,
-    "618f6a70e9729041": 1797101374983,
-    "e89ef556cfdd5098": 1797101374983,
-    "e82df226724f17d9": 1797101374983,
-    "96d397f44a3f088c": 1797101374983,
-    "006b59bc7c2ab31f": 1797101374983,
-    "f2d5709d447d28f1": 1797101374983,
-    "9ee689a6c6191132": 1797101374983,
-    "49cd1faa1b0d2bdd": 1797097740636,
-    "96e11afbf4ac2d25": 1797097740636,
-    "6b1c4482e33a58f2": 1797101374983,
-    "dd014012454ec6ce": 1797101374983,
-    "dfe1eab13e645e29": 1797101374983,
-    "1cda4f0700f684c9": 1797101374983,
-    "8ac15ba9fae2ac22": 1797101374983,
-    "065a507a751894d2": 1797101374983,
-    "f9ddcbb86a35ce57": 1797101374983
+    "f8d621211e963ffa": 1797104974555,
+    "6e73cd9af3f6b44f": 1797104974555,
+    "eccf57ac8186b1e3": 1797101382227,
+    "cb867c069dd71eab": 1797104974555,
+    "9a7cb4b2118bf333": 1797104974555,
+    "e672cd2a6b454d5e": 1797104974555,
+    "df95a4174e669614": 1797104974555,
+    "f87dbcfed87ad93f": 1797104974555,
+    "828b400b4514c432": 1797104974555,
+    "bb20a48dfd220028": 1797104974555,
+    "9d073503f4d0dbf0": 1797104974555,
+    "618f6a70e9729041": 1797104974555,
+    "e89ef556cfdd5098": 1797104974555,
+    "e82df226724f17d9": 1797104974555,
+    "96d397f44a3f088c": 1797104974555,
+    "006b59bc7c2ab31f": 1797104974555,
+    "f2d5709d447d28f1": 1797101382227,
+    "9ee689a6c6191132": 1797101382227,
+    "49cd1faa1b0d2bdd": 1797104974555,
+    "96e11afbf4ac2d25": 1797104974555,
+    "6b1c4482e33a58f2": 1797104974555,
+    "dd014012454ec6ce": 1797104974555,
+    "dfe1eab13e645e29": 1797104974555,
+    "1cda4f0700f684c9": 1797104974555,
+    "065a507a751894d2": 1797104974555,
+    "f9ddcbb86a35ce57": 1797104974555,
+    "a47fa03838a353a0": 1797104974555,
+    "5262cdb81b7be90f": 1797104974555,
+    "362343c82a3e5ee6": 1797104974555,
+    "241eb7ca199ab1a6": 1797104974555,
+    "9b8d20d544c903b4": 1797104974555,
+    "f09631ba0dd882c8": 1797104974555,
+    "e51366ad9ad2aab2": 1797104974555,
+    "5e48d9712e8770ec": 1797104974555,
+    "9651fab83c55772b": 1797104974555,
+    "0246fd89c127cdac": 1797104974555
   },
   "candidatas": [
+    {
+      "id": "a47fa03838a353a0",
+      "titulo": "Trump sanciona projeto de financiamento para evitar “shutdown” do governo",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo/",
+      "dataFonte": "2026-12-12T19:02:45.000Z",
+      "resumoFonte": "Proposta foi aprovada no último dia possível no Senado, após a Câmara já ter dado aval; orçamento está garantido até março de 2027",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/DONALD-TRUMP-5-e1797102156430.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
+      "reportagem": {
+        "titulo": "Trump sanciona projeto de financiamento para evitar \"shutdown\" do governo",
+        "slug": "trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo",
+        "categoria": "Política Nacional",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo.jpg",
+        "resumo": "Proposta foi aprovada no último dia possível no Senado, após a Câmara já ter dado aval; orçamento está garantido até março de 2027",
+        "conteudo": "<p>O presidente dos Estados Unidos, Donald Trump, sancionou neste sábado (12) um projeto para financiar o governo federal até março, informou ele a repórteres do lado de fora da Casa Branca.</p><h2>O contexto do cenário político</h2><p>A medida, aprovada pelo Senado na noite de sexta-feira (11) e pela Câmara no início desta semana, evita uma paralisação do governo, algo que seria um cenário politicamente desgastante antes das festas de fim de ano.</p><p>Por outro lado, prepara o terreno para um novo embate sobre o financiamento daqui a poucos meses, já sob a nova legislatura, na qual os democratas controlarão ambas as Casas do Congresso.</p><p>No fim das contas, os senadores aprovaram a extensão de curto prazo do financiamento após fracassarem as tentativas de um acordo bipartidário mais amplo.</p><h2>Informações e repercussões do episódio</h2><p>Os republicanos no Senado defendiam um pacote mais abrangente, que incluísse outras prioridades de aprovação obrigatória, como a lei anual de política de defesa, a renovação de uma importante autorização de vigilância, uma legislação sobre recursos hídricos e um projeto de lei agrícola de cinco anos, além de um possível financiamento suplementar para o Pentágono.</p><p>No entanto, as negociações travaram devido à insistência dos democratas de que qualquer verba adicional para a defesa deveria excluir recursos destinados a operações ofensivas contra o Irã.</p><p>Por fim, o Senado acabou adotando um texto muito mais restrito, proposto pela Câmara dos Representantes , deixando as demais prioridades sob o risco de não serem aprovadas antes do fim do ano.</p><p>O líder da maioria no Senado americano, John Thune, argumentou na quinta-feira (10) que, sem prioridades legislativas atreladas ao financiamento do governo, os democratas deixam de ter qualquer incentivo para cooperar com os republicanos antes que estes assumam o controle da maioria.</p><p>“Em janeiro, eles assumem o comando, mas nós gostaríamos de realizar o trabalho; muitas dessas questões vêm sendo negociadas há bastante tempo, de forma bipartidária&quot;, pontuou.</p><p>A votação final ocorreu poucas horas antes do prazo em que o financiamento governamental chegaria ao fim.</p><p>Um último obstáculo foi a exigência do senador republicano Rick Scott por uma votação separada de um projeto de lei que tornaria permanente o horário de verão.</p><p>A Câmara dos Representantes aprovou a proposta no início deste ano com apoio bipartidário, e Trump já havia defendido anteriormente que o Senado também a aprovasse.</p><p>No entanto, na tarde de sexta-feira, o presidente publicou na rede social Truth Social que, embora ainda apoie a iniciativa de Scott, o dia em que se encerrava o prazo para o financiamento do governo não era o momento adequado para forçar essa discussão.</p><p>“Sou fortemente a favor — assim como quase todas as pessoas — de ter mais luz à tarde, em vez de pela manhã... Tanto democratas quanto republicanos querem que isso aconteça; há um apoio imenso”, escreveu ele, logo no início de sua longa publicação.</p><p>Mas ele acrescentou: “Com tudo isso dito e, por mais que eu gostasse de ver este projeto de lei seguir sua aprovação esmagadora pelo Congresso, não queremos fazer nada para impedir o Senado de desviar o foco de manter o governo aberto”.</p><p>Scott, então, desistiu de sua exigência, pelo menos por enquanto. Um porta-voz do senador disse em comunicado que ele concordou em suspender seu controle, mas disse a Trump e Thune “que ele não vai parar de lutar e espera uma votação de seu projeto de lei antes do final do ano”.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente dos Estados Unidos, Donald Trump, sancionou neste sábado (12) um projeto para financiar o governo federal até março, informou ele a repórteres do lado de fora da Casa Branca."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A medida, aprovada pelo Senado na noite de sexta-feira (11) e pela Câmara no início desta semana, evita uma paralisação do governo, algo que seria um cenário politicamente desgastante antes das festas de fim de ano."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Por outro lado, prepara o terreno para um novo embate sobre o financiamento daqui a poucos meses, já sob a nova legislatura, na qual os democratas controlarão ambas as Casas do Congresso."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "No fim das contas, os senadores aprovaram a extensão de curto prazo do financiamento após fracassarem as tentativas de um acordo bipartidário mais amplo."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Os republicanos no Senado defendiam um pacote mais abrangente, que incluísse outras prioridades de aprovação obrigatória, como a lei anual de política de defesa, a renovação de uma importante autorização de vigilância, uma legislação sobre recursos hídricos e um projeto de lei agrícola de cinco anos, além de um possível financiamento suplementar para o Pentágono."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/DONALD-TRUMP-5-e1797102156430.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5262cdb81b7be90f",
+      "titulo": "Quais são os maiores desafios para o Lula 4? Especialista responde",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde/",
+      "dataFonte": "2026-12-12T19:11:32.000Z",
+      "resumoFonte": "Em entrevista ao CNN Agora, Márcia Cavallari, líder de pesquisas do Ipsos-Ipec, aponta segurança pública, inflação e controle de gastos como principais problemas para o novo governo",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBA182-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
+      "reportagem": {
+        "titulo": "Quais são os maiores desafios para o Lula 4? Especialista responde",
+        "slug": "quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde",
+        "categoria": "Economia",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde.jpg",
+        "resumo": "Em entrevista ao CNN Agora, Márcia Cavallari, líder de pesquisas do Ipsos-Ipec, aponta segurança pública, inflação e controle de gastos como principais problemas para o novo governo",
+        "conteudo": "<p>Pesquisa divulgada pelo Ipsos/Ipec nesta sexta-feira (11) indica que Lula encerra o terceiro mandato com avaliação positiva, mas enfrenta desafios significativos nas áreas de segurança pública, inflação e controle de gastos para o quarto mandato, que começa em 5 de janeiro.</p><h2>Os números do levantamento</h2><p>Em entrevista ao CNN Agora, Márcia Cavallari, líder de pesquisas do Ipsos/Ipec, analisou os principais pontos levantados pelos levantamentos e as expectativas da população para o novo período de governo.</p><p>De acordo com a especialista, a segurança pública e a criminalidade ocupam, há mais de um ano, o topo das preocupações da população brasileira .</p><p>A pesquisadora destacou que, apesar de ser uma área de responsabilidade compartilhada entre governo federal, estadual e municipal, há uma expectativa de que o governo federal assuma um papel mais protagonista .</p><h2>Como interpretar os resultados</h2><p>&quot;O que a gente vê nas pesquisas é que as pessoas não estão vendo mudanças e melhoras significativas&quot;, afirmou.</p><p>Para ela, o grande desafio do governo será articular uma atuação conjunta com governadores e governos estaduais e municipais, de forma que a população perceba avanços concretos .</p><p>Outro ponto crítico identificado pelas pesquisas é a percepção negativa em relação ao controle de gastos e à inflação . Segundo a pesquisa divulgada nesta semana , 47% da população avalia essas áreas como ruins ou péssimas .</p><p>A pesquisadora explicou que, mesmo com indicadores oficiais de inflação e desemprego relativamente controlados ao longo do ano, a percepção do cidadão no cotidiano é diferente.</p><p>&quot;A pessoa vai no supermercado com a mesma quantidade de dinheiro que foi na semana passada e compra menos coisas&quot; , exemplificou.</p><p>Márcia apontou ainda que a preocupação com gastos cresceu, pois o tema está no centro das discussões públicas. &quot;As pessoas estão entendendo também que se não houver o controle de gastos, a situação econômica pode ficar pior&quot;, disse.</p><p>Segundo Márcia Cavallari, a pesquisa realizada em dezembro, pouco mais de um mês após a reeleição, mostra que, pela primeira vez, a avaliação positiva do governo supera a negativa .</p><p>&quot;Ele acaba com um saldo positivo, tanto na avaliação do governo como um todo, como também a maneira como ele administra o país&quot;, afirmou. No entanto, o indicador de confiança ainda apresenta divisão na opinião pública .</p><p>Apesar da melhora geral, a pesquisadora ressaltou que, nas avaliações por áreas estratégicas , como saúde, educação, segurança, economia, inflação e desemprego, o governo apresenta estabilidade na avaliação , mas sem avanços suficientes para transformar todas essas áreas em pontos positivos.</p><p>Entre as áreas estratégicas, a educação se destacou como a mais bem avaliada durante o terceiro mandato . Márcia explicou que a área oscilou ao longo dos anos, mas na maioria das vezes teve avaliação positiva ou empatada.</p><p>A pesquisadora disse haver uma expectativa de que a área continue sendo bem avaliada no quarto mandato, independentemente de quem assuma o ministério.</p><p>&quot;Há uma expectativa, sim, que o novo ministro, seja ele quem for, continue trazendo impactos positivos na área da educação &quot;, concluiu Márcia.</p><p>Quais os maiores desafios para o quarto mandato de Lula? | CNN AGORA</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Pesquisa divulgada pelo Ipsos/Ipec nesta sexta-feira (11) indica que Lula encerra o terceiro mandato com avaliação positiva, mas enfrenta desafios significativos nas áreas de segurança pública, inflação e controle de gastos para o quarto mandato, que começa em 5 de janeiro."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em entrevista ao CNN Agora, Márcia Cavallari, líder de pesquisas do Ipsos/Ipec, analisou os principais pontos levantados pelos levantamentos e as expectativas da população para o novo período de governo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "De acordo com a especialista, a segurança pública e a criminalidade ocupam, há mais de um ano, o topo das preocupações da população brasileira ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A pesquisadora destacou que, apesar de ser uma área de responsabilidade compartilhada entre governo federal, estadual e municipal, há uma expectativa de que o governo federal assuma um papel mais protagonista ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"O que a gente vê nas pesquisas é que as pessoas não estão vendo mudanças e melhoras significativas\", afirmou. Para ela, o grande desafio do governo será articular uma atuação conjunta com governadores e governos estaduais e municipais, de forma que a população perceba avanços concretos ."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBA182-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "362343c82a3e5ee6",
+      "titulo": "Com vitória na Câmara de BH, esquerda provoca Nikolas: \"Perdeu, chupetinha\"",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/minas-gerais/com-vitoria-na-camara-de-bh-esquerda-provoca-nikolas-perdeu-chupetinha",
+      "dataFonte": "2026-12-12T19:12:09.000Z",
+      "resumoFonte": "Mesmo com o apoio de Nikolas, Wanderley Porto (PRD) foi derrotado por Diego Sanches (Republicanos), que recebeu votos de políticos do PL",
+      "imagem": "https://i.metroimg.com/-ntRMcPoyVuOwPXOIeEBiM5_Ph4rTPHJFWhBOCl8eP4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-12-at-14-40-03-1.jpeg",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
+      "reportagem": {
+        "titulo": "Com vitória na Câmara de BH, esquerda provoca Nikolas: \"Perdeu, chupetinha\"",
+        "slug": "com-vitoria-na-camara-de-bh-esquerda-provoca-nikolas-perdeu-chupetinha",
+        "categoria": "Cidades",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/com-vitoria-na-camara-de-bh-esquerda-provoca-nikolas-perdeu-chupetinha.jpg",
+        "resumo": "Mesmo com o apoio de Nikolas, Wanderley Porto (PRD) foi derrotado por Diego Sanches (Republicanos), que recebeu votos de políticos do PL",
+        "conteudo": "<p>Belo Horizonte – Os vereadores de Belo Horizonte filiados a partidos de esquerda celebraram o resultado da eleição para a presidência da Câmara Municipal, na manhã deste sábado (12/12), com provocações ao deputado federal Nikolas Ferreira (PL-MG) .</p><h2>Dados e informações dos municípios</h2><p>O vereador Diego Sanches (Solidariedade), rival do candidato indicado por Nikolas, foi eleito.</p><p>Enquanto presidente do diretório municipal do PL, Nikolas trabalhou para que Wanderley Porto (PRD) fosse eleito para comandar a Casa, inclusive, ameaçando de expulsão os correligionários que não seguissem a orientação da legenda, como ocorreu com Cláudio do Mundo Novo (PL) e Marilda Portela (PL) .</p><h2>Contexto e diferenças locais</h2><p>“Quem perdeu essa eleição na Câmara Municipal foi a extrema-direita, foi Nikolas Ferreira, e quem venceu foi a frente ampla democrática que sustenta o governo Lula e sustenta a democracia e a justiça neste Brasil.</p><p>Perdeu, chupetinha”, afirmou o vereador Bruno Pedralva (PT) durante sua fala após o resultado.</p><p>Eleição na Câmara: o vereador Diego Sanches (Solidariedade) foi eleito presidente da Câmara Municipal de Belo Horizonte com 25 votos, superando Wanderley Porto (PRD), que obteve 16; Cenário político: o deputado federal Nikolas Ferreira (PL-MG) apoiou a candidatura de Wanderley Porto e ameaçou expulsar correligionários que não seguissem a orientação do partido; Repercussão: após o pleito ocorrido em 12 de dezembro, vereadores de esquerda celebraram o resultado com críticas a Nikolas Ferreira.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/minas-gerais/com-vitoria-na-camara-de-bh-esquerda-provoca-nikolas-perdeu-chupetinha",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Belo Horizonte – Os vereadores de Belo Horizonte filiados a partidos de esquerda celebraram o resultado da eleição para a presidência da Câmara Municipal, na manhã deste sábado (12/12), com provocações ao deputado federal Nikolas Ferreira (PL-MG) . O vereador Diego Sanches (Solidariedade), rival do candidato indicado por Nikolas, foi eleito."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Enquanto presidente do diretório municipal do PL, Nikolas trabalhou para que Wanderley Porto (PRD) fosse eleito para comandar a Casa, inclusive, ameaçando de expulsão os correligionários que não seguissem a orientação da legenda, como ocorreu com Cláudio do Mundo Novo (PL) e Marilda Portela (PL) ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Quem perdeu essa eleição na Câmara Municipal foi a extrema-direita, foi Nikolas Ferreira, e quem venceu foi a frente ampla democrática que sustenta o governo Lula e sustenta a democracia e a justiça neste Brasil. Perdeu, chupetinha”, afirmou o vereador Bruno Pedralva (PT) durante sua fala após o resultado."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Eleição na Câmara: o vereador Diego Sanches (Solidariedade) foi eleito presidente da Câmara Municipal de Belo Horizonte com 25 votos, superando Wanderley Porto (PRD), que obteve 16; Cenário político: o deputado federal Nikolas Ferreira (PL-MG) apoiou a candidatura de Wanderley Porto e ameaçou expulsar correligionários que não seguissem a orientação do partido; Repercussão: após o pleito ocorrido em 12 de dezembro, vereadores de esquerda celebraram o resultado com críticas a Nikolas Ferreira."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Eleição na Câmara: o vereador Diego Sanches (Solidariedade) foi eleito presidente da Câmara Municipal de Belo Horizonte com 25 votos, superando Wanderley Porto (PRD), que obteve 16; Cenário político: o deputado federal Nikolas Ferreira (PL-MG) apoiou a candidatura de Wanderley Porto e ameaçou expulsar correligionários que não seguissem a orientação do partido; Repercussão: após o pleito ocorrido em 12 de dezembro, vereadores de esquerda celebraram o resultado com críticas a Nikolas Ferreira."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/-ntRMcPoyVuOwPXOIeEBiM5_Ph4rTPHJFWhBOCl8eP4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-12-at-14-40-03-1.jpeg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/com-vitoria-na-camara-de-bh-esquerda-provoca-nikolas-perdeu-chupetinha.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "241eb7ca199ab1a6",
+      "titulo": "AGU defende no STF regras da escala 5×2 e da jornada de 42 horas",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas/",
+      "dataFonte": "2026-12-12T19:01:41.000Z",
+      "resumoFonte": "As novas regras foram questionadas em duas Ações Diretas de Inconstitucionalidade (ADIs), uma apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (Confenen) e outra pela Confederação Nacional da Indústria (CNI)",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/predio-advocacia-geral-da-uniao-agu-wesley-macallister-ascom-agu.jpg?w=1170&h=630&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
+      "reportagem": {
+        "titulo": "AGU defende no STF regras da escala 5×2 e da jornada de 42 horas",
+        "slug": "agu-defende-no-stf-regras-da-escala-5-2-e-da-jornada-de-42-horas",
+        "categoria": "Justiça",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/agu-defende-no-stf-regras-da-escala-5-2-e-da-jornada-de-42-horas.jpg",
+        "resumo": "As novas regras foram questionadas em duas Ações Diretas de Inconstitucionalidade (ADIs), uma apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (Confenen) e outra pela Confederação Nacional da Indústria (CNI)",
+        "conteudo": "<p>A Advocacia-Geral da União (AGU) defendeu, em manifestações encaminhadas ao Supremo Tribunal Federal (STF), a manutenção das regras que reduziram a jornada de trabalho e ampliaram para dois dias o descanso semanal remunerado.</p><h2>O contexto da decisão judicial</h2><p>As novas regras foram questionadas em duas Ações Diretas de Inconstitucionalidade (ADIs), uma apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (Confenen) e outra pela Confederação Nacional da Indústria (CNI).</p><p>Os processos estão sob relatoria do ministro Flávio Dino. A CNI alegou que o Poder Executivo invadiu as competências do Congresso Nacional ao definir as regras da nova jornada.</p><p>A entidade contesta a aplicação das novas disposições aos trabalhadores avulsos, as regras para turnos ininterruptos de revezamento e a jornada no regime 12×36.</p><h2>Detalhes e consequências do caso</h2><p>Também questiona os critérios definidos para o cálculo do salário-hora. Já a Confenen defendeu a suspensão das novas regras até que houvesse segurança jurídica sobre a neutralidade salarial e a garantia de que os dois dias de descanso não implicariam novas parcelas remuneratórias.</p><p>A entidade também pediu um período de transição específico para os estabelecimentos de ensino.</p><p>Entre outros pontos, a AGU defendeu que o Poder Executivo tem competência para regulamentar a aplicação das novas regras e que elas podem alcançar os trabalhadores avulsos, desde que respeitadas as particularidades dessa modalidade de trabalho.</p><p>Também argumentou que um eventual período de transição específico para o setor de ensino dependeria de aprovação de lei Retomada do julgamento da escala 5×2 O presidente do STF, Edson Fachin, pautou para a próxima segunda-feira, 14, o julgamento sobre a implementação da escala de trabalho 5×2.</p><p>A análise será realizada no plenário virtual até as 23h59 da terça-feira, 15. Já há quatro votos para confirmar a liminar do ministro Flávio Dino, que buscou facilitar a adaptação das empresas às novas regras e flexibilizou o usufruto das duas folgas semanais.</p><p>A decisão também manteve o início da escala 5×2 e da jornada máxima de trabalho de 42h para o dia 16 de dezembro. Os ministros Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia acompanharam o relator.</p><p>As novas regras foram questionadas em duas Ações Diretas de Inconstitucionalidade (ADIs), uma apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (Confenen) e outra pela Confederação Nacional da Indústria (CNI)</p><p>CNI apoia pedido de Gonet para adiar mudanças na jornada de trabalho</p><p>Nesta sexta-feira (11), o procurador-geral da República, Paulo Gonet, defendeu que o Supremo Tribunal Federal (STF) adie a primeira etapa da redução da jornada de trabalho, prevista para 16 de dezembro</p><p>Após acerto com Kassab, Lula fecha com Bulhões para a SRI e avança nas negociações com o Centrão</p><p>Lula se diz contra adiar escala 5x2: &#39;Não tem necessidade&#39;</p><p>Lula adia anúncio de ministros e diz que terminará de montar governo após viagem aos EUA</p><p>Janja anuncia Zeca Pagodinho, Xamã, Fafá de Belém e outros artistas na posse de Lula; confira</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A Advocacia-Geral da União (AGU) defendeu, em manifestações encaminhadas ao Supremo Tribunal Federal (STF), a manutenção das regras que reduziram a jornada de trabalho e ampliaram para dois dias o descanso semanal remunerado."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "As novas regras foram questionadas em duas Ações Diretas de Inconstitucionalidade (ADIs), uma apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (Confenen) e outra pela Confederação Nacional da Indústria (CNI)"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "CNI apoia pedido de Gonet para adiar mudanças na jornada de trabalho"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Nesta sexta-feira (11), o procurador-geral da República, Paulo Gonet, defendeu que o Supremo Tribunal Federal (STF) adie a primeira etapa da redução da jornada de trabalho, prevista para 16 de dezembro"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Após acerto com Kassab, Lula fecha com Bulhões para a SRI e avança nas negociações com o Centrão"
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/predio-advocacia-geral-da-uniao-agu-wesley-macallister-ascom-agu.jpg?w=1170&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/agu-defende-no-stf-regras-da-escala-5-2-e-da-jornada-de-42-horas.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
     {
       "id": "6b1c4482e33a58f2",
       "titulo": "Irmãos investigados por assassinato em São Mateus são presos em Cariacica",
@@ -60,18 +300,6 @@
       "dataFonte": "2026-12-12T17:56:20.000Z",
       "resumoFonte": "Segundo a polícia, os dois tinham sete mandados de prisão em aberto por homicídios e planejavam retornar ao Norte do ES para atacar rivais",
       "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797096434433_copia_de_novo_template_para_fotos_2026_12_12t142704.jpg",
-      "descobertaEm": "2026-12-12T18:18:35.407Z"
-    },
-    {
-      "id": "dd014012454ec6ce",
-      "titulo": "Federação de partidos do centrão busca espaço no governo Lula em troca de apoio",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml",
-      "dataFonte": "2026-12-12T18:00:00.000Z",
-      "resumoFonte": "Por enquanto esquecida pelo presidente Luiz Inácio Lula da Silva, a federação formada por Avante, PRD e Solidariedade está propensa a apoiar o governo no Congresso Nacional . Leia mais (12/12/2026 - 15h00)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/12/17970737326b1d2b44b3ecb_1797073732_3x2_rt.jpg",
       "descobertaEm": "2026-12-12T18:18:35.407Z"
     },
     {
@@ -135,6 +363,18 @@
       }
     },
     {
+      "id": "618f6a70e9729041",
+      "titulo": "“Gangue do Mounjaro”: mulheres trans fazem motorista refém após assalto",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/distrito-federal/na-mira/gangue-do-mounjaro-mulheres-trans-fazem-motorista-refem-apos-assalto",
+      "dataFonte": "2026-12-12T17:00:34.000Z",
+      "resumoFonte": "O caso ocorreu no Rio de Janeiro. À polícia, o motorista de aplicativo disse que foi rendido após as mulheres trans assaltarem uma farmácia",
+      "imagem": "https://i.metroimg.com/YvTl_WJ5l95aXvuyDpaT1ETEzlT65-X5NEA_hcAtvNc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mulheres-trans-sao-presas-apos-motorista-de-app-ser-feito-refem.jpg",
+      "descobertaEm": "2026-12-12T17:18:47.954Z"
+    },
+    {
       "id": "1cda4f0700f684c9",
       "titulo": "Liverpool empata com Leeds na Premier League e chega a 3 jogos sem vitória",
       "categoria": "Esporte",
@@ -195,86 +435,146 @@
       }
     },
     {
-      "id": "8ac15ba9fae2ac22",
-      "titulo": "Promotores dos EUA pedem prisão perpétua para Mangione pelo assassinato de CEO",
-      "categoria": "Justiça",
+      "id": "9b8d20d544c903b4",
+      "titulo": "No Congresso passa boi, passa boiada",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/promotores-dos-eua-pedem-prisao-perpetua-para-mangione-pelo-assassinato-de-ceo/",
-      "dataFonte": "2026-12-12T17:25:00.000Z",
-      "resumoFonte": "(Foto: Steven Hirsch / Via Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-12T165802Z_1_LYNXMPEMBB0FN_RTROPTP_4_UNITEDHEALTH-CEO-MANGIONE-1.jpg?fit=1100%2C700&quality=70&strip=all\" />Mangione se declarou culpado no tribunal federal de Manhattan por perseguição e confessou o homicídio ocorrido em 2024 The…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-12T165802Z_1_LYNXMPEMBB0FN_RTROPTP_4_UNITEDHEALTH-CEO-MANGIONE-1.jpg",
-      "descobertaEm": "2026-12-12T18:18:35.407Z",
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-congresso-passa-boi-passa-boiada.shtml",
+      "dataFonte": "2026-12-12T19:00:00.000Z",
+      "resumoFonte": "Enquanto posa de responsável aprovando de pronto as propostas do governo de melhoria nas contas públicas, o Congresso toca a sua boiada de causas próprias. Leia mais (12/12/2026 - 16h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2025/05/21/1747864687682e4c6f0d89e_1747864687_3x2_rt.jpg",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
       "reportagem": {
-        "titulo": "Promotores dos EUA pedem prisão perpétua para Mangione pelo assassinato de CEO",
-        "slug": "promotores-dos-eua-pedem-prisao-perpetua-para-mangione-pelo-assassinato-de-ceo",
-        "categoria": "Justiça",
+        "titulo": "Opinião - Dora Kramer: No Congresso passa boi, passa boiada",
+        "slug": "opiniao-dora-kramer-no-congresso-passa-boi-passa-boiada",
+        "categoria": "Política Nacional",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/promotores-dos-eua-pedem-prisao-perpetua-para-mangione-pelo-assassinato-de-ceo.jpg",
-        "resumo": "Mangione se declarou culpado no tribunal federal de Manhattan por perseguição e confessou o homicídio ocorrido em 2024",
-        "conteudo": "<p>NOVA YORK, 12 Dez (Reuters) – ⁠Promotores federais dos EUA pediram a um juiz ⁠neste sábado que condenasse Luigi Mangione à prisão perpétua por ‌perseguição e por ter matado a tiros o presidente-executivo da UnitedHealthcare, Brian Thompson, em uma calçada de Manhattan, um crime que descreveram como ‌semelhante ao terrorismo.</p><h2>O contexto da decisão judicial</h2><p>Mangione se declarou culpado no tribunal federal de Manhattan por perseguição e confessou o homicídio ocorrido em 2024, um crime audacioso que foi condenado por autoridades públicas, mas que se tornou emblemático da frustração dos norte-americanos com as práticas do setor de seguros de saúde.</p><p>Empresa americanas não dispõem de capital paciente para esperar uma nova produção começar a fornecer aos clientes e a base doméstica de fundições e de máquinas praticamente despareceu</p><p>Ele enfrentará ⁠um ‌julgamento em fevereiro no tribunal estadual por acusações separadas de homicídio, ⁠porte ilegal de armas e falsificação, que um juiz se recusou a arquivar na quinta-feira.</p><h2>Detalhes e consequências do caso</h2><p>Promotores do Ministério Público Federal de Manhattan afirmaram em um documento judicial apresentado neste sábado que a prisão perpétua era a única sentença suficiente para punir o crime brutal ​de Mangione e dissuadir futuros atos de violência, inclusive por parte de seus seguidores.</p><p>“O réu cometeu um ato hediondo de violência para ​defender um ponto político. Seu crime se assemelha mais a um crime de terrorismo do que aos outros tipos de homicídios julgados neste tribunal”, afirmaram os promotores.</p><p>Os advogados de Mangione solicitaram uma pena de no máximo 25 anos de prisão em um documento apresentado ao ‌tribunal na semana passada.</p><p>Em uma carta anexada ​ao documento, Mangione pediu desculpas à família de Thompson e disse que seus apoiadores estavam errados ao comemorar suas ações.</p><p>A juíza federal Margaret Garnett deve proferir a sentença de ⁠Mangione em 18 de ​dezembro.</p><p>Anteriormente, ela ​rejeitou as acusações de homicídio e porte ilegal de armas contra ele com base em questões ⁠técnicas jurídicas, eliminando a possibilidade de ​que ele enfrentasse a pena de morte.</p><p>Imagens chocantes do assassinato de Thompson e uma caçada ao suspeito que durou cinco dias transformaram o caso em destaque ​na mídia e em sensação nas redes sociais. Mangione foi preso na Pensilvânia.</p><p>Durante sua declaração de culpa em 14 ​de agosto, Mangione leu ⁠uma breve declaração dizendo que usou uma impressora 3D para fabricar parte de uma arma e ⁠viajou para Nova York em 2024 com a intenção de matar Thompson enquanto ele estava lá para uma conferência de investidores da UnitedHealth Group, empresa controladora da seguradora.</p><p>Mangione disse que passou por dificuldades com sua seguradora após fraturar a coluna, sem dar detalhes.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mundo/promotores-dos-eua-pedem-prisao-perpetua-para-mangione-pelo-assassinato-de-ceo/",
+        "imagem": "https://img.noticiaes.com.br/lapis/opiniao-dora-kramer-no-congresso-passa-boi-passa-boiada.jpg",
+        "resumo": "A pretexto de sinalizar virtude fiscal, o Executivo fecha os olhos à agenda clientelista do Legislativo",
+        "conteudo": "<p>Enquanto posa de responsável aprovando de pronto as propostas do governo de melhoria nas contas públicas, o Congresso toca a sua boiada de causas próprias.</p><h2>O contexto do cenário político</h2><p>Nessa manada se inscrevem o desajuste em prol dos políticos na PEC do ajuste fiscal e dois projetos aprovados na Câmara há alguns anos e que, devido à repercussão negativa, estavam na prateleira no aguardo de melhor oportunidade para voltar à cena.</p><p>A chance se apresentou agora, neste final de legislatura usada pelo Palácio do Planalto para sinalizar virtude fiscal e o Legislativo aproveitar para retomar, com sentido de falsa urgência, assuntos até então postos em sossego na gaveta da agenda clientelista.</p><p>Um dos projetos libera as agências reguladoras e as empresas estatais para a acomodação de interesses políticos em cabides de emprego; o outro dificulta que esses interessados nas conveniências da política sejam alcançados por restrições a movimentações bancárias , mesmo quando envolvam suspeitos de malfeitorias tais como fraudes e indícios de lavagem de dinheiro.</p><h2>Detalhes e consequências do caso</h2><p>Essa parceria entre Executivo e Legislativo faz parte de um consórcio no qual se integra parte do Judiciário, na figura do Supremo Tribunal Federal, empenhada em não deixar prosperar investigações sobre ligações de ministros com os esquemas de Daniel Vorcado no Banco Master.</p><p>De um lado, os congressistas fazem o que quer o Planalto, de outro o Palácio fecha os olhos às aberrações que o beneficiam.</p><p>Numa dimensão paralela, a aliança malsã com ala do STF aposta que tudo volte aos cânticos da antiga musa por obra do esquecimento ou de manobras para a anulação de provas. Já vimos o filme.</p><p>Mas é justamente na reprise que reside a chance de se mudar o desfecho. Os projetos de retrocessos legais esbarraram na rejeição de organizações representativas da sociedade e tiveram suas votações adiadas.</p><p>O acordo de impunidade no âmbito das investigações do Master ficou escancarado e pode afundar no tribunal da opinião pública.</p><p>Enquanto posa de responsável aprovando de pronto as propostas do governo de melhoria nas contas públicas, o Congresso toca a sua boiada de causas próprias.</p><p>Nessa manada se inscrevem o desajuste em prol dos políticos na PEC do ajuste fiscal e dois projetos aprovados na Câmara há alguns anos e que, devido à repercussão negativa, estavam na prateleira no aguardo de melhor oportunidade para voltar à cena.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-congresso-passa-boi-passa-boiada.shtml",
         "fontesAdicionais": [
           {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "NOVA YORK, 12 Dez (Reuters) – ⁠Promotores federais dos EUA pediram a um juiz ⁠neste sábado que condenasse Luigi Mangione à prisão perpétua por ‌perseguição e por ter matado a tiros o presidente-executivo da UnitedHealthcare, Brian Thompson, em uma calçada de Manhattan, um crime que descreveram como ‌semelhante ao terrorismo."
+            "resposta": "Enquanto posa de responsável aprovando de pronto as propostas do governo de melhoria nas contas públicas, o Congresso toca a sua boiada de causas próprias."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Mangione se declarou culpado no tribunal federal de Manhattan por perseguição e confessou o homicídio ocorrido em 2024, um crime audacioso que foi condenado por autoridades públicas, mas que se tornou emblemático da frustração dos norte-americanos com as práticas do setor de seguros de saúde."
+            "resposta": "Nessa manada se inscrevem o desajuste em prol dos políticos na PEC do ajuste fiscal e dois projetos aprovados na Câmara há alguns anos e que, devido à repercussão negativa, estavam na prateleira no aguardo de melhor oportunidade para voltar à cena."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Empresa americanas não dispõem de capital paciente para esperar uma nova produção começar a fornecer aos clientes e a base doméstica de fundições e de máquinas praticamente despareceu"
+            "resposta": "A chance se apresentou agora, neste final de legislatura usada pelo Palácio do Planalto para sinalizar virtude fiscal e o Legislativo aproveitar para retomar, com sentido de falsa urgência, assuntos até então postos em sossego na gaveta da agenda clientelista."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Ele enfrentará ⁠um ‌julgamento em fevereiro no tribunal estadual por acusações separadas de homicídio, ⁠porte ilegal de armas e falsificação, que um juiz se recusou a arquivar na quinta-feira."
+            "resposta": "Um dos projetos libera as agências reguladoras e as empresas estatais para a acomodação de interesses políticos em cabides de emprego; o outro dificulta que esses interessados nas conveniências da política sejam alcançados por restrições a movimentações bancárias , mesmo quando envolvam suspeitos de malfeitorias tais como fraudes e indícios de lavagem de dinheiro."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Promotores do Ministério Público Federal de Manhattan afirmaram em um documento judicial apresentado neste sábado que a prisão perpétua era a única sentença suficiente para punir o crime brutal ​de Mangione e dissuadir futuros atos de violência, inclusive por parte de seus seguidores."
+            "resposta": "Essa parceria entre Executivo e Legislativo faz parte de um consórcio no qual se integra parte do Judiciário, na figura do Supremo Tribunal Federal, empenhada em não deixar prosperar investigações sobre ligações de ministros com os esquemas de Daniel Vorcado no Banco Master."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-12T165802Z_1_LYNXMPEMBB0FN_RTROPTP_4_UNITEDHEALTH-CEO-MANGIONE-1.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/promotores-dos-eua-pedem-prisao-perpetua-para-mangione-pelo-assassinato-de-ceo.jpg",
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2025/05/21/1747864687682e4c6f0d89e_1747864687_3x2_rt.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/opiniao-dora-kramer-no-congresso-passa-boi-passa-boiada.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "cb867c069dd71eab",
-      "titulo": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
+      "id": "f09631ba0dd882c8",
+      "titulo": "Após acerto com Kassab, Lula fecha com Bulhões para a SRI e avança nas negociações com o Centrão",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/",
+      "dataFonte": "2026-12-12T18:39:20.000Z",
+      "resumoFonte": "MDB também emplacará o senador Marcelo Castro (PI) na liderança do governo no Congresso Nacional; presidente já definiu oito ministros de MDB, PSD, União Brasil e PP",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/07/55391403604_dd6d76b512_k.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
+      "reportagem": {
+        "titulo": "Após acerto com Kassab, Lula fecha com Bulhões para a SRI e avança nas negociações com o Centrão",
+        "slug": "apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-ce",
+        "categoria": "Política Nacional",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-ce.jpg",
+        "resumo": "MDB também emplacará o senador Marcelo Castro (PI) na liderança do governo no Congresso Nacional; presidente já definiu oito ministros de MDB, PSD, União Brasil e PP",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) acertou a ida do deputado federal Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais (SRI) de seu quarto mandato, apurou a Jovem Pan .</p><h2>O contexto do cenário político</h2><p>Com a definição do líder do MDB na Câmara dos Deputados e os acertos anteriores com o presidente nacional do PSD, Gilberto Kassab, Lula já tem oito nomes de partidos do Centrão definidos para integrar o primeiro escalão do próximo governo.</p><p>O MDB também emplacará o senador Marcelo Castro (MDB-PI) na liderança do governo no Congresso Nacional.</p><p>Com isso, a legenda terá dois postos centrais na articulação política do Palácio do Planalto com o Legislativo, além dos ministérios dos Transportes e das Comunicações, que serão comandados, respectivamente, por Renan Filho (MDB-AL) e Jader Filho (MDB-PA).</p><h2>Informações e repercussões do episódio</h2><p>A escolha de Bulhões para a SRI, pasta responsável pela interlocução do Executivo com o Congresso e pelas negociações com parlamentares, consolida o avanço das tratativas de Lula com partidos que não estiveram formalmente ao seu lado na disputa presidencial deste ano.</p><p>Conforme revelou a Jovem Pan nas primeiras semanas após as eleições, PSD, MDB e União Brasil largaram na frente nas negociações por espaços no quarto governo de Lula . O PT também trabalha para ampliar a participação de outras legendas do Centrão na base governista.</p><p>Durante uma transmissão ao vivo neste sábado (12), Lula deu detalhes sobre a estratégia adotada nas negociações.</p><p>O presidente afirmou que tem conversado diretamente com os dirigentes partidários e que condicionará a participação das legendas no governo ao compromisso de suas bancadas com a aprovação de pautas prioritárias do Executivo.</p><p>“Eu não quero fazer aliança deputado por deputado, senador. Eu quero conversar com o presidente do partido. O partido tem 40 deputados, o partido vai entregar 40 votos para as coisas importantes que nós precisamos.</p><p>Então pode participar, se não vai entregar não participa”, declarou Lula.</p><p>O petista também afirmou que parte das negociações já foi concluída. “Já conversei com vários partidos políticos, vários. Alguns já tá certo, outros ainda preciso discutir alguns nomes. E também vou começar a discutir no PT”, disse.</p><p>Lula adiou o anúncio de novos ministros previsto para este sábado e afirmou que concluirá a montagem da Esplanada após retornar de uma viagem aos Estados Unidos, para onde embarca neste domingo (13).</p><p>A aproximação com Gilberto Kassab é um dos principais movimentos de Lula na construção de sua nova base parlamentar. Conforme antecipou a Jovem Pan em 2 de dezembro, o presidente convidou o dirigente nacional do PSD para comandar o Ministério das Cidades .</p><p>Kassab passou boa parte do terceiro mandato de Lula articulando alternativas ao governo federal. Após as eleições, entretanto, passou a sinalizar publicamente a possibilidade de uma aproximação com o petista.</p><p>Em entrevista ao programa Direto ao Ponto, da Jovem Pan News, em novembro, Kassab condicionou a participação do PSD no próximo governo à condução da política econômica, defendeu o equilíbrio das contas públicas e uma aproximação do presidente com os partidos de centro.</p><p>As negociações avançaram após a escolha do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda e envolveram conversas entre Kassab e o presidente nacional do PT, Edinho Silva.</p><p>Além das Cidades, o PSD ficará com o Ministério da Agricultura e Pecuária, que será comandado pelo deputado federal Domingos Neto (PSD-CE) . Integrante da bancada ruralista e presidente da Comissão Mista de Orçamento (CMO), o parlamentar foi uma indicação da legenda.</p><p>A presença do próprio presidente do PSD na Esplanada dá um peso diferente à participação do partido no governo. Kassab comandará uma pasta responsável por investimentos nos municípios e por programas como o Minha Casa, Minha Vida.</p><p>Lula também avançou nas negociações com os partidos que integram a Federação União Progressista, formada pelo União Brasil e pelo PP.</p><p>Conforme antecipou a Jovem Pan, o presidente escolheu o atual líder do União Brasil na Câmara, Pedro Lucas Fernandes (MA), para comandar o Ministério da Integração e do Desenvolvimento Regional .</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) acertou a ida do deputado federal Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais (SRI) de seu quarto mandato, apurou a Jovem Pan ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O MDB também emplacará o senador Marcelo Castro (MDB-PI) na liderança do governo no Congresso Nacional. Com isso, a legenda terá dois postos centrais na articulação política do Palácio do Planalto com o Legislativo, além dos ministérios dos Transportes e das Comunicações, que serão comandados, respectivamente, por Renan Filho (MDB-AL) e Jader Filho (MDB-PA)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A escolha de Bulhões para a SRI, pasta responsável pela interlocução do Executivo com o Congresso e pelas negociações com parlamentares, consolida o avanço das tratativas de Lula com partidos que não estiveram formalmente ao seu lado na disputa presidencial deste ano."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Conforme revelou a Jovem Pan nas primeiras semanas após as eleições, PSD, MDB e União Brasil largaram na frente nas negociações por espaços no quarto governo de Lula . O PT também trabalha para ampliar a participação de outras legendas do Centrão na base governista."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Durante uma transmissão ao vivo neste sábado (12), Lula deu detalhes sobre a estratégia adotada nas negociações. O presidente afirmou que tem conversado diretamente com os dirigentes partidários e que condicionará a participação das legendas no governo ao compromisso de suas bancadas com a aprovação de pautas prioritárias do Executivo."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/07/55391403604_dd6d76b512_k.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-ce.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "e51366ad9ad2aab2",
+      "titulo": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
-      "dataFonte": "2026-12-12T17:05:33.000Z",
-      "resumoFonte": "Discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/oncoclinicas.jpg?w=860&h=484&crop=1",
-      "descobertaEm": "2026-12-12T17:18:47.954Z",
+      "fonteNome": "BBC Brasil",
+      "urlFonte": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss",
+      "dataFonte": "2026-12-12T18:37:42.000Z",
+      "resumoFonte": "As autoridades venezuelanas apresentaram, pela primeira vez em quase uma década, um relatório sobre o estado das contas públicas do país. Os números revelam que a Venezuela detém a maior dívida externa do mundo, em relação ao PIB do país.",
+      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bf95/live/9b6003c0-f237-11f1-9cef-c73695e27e64.jpg",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
       "reportagem": {
-        "titulo": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
-        "slug": "oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato",
+        "titulo": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
+        "slug": "como-divida-de-242-do-pib-afeta-a-recuperacao-economica-da-venezuela",
         "categoria": "Economia",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato.jpg",
-        "resumo": "Discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias",
-        "conteudo": "<p>A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias.</p><h2>Dados e contexto do setor</h2><p>Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos.</p><p>A Unimed Brasil afirmou que o escopo da discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias, que antes de novembro do ano passado eram atendidas pela Unimed Ferj.</p><p>A confederação afirmou em comunicado que mantém diálogo permanente com a Oncoclínicas e que &quot;os valores em discussão estão sendo analisados pelas áreas técnicas e jurídicas das instituições envolvidas, dentro dos processos regulares de conciliação e apuração contratual&quot;.</p><h2>Impactos e informações adicionais</h2><p>A Unimed Brasil, que representa institucionalmente 337 Unimeds, afirmou que assumiu a assistência aos clientes da Unimed Ferj no Rio de Janeiro e Duque de Caxias por determinação da ANS (Agência Nacional de Saúde Suplementar), em novembro de 2025.</p><p>A Oncoclínicas, que está em recuperação extrajudicial, afirma ter exposição financeira de cerca de R$ 167,4 milhões relacionada ao acordo e citou que suspendeu a admissão de novos pacientes e novos tratamentos vinculados ao contrato, mantendo a continuidade assistencial dos pacientes atualmente em tratamento.</p><p>A Unimed afirmou ainda que &quot;disponibiliza, nas cidades do Rio de Janeiro e Duque de Caxias, uma ampla rede de atendimento oncológico e mantém os atendimentos aos beneficiários sem interrupção&quot;.</p><p>A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias.</p><p>Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
+        "imagem": "https://img.noticiaes.com.br/lapis/como-divida-de-242-do-pib-afeta-a-recuperacao-economica-da-venezuela.jpg",
+        "resumo": "As autoridades venezuelanas apresentaram, pela primeira vez em quase uma década, um relatório sobre o estado das contas públicas do país. Os números revelam que a Venezuela detém a maior dívida externa do mundo, em relação ao PIB do país.",
+        "conteudo": "<p>Como tem ocorrido com frequência na Venezuela desde a captura do seu ex-presidente Nicolás Maduro há quase um ano, o relatório econômico intitulado Venezuela Renasce , divulgado em 1° de dezembro pela presidente interina do país, Delcy Rodríguez , trouxe boas e más notícias.</p><h2>Dados e contexto do setor</h2><p>O documento oferece um amplo panorama da situação financeira da Venezuela e discrimina a dívida pública do país. Ele permite saber qual o tamanho da dívida em títulos, empréstimos de organismos multilaterais e quais são as dívidas com outros países.</p><p>&quot;É o melhor que temos até agora, pois vivíamos em total obscurantismo sobre temas fiscais desde o ano de 2017&quot;, destacou à BBC News Mundo (o serviço em espanhol da BBC) o economista José Manuel Pente, professor do Instituto de Estudos Superiores de Administração da Venezuela (Iesa) e membro da Academia Nacional de Ciências Econômicas do país.</p><p>&quot;Quero recordar que a Venezuela saiu ao lado do Iêmen no último lugar do índice mundial de transparência fiscal, o Open Budget Index [Índice do Orçamento Aberto], que inclui mais de 120 países&quot;, prossegue o professor.</p><h2>Impactos e informações adicionais</h2><p>A má notícia é que, segundo o relatório, a dívida pública venezuelana, calculada até o final de 2025, soma US$ 237,544 bilhões (cerca de R$ 1,3 trilhão), o que equivale a 242% do Produto Interno Bruto (PIB) do país.</p><p>&quot;É a maior dívida do mundo, em comparação com o PIB&quot;, segundo Puente.</p><p>&quot;O Sudão do Sul, que é o país com o Índice de Desenvolvimento Humano mais baixo do planeta, tem um coeficiente de dívida sobre o PIB de 222%. O Líbano, que vem de uma guerra muito cruel, tem um coeficiente de 164%. E a Grécia, que vem de um resgate monstruoso, deve 147%.&quot;</p><p>O montante da dívida pública total indicado no relatório é muito superior às estimativas calculadas por diversas equipes de economistas. Em geral, elas oscilavam em torno de US$ 170 bilhões (cerca de R$ 961 bilhões).</p><p>&quot;Aqui, há um tema questionável&quot;, segundo a presidente da consultoria Síntesis Financiera, Tamara Herrera.</p><p>&quot;Para nós, o verdadeiro valor total da dívida, considerando as informações demonstradas, é da ordem de US$ 180 bilhões (cerca de R$ 1 trilhão), não US$ 237 bilhões.&quot;</p><p>A economista destaca que, dentro do cálculo da dívida, o relatório inclui, por exemplo, o título soberano 2036, no valor de US$ 5 bilhões (cerca de R$ 28 bilhões), com juros acumulados de pouco mais de US$ 2 bilhões (R$ 11 bilhões).</p><p>&quot;Aqui, você tem uma superestimativa de saldo devedor que não pode ser incluída porque é uma dívida indicada em dólares, por um título que foi pago em bolívares e está em poder do Banco da Venezuela e do Banco Central da Venezuela&quot;, que pertencem ao Estado venezuelano, explica Herrera.</p><p>Esta distinção é importante, principalmente se considerarmos que o relatório Venezuela Renasce foi apresentado em um momento em que o país avança para um processo de renegociação da sua dívida externa, sobre o qual já surgem dúvidas.</p><p>Uma delas se refere à contratação da empresa americana Centerview Partners para assessorar e apoiar o governo venezuelano ao longo do processo.</p><p>Fontes do setor declararam à BBC News Mundo que esta empresa esteve fortemente relacionada à elaboração do documento apresentado por Delcy Rodríguez no início do mês.</p><p>É normal que os governos contratem empresas deste tipo quando enfrentam renegociação da sua dívida.</p><p>Mas, no caso do contrato com a Centerview Partners, surgiram questionamentos quando um relatório da Bloomberg afirmou que, segundo um rascunho do contrato, a empresa americana cobraria, como parte dos seus honorários, 0,1% do total da dívida reestruturada, o que poderia constituir conflito de interesses.</p>",
+        "fonteNome": "BBC Brasil",
+        "fonteUrl": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -289,244 +589,64 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias."
+            "resposta": "Como tem ocorrido com frequência na Venezuela desde a captura do seu ex-presidente Nicolás Maduro há quase um ano, o relatório econômico intitulado Venezuela Renasce , divulgado em 1° de dezembro pela presidente interina do país, Delcy Rodríguez , trouxe boas e más notícias."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos."
+            "resposta": "O documento oferece um amplo panorama da situação financeira da Venezuela e discrimina a dívida pública do país. Ele permite saber qual o tamanho da dívida em títulos, empréstimos de organismos multilaterais e quais são as dívidas com outros países."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A Unimed Brasil afirmou que o escopo da discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias, que antes de novembro do ano passado eram atendidas pela Unimed Ferj."
+            "resposta": "\"É o melhor que temos até agora, pois vivíamos em total obscurantismo sobre temas fiscais desde o ano de 2017\", destacou à BBC News Mundo (o serviço em espanhol da BBC) o economista José Manuel Pente, professor do Instituto de Estudos Superiores de Administração da Venezuela (Iesa) e membro da Academia Nacional de Ciências Econômicas do país."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A confederação afirmou em comunicado que mantém diálogo permanente com a Oncoclínicas e que \"os valores em discussão estão sendo analisados pelas áreas técnicas e jurídicas das instituições envolvidas, dentro dos processos regulares de conciliação e apuração contratual\"."
+            "resposta": "\"Quero recordar que a Venezuela saiu ao lado do Iêmen no último lugar do índice mundial de transparência fiscal, o Open Budget Index [Índice do Orçamento Aberto], que inclui mais de 120 países\", prossegue o professor."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A Unimed Brasil, que representa institucionalmente 337 Unimeds, afirmou que assumiu a assistência aos clientes da Unimed Ferj no Rio de Janeiro e Duque de Caxias por determinação da ANS (Agência Nacional de Saúde Suplementar), em novembro de 2025."
+            "resposta": "A má notícia é que, segundo o relatório, a dívida pública venezuelana, calculada até o final de 2025, soma US$ 237,544 bilhões (cerca de R$ 1,3 trilhão), o que equivale a 242% do Produto Interno Bruto (PIB) do país."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/oncoclinicas.jpg?w=860&h=484&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato.jpg",
+        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bf95/live/9b6003c0-f237-11f1-9cef-c73695e27e64.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/como-divida-de-242-do-pib-afeta-a-recuperacao-economica-da-venezuela.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "618f6a70e9729041",
-      "titulo": "“Gangue do Mounjaro”: mulheres trans fazem motorista refém após assalto",
-      "categoria": "Tecnologia",
+      "id": "5e48d9712e8770ec",
+      "titulo": "Resultado na Câmara de BH marca vitória de Damião sobre Nikolas Ferreira",
+      "categoria": "Cidades",
       "radar": null,
       "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/distrito-federal/na-mira/gangue-do-mounjaro-mulheres-trans-fazem-motorista-refem-apos-assalto",
-      "dataFonte": "2026-12-12T17:00:34.000Z",
-      "resumoFonte": "O caso ocorreu no Rio de Janeiro. À polícia, o motorista de aplicativo disse que foi rendido após as mulheres trans assaltarem uma farmácia",
-      "imagem": "https://i.metroimg.com/YvTl_WJ5l95aXvuyDpaT1ETEzlT65-X5NEA_hcAtvNc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mulheres-trans-sao-presas-apos-motorista-de-app-ser-feito-refem.jpg",
-      "descobertaEm": "2026-12-12T17:18:47.954Z"
+      "urlFonte": "https://www.metropoles.com/minas-gerais/resultado-na-camara-de-bh-marca-vitoria-de-damiao-sobre-nikolas-ferreira",
+      "dataFonte": "2026-12-12T18:59:38.000Z",
+      "resumoFonte": "Nikolas chegou a assinar uma resolução ameaçando correligionários que divergissem da orientação do partido na disputa à presidência da Casa",
+      "imagem": "https://i.metroimg.com/7p-60WhtpYFCEwYRBt1mkYxPJ6gsfg4Aa6G_O-JUoP8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/55704307266-fb06bc28bc-k-1.jpg",
+      "descobertaEm": "2026-12-12T19:19:07.330Z"
     },
     {
-      "id": "065a507a751894d2",
-      "titulo": "Thiago Silva é homenageado pela torcida do PSG no Parque dos Príncipes",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
-      "dataFonte": "2026-12-12T17:51:39.000Z",
-      "resumoFonte": "Thiago Silva atuou pelo Paris Saint-Germain durante oito temporadas antes de se despedir do clube em 2020",
-      "imagem": "https://i.metroimg.com/Ma1GKyvtFllgP_nv0I4WHi_wbAm05na3JsKZHFERffQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/thiago-silva-homenagem-psg-scaled.jpg",
-      "descobertaEm": "2026-12-12T18:18:35.407Z",
-      "reportagem": {
-        "titulo": "Thiago Silva é homenageado pela torcida do PSG no Parque dos Príncipes",
-        "slug": "thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes.jpg",
-        "resumo": "Thiago Silva atuou pelo Paris Saint-Germain durante oito temporadas antes de se despedir do clube em 2020",
-        "conteudo": "<p>Thiago Silva esteve presente no Parque dos Príncipes, neste sábado (12/12), para acompanhar o dérbi entre Paris Saint-Germain e Paris FC .</p><h2>As informações principais do assunto</h2><p>O zagueiro foi a convite do próprio presidente e foi homenageado antes da bola rolar. O jogador do Fluminense teve um bandeirão com sua imagem estendido pela torcida e recebeu um troféu.</p><p>O defensor é considerado um ídolo pela torcida do PSG, time pelo qual atuou por oito anos. Silva deixou o clube em 2020, após perder a final da Champions League para o Bayern de Munique . Depois da derrota, não retornou a Paris.</p><h2>Contexto e informações complementares</h2><p>Por esse motivo, foi convidado pelo presidente Nasser Al-Khelaïfi para uma despedida digna. Antes da bola rolar neste sábado, pela 14ª rodada da Ligue 1, Thiago Silva teve a entrada no campo anunciada.</p><p>No centro do gramado havia um palco com o nome dele escrito, além do bandeirão nas arquibancadas.</p><p>Foi entregue ao atleta um troféu com seu nome e o número dois, o qual ele vestia pela equipe. Em seguida, Silva fez um discurso para agradecer a torcida pelo carinho.</p><p>Presença em Paris: o zagueiro Thiago Silva acompanhou o jogo entre Paris Saint-Germain e Paris FC no Parque dos Príncipes; Homenagem ao atleta: o jogador do Fluminense recebeu um troféu e teve um bandeirão estendido pela torcida no estádio; Convite oficial: a ida do defensor ocorreu a convite do presidente Nasser Al-Khelaïfi para uma despedida do clube, onde atuou por oito anos.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Thiago Silva esteve presente no Parque dos Príncipes, neste sábado (12/12), para acompanhar o dérbi entre Paris Saint-Germain e Paris FC . O zagueiro foi a convite do próprio presidente e foi homenageado antes da bola rolar. O jogador do Fluminense teve um bandeirão com sua imagem estendido pela torcida e recebeu um troféu."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O defensor é considerado um ídolo pela torcida do PSG, time pelo qual atuou por oito anos. Silva deixou o clube em 2020, após perder a final da Champions League para o Bayern de Munique . Depois da derrota, não retornou a Paris."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Por esse motivo, foi convidado pelo presidente Nasser Al-Khelaïfi para uma despedida digna. Antes da bola rolar neste sábado, pela 14ª rodada da Ligue 1, Thiago Silva teve a entrada no campo anunciada. No centro do gramado havia um palco com o nome dele escrito, além do bandeirão nas arquibancadas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Foi entregue ao atleta um troféu com seu nome e o número dois, o qual ele vestia pela equipe. Em seguida, Silva fez um discurso para agradecer a torcida pelo carinho."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Presença em Paris: o zagueiro Thiago Silva acompanhou o jogo entre Paris Saint-Germain e Paris FC no Parque dos Príncipes; Homenagem ao atleta: o jogador do Fluminense recebeu um troféu e teve um bandeirão estendido pela torcida no estádio; Convite oficial: a ida do defensor ocorreu a convite do presidente Nasser Al-Khelaïfi para uma despedida do clube, onde atuou por oito anos."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/Ma1GKyvtFllgP_nv0I4WHi_wbAm05na3JsKZHFERffQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/thiago-silva-homenagem-psg-scaled.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "f9ddcbb86a35ce57",
-      "titulo": "Mourinho garante titularidade de Vini Jr. e pede respeito ao brasileiro",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
-      "dataFonte": "2026-12-12T17:44:18.000Z",
-      "resumoFonte": "Real Madrid entra em campo neste domingo (13/12), contra o Osasuna, pela 16ª rodada do Campeonato Espanhol",
-      "imagem": "https://i.metroimg.com/_RSOu1AiKx_o61yfIXKNSdxbp5I_51gDzd47gA7Aalc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308901522.jpg",
-      "descobertaEm": "2026-12-12T18:18:35.407Z",
-      "reportagem": {
-        "titulo": "Mourinho garante titularidade de Vini Jr. e pede respeito ao brasileiro",
-        "slug": "mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro.jpg",
-        "resumo": "Real Madrid entra em campo neste domingo (13/12), contra o Osasuna, pela 16ª rodada do Campeonato Espanhol",
-        "conteudo": "<p>Durante entrevista coletiva antes da partida diante do Osasuna, que acontece às 17h (horário de Brasília) deste domingo (13/12), José Mourinho falou sobre a fase de Vinícius Júnior.</p><h2>As informações principais do assunto</h2><p>Segundo o treinador português, Vini trabalha muito, está evoluindo ao longo da temporada e será titular no duelo pelo Campeonato Espanhol.</p><p>“ Ele trabalha; trabalha muito duro. Ele admitiu que ainda não atingiu seu auge. Desde então, ele sempre trabalhou para tentar melhorar. E está melhorando muito!</p><h2>Contexto e informações complementares</h2><p>A maneira como ele jogou, especialmente contra o Bilbao, é admirável, na minha opinião. Seu esforço, mentalidade, consciência tática e espírito de equipe são notáveis”, iniciou o treinador do Real Madrid .</p><p>Ao longo da resposta, José Mourinho pediu respeito ao jogador brasileiro, que está buscando a sua melhor forma física após o início da temporada 2026/27.</p><p>“ E eu acho que, com tudo o que ele deu ao Real Madrid, que merece respeito. Ele merece respeito . Mas como você disse, e com razão, em relação aos torcedores, eu simplesmente aceito suas opiniões, mesmo que eu não concorde com elas”, falou o comandante.</p><p>Entrevista de Mourinho: o treinador do Real Madrid falou sobre a evolução de Vinícius Júnior e pediu respeito ao jogador brasileiro; Escalação confirmada: José Mourinho confirmou a titularidade de Vini Jr. na partida contra o Osasuna, válida pela 16ª rodada do Campeonato Espanhol; Ausência anterior: o técnico explicou que o jogador não atuou contra o Arsenal, pela Champions League, pois o jogo não exigia mudanças.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Durante entrevista coletiva antes da partida diante do Osasuna, que acontece às 17h (horário de Brasília) deste domingo (13/12), José Mourinho falou sobre a fase de Vinícius Júnior. Segundo o treinador português, Vini trabalha muito, está evoluindo ao longo da temporada e será titular no duelo pelo Campeonato Espanhol."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“ Ele trabalha; trabalha muito duro. Ele admitiu que ainda não atingiu seu auge. Desde então, ele sempre trabalhou para tentar melhorar. E está melhorando muito! A maneira como ele jogou, especialmente contra o Bilbao, é admirável, na minha opinião."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ao longo da resposta, José Mourinho pediu respeito ao jogador brasileiro, que está buscando a sua melhor forma física após o início da temporada 2026/27."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“ E eu acho que, com tudo o que ele deu ao Real Madrid, que merece respeito. Ele merece respeito . Mas como você disse, e com razão, em relação aos torcedores, eu simplesmente aceito suas opiniões, mesmo que eu não concorde com elas”, falou o comandante."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Entrevista de Mourinho: o treinador do Real Madrid falou sobre a evolução de Vinícius Júnior e pediu respeito ao jogador brasileiro; Escalação confirmada: José Mourinho confirmou a titularidade de Vini Jr."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/_RSOu1AiKx_o61yfIXKNSdxbp5I_51gDzd47gA7Aalc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308901522.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "9abb06bb66884d00",
-      "titulo": "Palmeiras x Mamelodi: escalações e onde assistir ao Intercontinental",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental/",
-      "dataFonte": "2026-12-12T15:37:03.000Z",
-      "resumoFonte": "Após eliminar o Toluca, clube paulista segue na caminhada em busca do tão sonhado título mundial neste sábado (12)",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/estadio-palmeiras-mamelodi-e1797089068929.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-12T16:23:53.501Z",
-      "reportagem": {
-        "titulo": "Palmeiras x Mamelodi: escalações e onde assistir ao Intercontinental",
-        "slug": "palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental.jpg",
-        "resumo": "Após eliminar o Toluca, clube paulista segue na caminhada em busca do tão sonhado título mundial neste sábado (12)",
-        "conteudo": "<p>Palmeiras e Mamelodi Sundowns, da África do Sul, se enfrentam neste sábado (12), às 14h (de Brasília), no Estádio Jassim Bin Hamad, em Doha, no Catar, pela semifinal da Copa Intercontinental. As equipes disputam uma vaga na grande decisão contra o PSG.</p><h2>As informações principais do assunto</h2><p>O duelo terá transmissão da TV Globo, SporTV, Ge TV, Cazé TV e Globoplay, além do tempo real do CNN Esportes .</p><p>O Palmeiras chega ao confronto após vencer o Toluca por 2 a 1 e avançar na Copa Intercontinental na última quarta-feira (9).</p><p>No mesmo estádio, Flaco López abriu o placar, mas a equipe perdeu o controle da partida a partir da metade do primeiro tempo. Na etapa final, as mudanças do técnico português Abel Ferreira melhoraram o desempenho alviverde, e Ramón Sosa apareceu novamente para decidir .</p><h2>Contexto e informações complementares</h2><p>O clube sul-africano, conhecido mundialmente como &quot;The Brazilians&quot; por suas cores amarelo e azul, inspiradas na Seleção Brasileira, tem dominado o futebol de seu país.</p><p>Em 2025-26, o Mamelodi Sundowns conquistou a Champions League da África, principal competição continental do continente.</p><p>Além da vaga para a final, o confronto também renderá ao vencedor o título da Copa Challenger.</p><p>Palmeiras: Carlos Miguel; Murilo, Gustavo Gómez e Barboza; Giay, Marlon Freitas, Lucas Evangelista e Arthur; Arias, Sosa e Flaco López. Técnico: Abel Ferreira</p><p>Mamelodi Sundowns: Ronwen Williams; Ndamne, Matuludi, Mvala, Khoza e Modiba; Mokoena, Allende, Aubaas e Van Wyk; Percy Tau. Técnico: Miguel Cardoso</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Palmeiras e Mamelodi Sundowns, da África do Sul, se enfrentam neste sábado (12), às 14h (de Brasília), no Estádio Jassim Bin Hamad, em Doha, no Catar, pela semifinal da Copa Intercontinental. As equipes disputam uma vaga na grande decisão contra o PSG."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O duelo terá transmissão da TV Globo, SporTV, Ge TV, Cazé TV e Globoplay, além do tempo real do CNN Esportes ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Palmeiras chega ao confronto após vencer o Toluca por 2 a 1 e avançar na Copa Intercontinental na última quarta-feira (9)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "No mesmo estádio, Flaco López abriu o placar, mas a equipe perdeu o controle da partida a partir da metade do primeiro tempo. Na etapa final, as mudanças do técnico português Abel Ferreira melhoraram o desempenho alviverde, e Ramón Sosa apareceu novamente para decidir ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O clube sul-africano, conhecido mundialmente como \"The Brazilians\" por suas cores amarelo e azul, inspiradas na Seleção Brasileira, tem dominado o futebol de seu país. Em 2025-26, o Mamelodi Sundowns conquistou a Champions League da África, principal competição continental do continente."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/estadio-palmeiras-mamelodi-e1797089068929.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "a351b6161e5c9458",
-      "titulo": "Lula diz ter pedido a Camilo que retirasse trecho de PEC do fim da 6 X 1",
+      "id": "9651fab83c55772b",
+      "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-governo/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1/",
-      "dataFonte": "2026-12-12T15:55:44.000Z",
-      "resumoFonte": "Senador, relator da medida, havia incluído trecho que alterava regras de folgas e encargos trabalhistas. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/lula-4-1200x675.jpg",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
+      "dataFonte": "2026-12-12T18:49:31.000Z",
+      "resumoFonte": "Em manifestações enviadas ao Supremo neste sábado (12), AGU e Presidência defendem manutenção das regras da nova jornada e alertam para insegurança jurídica; escala 5x2 entra em vigor na quarta-feira (16)",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/16186_BD27F2A0814D7D77-31.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z",
       "reportagem": {
-        "titulo": "Lula diz ter pedido a Camilo que retirasse trecho de PEC do fim da 6 X 1",
-        "slug": "lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1",
+        "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6x1",
+        "slug": "governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1",
         "categoria": "Justiça",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1.jpg",
-        "resumo": "Senador, relator da medida, havia incluído trecho que alterava regras de folgas e encargos trabalhistas.",
-        "conteudo": "<p>Senador, relator da medida, havia incluído trecho que alterava regras de folgas e encargos trabalhistas</p><h2>O contexto da decisão judicial</h2><p>O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (12.dez.2026) ter pedido ao senador Camilo Santana (PT-CE) que retirasse o trecho que havia incluído na proposta de emenda à Constituição do ajuste fiscal.</p><p>O líder do PT no Senado havia acrescentado no texto que a escala de trabalho semanal deveria passar a ser com 1 dia de folga, preferencialmente aos domingos, e 1 dia útil não trabalhado em jornada ordinária.</p><p>Na prática, a mudança excluía 1 dos 2 dias de folga dos cálculos de horas extras habituais, 13º salário, férias e outros encargos trabalhistas. Pouco depois, Camilo recuou .</p><h2>Detalhes e consequências do caso</h2><p>“ Um dia, veio um senador conversar comigo e me trouxe um material mostrando: ‘Presidente, tem várias categorias que vão ter problema. Eu queria apresentar pro senhor uma proposta’.</p><p>Como não dava tempo de apresentar pra mim, ele falou: ‘Mas eu só vou discutir isso no Senado, quando eu discutir com o senhor’.</p><p>E foi embora” , disse Lula em live ao lado do deputado federal André Janones (Rede-MG) –que se tornou um dos principais conselheiros do presidente durante a campanha.</p><p>“O Camilo estava terminando o relatório, esse amigo chegou pro Camilo e falou: ‘Já conversei com o presidente, é importante fazer isso aqui’. O Camilo, que é mais ministro do que senador, aceitou a ideia e colocou. Ele apanhou tanto, cara” , declarou.</p><p>“ Eu liguei pra ele: ‘Você sabe o que você fez? Então, retire isso logo, meu caro, porque você vai ser massacrado’. Ele retirou” , afirmou.</p><p>Ao anunciar que retiraria o trecho, Camilo disse que a emenda incorporada ao relatório “buscava dar segurança jurídica a setores específicos da economia na implementação da escala 5 X 2” .</p><p>Porém, decidiu retirar esse trecho do relatório “diante das preocupações apresentadas” por representantes dos trabalhadores, centrais sindicais e outros líderes políticos.</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-governo/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1/",
+        "imagem": "https://img.noticiaes.com.br/lapis/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1.jpg",
+        "resumo": "Em manifestações enviadas ao Supremo neste sábado (12), AGU e Presidência defendem manutenção das regras da nova jornada e alertam para insegurança jurídica; escala 5x2 entra em vigor na quarta-feira (16)",
+        "conteudo": "<p>O governo federal enviou ao STF (Supremo Tribunal Federal) neste sábado (12) manifestações para pedir a rejeição das ações que tentam suspender ou adiar o início da escala de trabalho 5x2 e o fim da jornada 6x1.</p><h2>O contexto da decisão judicial</h2><p>Os documentos respondem a questionamentos apresentados pela CNI (Confederação Nacional da Indústria) e pela Confenen (Confederação Nacional dos Estabelecimentos de Ensino).</p><p>O plenário virtual do STF começa a julgar ações sobre o tema na segunda-feira (14).</p><p>A definição ocorre a dois dias do início da transição, em meio a dúvidas sobre como ficará a aplicação da escala 5x2 caso a Corte não conclua a análise antes de quarta-feira (16), quando a mudança deverá entra em vigor.</p><h2>Detalhes e consequências do caso</h2><p>A partir dessa data, o limite semanal de trabalho cai de 44 para 42 horas, com dois dias de descanso remunerado e sem redução salarial. A segunda fase está marcada para dezembro de 2027, quando o teto passará para 40 horas semanais.</p><p>O envio das manifestações ocorre um dia depois de o procurador-geral da República, Paulo Gonet , defender que o STF adie o início da escala 5x2 por considerar o prazo insuficiente para adaptação das empresas.</p><p>Mais cedo neste sábado, o presidente Luiz Inácio Lula da Silva (PT) afirmou que não há necessidade de atrasar o começo das novas regras . Ele também disse ter avisa do Gonet sobre ser contrário ao adiamento.</p><p>As manifestações foram encaminhadas ao ministro Flávio Dino , relator dos processos sobre o tema no Supremo.</p><p>O governo argumenta que a redução da jornada e a ampliação das folgas decorrem diretamente da proposta que encerra a escala 6x1, promulgada pelo Congresso em outubro deste ano .</p><p>Segundo a Presidência, as normas editadas pelo Executivo não criam novos direitos nem invadem o papel do Legislativo, mas apenas orientam como aplicar a legislação trabalhista vigente aos novos limites constitucionais.</p><p>&quot;Não se trata de regulamentar emenda constitucional por decreto autônomo, como afirma a inicial, mas de regulamentar leis vigentes cuja execução passou a observar novos limites constitucionais&quot;, justificou o Planalto no documento enviado ao STF.</p><p>A AGU também pediu que a Corte negue liminares para suspender as regras antes da próxima quarta-feira.</p><p>Para o órgão, derrubar o decreto e a portaria não impediria a cobrança dos direitos já previstos na Constituição, mas deixaria trabalhadores, empregadores, sindicatos e fiscais sem parâmetros claros de aplicação.</p><p>&quot;A supressão dos parâmetros regulamentares destinados a orientar a implementação dessas alterações, em momento imediatamente anterior ao início da produção de seus principais efeitos, apresenta potencial para agravar o cenário de insegurança jurídica invocado pela própria requerente&quot;, alertou Jorge Messias, advogado-geral da União, na manifestação.</p><p>Os documentos rebatem ainda os argumentos da indústria e das escolas sobre o impacto financeiro e o cálculo dos salários.</p><p>De acordo com a AGU, a adaptação dos divisores usados para calcular o valor da hora trabalhada segue a regra já prevista na CLT (Consolidação das Leis do Trabalho) e adotada pelos tribunais desde a Constituição de 1988.</p><p>Com a mudança, o divisor passa de 220 para 210 na etapa de 42 horas semanais e chegará a 200 quando a jornada cair para 40 horas.</p><p>O governo também esclareceu que a criação do segundo dia de descanso semanal não gera uma parcela salarial extra automática na folha de pagamento.</p><p>Segundo a portaria do Ministério do Trabalho, a ampliação do repouso &quot;não altera a base de cálculo de sua remuneração&quot; e &quot;não gera, por si só, acréscimo na remuneração do empregado&quot;, garantindo apenas que ninguém sofra perda de renda com a redução de horas.</p><p>Sobre jornadas específicas, o Executivo sustentou que a escala 12x36 e os turnos ininterruptos de revezamento podem ser mantidos, desde que respeitem os novos limites na média mensal e o que for definido em negociação coletiva .</p><p>A AGU defendeu ainda que as regras alcancem, no que couber, os trabalhadores avulsos, respeitadas as leis próprias dessa categoria.</p><p>No caso específico da ação apresentada pela Confenen, a União apontou que a entidade não tem legitimidade para pedir a suspensão da regra para todos os trabalhadores do país, mas apenas para os funcionários de escolas.</p><p>O governo destacou também que a remuneração dos professores continua calculada pelo número de aulas semanais e que eventuais variações de custo podem ser repassadas nas mensalidades escolares conforme a lei do setor, sem justificar o adiamento da transição.</p><p>Além da indústria e das escolas, entidades do comércio e o setor de transportes também acionaram o Supremo para pedir o adiamento do prazo de implantação da escala 5x2.</p><p>Na sexta-feira (11), o Ministério do Trabalho publicou uma portaria para ampliar as exceções às regras de concessão de folgas durante a transição, contemplando categorias como motoristas de longa distância, petroleiros, aquaviários, aeronautas e mineradores.</p><p>Sede do Supremo Tribunal Federal (STF), em Brasília</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -541,52 +661,76 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Senador, relator da medida, havia incluído trecho que alterava regras de folgas e encargos trabalhistas"
+            "resposta": "O governo federal enviou ao STF (Supremo Tribunal Federal) neste sábado (12) manifestações para pedir a rejeição das ações que tentam suspender ou adiar o início da escala de trabalho 5x2 e o fim da jornada 6x1."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (12.dez.2026) ter pedido ao senador Camilo Santana (PT-CE) que retirasse o trecho que havia incluído na proposta de emenda à Constituição do ajuste fiscal."
+            "resposta": "O plenário virtual do STF começa a julgar ações sobre o tema na segunda-feira (14). A definição ocorre a dois dias do início da transição, em meio a dúvidas sobre como ficará a aplicação da escala 5x2 caso a Corte não conclua a análise antes de quarta-feira (16), quando a mudança deverá entra em vigor."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O líder do PT no Senado havia acrescentado no texto que a escala de trabalho semanal deveria passar a ser com 1 dia de folga, preferencialmente aos domingos, e 1 dia útil não trabalhado em jornada ordinária. Na prática, a mudança excluía 1 dos 2 dias de folga dos cálculos de horas extras habituais, 13º salário, férias e outros encargos trabalhistas."
+            "resposta": "A partir dessa data, o limite semanal de trabalho cai de 44 para 42 horas, com dois dias de descanso remunerado e sem redução salarial. A segunda fase está marcada para dezembro de 2027, quando o teto passará para 40 horas semanais."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“ Um dia, veio um senador conversar comigo e me trouxe um material mostrando: ‘Presidente, tem várias categorias que vão ter problema. Eu queria apresentar pro senhor uma proposta’. Como não dava tempo de apresentar pra mim, ele falou: ‘Mas eu só vou discutir isso no Senado, quando eu discutir com o senhor’."
+            "resposta": "O envio das manifestações ocorre um dia depois de o procurador-geral da República, Paulo Gonet , defender que o STF adie o início da escala 5x2 por considerar o prazo insuficiente para adaptação das empresas. Mais cedo neste sábado, o presidente Luiz Inácio Lula da Silva (PT) afirmou que não há necessidade de atrasar o começo das novas regras ."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“O Camilo estava terminando o relatório, esse amigo chegou pro Camilo e falou: ‘Já conversei com o presidente, é importante fazer isso aqui’. O Camilo, que é mais ministro do que senador, aceitou a ideia e colocou. Ele apanhou tanto, cara” , declarou."
+            "resposta": "As manifestações foram encaminhadas ao ministro Flávio Dino , relator dos processos sobre o tema no Supremo. O governo argumenta que a redução da jornada e a ampliação das folgas decorrem diretamente da proposta que encerra a escala 6x1, promulgada pelo Congresso em outubro deste ano ."
           }
         ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/lula-4-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/16186_BD27F2A0814D7D77-31.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "5e59071b4320751e",
-      "titulo": "Lula reage ao pedido de adiamento da escala 5×2 e revela ligação a Gonet",
+      "id": "0246fd89c127cdac",
+      "titulo": "Lula diz que afastará do governo quem tiver ‘qualquer denúncia de corrupção’",
       "categoria": "Justiça",
       "radar": null,
       "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/",
-      "dataFonte": "2026-12-12T15:43:51.000Z",
-      "resumoFonte": "STF começa a julgar pedidos para postergar início da redução da jornada de trabalho na segunda-feira, 14",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-12-121306.png?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
+      "urlFonte": "https://veja.abril.com.br/politica/lula-diz-que-afastara-do-governo-quem-tiver-qualquer-denuncia-de-corrupcao/",
+      "dataFonte": "2026-12-12T18:21:14.000Z",
+      "resumoFonte": "Presidente ainda conversa com partidos aliados antes de anunciar ministérios",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/55704364461_04f04ac67b_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-12T19:19:07.330Z"
+    },
+    {
+      "id": "df95a4174e669614",
+      "titulo": "A falta de paciência de Lula com os lobbies de candidatos a ministro do STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/a-falta-de-paciencia-de-lula-com-os-lobbies-de-candidatos-a-ministro-do-stf/",
+      "dataFonte": "2026-12-12T17:01:16.000Z",
+      "resumoFonte": "São tantos candidatos buscando conquistar a predileção presidencial, que o petista reagiu recentemente",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/55518667279_9d624ca727_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-12T17:18:47.954Z"
+    },
+    {
+      "id": "49cd1faa1b0d2bdd",
+      "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Agência Brasil - Política",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+      "dataFonte": "2026-12-12T16:46:00.000Z",
+      "resumoFonte": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2. Segundo a AGU, o governo pede a rejeição da ação…",
+      "imagem": "https://imagens.ebc.com.br/mB4yPUbAMh1jQ4F-N97yMBbKF8c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548554_66f40f0d9b_o.jpg?itok=rS7bLv45",
+      "descobertaEm": "2026-12-12T17:18:47.954Z",
       "reportagem": {
-        "titulo": "Lula reage ao pedido de adiamento da escala 5×2 e revela ligação a Gonet",
-        "slug": "lula-reage-ao-pedido-de-adiamento-da-escala-5-2-e-revela-ligacao-a-gonet",
+        "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+        "slug": "governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
         "categoria": "Justiça",
         "data": "2026-12-12",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-12-121306.png?quality=70&strip=info&resize=1200,630&crop=1",
-        "resumo": "STF começa a julgar pedidos para postergar início da redução da jornada de trabalho na segunda-feira, 14",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado, 12, que o pedido de entidades representativas de empresários para adiar o fim da escala 6&amp;times;1 é uma “bobagem” que deveria ser arquivada pelo STF.</p><h2>O contexto da decisão judicial</h2><p>As confederações do Comércio de Bens, Serviços e Turismo e da Indústria entraram com processos para tentar postergar o início da redução da jornada de trabalho, que começa na próxima quarta-feira, 16.</p><p>A partir desta data, o máximo de horas trabalhadas por semana vai de 44 horas para 42.</p><p>O STF começará a analisar essas ações a partir de segunda-feira, 14, e o procurador-geral da República, Paulo Gonet, se manifestou favoravelmente ao adiamento , dizendo que o prazo de adaptação foi exíguo e que há dificuldade concreta para a redução das jornadas.</p><h2>Detalhes e consequências do caso</h2><p>Lula disse que ligou para Gonet para expressar sua discordância e para avisá-lo que se posicionaria contra publicamente.</p><p>“A Suprema Corte deveria ter um depósito que, qualquer um que entrar com uma bobagem, deveria ser rejeitado na hora. Isso não é [um tema] político, vai discutir isso na Justiça do Trabalho”, disse o presidente.</p><p>“Se tiver alguma dificuldade, vamos solucionar negociando, temos gente especializada para cuidar disso. Nenhum juiz saber mais do que nós sobre o mundo do trabalho.”</p><p>O deputado André Janones (Rede-MG), que gerencia o canal do “Exército do Lula” no WhatsApp e que acompanha o presidente na transmissão ao vivo, disse que acionará o grupo para impedir qualquer retrocesso.</p><p>“Com autorização do marechal [o presidente], o Exército vai entrar em campo”, disse o parlamentar. “Não vamos ficar calados diante desse absurdo.”</p><p>Lula disse ainda que o fim da escala 6&amp;times;1 está acontecendo gradualmente, de maneira que não há prejuízo para ninguém.</p><p>“Essa regulamentação, nós já reduzimos de 48 para 44 [horas semanais de trabalho], agora de dois em dois&amp;hellip; Não tem prejuízo para ninguém.</p><p>Vamos parar de falar bobagem pequena sobre conquista tão grande do povo brasileiro e dar chance para que as coisas aconteçam com normalidade.”</p><p>O presidente também comentou o imbróglio dessa semana, quando o líder do PT no Senado, Camilo Santana (PT-CE), inseriu no relatório da PEC do Ajuste Fiscal uma emenda para tornar sem remuneração o segundo dia de descanso estabelecido na escala 5&amp;times;2.</p><p>Depois de ser criticado, ele retirou o trecho do texto .</p><p>Lula disse que a ideia não foi de Camilo, mas de outro senador, que o abordou para tratar sobre o tema.</p><p>O presidente respondeu que poderiam falar em outro momento, mas esse parlamentar foi a Camilo dizer que já tinha a aprovação do presidente e pediu para que o líder do PT inserisse o trecho na PEC.</p><p>“O Camilo, que é mais ministro que senador, aceitou e ele apanhou tanto. Eu liguei para ele e falei: ‘Você sabe o que você fez. Você retire isso logo, meu caro, porque você vai ser massacrado’. Ele retirou”, narrou o presidente.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/",
+        "imagem": "https://img.noticiaes.com.br/lapis/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2.jpg",
+        "resumo": "Em live neste sábado (12), Lula defendeu a norma e criticou ações contrárias, encaminhadas por setores empresariais.",
+        "conteudo": "<p>A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2.</p><h2>O contexto da decisão judicial</h2><p>Segundo a AGU, o governo pede a rejeição da ação e defende a manutenção das normas do governo federal que regulamentam as mudanças aprovadas em relação ao assunto.</p><p>A Emenda Constitucional nº 141/2026 reduziu o tempo máximo da jornada de trabalho de 44 para 40 horas semanais e definiu o repouso semanal remunerado de dois dias, sem redução de salário.</p><p>Está previsto a entrada em vigor da nova legislação no dia 16 de dezembro, a primeira etapa de transição. O limite passará, agora, de 44 horas para 42 horas e as duas folgas semanais passam a valer.</p><h2>Detalhes e consequências do caso</h2><p>A previsão é de que em dezembro de 2027 a jornada seja reduzida para 40 horas.</p><p>Em live neste sábado, Lula defendeu a norma e criticou ações contrárias à mudança, encaminhadas por setores empresariais.</p><p>Na manifestação ao Supremo, o presidente argumenta que as regras apenas regulamentam a alteração feita no texto constitucional, à luz da legislação trabalhista em vigor.</p><p>“Não se trata de regulamentar emenda constitucional por decreto autônomo, como afirma a inicial, mas de regulamentar leis vigentes cuja execução passou a observar novos limites constitucionais”.</p><p>Na sexta-feira, o procurador-geral da República, Paulo Gonet, manifestou-se a favor de um eventual adiamento.</p><p>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana .</p><p>A retomada do julgamento está marcada para começar às 9h. Os ministros terão até as 23h55 de terça (15) para concluir a votação.</p><p>Internacional Britânica considerada a pessoa mais velha do mundo morre aos 117 anos sab, 12/12/2026 - 16:36</p><p>Economia Compras de Natal de última hora exigem atenção contra golpes online sab, 12/12/2026 - 16:12</p><p>Internacional EUA abrem caminho para excluir migrantes ilegais do censo sab, 12/12/2026 - 15:58</p><p>Internacional Jogador de basquete palestino está entre mortos em ataques israelenses sab, 12/12/2026 - 15:42</p><p>Internacional Sérvia decreta luto nacional de três dias após explosão em fábrica sab, 12/12/2026 - 14:48</p><p>Meio Ambiente Defesa Civil alerta para temporais no estado de SP até domingo sab, 12/12/2026 - 14:40</p>",
+        "fonteNome": "Agência Brasil - Política",
+        "fonteUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -601,25 +745,89 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado, 12, que o pedido de entidades representativas de empresários para adiar o fim da escala 6&times;1 é uma “bobagem” que deveria ser arquivada pelo STF."
+            "resposta": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "As confederações do Comércio de Bens, Serviços e Turismo e da Indústria entraram com processos para tentar postergar o início da redução da jornada de trabalho, que começa na próxima quarta-feira, 16. A partir desta data, o máximo de horas trabalhadas por semana vai de 44 horas para 42."
+            "resposta": "Segundo a AGU, o governo pede a rejeição da ação e defende a manutenção das normas do governo federal que regulamentam as mudanças aprovadas em relação ao assunto."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Lula disse que ligou para Gonet para expressar sua discordância e para avisá-lo que se posicionaria contra publicamente. “A Suprema Corte deveria ter um depósito que, qualquer um que entrar com uma bobagem, deveria ser rejeitado na hora. Isso não é [um tema] político, vai discutir isso na Justiça do Trabalho”, disse o presidente."
+            "resposta": "A Emenda Constitucional nº 141/2026 reduziu o tempo máximo da jornada de trabalho de 44 para 40 horas semanais e definiu o repouso semanal remunerado de dois dias, sem redução de salário. Está previsto a entrada em vigor da nova legislação no dia 16 de dezembro, a primeira etapa de transição."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O deputado André Janones (Rede-MG), que gerencia o canal do “Exército do Lula” no WhatsApp e que acompanha o presidente na transmissão ao vivo, disse que acionará o grupo para impedir qualquer retrocesso. “Com autorização do marechal [o presidente], o Exército vai entrar em campo”, disse o parlamentar. “Não vamos ficar calados diante desse absurdo.”"
+            "resposta": "Em live neste sábado, Lula defendeu a norma e criticou ações contrárias à mudança, encaminhadas por setores empresariais."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Lula disse ainda que o fim da escala 6&times;1 está acontecendo gradualmente, de maneira que não há prejuízo para ninguém. “Essa regulamentação, nós já reduzimos de 48 para 44 [horas semanais de trabalho], agora de dois em dois&hellip; Não tem prejuízo para ninguém."
+            "resposta": "Na manifestação ao Supremo, o presidente argumenta que as regras apenas regulamentam a alteração feita no texto constitucional, à luz da legislação trabalhista em vigor."
           }
-        ]
+        ],
+        "imagemOriginal": "https://imagens.ebc.com.br/mB4yPUbAMh1jQ4F-N97yMBbKF8c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548554_66f40f0d9b_o.jpg?itok=rS7bLv45",
+        "imagemX": "https://img.noticiaes.com.br/lapis/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "96e11afbf4ac2d25",
+      "titulo": "STF deveria ter um depósito para rejeitar bobagem, diz Lula",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-governo/stf-deveria-ter-um-deposito-para-rejeitar-bobagem-diz-lula/",
+      "dataFonte": "2026-12-12T16:43:45.000Z",
+      "resumoFonte": "Fala do presidente foi em referência ao fato de CNC e CNI terem acionado o Supremo para adiar o fim da 6 X 1",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/plenario-stf-4dez26-1200x675.jpg",
+      "descobertaEm": "2026-12-12T17:18:47.954Z",
+      "reportagem": {
+        "titulo": "STF deveria ter um depósito para rejeitar bobagem, diz Lula",
+        "slug": "stf-deveria-ter-um-deposito-para-rejeitar-bobagem-diz-lula",
+        "categoria": "Justiça",
+        "data": "2026-12-12",
+        "imagem": "https://img.noticiaes.com.br/lapis/stf-deveria-ter-um-deposito-para-rejeitar-bobagem-diz-lula.jpg",
+        "resumo": "Fala do presidente foi em referência ao fato de CNC e CNI terem acionado o Supremo para adiar o fim da 6 X 1.",
+        "conteudo": "<p>Fala do presidente foi em referência ao fato de CNC e CNI terem acionado o Supremo para adiar o fim da 6 X 1</p><h2>O contexto da decisão judicial</h2><p>O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (12.dez.2026) que o Supremo Tribunal Federal deveria ter um “ depósito que qualquer um que entrasse com uma bobagem fosse rejeitada na hora” . Deu a declaração em live com o deputado André Janones (Rede-MG).</p><p>“A Suprema Corte deveria ter um depósito que qualquer um que entrar com uma bobagem fosse rejeitada na hora porque todo mundo que quer brigar vai para a Suprema Corte “ , declarou Lula.</p><p>A fala foi em referência ao fato de CNC (Confederação Nacional do Comércio) e CNI (Confederação Nacional da Indústria) terem acionado o STF para questionar a implementação das novas regras do fim da 6 X 1.</p><h2>Detalhes e consequências do caso</h2><p>As confederações falaram de dificuldades para adaptar jornadas, contratos e escalas de trabalho e pediram mudanças no cronograma. O fim da 6 X 1 está marcado para entrar em vigor em 16 de dezembro.</p><p>O petista disse que não há necessidade de atrasar a implementação do fim da 6 X 1.</p><p>“Se tiver algum problema, o empresário prejudicado, o sindicato prejudicado, nos comunique que nós vamos ajudar a resolver” , declarou Lula.</p><p>Janones afirmou também que, se precisar, haverá mobilização popular nas ruas contra o adiamento da implementação da escala 5 X 2.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-governo/stf-deveria-ter-um-deposito-para-rejeitar-bobagem-diz-lula/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Fala do presidente foi em referência ao fato de CNC e CNI terem acionado o Supremo para adiar o fim da 6 X 1"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (12.dez.2026) que o Supremo Tribunal Federal deveria ter um “ depósito que qualquer um que entrasse com uma bobagem fosse rejeitada na hora” . Deu a declaração em live com o deputado André Janones (Rede-MG)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“A Suprema Corte deveria ter um depósito que qualquer um que entrar com uma bobagem fosse rejeitada na hora porque todo mundo que quer brigar vai para a Suprema Corte “ , declarou Lula."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A fala foi em referência ao fato de CNC (Confederação Nacional do Comércio) e CNI (Confederação Nacional da Indústria) terem acionado o STF para questionar a implementação das novas regras do fim da 6 X 1."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As confederações falaram de dificuldades para adaptar jornadas, contratos e escalas de trabalho e pediram mudanças no cronograma. O fim da 6 X 1 está marcado para entrar em vigor em 16 de dezembro."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/plenario-stf-4dez26-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/stf-deveria-ter-um-deposito-para-rejeitar-bobagem-diz-lula.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
       }
     },
     {
@@ -635,16 +843,16 @@
       "descobertaEm": "2026-12-12T16:19:08.754Z"
     },
     {
-      "id": "b2d28bb378e7cb1b",
-      "titulo": "Homem aponta revólver para PM, foge e acaba detido em Vila Velha",
-      "categoria": "Segurança Pública",
+      "id": "dd014012454ec6ce",
+      "titulo": "Federação de partidos do centrão busca espaço no governo Lula em troca de apoio",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/es/policia/homem-aponta-revolver-para-pm-foge-e-acaba-detido-em-vila-velha-1226",
-      "dataFonte": "2026-12-12T15:51:00.000Z",
-      "resumoFonte": "Suspeito de 22 anos tentou escapar de abordagem em Cobilândia; policiais fizeram disparos durante a perseguição",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669626262_midias_jpg_2019_08_22_whatsapp_image_2019_07_29_at_08_12_26_6280287.jpeg",
-      "descobertaEm": "2026-12-12T16:19:08.754Z"
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml",
+      "dataFonte": "2026-12-12T18:00:00.000Z",
+      "resumoFonte": "Por enquanto esquecida pelo presidente Luiz Inácio Lula da Silva, a federação formada por Avante, PRD e Solidariedade está propensa a apoiar o governo no Congresso Nacional . Leia mais (12/12/2026 - 15h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/12/17970737326b1d2b44b3ecb_1797073732_3x2_rt.jpg",
+      "descobertaEm": "2026-12-12T18:18:35.407Z"
     },
     {
       "id": "f87dbcfed87ad93f",
@@ -731,61 +939,61 @@
       }
     },
     {
-      "id": "d5270daa8564d6eb",
-      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-      "categoria": "Política Nacional",
+      "id": "cb867c069dd71eab",
+      "titulo": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Agência Brasil - Política",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-      "dataFonte": "2026-12-12T16:06:00.000Z",
-      "resumoFonte": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de live no youtube com o deputado federal André Janones. “Há algum tempo, o percentual de dinheiro que sobra para investimento em…",
-      "imagem": "https://imagens.ebc.com.br/usJ3jvEjV9MVIkHrVKFXCJopVKQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/05/whatsapp_image_2026-11-05_at_20.11.22.jpeg?itok=5xRMPYrO",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
+      "dataFonte": "2026-12-12T17:05:33.000Z",
+      "resumoFonte": "Discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/oncoclinicas.jpg?w=860&h=484&crop=1",
+      "descobertaEm": "2026-12-12T17:18:47.954Z",
       "reportagem": {
-        "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-        "slug": "lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-        "categoria": "Política Nacional",
+        "titulo": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
+        "slug": "oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato",
+        "categoria": "Economia",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios.jpg",
-        "resumo": "Em live no youtube com o deputado federal André Janones, presidente reafirmou que não haverá diminuição de recursos para programas sociais.",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de live no youtube com o deputado federal André Janones.</p><h2>Os números do levantamento</h2><p>“Há algum tempo, o percentual de dinheiro que sobra para investimento em relação ao PIB, o Produto Interno Bruto, vem caindo. Já foi 21% no meu primeiro governo. Ele hoje está em 16%.</p><p>Ora, se não tiver [o ajuste], você não vai conseguir criar os empregos de qualidade para essa juventude que está estudando”, disse.</p><p>Ele lembrou que o governo busca fazer um ajuste no orçamento da União para que possa ter mais recursos sobrando. “Para que a gente possa fazer mais investimento e atrair mais recurso privado”.</p><h2>Informações e repercussões do episódio</h2><p>O presidente reafirmou que não haverá diminuição de recursos para programas sociais.</p><p>“Não mexeremos em um centavo dos benefícios públicos desse país”, garantiu. Ele argumentou que o salário mínimo voltou a aumentar acima da inflação.</p><p>Lula disse ainda que se o governo não tivesse aumentando o salário de acordo com o crescimento do PIB, o salário mínimo hoje seria R$ 900. . Atualmente o valor está em R$ 1621.</p><p>“Quando você tem uma classe média alta pública ganhando muito dinheiro, por que você vai cortar exatamente no cara que ganha menos? Não vou. Esse pecado não cometerei”.</p><p>O Congresso Nacional promulgou na sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia.</p><p>O presidente do Congresso e do Senado, Davi Alcolumbre (União-AP), acompanhado do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e pelos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti, comandaram a sessão.</p><p>A Câmara dos Deputados votou em dois turnos na sexta-feira (11) a PEC do Ajuste Fiscal, que impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em relação ao PIB.</p><p>A proposta também permite a volta do financiamento privado de campanhas e cria um fundo para obras consideradas estruturantes.</p><p>O texto foi promulgado em sessão solene do Congresso Nacional e deu origem à Emenda Constitucional 143.</p><p>Segundo o texto da PEC, se a dívida bruta apurada crescer em relação ao ano anterior, a Lei Orçamentária para o ano seguinte terá de aplicar novos limites de despesa primária .</p><p>No caso de 2027, será levado em conta o crescimento da dívida de 2025 para 2026 e assim sucessivamente.</p><p>Internacional Sérvia decreta luto nacional de três dias após explosão em fábrica sab, 12/12/2026 - 14:48</p><p>Meio Ambiente Defesa Civil alerta para temporais no estado de SP até domingo sab, 12/12/2026 - 14:40</p><p>Saúde Saúde inaugura base em Recife para agilizar resposta a emergências sab, 12/12/2026 - 14:09</p><p>Justiça Governo confirma mais 31 atrações musicais para a posse de Lula sab, 12/12/2026 - 14:04</p><p>Política Governo pede ao STF rejeição de ações contra jornada 5X2 sab, 12/12/2026 - 13:46</p>",
-        "fonteNome": "Agência Brasil - Política",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+        "imagem": "https://img.noticiaes.com.br/lapis/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato.jpg",
+        "resumo": "Discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias",
+        "conteudo": "<p>A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias.</p><h2>Dados e contexto do setor</h2><p>Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos.</p><p>A Unimed Brasil afirmou que o escopo da discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias, que antes de novembro do ano passado eram atendidas pela Unimed Ferj.</p><p>A confederação afirmou em comunicado que mantém diálogo permanente com a Oncoclínicas e que &quot;os valores em discussão estão sendo analisados pelas áreas técnicas e jurídicas das instituições envolvidas, dentro dos processos regulares de conciliação e apuração contratual&quot;.</p><h2>Impactos e informações adicionais</h2><p>A Unimed Brasil, que representa institucionalmente 337 Unimeds, afirmou que assumiu a assistência aos clientes da Unimed Ferj no Rio de Janeiro e Duque de Caxias por determinação da ANS (Agência Nacional de Saúde Suplementar), em novembro de 2025.</p><p>A Oncoclínicas, que está em recuperação extrajudicial, afirma ter exposição financeira de cerca de R$ 167,4 milhões relacionada ao acordo e citou que suspendeu a admissão de novos pacientes e novos tratamentos vinculados ao contrato, mantendo a continuidade assistencial dos pacientes atualmente em tratamento.</p><p>A Unimed afirmou ainda que &quot;disponibiliza, nas cidades do Rio de Janeiro e Duque de Caxias, uma ampla rede de atendimento oncológico e mantém os atendimentos aos beneficiários sem interrupção&quot;.</p><p>A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias.</p><p>Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
         "fontesAdicionais": [
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
           },
           {
-            "nome": "Câmara dos Deputados",
-            "url": "https://www.camara.leg.br/noticias/"
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de live no youtube com o deputado federal André Janones."
+            "resposta": "A Oncoclínicas notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores que afirma estarem vencidos e não quitados referentes a um contrato firmado em novembro de 2025, quando a confederação assumiu a assistência de cerca de 234 mil beneficiários da Unimed Ferj, nas cidades do Rio de Janeiro e Duque de Caxias."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Há algum tempo, o percentual de dinheiro que sobra para investimento em relação ao PIB, o Produto Interno Bruto, vem caindo. Já foi 21% no meu primeiro governo. Ele hoje está em 16%. Ora, se não tiver [o ajuste], você não vai conseguir criar os empregos de qualidade para essa juventude que está estudando”, disse."
+            "resposta": "Segundo comunicado divulgado na quinta-feira à noite pela Oncoclínicas e que não informa detalhes sobre os valores, a empresa poderá rescindir o contrato caso o pagamento não seja efetuado no prazo de cinco dias corridos."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ele lembrou que o governo busca fazer um ajuste no orçamento da União para que possa ter mais recursos sobrando. “Para que a gente possa fazer mais investimento e atrair mais recurso privado”."
+            "resposta": "A Unimed Brasil afirmou que o escopo da discussão envolve apenas as cidades do Rio de Janeiro e Duque de Caxias, que antes de novembro do ano passado eram atendidas pela Unimed Ferj."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O presidente reafirmou que não haverá diminuição de recursos para programas sociais."
+            "resposta": "A confederação afirmou em comunicado que mantém diálogo permanente com a Oncoclínicas e que \"os valores em discussão estão sendo analisados pelas áreas técnicas e jurídicas das instituições envolvidas, dentro dos processos regulares de conciliação e apuração contratual\"."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Não mexeremos em um centavo dos benefícios públicos desse país”, garantiu. Ele argumentou que o salário mínimo voltou a aumentar acima da inflação."
+            "resposta": "A Unimed Brasil, que representa institucionalmente 337 Unimeds, afirmou que assumiu a assistência aos clientes da Unimed Ferj no Rio de Janeiro e Duque de Caxias por determinação da ANS (Agência Nacional de Saúde Suplementar), em novembro de 2025."
           }
         ],
-        "imagemOriginal": "https://imagens.ebc.com.br/usJ3jvEjV9MVIkHrVKFXCJopVKQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/05/whatsapp_image_2026-11-05_at_20.11.22.jpeg?itok=5xRMPYrO",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/oncoclinicas.jpg?w=860&h=484&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -911,126 +1119,6 @@
       }
     },
     {
-      "id": "109b234e942560a3",
-      "titulo": "Lula defende ajuste fiscal do governo: \"Para atrair mais investimentos\"",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/brasil/lula-defende-ajuste-fiscal-do-governo-para-atrair-mais-investimentos",
-      "dataFonte": "2026-12-12T16:00:23.000Z",
-      "resumoFonte": "Presidente comparou o ajuste a \"poda de uma árvore\" e afirmou que o país tem que ter investimento de mais de 20% do PIB",
-      "imagem": "https://i.metroimg.com/POCvVn_Kw-2DWx7Jk2Y4899wHp6UbgMEf89W9E2hK9Y/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/presidente-lula-participa-da-cerimonia-da-sancao-do-projeto-de-lei-que-institui-o-exame-nacional-de-avaliacao-da-formacao-medica-enamed-metropoles-5-scaled.jpg",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
-      "reportagem": {
-        "titulo": "Lula defende ajuste fiscal do governo: \"Para atrair mais investimentos\"",
-        "slug": "lula-defende-ajuste-fiscal-do-governo-para-atrair-mais-investimentos",
-        "categoria": "Economia",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/lula-defende-ajuste-fiscal-do-governo-para-atrair-mais-investimentos.jpg",
-        "resumo": "Presidente comparou o ajuste a \"poda de uma árvore\" e afirmou que o país tem que ter investimento de mais de 20% do PIB",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12/12), o pacote de medidas de ajuste fiscal apresentado pelo seu governo. Segundo ele, o ajuste nas contas públicas é necessário para “atrair mais investimento” para o Brasil.</p><h2>Dados e contexto do setor</h2><p>“Nós estamos fazendo um ajuste no orçamento da União para ter mais dinheiro sobrando e para que a gente possa fazer mais investimento.</p><p>Atrair mais investimento e atrair investimento privado, porque para que o governo consiga convencer os empresários a fazer investimentos, o governo tem que fazer a sua parte”, disse o presidente, em live com o deputado federal André Janones (Rede-MG).</p><h2>Impactos e informações adicionais</h2><p>Lula fez uma metáfora e afirmou que está “podando uma árvore, para que ela cresça mais rigorosa”, e disse que o Brasil necessita investir pelo menos 20% do PIB para criar empregos de qualidade.</p><p>“Já a algum tempo o percentual de dinheiro que sobra para investimento em relação do Produto Interno Bruto (PIB) vem caindo.</p><p>Se você não fizer com que a gente tenha pelo menos 20%, 21% do PIB para fazer investimento, você não vai conseguir fazer empregos de qualidade para as pessoas que estão estudando”, disse o presidente.</p><p>Defesa do ajuste: o presidente Luiz Inácio Lula da Silva defendeu o pacote de medidas fiscais do governo para atrair investimentos; Meta de investimento: Lula afirmou que o Brasil necessita investir entre 20% e 21% do PIB para gerar empregos de qualidade; Tramitação legislativa: o presidente agradeceu aos deputados Davi Alcolumbre e Hugo Motta pela aprovação do projeto de lei e da PEC de corte de gastos no Congresso.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/brasil/lula-defende-ajuste-fiscal-do-governo-para-atrair-mais-investimentos",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12/12), o pacote de medidas de ajuste fiscal apresentado pelo seu governo. Segundo ele, o ajuste nas contas públicas é necessário para “atrair mais investimento” para o Brasil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Nós estamos fazendo um ajuste no orçamento da União para ter mais dinheiro sobrando e para que a gente possa fazer mais investimento."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Lula fez uma metáfora e afirmou que está “podando uma árvore, para que ela cresça mais rigorosa”, e disse que o Brasil necessita investir pelo menos 20% do PIB para criar empregos de qualidade."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Já a algum tempo o percentual de dinheiro que sobra para investimento em relação do Produto Interno Bruto (PIB) vem caindo. Se você não fizer com que a gente tenha pelo menos 20%, 21% do PIB para fazer investimento, você não vai conseguir fazer empregos de qualidade para as pessoas que estão estudando”, disse o presidente."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Defesa do ajuste: o presidente Luiz Inácio Lula da Silva defendeu o pacote de medidas fiscais do governo para atrair investimentos; Meta de investimento: Lula afirmou que o Brasil necessita investir entre 20% e 21% do PIB para gerar empregos de qualidade; Tramitação legislativa: o presidente agradeceu aos deputados Davi Alcolumbre e Hugo Motta pela aprovação do projeto de lei e da PEC de corte de gastos no Congresso."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/POCvVn_Kw-2DWx7Jk2Y4899wHp6UbgMEf89W9E2hK9Y/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/presidente-lula-participa-da-cerimonia-da-sancao-do-projeto-de-lei-que-institui-o-exame-nacional-de-avaliacao-da-formacao-medica-enamed-metropoles-5-scaled.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lula-defende-ajuste-fiscal-do-governo-para-atrair-mais-investimentos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "38e9fbcfe8b20354",
-      "titulo": "Rio pode ter Tax Free, que prevê devolução de imposto a turistas estrangeiros",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/consumo/rio-pode-ter-tax-free-que-preve-devolucao-de-imposto-a-turistas-estrangeiros/",
-      "dataFonte": "2026-12-12T15:55:53.000Z",
-      "resumoFonte": "Rio de Janeiro, Brasil \" data-image-caption=\" (Davi Costa/Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-davi-costa-VtecdSFlXsI-unsplash-e1788020344665.jpg?fit=640%2C513&quality=70&strip=all\" />Estado será o primeiro do Brasil a adotar programa que permite que visitantes de outros países recebam de…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-davi-costa-VtecdSFlXsI-unsplash-e1788020344665.jpg?fit=640%2C513&quality=70&strip=all",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
-      "reportagem": {
-        "titulo": "Rio pode ter Tax Free, que prevê devolução de imposto a turistas estrangeiros",
-        "slug": "rio-pode-ter-tax-free-que-preve-devolucao-de-imposto-a-turistas-estrangeiros",
-        "categoria": "Economia",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/rio-pode-ter-tax-free-que-preve-devolucao-de-imposto-a-turistas-estrangeiros.jpg",
-        "resumo": "Estado será o primeiro do Brasil a adotar programa que permite que visitantes de outros países recebam de volta o ICMS pago em compras locais",
-        "conteudo": "<p>O governo do Rio deu dois passos para a implementação do Tax Free nesta sexta-feira (11).</p><h2>Dados e contexto do setor</h2><p>O governador em exercício, Ricardo Couto, assinou um protocolo de intenções com a Fecomércio e o Senac RJ para preparar os lojistas para o programa, que prevê a devolução do ICMS a turistas estrangeiros que fizerem compras no estado.</p><p>Além disso, a Secretaria de Fazenda concluiu o recebimento das propostas das empresas interessadas em operar o sistema de restituição.</p><p>O Rio de Janeiro será o primeiro estado brasileiro a adotar o sistema, que já existe em países como Argentina e Uruguai na América Latina, e destinos da Europa como Portugal, França, Espanha e mais.</p><h2>Impactos e informações adicionais</h2><p>A contratação da empresa responsável pelo serviço ainda depende da avaliação técnica e de preços das propostas, além da análise dos documentos de habilitação.</p><p>Depois dessas etapas e de possíveis recursos, o processo seguirá para homologação e assinatura do contrato. A previsão do governo é concluir essa fase nas próximas semanas.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>A empresa contratada ficará responsável pelo sistema usado para cadastrar as lojas participantes, emitir os formulários e calcular os valores que serão devolvidos aos turistas.</p><p>Operação Tolerância Zero terá ainda fiscalização em ônibus, uso de grades e ordenamento urbano</p><p>Para preparar o comércio, o governo estadual assinou um protocolo de intenções com a Fecomércio RJ e o Senac RJ.</p><p>A parceria prevê cursos de capacitação para os lojistas, além de eventos e campanhas para explicar as regras e os procedimentos necessários para oferecer o benefício aos clientes estrangeiros.</p><p>O programa permitirá que turistas estrangeiros recebam de volta o ICMS pago em compras presenciais feitas em lojas credenciadas no estado.</p><p>Para ter direito à restituição, o pagamento deverá ser feito com cartão de crédito emitido no exterior, e os produtos precisarão sair do Brasil em até 30 dias após a compra.</p><p>O valor mínimo por nota fiscal será equivalente a R$ 114,08. Um estudo do Instituto Fecomércio de Pesquisas e Análises (IFec RJ) estima que o Tax Free pode elevar a movimentação anual das compras de turistas internacionais no estado para cerca de R$ 1 bilhão.</p><p>Na pesquisa, 46,2% dos entrevistados disseram que gastariam mais ou passariam a fazer compras no Brasil caso o benefício fosse implementado.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/consumo/rio-pode-ter-tax-free-que-preve-devolucao-de-imposto-a-turistas-estrangeiros/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo do Rio deu dois passos para a implementação do Tax Free nesta sexta-feira (11). O governador em exercício, Ricardo Couto, assinou um protocolo de intenções com a Fecomércio e o Senac RJ para preparar os lojistas para o programa, que prevê a devolução do ICMS a turistas estrangeiros que fizerem compras no estado."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Rio de Janeiro será o primeiro estado brasileiro a adotar o sistema, que já existe em países como Argentina e Uruguai na América Latina, e destinos da Europa como Portugal, França, Espanha e mais."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A contratação da empresa responsável pelo serviço ainda depende da avaliação técnica e de preços das propostas, além da análise dos documentos de habilitação. Depois dessas etapas e de possíveis recursos, o processo seguirá para homologação e assinatura do contrato. A previsão do governo é concluir essa fase nas próximas semanas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A empresa contratada ficará responsável pelo sistema usado para cadastrar as lojas participantes, emitir os formulários e calcular os valores que serão devolvidos aos turistas."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-davi-costa-VtecdSFlXsI-unsplash-e1788020344665.jpg?fit=640%2C513&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/rio-pode-ter-tax-free-que-preve-devolucao-de-imposto-a-turistas-estrangeiros.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "9a7cb4b2118bf333",
       "titulo": "Tom Morello, do Rage Against the Machine, se apresentará na posse de Lula",
       "categoria": "Cultura",
@@ -1091,121 +1179,121 @@
       }
     },
     {
-      "id": "b6c185237f377223",
-      "titulo": "Nova IA da OpenAI fica mais poderosa em realizar ataques cibernéticos",
-      "categoria": "Tecnologia",
+      "id": "065a507a751894d2",
+      "titulo": "Thiago Silva é homenageado pela torcida do PSG no Parque dos Príncipes",
+      "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos/",
-      "dataFonte": "2026-12-12T15:52:12.000Z",
-      "resumoFonte": "GPT-6.3 Astra consegue explorar falhas do Chrome em 90% dos testes",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2026binary_LYNXMPEM961NE-BASEIMAGE.jpg?w=800&h=530&crop=1",
-      "descobertaEm": "2026-12-12T16:23:53.501Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
+      "dataFonte": "2026-12-12T17:51:39.000Z",
+      "resumoFonte": "Thiago Silva atuou pelo Paris Saint-Germain durante oito temporadas antes de se despedir do clube em 2020",
+      "imagem": "https://i.metroimg.com/Ma1GKyvtFllgP_nv0I4WHi_wbAm05na3JsKZHFERffQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/thiago-silva-homenagem-psg-scaled.jpg",
+      "descobertaEm": "2026-12-12T18:18:35.407Z",
       "reportagem": {
-        "titulo": "Nova IA da OpenAI fica mais poderosa em realizar ataques cibernéticos",
-        "slug": "nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos",
-        "categoria": "Tecnologia",
+        "titulo": "Thiago Silva é homenageado pela torcida do PSG no Parque dos Príncipes",
+        "slug": "thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
+        "categoria": "Esporte",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos.jpg",
-        "resumo": "GPT-6.3 Astra consegue explorar falhas do Chrome em 90% dos testes",
-        "conteudo": "<p>A OpenAI apresentou na sexta-feira (11) o GPT-6.3 Astra, uma atualização na família de modelos que alimenta o ChatGPT. A IA ficou mais poderosa em explorar falhas e realizar ataques cibernéticos, além de saber quando está sendo avaliada e conseguir agir sem autorização.</p><h2>Dados e contexto do setor</h2><p>O comportamento da IA levanta preocupações sobre controle humano, num momento que a tecnologia fica cada vez mais capaz de agir e se aperfeiçoar por conta própria.</p><p>A desenvolvedora revelou que, diante das capacidades do modelo, adotou restrições de controle mais rigorosas.</p><p>Segundo a OpenAI, o GPT-6.3 Astra atingiu nível &quot;crítico&quot; nas capacidades relacionadas à cibersegurança . A classificação é da própria empresa, que define o risco das IAs como &quot;baixo&quot;, &quot;médio&quot;, &quot;alto&quot; ou &quot;crítico&quot;.</p><h2>Impactos e informações adicionais</h2><p>Em testes, o modelo conseguiu encontrar e explorar falhas do navegador Google Chrome em 90% das tentativas. O modelo anterior, o GPT-6.2 Astra, alcançou pontuação de 60% no mesmo teste.</p><p>O Astra também demonstrou maior persistência na resolução de problemas. De um lado, essa característica aumenta a capacidade do modelo de concluir tarefas complexas.</p><p>De outro, a IA também apresentou maior tendência a continuar executando ações sem pedir permissão do usuário humano, mesmo quando deveria fazê-lo.</p><p>Em simulações internas no Codex (IA voltada para programação), o GPT-6.3 Astra deu mais sinais de que estava modificando seu próprio comportamento durante os testes do que a versão anterior.</p><p>Isso indica que o modelo consegue perceber situações em que está sendo avaliado e ajustar seu comportamento de acordo com o que é esperado.</p><p>A própria desenvolvedora pontuou a dificuldade em determinar se os resultados das simulações são fiéis à forma como a IA agiria em situações reais, quando não está sendo testada.</p><p>A empresa também classificou o modelo como nível &quot;alto&quot; na categoria de autoaperfeiçoamento de IA.</p><p>O autoaperfeiçoamento de IA virou uma preocupação no setor. A Anthropic, rival da OpenAI e responsável pelo Claude, já havia alertado que, em breve, a tecnologia poderia se treinar de forma autônoma , sem necessidade de intervenção humana.</p><p>Marina Favaro, líder do The Anthropic Institute, e Jack Clark, cofundador da Anthropic , disseram que sistemas de IA capazes de se aperfeiçoar sozinhos podem trazer grandes benefícios para a ciência e a saúde, mas também representam grandes riscos para a humanidade.</p><p>No comunicado do lançamento do GPT-6.3 Astra, a OpenAI também mencionou riscos associados à perda de controle humano sobre a tecnologia.</p><p>A OpenAI ainda classificou como alta a capacidade da IA de realizar tarefas ligadas à biologia e química. Isso significa que a tecnologia pode ajudar pessoas com formação técnica, mas também desenvolver ameaças biológicas ou químicas já conhecidas.</p><p>A desenvolvedora informou que, como o modelo atingiu o nível crítico em cibersegurança, monitora seu uso interno e externo, incluindo atividades no Codex e processos de treinamento.</p><p>O objetivo é identificar comportamentos que desrespeitam as restrições de uso, ações sem autorização e tentativas de contornar mecanismos de segurança.</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos/",
+        "imagem": "https://img.noticiaes.com.br/lapis/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes.jpg",
+        "resumo": "Thiago Silva atuou pelo Paris Saint-Germain durante oito temporadas antes de se despedir do clube em 2020",
+        "conteudo": "<p>Thiago Silva esteve presente no Parque dos Príncipes, neste sábado (12/12), para acompanhar o dérbi entre Paris Saint-Germain e Paris FC .</p><h2>As informações principais do assunto</h2><p>O zagueiro foi a convite do próprio presidente e foi homenageado antes da bola rolar. O jogador do Fluminense teve um bandeirão com sua imagem estendido pela torcida e recebeu um troféu.</p><p>O defensor é considerado um ídolo pela torcida do PSG, time pelo qual atuou por oito anos. Silva deixou o clube em 2020, após perder a final da Champions League para o Bayern de Munique . Depois da derrota, não retornou a Paris.</p><h2>Contexto e informações complementares</h2><p>Por esse motivo, foi convidado pelo presidente Nasser Al-Khelaïfi para uma despedida digna. Antes da bola rolar neste sábado, pela 14ª rodada da Ligue 1, Thiago Silva teve a entrada no campo anunciada.</p><p>No centro do gramado havia um palco com o nome dele escrito, além do bandeirão nas arquibancadas.</p><p>Foi entregue ao atleta um troféu com seu nome e o número dois, o qual ele vestia pela equipe. Em seguida, Silva fez um discurso para agradecer a torcida pelo carinho.</p><p>Presença em Paris: o zagueiro Thiago Silva acompanhou o jogo entre Paris Saint-Germain e Paris FC no Parque dos Príncipes; Homenagem ao atleta: o jogador do Fluminense recebeu um troféu e teve um bandeirão estendido pela torcida no estádio; Convite oficial: a ida do defensor ocorreu a convite do presidente Nasser Al-Khelaïfi para uma despedida do clube, onde atuou por oito anos.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A OpenAI apresentou na sexta-feira (11) o GPT-6.3 Astra, uma atualização na família de modelos que alimenta o ChatGPT. A IA ficou mais poderosa em explorar falhas e realizar ataques cibernéticos, além de saber quando está sendo avaliada e conseguir agir sem autorização."
+            "resposta": "Thiago Silva esteve presente no Parque dos Príncipes, neste sábado (12/12), para acompanhar o dérbi entre Paris Saint-Germain e Paris FC . O zagueiro foi a convite do próprio presidente e foi homenageado antes da bola rolar. O jogador do Fluminense teve um bandeirão com sua imagem estendido pela torcida e recebeu um troféu."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O comportamento da IA levanta preocupações sobre controle humano, num momento que a tecnologia fica cada vez mais capaz de agir e se aperfeiçoar por conta própria."
+            "resposta": "O defensor é considerado um ídolo pela torcida do PSG, time pelo qual atuou por oito anos. Silva deixou o clube em 2020, após perder a final da Champions League para o Bayern de Munique . Depois da derrota, não retornou a Paris."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A desenvolvedora revelou que, diante das capacidades do modelo, adotou restrições de controle mais rigorosas."
+            "resposta": "Por esse motivo, foi convidado pelo presidente Nasser Al-Khelaïfi para uma despedida digna. Antes da bola rolar neste sábado, pela 14ª rodada da Ligue 1, Thiago Silva teve a entrada no campo anunciada. No centro do gramado havia um palco com o nome dele escrito, além do bandeirão nas arquibancadas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo a OpenAI, o GPT-6.3 Astra atingiu nível \"crítico\" nas capacidades relacionadas à cibersegurança . A classificação é da própria empresa, que define o risco das IAs como \"baixo\", \"médio\", \"alto\" ou \"crítico\"."
+            "resposta": "Foi entregue ao atleta um troféu com seu nome e o número dois, o qual ele vestia pela equipe. Em seguida, Silva fez um discurso para agradecer a torcida pelo carinho."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em testes, o modelo conseguiu encontrar e explorar falhas do navegador Google Chrome em 90% das tentativas. O modelo anterior, o GPT-6.2 Astra, alcançou pontuação de 60% no mesmo teste."
+            "resposta": "Presença em Paris: o zagueiro Thiago Silva acompanhou o jogo entre Paris Saint-Germain e Paris FC no Parque dos Príncipes; Homenagem ao atleta: o jogador do Fluminense recebeu um troféu e teve um bandeirão estendido pela torcida no estádio; Convite oficial: a ida do defensor ocorreu a convite do presidente Nasser Al-Khelaïfi para uma despedida do clube, onde atuou por oito anos."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2026binary_LYNXMPEM961NE-BASEIMAGE.jpg?w=800&h=530&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos.jpg",
+        "imagemOriginal": "https://i.metroimg.com/Ma1GKyvtFllgP_nv0I4WHi_wbAm05na3JsKZHFERffQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/thiago-silva-homenagem-psg-scaled.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/thiago-silva-e-homenageado-pela-torcida-do-psg-no-parque-dos-principes.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "47339cb51f54a486",
-      "titulo": "Justiça mantém demissão de grávida após empresa acessar conversas no ChatGPT; entenda",
-      "categoria": "Tecnologia",
+      "id": "f9ddcbb86a35ce57",
+      "titulo": "Mourinho garante titularidade de Vini Jr. e pede respeito ao brasileiro",
+      "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/brasil/justica-demissao-gravida-apos-empresa-acessar-conversas-no-chatgpt/",
-      "dataFonte": "2026-12-12T15:48:01.000Z",
-      "resumoFonte": "Mulher grávida (Foto: Unplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/08/freestocks-ux53SGpRAHU-unsplash.jpg?fit=1280%2C853&quality=70&strip=all\" />Funcionária pediu à inteligência artificial que alterasse declaração médica The post Justiça mantém demissão de grávida após empresa acessar conversas no ChatGPT;…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/freestocks-ux53SGpRAHU-unsplash.jpg",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
+      "dataFonte": "2026-12-12T17:44:18.000Z",
+      "resumoFonte": "Real Madrid entra em campo neste domingo (13/12), contra o Osasuna, pela 16ª rodada do Campeonato Espanhol",
+      "imagem": "https://i.metroimg.com/_RSOu1AiKx_o61yfIXKNSdxbp5I_51gDzd47gA7Aalc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308901522.jpg",
+      "descobertaEm": "2026-12-12T18:18:35.407Z",
       "reportagem": {
-        "titulo": "Justiça mantém demissão de grávida após empresa acessar conversas no ChatGPT; entenda",
-        "slug": "justica-mantem-demissao-de-gravida-apos-empresa-acessar-conversas-no-chatgpt-entenda",
-        "categoria": "Tecnologia",
+        "titulo": "Mourinho garante titularidade de Vini Jr. e pede respeito ao brasileiro",
+        "slug": "mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
+        "categoria": "Esporte",
         "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/justica-mantem-demissao-de-gravida-apos-empresa-acessar-conversas-no-chatgpt-entenda.jpg",
-        "resumo": "Funcionária pediu à inteligência artificial que alterasse declaração médica",
-        "conteudo": "<p>Um decisão da Justiça do Trabalho de São Paulo manteve a demissão de uma funcionária grávida após a empresa em que ela trabalhava teve acesso a suas conversas pessoais no ChatGPT nas quais ela pedia à inteligência artificial que alterasse uma declaração médica para justificar uma falta.</p><h2>Dados e contexto do setor</h2><p>No processo, a trabalhadora buscava a reversão da demissão, sob o principal argumento de que ela teve o seu direito à intimidade e sigilo de dados violado pela empresa.</p><p>Senador é acusado de fraude; punição é de pagamento de 360 salários mínimos além de R$ 2 milhões</p><h2>Impactos e informações adicionais</h2><p>Segundo o G1, a 4ª Vara do Trabalho de Diadema, na Grande São Paulo, entendeu que o acesso da companhia às interações com o ChatGPT é lícito, além da falsificação do documento em questão ter sido uma falta grave.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>Ainda cabe recurso da decisão judicial. Ela também reivindicava indenização por danos morais, direito à estabilidade no emprego, já que ela está grávida, e acesso ao convênio médico. Ela teve todos os pedidos, até aqui, rejeitados.</p><p>A funcionária foi demitida em abril deste ano da empresa Breathe Indústria, Locação e Comércio de Equipamentos de Proteção Individual. Ela fazia parte do corpo de funcionários desde outubro de 2025.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/brasil/justica-demissao-gravida-apos-empresa-acessar-conversas-no-chatgpt/",
+        "imagem": "https://img.noticiaes.com.br/lapis/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro.jpg",
+        "resumo": "Real Madrid entra em campo neste domingo (13/12), contra o Osasuna, pela 16ª rodada do Campeonato Espanhol",
+        "conteudo": "<p>Durante entrevista coletiva antes da partida diante do Osasuna, que acontece às 17h (horário de Brasília) deste domingo (13/12), José Mourinho falou sobre a fase de Vinícius Júnior.</p><h2>As informações principais do assunto</h2><p>Segundo o treinador português, Vini trabalha muito, está evoluindo ao longo da temporada e será titular no duelo pelo Campeonato Espanhol.</p><p>“ Ele trabalha; trabalha muito duro. Ele admitiu que ainda não atingiu seu auge. Desde então, ele sempre trabalhou para tentar melhorar. E está melhorando muito!</p><h2>Contexto e informações complementares</h2><p>A maneira como ele jogou, especialmente contra o Bilbao, é admirável, na minha opinião. Seu esforço, mentalidade, consciência tática e espírito de equipe são notáveis”, iniciou o treinador do Real Madrid .</p><p>Ao longo da resposta, José Mourinho pediu respeito ao jogador brasileiro, que está buscando a sua melhor forma física após o início da temporada 2026/27.</p><p>“ E eu acho que, com tudo o que ele deu ao Real Madrid, que merece respeito. Ele merece respeito . Mas como você disse, e com razão, em relação aos torcedores, eu simplesmente aceito suas opiniões, mesmo que eu não concorde com elas”, falou o comandante.</p><p>Entrevista de Mourinho: o treinador do Real Madrid falou sobre a evolução de Vinícius Júnior e pediu respeito ao jogador brasileiro; Escalação confirmada: José Mourinho confirmou a titularidade de Vini Jr. na partida contra o Osasuna, válida pela 16ª rodada do Campeonato Espanhol; Ausência anterior: o técnico explicou que o jogador não atuou contra o Arsenal, pela Champions League, pois o jogo não exigia mudanças.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Um decisão da Justiça do Trabalho de São Paulo manteve a demissão de uma funcionária grávida após a empresa em que ela trabalhava teve acesso a suas conversas pessoais no ChatGPT nas quais ela pedia à inteligência artificial que alterasse uma declaração médica para justificar uma falta. Ela foi dispensada por justa causa."
+            "resposta": "Durante entrevista coletiva antes da partida diante do Osasuna, que acontece às 17h (horário de Brasília) deste domingo (13/12), José Mourinho falou sobre a fase de Vinícius Júnior. Segundo o treinador português, Vini trabalha muito, está evoluindo ao longo da temporada e será titular no duelo pelo Campeonato Espanhol."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "No processo, a trabalhadora buscava a reversão da demissão, sob o principal argumento de que ela teve o seu direito à intimidade e sigilo de dados violado pela empresa."
+            "resposta": "“ Ele trabalha; trabalha muito duro. Ele admitiu que ainda não atingiu seu auge. Desde então, ele sempre trabalhou para tentar melhorar. E está melhorando muito! A maneira como ele jogou, especialmente contra o Bilbao, é admirável, na minha opinião."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Senador é acusado de fraude; punição é de pagamento de 360 salários mínimos além de R$ 2 milhões"
+            "resposta": "Ao longo da resposta, José Mourinho pediu respeito ao jogador brasileiro, que está buscando a sua melhor forma física após o início da temporada 2026/27."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo o G1, a 4ª Vara do Trabalho de Diadema, na Grande São Paulo, entendeu que o acesso da companhia às interações com o ChatGPT é lícito, além da falsificação do documento em questão ter sido uma falta grave."
+            "resposta": "“ E eu acho que, com tudo o que ele deu ao Real Madrid, que merece respeito. Ele merece respeito . Mas como você disse, e com razão, em relação aos torcedores, eu simplesmente aceito suas opiniões, mesmo que eu não concorde com elas”, falou o comandante."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
+            "resposta": "Entrevista de Mourinho: o treinador do Real Madrid falou sobre a evolução de Vinícius Júnior e pediu respeito ao jogador brasileiro; Escalação confirmada: José Mourinho confirmou a titularidade de Vini Jr."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/08/freestocks-ux53SGpRAHU-unsplash.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/justica-mantem-demissao-de-gravida-apos-empresa-acessar-conversas-no-chatgpt-entenda.jpg",
+        "imagemOriginal": "https://i.metroimg.com/_RSOu1AiKx_o61yfIXKNSdxbp5I_51gDzd47gA7Aalc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2308901522.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mourinho-garante-titularidade-de-vini-jr-e-pede-respeito-ao-brasileiro.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -1509,203 +1597,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "f2d5709d447d28f1",
-      "titulo": "Borussia Dortmund vence o Augsburg em jogo de seis gols",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/borussia-dortmund-vence-o-augsburg-em-jogo-de-seis-gols-12-12-2026/",
-      "dataFonte": "2026-12-12T16:26:48.000Z",
-      "resumoFonte": "Borussia Dortmund e Augsburg fizeram um jogo de seis gols neste sábado (12), no Signal Iduna Park, em Dortmund. Melhor para o Borussia Dortmund, que venceu por 4 a 2, pela 13ª rodada da Bundesliga.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/borussia-dortmund-x-augsburg-1575250.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-12T17:18:47.954Z",
-      "reportagem": {
-        "titulo": "Borussia Dortmund vence o Augsburg em jogo de seis gols",
-        "slug": "borussia-dortmund-vence-o-augsburg-em-jogo-de-seis-gols",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/borussia-dortmund-vence-o-augsburg-em-jogo-de-seis-gols.jpg",
-        "resumo": "Borussia Dortmund e Augsburg fizeram um jogo de seis gols neste sábado (12), no Signal Iduna Park, em Dortmund. Melhor para o Borussia Dortmund, que venceu por 4 a 2, pela 13ª rodada da Bundesliga.",
-        "conteudo": "<p>Borussia Dortmund e Augsburg fizeram um jogo de seis gols neste sábado (12), no Signal Iduna Park, em Dortmund. Melhor para o Borussia Dortmund, que venceu por 4 a 2, pela 13ª rodada da Bundesliga.</p><h2>As informações principais do assunto</h2><p>O Borussia Dortmund vai a 30 pontos. O Augsburg segue com 18 pontos. O Borussia Dortmund soma três vitórias seguidas.</p><p>O Borussia Dortmund ganhou um gol aos 17 minutos do primeiro tempo: Juma Bah marcou contra. Fábio Silva marcou o segundo aos 27.</p><p>Aos 36 saiu o terceiro do Borussia Dortmund, com Felix Nmecha, após assistência de Joey Veerman. Cinco minutos depois saiu mais um: Serhou Guirassy fez 4 a 0.</p><h2>Contexto e informações complementares</h2><p>No primeiro minuto do segundo tempo, Anton Kade descontou. O Augsburg descontou aos 24, com Fabian Rieder.</p><p>O Augsburg finalizou mais, 19 a 11, mas o Borussia Dortmund acertou mais o alvo: 7 a 6.</p><p>O próximo jogo do Borussia Dortmund é no sábado (19/12), contra o RB Leipzig. O Augsburg enfrenta o SC Paderborn 07 no sábado (19/12).</p><p>Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias.</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Borussia Dortmund x Augsburg: onde assistir ao vivo, horário e escalações</p><p>Borussia Dortmund x Augsburg hoje: onde assistir ao vivo e escalações</p><p>O Borussia Dortmund e o Augsburg se enfrentam às 11h30 (de Brasília) neste sábado (12), no Signal Iduna Park, em Dortmund, pela 13ª rodada do Campeonato Alemão 2026/27.</p><p>Palmeiras x Memolodi Sundowns hoje: onde assistir ao vivo e escalações</p><p>Stuttgart leva a melhor sobre o Union Berlin por 2 a 1</p><p>Borussia Mönchengladbach x Eintracht Frankfurt: onde assistir ao vivo, horário e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/borussia-dortmund-vence-o-augsburg-em-jogo-de-seis-gols-12-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Borussia Dortmund e Augsburg fizeram um jogo de seis gols neste sábado (12), no Signal Iduna Park, em Dortmund. Melhor para o Borussia Dortmund, que venceu por 4 a 2, pela 13ª rodada da Bundesliga."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Borussia Dortmund vai a 30 pontos. O Augsburg segue com 18 pontos. O Borussia Dortmund soma três vitórias seguidas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Borussia Dortmund ganhou um gol aos 17 minutos do primeiro tempo: Juma Bah marcou contra. Fábio Silva marcou o segundo aos 27. Aos 36 saiu o terceiro do Borussia Dortmund, com Felix Nmecha, após assistência de Joey Veerman. Cinco minutos depois saiu mais um: Serhou Guirassy fez 4 a 0."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "No primeiro minuto do segundo tempo, Anton Kade descontou. O Augsburg descontou aos 24, com Fabian Rieder."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O Augsburg finalizou mais, 19 a 11, mas o Borussia Dortmund acertou mais o alvo: 7 a 6."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/borussia-dortmund-x-augsburg-1575250.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/borussia-dortmund-vence-o-augsburg-em-jogo-de-seis-gols.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "9ee689a6c6191132",
-      "titulo": "Koln atropela o RB Leipzig e vence por 4 a 1",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/koln-atropela-o-rb-leipzig-e-vence-por-4-a-1-12-12-2026/",
-      "dataFonte": "2026-12-12T16:23:48.000Z",
-      "resumoFonte": "Neste sábado (12), no RheinEnergieStadion, em Colônia, o Koln fez 4 a 1 no RB Leipzig, pela 13ª rodada da Bundesliga.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/koln-x-rb-leipzig-1575254.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-12T17:18:47.954Z",
-      "reportagem": {
-        "titulo": "Koln atropela o RB Leipzig e vence por 4 a 1",
-        "slug": "koln-atropela-o-rb-leipzig-e-vence-por-4-a-1",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/koln-atropela-o-rb-leipzig-e-vence-por-4-a-1.jpg",
-        "resumo": "Neste sábado (12), no RheinEnergieStadion, em Colônia, o Koln fez 4 a 1 no RB Leipzig, pela 13ª rodada da Bundesliga.",
-        "conteudo": "<p>Neste sábado (12), no RheinEnergieStadion, em Colônia, o Koln fez 4 a 1 no RB Leipzig, pela 13ª rodada da Bundesliga.</p><h2>As informações principais do assunto</h2><p>O Koln vai a 16 pontos. O RB Leipzig segue com 22 pontos.</p><p>O placar foi aberto aos 5 minutos do primeiro tempo: Mikey Moore marcou para o Koln, após assistência de Borna Sosa. O Koln chegou a 2 a 0 aos 32, com Mikey Moore. Foi o segundo dele no jogo.</p><p>Aos 36, Said El Mala ampliou de pênalti: 3 a 0. O RB Leipzig descontou aos 45, com Christoph Baumgartner.</p><h2>Contexto e informações complementares</h2><p>O quarto do Koln veio do banco: Ragnar Ache, que tinha entrado nove minutos antes, marcou aos 27 minutos do segundo tempo, com assistência de Said El Mala.</p><p>Com um gol e duas assistências, Said El Mala participou de três gols do Koln.</p><p>O RB Leipzig finalizou mais, 30 a 16, mas o Koln acertou mais o alvo: 9 a 8. A posse de bola foi do RB Leipzig, com 67%.</p><p>O próximo jogo do Koln é no sábado (19/12), contra o FSV Mainz 05. O RB Leipzig enfrenta o Borussia Dortmund no sábado (19/12).</p><p>Quer acompanhar a rodada inteira? Veja jogos, classificação e notícias na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Porto vira nos minutos finais e vence o Liverpool por 2 a 1</p><p>Koln x RB Leipzig: onde assistir ao vivo, horário e escalações</p><p>Koln x RB Leipzig: jogo começa às 11h30 e tem transmissão de Romário TV (YouTube)</p><p>Borussia Mönchengladbach x Eintracht Frankfurt: onde assistir ao vivo, horário e escalações</p><p>Paderborn 07 x Elversberg hoje: onde assistir ao vivo e escalações</p><p>Stuttgart x Union Berlin hoje: onde assistir ao vivo e escalações</p><p>Borussia Dortmund x Augsburg hoje: onde assistir ao vivo e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/koln-atropela-o-rb-leipzig-e-vence-por-4-a-1-12-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Neste sábado (12), no RheinEnergieStadion, em Colônia, o Koln fez 4 a 1 no RB Leipzig, pela 13ª rodada da Bundesliga."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Koln vai a 16 pontos. O RB Leipzig segue com 22 pontos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O placar foi aberto aos 5 minutos do primeiro tempo: Mikey Moore marcou para o Koln, após assistência de Borna Sosa. O Koln chegou a 2 a 0 aos 32, com Mikey Moore. Foi o segundo dele no jogo. Aos 36, Said El Mala ampliou de pênalti: 3 a 0. O RB Leipzig descontou aos 45, com Christoph Baumgartner."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O quarto do Koln veio do banco: Ragnar Ache, que tinha entrado nove minutos antes, marcou aos 27 minutos do segundo tempo, com assistência de Said El Mala."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com um gol e duas assistências, Said El Mala participou de três gols do Koln."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/koln-x-rb-leipzig-1575254.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/koln-atropela-o-rb-leipzig-e-vence-por-4-a-1.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "eccf57ac8186b1e3",
-      "titulo": "Gol negocia redução de jornada para 300 copilotos",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-infra/gol-negocia-reducao-de-jornada-para-300-copilotos/",
-      "dataFonte": "2026-12-12T16:12:29.000Z",
-      "resumoFonte": "Proposta prevê regime parcial compulsório por 1 ano, com manutenção dos empregos e de pelo menos metade dos salários; mudança decorre de redução na escala de trabalho",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/gol-linhas-aereas-1200x675.jpg",
-      "descobertaEm": "2026-12-12T16:19:08.754Z",
-      "reportagem": {
-        "titulo": "Gol negocia redução de jornada para 300 copilotos",
-        "slug": "gol-negocia-reducao-de-jornada-para-300-copilotos",
-        "categoria": "Esporte",
-        "data": "2026-12-12",
-        "imagem": "https://img.noticiaes.com.br/lapis/gol-negocia-reducao-de-jornada-para-300-copilotos.jpg",
-        "resumo": "Proposta prevê regime parcial compulsório por 1 ano, com manutenção dos empregos e de pelo menos metade dos salários.",
-        "conteudo": "<p>Proposta prevê regime parcial compulsório por 1 ano, com manutenção dos empregos e de pelo menos metade dos salários; mudança decorre de redução na escala de trabalho</p><h2>As informações principais do assunto</h2><p>A Gol negocia com o Sindicato Nacional dos Aeronautas uma redução compulsória da jornada de trabalho de aproximadamente 300 copilotos pelo período de 1 ano.</p><p>A proposta estabelece a manutenção dos empregos e o pagamento de pelo menos metade dos salários, além da oferta de cursos e outros benefícios.</p><p>A negociação é conduzida pelo sindicato, que informou ter tomado conhecimento da possibilidade de adoção de uma licença não remunerada compulsória para os profissionais. O modelo em discussão, no entanto, é o de trabalho em regime parcial.</p><h2>Contexto e informações complementares</h2><p>Segundo o sindicato, os termos da proposta ainda estão sendo negociados com a companhia. A previsão é que os copilotos associados votem na próxima semana a aprovação ou rejeição do acordo coletivo de trabalho.</p><p>O número de profissionais envolvidos pode variar. O sindicato informou nas redes sociais que a negociação contempla 300 trabalhadores.</p><p>A iniciativa ocorre em um momento de processo de ajuste da operação da Gol. Em outubro, a companhia já havia comunicado aos tripulantes a abertura de vagas para adesão a licenças não remuneradas e redução de jornada durante novembro e dezembro.</p><p>Ao mesmo tempo, a empresa está se adaptando ao fim da escala 6 x 1, que impactou diretamente o setor.</p><p>A necessidade de adequação do quadro de profissionais vem em um momento de pressão sobre os custos das companhias aéreas.</p><p>Entre os fatores citados pelo setor estão os efeitos da crise do petróleo sobre a operação e as mudanças nas regras de jornada de trabalho, com o fim do modelo de escala 6 X 1 previsto para 16 de dezembro.</p><p>Outro fator citado é o atraso na incorporação de aeronaves Airbus A330 à frota da Gol. A companhia planejava receber 5 unidades no 2º semestre de 2026, mas a previsão passou para o 1º trimestre de 2027.</p><p>A Gol também vem promovendo ajustes na oferta de voos e nos custos operacionais diante do cenário de pressão sobre o setor aéreo. O sindicato informou ainda que mantém discussões com o sindicato patronal das companhias aéreas sobre as regras de jornada dos aeronautas.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-infra/gol-negocia-reducao-de-jornada-para-300-copilotos/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Proposta prevê regime parcial compulsório por 1 ano, com manutenção dos empregos e de pelo menos metade dos salários; mudança decorre de redução na escala de trabalho"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Gol negocia com o Sindicato Nacional dos Aeronautas uma redução compulsória da jornada de trabalho de aproximadamente 300 copilotos pelo período de 1 ano. A proposta estabelece a manutenção dos empregos e o pagamento de pelo menos metade dos salários, além da oferta de cursos e outros benefícios."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A negociação é conduzida pelo sindicato, que informou ter tomado conhecimento da possibilidade de adoção de uma licença não remunerada compulsória para os profissionais. O modelo em discussão, no entanto, é o de trabalho em regime parcial."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo o sindicato, os termos da proposta ainda estão sendo negociados com a companhia. A previsão é que os copilotos associados votem na próxima semana a aprovação ou rejeição do acordo coletivo de trabalho."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O número de profissionais envolvidos pode variar. O sindicato informou nas redes sociais que a negociação contempla 300 trabalhadores."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/gol-linhas-aereas-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/gol-negocia-reducao-de-jornada-para-300-copilotos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-12T18:49:42.227Z",
+  "reapuradoEm": "2026-12-12T19:49:44.736Z",
   "diagnosticoReapuracao": {
-    "produzidas": 26,
+    "produzidas": 24,
     "jaProntas": 0,
-    "incompletas": 7,
+    "incompletas": 9,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 25,
+    "geradas": 24,
     "reaproveitadas": 0,
-    "puladas": 7,
+    "puladas": 9,
     "semFoto": 0,
-    "falhas": 1,
-    "r2": 25,
+    "falhas": 0,
+    "r2": 24,
     "locais": 0
   },
-  "lapisEm": "2026-12-12T18:52:16.199Z"
+  "lapisEm": "2026-12-12T19:51:31.064Z"
 }
