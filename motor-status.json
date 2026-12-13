@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-13T02:18:58.352Z",
+  "atualizadoEm": "2026-12-13T03:19:23.359Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 67,
+  "novasPautas": 58,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -140,11 +140,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,11 +196,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 4,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -295,7 +291,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -313,13 +309,15 @@
     },
     {
       "fonte": "UOL Notícias",
-      "ok": false,
-      "erro": "https://rss.uol.com.br/feed/noticias.xml -> The operation was aborted due to timeout"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://rss.uol.com.br/feed/noticias.xml",
+      "fallback": false
     },
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 15,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -372,7 +370,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-13T02:23:11.240Z",
+    "atualizadoEm": "2026-12-13T03:22:38.130Z",
     "novas": 4,
     "fontes": [
       {
@@ -433,7 +431,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-13T02:23:13.878Z",
+    "atualizadoEm": "2026-12-13T03:22:40.455Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,14 +447,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-13T02:23:14.920Z",
+    "atualizadoEm": "2026-12-13T03:22:41.591Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-13T02:23:25.478Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-13T03:22:52.148Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
