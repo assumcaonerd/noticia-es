@@ -1,43 +1,854 @@
 {
-  "geradoEm": "2026-12-13T15:48:56.224Z",
+  "geradoEm": "2026-12-13T16:49:09.554Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 1,
-    "semImagem": 1,
+    "bloqueadasEditoriais": 3,
+    "semImagem": 0,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 1,
-    "foraCategorias": 53
+    "foraCategorias": 45
   },
-  "quantidadeCandidatas": 24,
+  "quantidadeCandidatas": 31,
   "tentativasRecentes": {
-    "0fd182afd73c91e8": 1797176936224,
-    "68c35419d18f7b88": 1797176936224,
-    "fe59e0f2308138b5": 1797176936224,
-    "703cea761ddf66df": 1797176936224,
-    "36f32192b6f3bc80": 1797176936224,
-    "8c7c294351dd5d68": 1797176936224,
-    "35a7c56e003423c3": 1797176936224,
-    "74947ff6bd3e9df5": 1797176936224,
-    "80892900b98e27dd": 1797176936224,
-    "af35a2b7a6c4ac36": 1797176936224,
-    "ceaf72405c6bbd27": 1797176936224,
-    "c5e6749a1a9907cc": 1797176936224,
-    "87939d86be5cbffc": 1797176936224,
-    "0b7805376d5adfee": 1797176936224,
-    "0f8d75e5f73ec373": 1797176936224,
-    "32693fef765d390b": 1797176936224,
-    "5d5a4e2647ac1573": 1797176936224,
-    "e4118b082bcb7095": 1797176936224,
-    "c419c24c614eee99": 1797176936224,
-    "e834d2a93f1debeb": 1797176936224,
-    "00da1a79b4908933": 1797176936224,
-    "d660f14af3fa0a28": 1797176936224,
-    "0841ed3cff4bbb92": 1797176936224,
-    "aab9d7a9d0474894": 1797176936224
+    "0fd182afd73c91e8": 1797180549554,
+    "35a7c56e003423c3": 1797180549554,
+    "74947ff6bd3e9df5": 1797180549554,
+    "80892900b98e27dd": 1797180549554,
+    "af35a2b7a6c4ac36": 1797180549554,
+    "ceaf72405c6bbd27": 1797180549554,
+    "c5e6749a1a9907cc": 1797180549554,
+    "87939d86be5cbffc": 1797180549554,
+    "0b7805376d5adfee": 1797180549554,
+    "32693fef765d390b": 1797180549554,
+    "5d5a4e2647ac1573": 1797180549554,
+    "e834d2a93f1debeb": 1797180549554,
+    "00da1a79b4908933": 1797180549554,
+    "d660f14af3fa0a28": 1797180549554,
+    "0841ed3cff4bbb92": 1797180549554,
+    "aab9d7a9d0474894": 1797180549554,
+    "eaaa178314c68aba": 1797180549554,
+    "db31dfc115392c65": 1797180549554,
+    "47b13c2a466762fb": 1797180549554,
+    "44bb7022b1bee983": 1797180549554,
+    "b759ecb3c4ede667": 1797180549554,
+    "4fafe65f4a8743e7": 1797180549554,
+    "dcc9afaab493138d": 1797180549554,
+    "2784e9856c296e84": 1797180549554,
+    "e30e0074693aa424": 1797180549554,
+    "851e0c0fb5941b81": 1797180549554,
+    "207a83481f5ef989": 1797180549554,
+    "dee3a99498ca024a": 1797180549554,
+    "1f53eba1d39df925": 1797180549554,
+    "c3f3bcdf0ccbbfe0": 1797180549554,
+    "f766398608ce0b77": 1797180549554
   },
   "candidatas": [
+    {
+      "id": "eaaa178314c68aba",
+      "titulo": "Mamelodi faz o “L” depois de vitória contra o Palmeiras; entenda",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/mamelodi-faz-o-l-depois-de-vitoria-contra-o-palmeiras-entenda/",
+      "dataFonte": "2026-12-13T15:49:40.000Z",
+      "resumoFonte": "Símbolo faz referência ao escudo do clube sul-africano e não tem conotação política",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/mamelodi-jogadores-fazem-o-L-13.dez_.2026-1200x675.png",
+      "descobertaEm": "2026-12-13T16:18:44.493Z"
+    },
+    {
+      "id": "db31dfc115392c65",
+      "titulo": "Homicídio qualificado: irmãos são presos em Cariacica",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homicidio-qualificado-irmaos-presos/",
+      "dataFonte": "2026-12-13T14:10:25.000Z",
+      "resumoFonte": "Homicídio qualificado: irmãos investigados por mortes em São Mateus são presos em Cariacica durante operação integrada das forças de segurança.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-41-3-og.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Homicídio qualificado: irmãos são presos em Cariacica",
+        "slug": "homicidio-qualificado-irmaos-sao-presos-em-cariacica",
+        "categoria": "Segurança Pública",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/homicidio-qualificado-irmaos-sao-presos-em-cariacica.jpg",
+        "resumo": "Homicídio qualificado: irmãos investigados por mortes em São Mateus são presos em Cariacica durante operação integrada das forças de segurança.",
+        "conteudo": "<p>Dois irmãos procurados pela Justiça por envolvimento em homicídios foram presos na noite de sexta-feira (11) , no bairro Santa Cecília , em Cariacica .</p><h2>As principais informações do caso</h2><p>Um deles tinha quatro mandados de prisão em aberto, enquanto o outro era alvo de três ordens judiciais. Juntos, eles acumulavam sete mandados relacionados a investigações de assassinatos.</p><p>Os suspeitos são investigados por homicídios recentes em São Mateus , no Norte do Estado, e apontados como os principais autores da morte de Resemiro José Ribeiro , conhecido como Mirim, que era considerado uma liderança do tráfico de drogas no bairro Vitória, no município.</p><p>A prisão foi resultado de uma operação integrada das polícias Civil , Penal e Militar . Segundo as investigações, os dois homens pretendiam retornar a São Mateus para realizar novos ataques contra rivais, em meio a uma disputa pelo tráfico de drogas e pelo controle territorial.</p><h2>Como interpretar os resultados</h2><p>Após levantamentos, as informações sobre o paradeiro dos investigados foram repassadas às equipes que localizaram os dois em uma residência, no bairro Santa Cecília.</p><p>A abordagem ocorreu por volta das 23h30 . Ao perceberem a chegada dos policiais, os homens correram para o interior do imóvel, mas, após determinação dos militares, retornaram e se apresentaram. Eles não ofereceram resistência.</p><p>Os suspeitos foram encaminhados à 4ª Delegacia Regional de Cariacica .</p><p>Contra um dos presos havia três mandados em aberto, sendo dois de prisão preventiva e um temporário. O outro era alvo de quatro ordens judiciais: três preventivas e uma temporária.</p><p>Os mandados foram expedidos por varas criminais no Espírito Santo e no Amazonas . Neste último caso, a ordem é referente a uma investigação de homicídio qualificado.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/cotidiano/policia/homicidio-qualificado-irmaos-presos/",
+        "fontesAdicionais": [
+          {
+            "nome": "SESP-ES",
+            "url": "https://sesp.es.gov.br/Noticias"
+          },
+          {
+            "nome": "Polícia Civil do ES",
+            "url": "https://pc.es.gov.br/Noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Dois irmãos procurados pela Justiça por envolvimento em homicídios foram presos na noite de sexta-feira (11) , no bairro Santa Cecília , em Cariacica . Um deles tinha quatro mandados de prisão em aberto, enquanto o outro era alvo de três ordens judiciais. Juntos, eles acumulavam sete mandados relacionados a investigações de assassinatos."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os suspeitos são investigados por homicídios recentes em São Mateus , no Norte do Estado, e apontados como os principais autores da morte de Resemiro José Ribeiro , conhecido como Mirim, que era considerado uma liderança do tráfico de drogas no bairro Vitória, no município."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A prisão foi resultado de uma operação integrada das polícias Civil , Penal e Militar . Segundo as investigações, os dois homens pretendiam retornar a São Mateus para realizar novos ataques contra rivais, em meio a uma disputa pelo tráfico de drogas e pelo controle territorial."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Após levantamentos, as informações sobre o paradeiro dos investigados foram repassadas às equipes que localizaram os dois em uma residência, no bairro Santa Cecília."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A abordagem ocorreu por volta das 23h30 . Ao perceberem a chegada dos policiais, os homens correram para o interior do imóvel, mas, após determinação dos militares, retornaram e se apresentaram. Eles não ofereceram resistência."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-41-3-og.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/homicidio-qualificado-irmaos-sao-presos-em-cariacica.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "47b13c2a466762fb",
+      "titulo": "O trunfo do PL para convencer Tereza Cristina a desistir da disputa no Senado",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado/",
+      "dataFonte": "2026-12-13T16:05:04.000Z",
+      "resumoFonte": "Para ver vantagem em um acordo, a senadora teria que acreditar que Marinho conseguiria derrotar Davi Alcolumbre",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/ROGERIO-MARINHO.-55659142393_8f29b89e95_o.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "O trunfo do PL para convencer Tereza Cristina a desistir da disputa no Senado",
+        "slug": "o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado",
+        "categoria": "Política Nacional",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado.jpg",
+        "resumo": "Para ver vantagem em um acordo, a senadora teria que acreditar que Marinho conseguiria derrotar Davi Alcolumbre",
+        "conteudo": "<p>Desde que anunciou que tentaria viabilizar sua candidatura à presidência do Senado em paralelo à de Rogério Marinho (PL-RN), a ex-ministra da Agricultura Tereza Cristina (PP-MS) tem sofrido uma série de ataques nas redes sociais, nos quais é chamada de “traidora”.</p><h2>O contexto do cenário político</h2><p>Bolsonaristas acusam a senadora de dividir os votos da direita e favorecer a busca de Davi Alcolumbre (União Brasil-AP) por mais dois anos no comando do Congresso Nacional.</p><p>Marinho e Tereza vêm dizendo que, em tese, não disputarão um contra o outro e haverá uma unificação de suas candidaturas em janeiro.</p><p>Um aliado do senador do PL adverte que, se ela levar a postulação até o fim e ajudar a esquerda a derrotá-lo, “nunca mais” conseguirá vencer eleições gerais, dado que sua base é “bolsonarista, do agro e da direita de Mato Grosso do Sul”.</p><h2>Informações e repercussões do episódio</h2><p>Seria, segundo esse interlocutor, um “risco de imagem e de futuro político absurdo”.</p><p>Na contramão dos argumentos pouco amistosos, defensores da candidatura de Marinho têm um trunfo que deixaria as negociações mais civilizadas para convencê-la a abandonar a disputa.</p><p>Se a ex-ministra da Agricultura renunciasse à corrida agora e ajudasse o líder da oposição a bater Alcolumbre, poderia contar com o apoio integral do PL para sucedê-lo na chefia do Senado em 2029.</p><p>A cartada tem algum sentido, sendo o principal deles o fato de que quem vencer a eleição agora não poderá concorrer novamente dois anos depois, dado que a Constituição proíbe a reeleição para a Mesa Diretora da Casa dentro da mesma legislatura.</p><p>Para ver vantagem nesse possível acordo, contudo, Tereza Cristina teria que acreditar que Marinho conseguiria os votos necessários nas bancadas de legendas do Centrão para derrotar o atual presidente.</p><p>Os sinais de seus conselheiros nos bastidores não transparecem essa confiança no senador do PL.</p><p>Um dos principais empecilhos ao avanço da campanha do líder da oposição é a visão, compartilhada por vários colegas, de que ele age e se comunica de forma prepotente, enquanto a ex-ministra da Agricultura é conhecida por seu trato afável e pela moderação para manter diálogos abertos com pares da direita bolsonarista à esquerda, inclusive no PT.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Desde que anunciou que tentaria viabilizar sua candidatura à presidência do Senado em paralelo à de Rogério Marinho (PL-RN), a ex-ministra da Agricultura Tereza Cristina (PP-MS) tem sofrido uma série de ataques nas redes sociais, nos quais é chamada de “traidora”."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Marinho e Tereza vêm dizendo que, em tese, não disputarão um contra o outro e haverá uma unificação de suas candidaturas em janeiro."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Na contramão dos argumentos pouco amistosos, defensores da candidatura de Marinho têm um trunfo que deixaria as negociações mais civilizadas para convencê-la a abandonar a disputa."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A cartada tem algum sentido, sendo o principal deles o fato de que quem vencer a eleição agora não poderá concorrer novamente dois anos depois, dado que a Constituição proíbe a reeleição para a Mesa Diretora da Casa dentro da mesma legislatura."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Para ver vantagem nesse possível acordo, contudo, Tereza Cristina teria que acreditar que Marinho conseguiria os votos necessários nas bancadas de legendas do Centrão para derrotar o atual presidente. Os sinais de seus conselheiros nos bastidores não transparecem essa confiança no senador do PL."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/ROGERIO-MARINHO.-55659142393_8f29b89e95_o.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "44bb7022b1bee983",
+      "titulo": "Nikolas apresenta projeto para evitar imposto sobre água mineral",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/nikolas-apresenta-projeto-para-evitar-imposto-sobre-agua-mineral/",
+      "dataFonte": "2026-12-13T15:42:52.000Z",
+      "resumoFonte": "Parlamentar quer isentar o produto dos novos impostos, CBS e IBS",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/NIKOLAS-FERREIRA-2026-11-j.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Nikolas apresenta projeto para evitar imposto sobre água mineral",
+        "slug": "nikolas-apresenta-projeto-para-evitar-imposto-sobre-agua-mineral",
+        "categoria": "Economia",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/nikolas-apresenta-projeto-para-evitar-imposto-sobre-agua-mineral.jpg",
+        "resumo": "Parlamentar quer isentar o produto dos novos impostos, CBS e IBS",
+        "conteudo": "<p>O deputado federal Nikolas Ferreira (PL-MG) anunciou que apresentou um projeto de lei complementar para incluir a água mineral natural na Cesta Básica Nacional, como forma de zerar as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), criados com a reforma tributária.</p><h2>Dados e contexto do setor</h2><p>“A reforma tributária do governo Lula deixou a água mineral natural fora da cesta básica. O Senado tinha incluído a água na lista de redução de imposto, mas foi o relator do PT, Reginaldo Lopes, quem retirou o benefício na Câmara”, disse Nikolas, em nota.</p><p>“Resultado: o que tinha alíquota zero de PIS e Cofins vai pagar 10,5% de imposto a partir de 2027. Ou seja, estão taxando até a água que você toma para o governo Lula gastar mais”, afirmou o deputado.</p><p>“O problema do Brasil nunca foi a falta de impostos, mas o excesso de governo”.</p><h2>Impactos e informações adicionais</h2><p>A iniciativa de Nikolas tem respaldo das principais organizações ligadas ao setor de água. A Associação Brasileira das Indústrias de águas Minerais Naturais acompanha com preocupação os desdobramentos da reforma tributária sobre o setor.</p><p>Uma nota emitida pela Abinam nesta semana alerta que a água mineral natural sai da alíquota zero para 10,5% de CBS em 2027. “Para a água mineral natural, a mudança representa um aumento expressivo da carga tributária”, diz a nota.</p><p>“A reforma tributária criou quatro níveis de tributação: cesta básica com alíquota zero, redução de 60%, redução de 30% e alíquota integral”, diz a Abinam.</p><p>“A água mineral natural ficou na alíquota integral da CBS, sem nenhuma redução. Na prática, o produto sai da alíquota zero para uma alíquota de 10,5%”.</p><p>A Abinam alerta para a importância da água na vida humana. “Um produto tão essencial para a hidratação e o bem-estar da população brasileira não pode receber a tributação integral. Mais impostos significam um produto mais caro e menos acessível para o consumidor”.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/nikolas-apresenta-projeto-para-evitar-imposto-sobre-agua-mineral/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O deputado federal Nikolas Ferreira (PL-MG) anunciou que apresentou um projeto de lei complementar para incluir a água mineral natural na Cesta Básica Nacional, como forma de zerar as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), criados com a reforma tributária."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“A reforma tributária do governo Lula deixou a água mineral natural fora da cesta básica. O Senado tinha incluído a água na lista de redução de imposto, mas foi o relator do PT, Reginaldo Lopes, quem retirou o benefício na Câmara”, disse Nikolas, em nota."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Resultado: o que tinha alíquota zero de PIS e Cofins vai pagar 10,5% de imposto a partir de 2027. Ou seja, estão taxando até a água que você toma para o governo Lula gastar mais”, afirmou o deputado. “O problema do Brasil nunca foi a falta de impostos, mas o excesso de governo”."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A iniciativa de Nikolas tem respaldo das principais organizações ligadas ao setor de água. A Associação Brasileira das Indústrias de águas Minerais Naturais acompanha com preocupação os desdobramentos da reforma tributária sobre o setor."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Uma nota emitida pela Abinam nesta semana alerta que a água mineral natural sai da alíquota zero para 10,5% de CBS em 2027. “Para a água mineral natural, a mudança representa um aumento expressivo da carga tributária”, diz a nota."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/NIKOLAS-FERREIRA-2026-11-j.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/nikolas-apresenta-projeto-para-evitar-imposto-sobre-agua-mineral.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b759ecb3c4ede667",
+      "titulo": "Honda Biz 125: promoção Sua Sorte Acelerou em A Tribuna",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/honda-biz-125-sua-sorte/",
+      "dataFonte": "2026-12-13T15:49:13.000Z",
+      "resumoFonte": "Honda Biz 125 é o prêmio da promoção Sua Sorte Acelerou, de A Tribuna com a Moto Vena, que mobiliza bancas e leitores no Espírito Santo.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-43-3-og.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Honda Biz 125: promoção Sua Sorte Acelerou em A Tribuna",
+        "slug": "honda-biz-125-promocao-sua-sorte-acelerou-em-a-tribuna",
+        "categoria": "Cidades",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/honda-biz-125-promocao-sua-sorte-acelerou-em-a-tribuna.jpg",
+        "resumo": "Honda Biz 125 é o prêmio da promoção Sua Sorte Acelerou, de A Tribuna com a Moto Vena, que mobiliza bancas e leitores no Espírito Santo.",
+        "conteudo": "<p>A partir da próxima terça-feira, os leitores de A Tribuna terão mais um motivo para garantir o exemplar impresso: a chance de concorrer a uma Honda Biz 125 EX Kuromi, zero quilômetro.</p><h2>Dados e informações dos municípios</h2><p>A promoção “Sua Sorte Acelerou!”, realizada em parceria com a Moto Vena , promete mobilizar leitores, e bancas de jornais no Espírito Santo já estão na expectativa com o novo sorteio.</p><p>Há mais de 15 anos no ramo de bancas de jornais e revistas, Elton Herculano dos Santos , proprietário da banca Beira-Mar, em Parque das Gaivotas, em Vila Velha , conta que promoções costumam estimular a procura pelo jornal.</p><p>“Sempre quando tem promoção, incentiva a venda do jornal. Eles perguntam no balcão: ‘A promoção está no jornal de hoje?’. Aí, mostramos para o cliente”, relata.</p><h2>Contexto e diferenças locais</h2><p>Para ele, a escolha de uma motocicleta como prêmio é “fenomenal”.</p><p>“Entrega mobilidade para o leitor e ainda incentiva a leitura. No mundo tão digital, termos esse incentivo à leitura do jornal impresso é muito interessante”.</p><p>Elton também destaca a economia e a praticidade do veículo.</p><p>“É um prêmio que vem a calhar, que vai dar certo para qualquer pessoa”, afirma.</p><p>A campanha é uma iniciativa da Rede Tribuna em parceria com a Moto Vena e segue até 15 de março de 2027.</p><p>O sorteio será no dia 19 de março, ao vivo, durante o programa Tribuna Notícias 1ª Edição, da TV Tribuna/Band.</p><p>Para participar, é preciso comprar uma edição impressa do jornal, recortar o cupom promocional, preencher os dados, responder corretamente à pergunta “Qual jornal está sorteando uma Honda Biz?” e depositá-lo em uma das urnas participantes.</p><p>A estratégia também prevê oportunidades extras: todas as terças e sextas-feiras serão publicados cupons adicionais, nas ações “Terça Turbo de Cupons” e “Sexta Turbo de Cupons”.</p><p>“Muitas vezes, os cupons são compartilhados entre familiares para o preenchimento, gerando uma expectativa de sorte compartilhada”Lenise Loureiro, diretora comercial da Rede Tribuna</p><p>O jornal A Tribuna vai sortear, em parceria com a Moto Vena, uma Honda Biz 125 EX Kuromi 0 KM, ano/modelo 2027, na promoção “Sua Sorte Acelerou”.</p><p>Podem participar da promoção leitores e assinantes de A Tribuna, maiores de 18 anos e residentes no Espírito Santo.</p><p>A campanha começa na próxima terça-feira e vai até 15 de março de 2027.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/cotidiano/honda-biz-125-sua-sorte/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A partir da próxima terça-feira, os leitores de A Tribuna terão mais um motivo para garantir o exemplar impresso: a chance de concorrer a uma Honda Biz 125 EX Kuromi, zero quilômetro."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A promoção “Sua Sorte Acelerou!”, realizada em parceria com a Moto Vena , promete mobilizar leitores, e bancas de jornais no Espírito Santo já estão na expectativa com o novo sorteio."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Há mais de 15 anos no ramo de bancas de jornais e revistas, Elton Herculano dos Santos , proprietário da banca Beira-Mar, em Parque das Gaivotas, em Vila Velha , conta que promoções costumam estimular a procura pelo jornal."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“Sempre quando tem promoção, incentiva a venda do jornal. Eles perguntam no balcão: ‘A promoção está no jornal de hoje?’. Aí, mostramos para o cliente”, relata."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Para ele, a escolha de uma motocicleta como prêmio é “fenomenal”."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-43-3-og.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/honda-biz-125-promocao-sua-sorte-acelerou-em-a-tribuna.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4fafe65f4a8743e7",
+      "titulo": "Bad Bunny diz a governo brasileiro que não participará da posse de Lula",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula/",
+      "dataFonte": "2026-12-13T16:10:43.000Z",
+      "resumoFonte": "Músico porto-riquenho havia sido sondado para a cerimônia em janeiro; motivo seria \"problemas na agenda\" do cantor",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/bad-bunny-2.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Bad Bunny diz a governo brasileiro que não participará da posse de Lula",
+        "slug": "bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula",
+        "categoria": "Cultura",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula.jpg",
+        "resumo": "Músico porto-riquenho havia sido sondado para a cerimônia em janeiro; motivo seria \"problemas na agenda\" do cantor",
+        "conteudo": "<p>O cantor Benito Martinez Ocasio, conhecido como Bad Bunny, informou ao governo brasileiro que não poderá comparecer à posse do presidente Luiz Inácio Lula da Silva.</p><h2>As informações principais do assunto</h2><p>Como antecipou a CNN Brasil , o artista porto-riquenho havia sido sondado pelo governo brasileiro, mas, por problemas de agenda, a equipe dele respondeu que ele não teria brecha para uma viagem ao Brasil.</p><p>Bad Bunny é conhecido por críticas à política de imigração do presidente dos Estados Unidos, Donald Trump, e se tornou um dos símbolos de resistência dos latinos.</p><p>A primeira-dama do Brasil, Janja Lula da Silva, anunciou neste sábado (12) uma lista com novas atrações musicais para a posse presidencial, em 5 de janeiro de 202 7.</p><h2>Contexto e informações complementares</h2><p>Janja participou da live do presidente e do deputado federal André Janones (Rede-MG), no YouTube.</p><p>Na transmissão, a primeira-dama apareceu usando uma blusa do cantor Zeca Pagodinho, que foi o primeiro nome anunciado.</p><p>Antes, o governo federal já havia anuncia como atração internacional o cantor-compositor e músico inglês, Roger Waters , conhecido como um dos fundadores e principais forças criativas do Pink Floyd.</p><p>Na live, Janja afirmou que Waters entrou em contato para se colocar à disposição e demonstrar interesse em participar do evento após a vitória de Lula nas eleições.</p><p>A primeira-dama também anunciou nomes brasileiros de gêneros como axé, pop, forró, samba e pagode. Entre eles, Xamã, Maria Rita, MC Cabelinho, A Cor do Som e Roberta Sá.</p><p>Segundo Janja, o evento de posse vai se chamar “Festival do Brasil” e nenhuma atração receberá cachê.</p><p>Bad Bunny em seu primeiro show no Allianz Parque, em São Paulo</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O cantor Benito Martinez Ocasio, conhecido como Bad Bunny, informou ao governo brasileiro que não poderá comparecer à posse do presidente Luiz Inácio Lula da Silva."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Como antecipou a CNN Brasil , o artista porto-riquenho havia sido sondado pelo governo brasileiro, mas, por problemas de agenda, a equipe dele respondeu que ele não teria brecha para uma viagem ao Brasil."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Bad Bunny é conhecido por críticas à política de imigração do presidente dos Estados Unidos, Donald Trump, e se tornou um dos símbolos de resistência dos latinos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A primeira-dama do Brasil, Janja Lula da Silva, anunciou neste sábado (12) uma lista com novas atrações musicais para a posse presidencial, em 5 de janeiro de 202 7."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Janja participou da live do presidente e do deputado federal André Janones (Rede-MG), no YouTube."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/bad-bunny-2.png?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "dcc9afaab493138d",
+      "titulo": "Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/business/global/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzi/",
+      "dataFonte": "2026-12-13T15:48:44.000Z",
+      "resumoFonte": "(Foto: Luke Dixon / Divulgação) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/deepak-chopra-01.jpg?fit=1100%2C700&quality=70&strip=all\" />Deepak Chopra diz que atenção, esforço e consciência dão sentido à escrita humana The post Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/deepak-chopra-01.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir",
+        "slug": "autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzir",
+        "categoria": "Tecnologia",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzir.jpg",
+        "resumo": "Deepak Chopra diz que atenção, esforço e consciência dão sentido à escrita humana",
+        "conteudo": "<p>Em dezembro, publiquei meu 100º livro, As Sete Leis Espirituais do Renascimento . Se um livro típico tem cerca de 50 mil palavras, o trabalho de toda a minha vida chega a aproximadamente 5 milhões de palavras, escritas ao longo de quase quatro décadas.</p><h2>Dados e contexto do setor</h2><p>Em fevereiro de 2024, Sam Altman publicou que a OpenAI estava gerando cerca de 100 bilhões de palavras por dia. Nesse ritmo, seus sistemas poderiam produzir a mesma quantidade que eu em cerca de quatro segundos.</p><p>O número apresentado por Altman oferece uma referência útil. Quando as palavras praticamente não custam nada, podemos perguntar quanto elas valiam originalmente.</p><p>Minha resposta é que o valor da escrita está no que acontece dentro de quem escreve e no que passa entre essa pessoa e o leitor.</p><h2>Como interpretar os resultados</h2><p>Sou otimista em relação à IA. Uso a tecnologia ativamente para pesquisas e para encontrar os dados necessários a um argumento consistente. Bons escritores jamais serão substituídos pela IA, mas escritores que não a utilizarem estarão em desvantagem.</p><p>De maneira mais pessoal, a IA generativa já avançou o suficiente para que eu possa recorrer a ela para uma investigação interior reflexiva.</p><p>Meu 95º livro, Digital Dharma , defendia que a IA pode se tornar uma aliada do crescimento humano, e o próprio Altman endossou a ideia, escrevendo que a IA “tem o potencial de nos ajudar a criar um mundo mais pacífico, justo, sustentável, saudável e alegre”.</p><p>A primeira lição que 100 livros me ensinaram é que disciplina é o treinamento da atenção. As pessoas imaginam que escrever muito exige uma ética de trabalho heroica.</p><p>Para mim, significa voltar a uma pergunta até que ela me transforme. Cada um dos meus livros começou com algo que eu não compreendia: por que o corpo envelhece, o que queremos dizer com Deus, como um eu se mantém de um momento para o outro.</p><p>O retorno à pergunta é a disciplina, e os livros são aquilo que ela deixa para trás.</p><p>A atenção é o recurso mais escasso em qualquer organização, e o texto instantâneo nos tenta a ignorá-la.</p><p>Um líder que entrega à IA o primeiro rascunho de um memorando estratégico pula justamente o processo de reflexão que a escrita deveria provocar: decidir o que importa, do que abrir mão e por quê.</p><p>O memorando pode parecer pronto enquanto a mente por trás dele ainda não está.</p><p>A segunda lição é que o atrito é onde o significado é criado. A palavra sânscrita tapas costuma ser traduzida como austeridade, mas, em sua origem, significa calor: o calor que se produz quando o esforço é mantido diante da resistência.</p><p>Para um escritor, esse calor está na frase que não sai direito, no capítulo que desmorona na terceira revisão, no momento em que você percebe que o argumento do qual tinha certeza está errado.</p><p>Buscar a palavra certa é a maneira como a mente descobre aquilo em que acredita. A IA é muito boa em eliminar o atrito e, para tarefas rotineiras, isso é um presente.</p><p>Quando entregamos a ela o trabalho de compreender a nós mesmos, obtemos uma prosa fluida, suave e sem peso. Um parágrafo conquistado por meio da resistência tem uma certa energia.</p><p>Um parágrafo gerado sem ela é mais parecido com uma fotografia de um incêndio: precisa, bem iluminada e fria. Os escritores que prosperarem usarão a IA para abrir o caminho e, depois, farão a escalada por conta própria.</p><p>A terceira lição é que autoria é um ato consciente de testemunho: existe uma consciência silenciosa por trás das palavras que responde por elas.</p><p>Um modelo de linguagem prevê qual palavra provavelmente virá em seguida e não tem nada em jogo no resultado. O significado precisa de alguém para quem aquelas palavras importem, alguém que viverá com as consequências.</p><p>A autoria está fundamentada na consciência, meu tema ao longo de toda a vida, a consciência na qual toda experiência, inclusive a leitura, se manifesta.</p><p>Pensamentos, sensações e frases surgem e desaparecem dentro de uma consciência que não é, ela própria, um pensamento.</p><p>Uma máquina pode reproduzir o padrão de um insight, mas não pode ser a consciência na qual esse insight é reconhecido.</p><p>Quando uso a IA para investigação interior, ela pode refletir minhas perguntas com grande clareza, mas o reconhecimento continua sendo meu. Um espelho é útil justamente porque não é o rosto.</p><p>Para os líderes, as três lições sugerem um teste simples para qualquer trabalho feito com auxílio de IA. Quem prestou atenção a isso? Onde a pessoa encontrou resistência? Quem responderá por isso?</p><p>Se ninguém consegue responder, o trabalho não está terminado, por mais refinado que pareça.</p><p>Em breve, o mundo terá mais palavras do que qualquer pessoa conseguiria ler em mil vidas, e a maioria desaparecerá sem ser lida.</p><p>O que permanecerá virá de alguém que prestou atenção, atravessou a resistência e esteve disposto a colocar seu nome naquilo que descobriu.</p><p>Nos negócios, assim como na literatura, o diferencial está migrando do conteúdo para a credibilidade: uma voz que assume responsabilidade, um julgamento conquistado com esforço, uma pessoa capaz de responder pelas palavras.</p><p>O valor mais profundo da escrita nunca aparece na página. Cada livro que escrevi transformou a pessoa que escreveu o seguinte, e nenhum sistema pode gerar essa transformação em nosso lugar. Ela acontece apenas na consciência de quem realiza o trabalho.</p><p>Uma máquina pode igualar a contagem de palavras de toda a minha vida em quatro segundos. Ela não pode se tornar a pessoa que essas 5 milhões de palavras construíram.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/business/global/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzi/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Em dezembro, publiquei meu 100º livro, As Sete Leis Espirituais do Renascimento . Se um livro típico tem cerca de 50 mil palavras, o trabalho de toda a minha vida chega a aproximadamente 5 milhões de palavras, escritas ao longo de quase quatro décadas."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em fevereiro de 2024, Sam Altman publicou que a OpenAI estava gerando cerca de 100 bilhões de palavras por dia. Nesse ritmo, seus sistemas poderiam produzir a mesma quantidade que eu em cerca de quatro segundos."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O número apresentado por Altman oferece uma referência útil. Quando as palavras praticamente não custam nada, podemos perguntar quanto elas valiam originalmente. Minha resposta é que o valor da escrita está no que acontece dentro de quem escreve e no que passa entre essa pessoa e o leitor."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Sou otimista em relação à IA. Uso a tecnologia ativamente para pesquisas e para encontrar os dados necessários a um argumento consistente. Bons escritores jamais serão substituídos pela IA, mas escritores que não a utilizarem estarão em desvantagem."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "De maneira mais pessoal, a IA generativa já avançou o suficiente para que eu possa recorrer a ela para uma investigação interior reflexiva."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/deepak-chopra-01.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzir.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "2784e9856c296e84",
+      "titulo": "Hoffenheim x Bayern de Munique hoje: onde assistir ao vivo e escalações",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/hoffenheim-x-bayern-de-munique-hoje-escalacoes-13-12-2026/",
+      "dataFonte": "2026-12-13T16:04:53.000Z",
+      "resumoFonte": "Está chegando a hora de Hoffenheim x Bayern de Munique: o jogo é às 13h30 (de Brasília) neste domingo (13), no Prezero Arena, em Sinsheim, pela 13ª rodada do Campeonato Alemão 2026/27.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/hoffenheim-x-bayern-de-munique-1575248.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Hoffenheim x Bayern de Munique hoje: onde assistir ao vivo e escalações",
+        "slug": "hoffenheim-x-bayern-de-munique-hoje-onde-assistir-ao-vivo-e-escalacoes",
+        "categoria": "Esporte",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/hoffenheim-x-bayern-de-munique-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "resumo": "Está chegando a hora de Hoffenheim x Bayern de Munique: o jogo é às 13h30 (de Brasília) neste domingo (13), no Prezero Arena, em Sinsheim, pela 13ª rodada do Campeonato Alemão 2026/27.",
+        "conteudo": "<p>Está chegando a hora de Hoffenheim x Bayern de Munique: o jogo é às 13h30 (de Brasília) neste domingo (13), no Prezero Arena, em Sinsheim, pela 13ª rodada do Campeonato Alemão 2026/27.</p><h2>As informações principais do assunto</h2><p>O torcedor pode acompanhar a partida por Xsports (TV fechada), CazéTV (YouTube) e OneFootball (streaming).</p><p>Hoffenheim (4-2-2-2): O. Baumann; V. Coufal, R. Hranáč, K. Machida, M. Rots; L. Avdullahu, A. Prass, B. Conté, A. Daghim; F. Asllani, A. Hložek. Técnico: C. Ilzer.</p><p>É uma mudança em relação ao último jogo, vitória por 4 a 1 sobre o Anderlecht: Hranáč entra no lugar de Kabak. A formação passa de 4-1-3-2 para 4-2-2-2.</p><h2>Contexto e informações complementares</h2><p>Bayern de Munique (4-2-3-1): S. Ulreich; J. Stanišić, D. Upamecano, J. Tah, H. Ito; T. Bischof, A. Pavlović, L. Karl, N. Brown, L. Díaz; N. Codjo-Evora. Técnico: V. Kompany.</p><p>São três mudanças em relação ao último jogo, derrota por 5 a 3 para o Slavia Praga. Entram Tah, Brown e Codjo-Evora. Saem Kim Min-Jae, Kimmich e Olise. A formação é a mesma, 4-2-3-1.</p><p>Com 13 pontos, o Hoffenheim é o 15º colocado da competição. Na última partida, o time venceu o Anderlecht por 4 a 1, pela Liga Europa. O time acumula uma vitória, um empate e três derrotas nos últimos cinco jogos da competição.</p><p>Do outro lado, o Bayern de Munique tem 26 pontos e ocupa o 2º lugar, na zona de classificação para a Champions League. No último compromisso, o time perdeu para o Slavia Praga por 5 a 3, pela Champions League.</p><p>O desempenho recente na competição soma duas vitórias e três empates em cinco partidas.</p><p>Veja também o guia completo de Hoffenheim x Bayern de Munique</p><p>Não perca nenhum jogo: agenda, classificação e notícias estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Stuttgart x Union Berlin hoje: onde assistir ao vivo e escalações</p><p>Paderborn 07 x Elversberg hoje: onde assistir ao vivo e escalações</p><p>O Paderborn 07 e o Elversberg se enfrentam às 11h30 (de Brasília) neste sábado (12), no Home Deluxe Arena, em Paderborn, pela 13ª rodada do Campeonato Alemão 2026/27.</p><p>Mainz 05 x Freiburg hoje: onde assistir ao vivo e escalações</p><p>SpVgg Greuther Fürth x VfL Wolfsburg: onde assistir ao vivo, horário e escalações</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/hoffenheim-x-bayern-de-munique-hoje-escalacoes-13-12-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Está chegando a hora de Hoffenheim x Bayern de Munique: o jogo é às 13h30 (de Brasília) neste domingo (13), no Prezero Arena, em Sinsheim, pela 13ª rodada do Campeonato Alemão 2026/27."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O torcedor pode acompanhar a partida por Xsports (TV fechada), CazéTV (YouTube) e OneFootball (streaming)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Hoffenheim (4-2-2-2): O. Baumann; V. Coufal, R. Hranáč, K. Machida, M. Rots; L. Avdullahu, A. Prass, B. Conté, A. Daghim; F. Asllani, A. Hložek. Técnico: C. Ilzer."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "É uma mudança em relação ao último jogo, vitória por 4 a 1 sobre o Anderlecht: Hranáč entra no lugar de Kabak. A formação passa de 4-1-3-2 para 4-2-2-2."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Bayern de Munique (4-2-3-1): S. Ulreich; J. Stanišić, D. Upamecano, J. Tah, H. Ito; T. Bischof, A. Pavlović, L. Karl, N. Brown, L. Díaz; N. Codjo-Evora. Técnico: V. Kompany."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/hoffenheim-x-bayern-de-munique-1575248.png?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/hoffenheim-x-bayern-de-munique-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "e30e0074693aa424",
+      "titulo": "MPE cita omissão e pede rejeição de contas de Sônia Guajajara",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/mpe-cita-omissao-e-pede-rejeicao-de-contas-de-sonia-guajajara/",
+      "dataFonte": "2026-12-13T15:58:52.000Z",
+      "resumoFonte": "Parecer diz que a prestação apresentada pela deputada omitiu R$ 518,2 mil em despesas e pede devolução de R$ 29.122,72",
+      "imagem": "https://static.poder360.com.br/uploads/2026/07/sonia-guajajara-estudio-poder360.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "MPE cita omissão e pede rejeição de contas de Sônia Guajajara",
+        "slug": "mpe-cita-omissao-e-pede-rejeicao-de-contas-de-sonia-guajajara",
+        "categoria": "Justiça",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/mpe-cita-omissao-e-pede-rejeicao-de-contas-de-sonia-guajajara.jpg",
+        "resumo": "Parecer diz que a prestação apresentada pela deputada omitiu R$ 518,2 mil em despesas e pede devolução de R$ 29.122,72.",
+        "conteudo": "<p>Parecer diz que a prestação apresentada pela deputada omitiu R$ 518,2 mil em despesas e pede devolução de R$ 29.122,72</p><h2>O contexto da decisão judicial</h2><p>O Ministério Público Eleitoral recomendou ao Tribunal Regional Eleitoral de São Paulo a desaprovação das contas de campanha da deputada federal Sônia Guajajara (Psol-SP), reeleita em 2026.</p><p>Segundo o tribunal, a campanha contraiu R$ 518,2 mil em despesas antes da entrega da prestação parcial de contas e não as informou à Justiça Eleitoral. O valor equivale a 22,13% dos gastos contratados, conforme o MPE.</p><p>A área técnica do tribunal também registrou atraso em relatórios financeiros. A campanha entregou fora do prazo legal de 72 horas um documento que declarava R$ 2,16 milhões em recursos recebidos, ou 91,38% das receitas totais.</p><h2>Detalhes e consequências do caso</h2><p>O MPE pede a devolução de R$ 29.122,72 aos cofres públicos. De acordo com o parecer, o valor saiu do Fundo Eleitoral e foi repassado, por meio de materiais de campanha, a candidatos de outros partidos, como Eduardo Suplicy (PT) e Digão (PSB).</p><p>A Justiça Eleitoral veda esse tipo de transferência.</p><p>A defesa afirmou no processo que parte dos materiais foi produzida em “dobradinha” com esses candidatos. A área técnica não aceitou a justificativa.</p><p>Há ainda R$ 43.098,02 em dívidas cuja regularidade será avaliada pela relatora do processo. Se as despesas forem consideradas irregulares, a deputada poderá ter de devolver o valor.</p><p>O MPE concordou com a análise técnica e concluiu que os documentos e explicações da campanha não afastaram as falhas. O TRE-SP ainda julgará as contas.</p><p>Em nota ao Poder360 , a defesa de Guajajara afirmou que o parecer técnico trata “ apenas a aspectos formais da prestação de contas e à comprovação de despesas ”. Disse que todos os documentos necessários foram entregues à Justiça Eleitoral.</p><p>Segundo a defesa, a própria área técnica do TRE-SP reconheceu que “ a maior parte dos apontamentos iniciais foi sanada ” depois dos esclarecimentos.</p><p>A nota declara que os recursos foram aplicados nas atividades da campanha e que a prestação dos serviços não foi questionada. Disse ainda que as pendências são formais e não comprometem a transparência das contas.</p><p>A defesa ressaltou que o parecer do MPE é opinativo, não vincula a Justiça Eleitoral e que o TRE-SP ainda julgará o caso.</p><p>Disse também que há prazo para apresentar documentos complementares e que a deputada “ confia que a Justiça Eleitoral reconhecerá a regularidade de suas contas de campanha ”.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/mpe-cita-omissao-e-pede-rejeicao-de-contas-de-sonia-guajajara/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Parecer diz que a prestação apresentada pela deputada omitiu R$ 518,2 mil em despesas e pede devolução de R$ 29.122,72"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Ministério Público Eleitoral recomendou ao Tribunal Regional Eleitoral de São Paulo a desaprovação das contas de campanha da deputada federal Sônia Guajajara (Psol-SP), reeleita em 2026."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o tribunal, a campanha contraiu R$ 518,2 mil em despesas antes da entrega da prestação parcial de contas e não as informou à Justiça Eleitoral. O valor equivale a 22,13% dos gastos contratados, conforme o MPE."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A área técnica do tribunal também registrou atraso em relatórios financeiros. A campanha entregou fora do prazo legal de 72 horas um documento que declarava R$ 2,16 milhões em recursos recebidos, ou 91,38% das receitas totais."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O MPE pede a devolução de R$ 29.122,72 aos cofres públicos. De acordo com o parecer, o valor saiu do Fundo Eleitoral e foi repassado, por meio de materiais de campanha, a candidatos de outros partidos, como Eduardo Suplicy (PT) e Digão (PSB). A Justiça Eleitoral veda esse tipo de transferência."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/07/sonia-guajajara-estudio-poder360.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mpe-cita-omissao-e-pede-rejeicao-de-contas-de-sonia-guajajara.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "851e0c0fb5941b81",
+      "titulo": "Presos, pais de bebê de 2 meses morto no DF são indiciados por homicídio",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/distrito-federal/na-mira/presos-pais-de-bebe-de-2-meses-morto-no-df-sao-indiciados-por-homicidio",
+      "dataFonte": "2026-12-13T15:58:09.000Z",
+      "resumoFonte": "Bebê chegou ao hospital de Santa Maria (DF) com sinais de asfixia, mas não resistiu. Pais são suspeitos de negligência e maus-tratos",
+      "imagem": "https://i.metroimg.com/vf2RcuJmng4wxsDmCilNbuFCGi1gCLKC88jVww0jQM0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/pais-passarao-por-audiencia-de-custodia-neste-domingo-apos-morte-de-bebe-1.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z"
+    },
+    {
+      "id": "207a83481f5ef989",
+      "titulo": "Governador eleito, Cleitinho canta em show de samba em Minas",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-gente/governador-eleito-cleitinho-canta-em-show-de-samba-em-minas/",
+      "dataFonte": "2026-12-13T15:57:41.000Z",
+      "resumoFonte": "Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/cleitinho-show-minas-1-1200x675.png",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Governador eleito, Cleitinho canta em show de samba em Minas",
+        "slug": "governador-eleito-cleitinho-canta-em-show-de-samba-em-minas",
+        "categoria": "Cultura",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/governador-eleito-cleitinho-canta-em-show-de-samba-em-minas.jpg",
+        "resumo": "Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem.",
+        "conteudo": "<p>Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem</p><h2>As informações principais do assunto</h2><p>O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), subiu ao palco do festival O Último Samba do Ano no sábado (12.dez.2026), como atração de abertura. O evento foi organizado na área externa do Mineirinho, em Belo Horizonte.</p><p>Cleitinho se apresentou antes dos cantores Alexandre Pires, Belo e Ferrugem. No palco, cantou pagodes e sambas populares, como “Valeu” e “Tá Vendo Aquela Lua” .</p><p>🎥 #Vídeo🎤 Governador eleito, Cleitinho (@cleitinhotmj_) canta em show de samba em Minas</p><h2>Contexto e informações complementares</h2><p>🎶 Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem</p><p>🎥 O vídeo abaixo é uma reprodução e não reflete necessariamente o posicionamento deste jornal digital.</p><p>Em 31 de dezembro, o governador eleito também se apresentará na festa de Réveillon do Estrela do Oeste Clube, em Divinópolis, sua cidade natal. Além de Cleitinho, a programação terá apresentações do grupo Dias de Truta (DDT) e do cantor Lucas Barros.</p><p>As duas apresentações serão realizadas antes da posse de Cleitinho como governador de Minas Gerais, marcada para 6 de janeiro de 2027. Os cachês não foram divulgados.</p><p>Antes de entrar na política, Cleitinho trabalhou como cantor em Divinópolis. Conhecido pelo nome artístico de Cleitinho Elétrico , integrou o grupo de pagode Brotos do Samba, ao lado do irmão gêmeo, Gleidson Azevedo (Republicanos-MG).</p><p>Também seguiu carreira solo e gravou músicas autorais.</p><p>Em discurso na Assembleia Legislativa de Minas Gerais em setembro de 2019, Cleitinho disse que cantou durante 10 anos e que deixou a banda para investir em composições próprias.</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-gente/governador-eleito-cleitinho-canta-em-show-de-samba-em-minas/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), subiu ao palco do festival O Último Samba do Ano no sábado (12.dez.2026), como atração de abertura. O evento foi organizado na área externa do Mineirinho, em Belo Horizonte."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Cleitinho se apresentou antes dos cantores Alexandre Pires, Belo e Ferrugem. No palco, cantou pagodes e sambas populares, como “Valeu” e “Tá Vendo Aquela Lua” ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "🎥 #Vídeo🎤 Governador eleito, Cleitinho (@cleitinhotmj_) canta em show de samba em Minas"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "🎶 Político cantou em festival de Belo Horizonte antes de apresentações de Alexandre Pires, Belo e Ferrugem"
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/cleitinho-show-minas-1-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/governador-eleito-cleitinho-canta-em-show-de-samba-em-minas.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "dee3a99498ca024a",
+      "titulo": "Belotur garante que tem recursos para realização do Carnaval de BH",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/minas-gerais/belotur-garante-que-tem-recursos-para-realizacao-do-carnaval-de-bh",
+      "dataFonte": "2026-12-13T15:51:54.000Z",
+      "resumoFonte": "A posição da Belotur ocorre um dia após o governador eleito Cleitinho Azevedo suspender o patrocínio de R$ 15 milhões",
+      "imagem": "https://i.metroimg.com/uuAneiAcbMB2RQaOv9aTZvoAbdjk4hNXR2tnzBcgRSQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-13-at-12-29-25-3x2-1.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Belotur garante que tem recursos para realização do Carnaval de BH",
+        "slug": "belotur-garante-que-tem-recursos-para-realizacao-do-carnaval-de-bh",
+        "categoria": "Cultura",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/belotur-garante-que-tem-recursos-para-realizacao-do-carnaval-de-bh.jpg",
+        "resumo": "A posição da Belotur ocorre um dia após o governador eleito Cleitinho Azevedo suspender o patrocínio de R$ 15 milhões",
+        "conteudo": "<p>Belo Horizonte – A Empresa Municipal de Turismo de Belo Horizonte (Belotur) garantiu possuir os recursos necessários para a realização do Carnaval de BH em 2027.</p><h2>As informações principais do assunto</h2><p>O posicionamento acontece após o governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), anunciar o cancelamento de R$ 15 milhões de patrocínio da Companhia de Desenvolvimento de Minas Gerais (Codemge) para a festividade.</p><p>Os recursos do estado seriam usados na implantação da infraestrutura de sonorização ao longo dos blocos de carnaval , mas a empresa belo-horizontina afirmou que segue na captação de patrocínios junto à iniciativa privada para fortalecer a celebração.</p><h2>Contexto e informações complementares</h2><p>“A Belotur destaca ainda a relevância do Carnaval de Belo Horizonte para a economia e o turismo da capital mineira.</p><p>Em sua última edição, a festa reuniu 6,6 milhões de foliões, movimentou aproximadamente R$ 1,4 bilhão na economia local e gerou 25 mil postos de trabalho diretos e indiretos.</p><p>A ocupação hoteleira atingiu 83,5%, e os impactos econômicos também se estenderam aos trabalhadores ambulantes, que relataram faturamento médio de R$ 3 mil por dia durante o feriado de Carnaval”, informou a empresa por meio de nota.</p><p>Realização do evento: a Empresa Municipal de Turismo de Belo Horizonte afirmou possuir recursos para o Carnaval de 2027; Suspensão de patrocínio: o governador eleito Cleitinho Azevedo cortou R$ 15 milhões da Codemge para a festa, citando uma dívida estadual de R$ 200 bilhões; Captação de recursos: a Belotur segue buscando patrocínios da iniciativa privada para financiar a infraestrutura dos blocos.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/minas-gerais/belotur-garante-que-tem-recursos-para-realizacao-do-carnaval-de-bh",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Belo Horizonte – A Empresa Municipal de Turismo de Belo Horizonte (Belotur) garantiu possuir os recursos necessários para a realização do Carnaval de BH em 2027."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os recursos do estado seriam usados na implantação da infraestrutura de sonorização ao longo dos blocos de carnaval , mas a empresa belo-horizontina afirmou que segue na captação de patrocínios junto à iniciativa privada para fortalecer a celebração."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“A Belotur destaca ainda a relevância do Carnaval de Belo Horizonte para a economia e o turismo da capital mineira. Em sua última edição, a festa reuniu 6,6 milhões de foliões, movimentou aproximadamente R$ 1,4 bilhão na economia local e gerou 25 mil postos de trabalho diretos e indiretos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Realização do evento: a Empresa Municipal de Turismo de Belo Horizonte afirmou possuir recursos para o Carnaval de 2027; Suspensão de patrocínio: o governador eleito Cleitinho Azevedo cortou R$ 15 milhões da Codemge para a festa, citando uma dívida estadual de R$ 200 bilhões; Captação de recursos: a Belotur segue buscando patrocínios da iniciativa privada para financiar a infraestrutura dos blocos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Realização do evento: a Empresa Municipal de Turismo de Belo Horizonte afirmou possuir recursos para o Carnaval de 2027; Suspensão de patrocínio: o governador eleito Cleitinho Azevedo cortou R$ 15 milhões da Codemge para a festa, citando uma dívida estadual de R$ 200 bilhões; Captação de recursos: a Belotur segue buscando patrocínios da iniciativa privada para financiar a infraestrutura dos blocos."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/uuAneiAcbMB2RQaOv9aTZvoAbdjk4hNXR2tnzBcgRSQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-13-at-12-29-25-3x2-1.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/belotur-garante-que-tem-recursos-para-realizacao-do-carnaval-de-bh.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1f53eba1d39df925",
+      "titulo": "Hugo Calderano faz história e conquista título inédito do WTT Finals, em Hong Kong",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/hugo-calderano-faz-historia-e-conquista-titulo-inedito-do-wtt-finals-em-hong-kong/",
+      "dataFonte": "2026-12-13T15:50:13.000Z",
+      "resumoFonte": "Essa, inclusive, é considerada a segunda maior conquista da carreira do brasileiro, abaixo da Copa do Mundo de Tênis de Mesa em 2025, realizada em Macau",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261213__E2DV8DZ__v1__MidRes__TtennisHkgWtt.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "Hugo Calderano faz história e conquista título inédito do WTT Finals, em Hong Kong",
+        "slug": "hugo-calderano-faz-historia-e-conquista-titulo-inedito-do-wtt-finals-em-hong-kong",
+        "categoria": "Esporte",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/hugo-calderano-faz-historia-e-conquista-titulo-inedito-do-wtt-finals-em-hong-kong.jpg",
+        "resumo": "Essa, inclusive, é considerada a segunda maior conquista da carreira do brasileiro, abaixo da Copa do Mundo de Tênis de Mesa em 2025, realizada em Macau",
+        "conteudo": "<p>O brasileiro Hugo Calderano viveu uma manhã dos sonhos neste domingo (13), ao derrotar o japonês Shunsuke Togami na grande decisão do WTT Finals, em Hong Kong , na arena Kai Tak.</p><h2>As informações principais do assunto</h2><p>A partida terminou em 4 sets a 3 para o mesatenista do Rio de Janeiro, com parciais de 9/11, 11/8, 7/11, 11/9, 11/5, 9/11 e 11/2.</p><p>Ex-número 2 do mundo, o sul-americano conseguiu o primeiro título do WTT Finals , que reúne os 16 melhores competidores ranqueados da modalidade.</p><p>Essa, inclusive, é considerada a segunda maior conquista da carreira do brasileiro, abaixo da Copa do Mundo de Tênis de Mesa em 2025, realizada em Macau.</p><h2>Contexto e informações complementares</h2><p>Além do troféu, Hugo Calderano faturou uma quantia considerável em dinheiro e retornará ao top 5 do ranking de Tênis de Mesa na próxima atualização. Vale ressaltar que essa é a última competição da temporada.</p><p>O primeiro set trouxe uma disputa bem equilibrada e o japonês aproveitou melhor os serviços para conseguir a vantagem. Com a diferença favorável para o adversário, Calderano até chegou a empatar, colocando 9 a 9 no placar, mas errou justamente no match point de Togami.</p><p>No segundo, o brasileiro começou em desvantagem e viu o asiático abrir dois pontos e colocar pressão no embate . Mesmo com as adversidades, ele manteve a tranquilidade e buscou a virada.</p><p>Hugo colocou quatro pontos de “gordura” e ainda viu Shunsuke diminuir a diferença. O set terminou em 11 a 8.</p><p>O japonês continuou com alta concentração no terceiro set e rapidamente tomou conta do duelo. Cabe ressaltar que Calderano ainda tentou reverter a desvantagem, mas a parcial foi confirmada por Togami, por 11 a 7.</p><p>A quarta parcial começou com muita imposição de ambos os atletas Mas foi Hugo quem conseguiu aproveitar melhor as oportunidades e ficou à frente do asiático em boa parte do período.</p><p>Com quatro match points, o brasileiro viu o japonês se aproximar e ficar a um ponto do empate.</p><p>Após um pedido de tempo técnico, os competidores protagonizaram um grande rally e quem levou a melhor foi o sul-americano, fechando em 11 a 9.</p><p>No quinto, o brasileiro conseguiu se desvencilhar de Togami sem grandes dificuldades e colocou boa diferença no placar . Desta vez, o japonês não teve forças para buscar a virada e viu Calderano vencer por 11 a 5, no período mais tranquilo do duelo.</p><p>O mesatenista do Rio de Janeiro ficou a dois pontos da vitória no sexto set e viu o asiático apresentar uma recuperação espetacular. Togami acertou praticamente tudo na reta final e virou de 9 a 7 para 11 a 9 , empatando o confronto e forçando o sétimo período em Hong Kong.</p><p>No set decisivo, Hugo Calderano não deu chances ao adversário e colocou 5 a 0 de vantagem. Togami tentou esboçar uma reação na troca de lado da mesa, mas o brasileiro confirmou o favoritismo e venceu a partida por 11 a 2.</p><p>Essa, inclusive, é considerada a segunda maior conquista da carreira do brasileiro, abaixo da Copa do Mundo de Tênis de Mesa em 2025, realizada em Macau</p><p>Copa do Mundo Feminina 2027: dia, horário e local dos jogos do Brasil</p><p>Confira os grupos da Copa do Mundo Feminina de 2027</p><p>Competição vai ser realizada no Brasil; será a primeira vez que acontecerá na América do Sul</p><p>Lucas Braathen vence duas provas em dois dias e assume liderança da Copa do Mundo de esqui alpino</p><p>Mainz 05 x Freiburg hoje: onde assistir ao vivo e escalações</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/hugo-calderano-faz-historia-e-conquista-titulo-inedito-do-wtt-finals-em-hong-kong/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O brasileiro Hugo Calderano viveu uma manhã dos sonhos neste domingo (13), ao derrotar o japonês Shunsuke Togami na grande decisão do WTT Finals, em Hong Kong , na arena Kai Tak. A partida terminou em 4 sets a 3 para o mesatenista do Rio de Janeiro, com parciais de 9/11, 11/8, 7/11, 11/9, 11/5, 9/11 e 11/2."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Ex-número 2 do mundo, o sul-americano conseguiu o primeiro título do WTT Finals , que reúne os 16 melhores competidores ranqueados da modalidade. Essa, inclusive, é considerada a segunda maior conquista da carreira do brasileiro, abaixo da Copa do Mundo de Tênis de Mesa em 2025, realizada em Macau."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Além do troféu, Hugo Calderano faturou uma quantia considerável em dinheiro e retornará ao top 5 do ranking de Tênis de Mesa na próxima atualização. Vale ressaltar que essa é a última competição da temporada."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O primeiro set trouxe uma disputa bem equilibrada e o japonês aproveitou melhor os serviços para conseguir a vantagem. Com a diferença favorável para o adversário, Calderano até chegou a empatar, colocando 9 a 9 no placar, mas errou justamente no match point de Togami."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "No segundo, o brasileiro começou em desvantagem e viu o asiático abrir dois pontos e colocar pressão no embate . Mesmo com as adversidades, ele manteve a tranquilidade e buscou a virada. Hugo colocou quatro pontos de “gordura” e ainda viu Shunsuke diminuir a diferença. O set terminou em 11 a 8."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261213__E2DV8DZ__v1__MidRes__TtennisHkgWtt.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/hugo-calderano-faz-historia-e-conquista-titulo-inedito-do-wtt-finals-em-hong-kong.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "c3f3bcdf0ccbbfe0",
+      "titulo": "MPE pede rejeição de contas de Jair Renan e devolução de R$ 558,4 mil",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-5584-mil/",
+      "dataFonte": "2026-12-13T15:33:56.000Z",
+      "resumoFonte": "Parecer cita irregularidades em gastos de campanha do deputado eleito com contratos de comunicação e transporte",
+      "imagem": "https://static.poder360.com.br/uploads/2026/07/jair-renan-bolsonaro-santa-catarina.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "MPE pede rejeição de contas de Jair Renan e devolução de R$ 558,4 mil",
+        "slug": "mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-558-4-mil",
+        "categoria": "Justiça",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-558-4-mil.jpg",
+        "resumo": "Parecer cita irregularidades em gastos de campanha do deputado eleito com contratos de comunicação e transporte.",
+        "conteudo": "<p>Parecer cita irregularidades em gastos de campanha do deputado eleito com contratos de comunicação e transporte</p><h2>O contexto da decisão judicial</h2><p>O Ministério Público Eleitoral pediu no sábado (12.dez.2026), ao Tribunal Regional Eleitoral de Santa Catarina a rejeição das contas de campanha do deputado federal eleito Jair Renan Bolsonaro (PL-SC), filho do ex-presidente Jair Bolsonaro (PL).</p><p>O MPE também solicita a devolução de R$ 558,4 mil aos cofres públicos.</p><p>Segundo o órgão, o valor equivale a 18,62% dos R$ 3 milhões em dinheiro público recebido pela campanha. Do total questionado, R$ 289.978,95 são do Fundo Eleitoral e R$ 268.472,26, do Fundo Partidário.</p><h2>Detalhes e consequências do caso</h2><p>A área técnica do TRE-SC identificou irregularidades em despesas com comunicação, transporte e contratação de pessoal.</p><p>Parte dos valores questionados está em contratos de comunicação digital e produção de conteúdo. De acordo com o MPE, a campanha pagou R$ 260 mil a 2 fornecedores e R$ 355 mil a uma 3ª empresa.</p><p>Os prestadores apresentaram as mesmas agendas e publicações no perfil do candidato nas redes sociais, sem demonstrar o que cada um entregou.</p><p>O MPE também questiona o pagamento antecipado de R$ 250 mil a uma empresa responsável pela gestão de frota e pelo transporte da equipe.</p><p>Segundo o parecer, a campanha não apresentou contratos nem comprovantes de propriedade e pagamento relativos a 9 veículos de terceiros e 6 motoristas. Também não entregou notas fiscais de combustível.</p><p>A área técnica do TRE-SC afirma que parte dos documentos foi produzida depois de cobranças da Justiça Eleitoral.</p><p>No contrato de transporte, a análise de metadados indicou que o arquivo foi criado em 27 de novembro, depois da abertura das diligências.</p><p>O parecer também cita incongruências no texto do contrato e registros de deslocamentos sem comprovação.</p><p>O MPE aponta ainda problemas em gastos com distribuição de material impresso, alimentação, hospedagem e contratação de pessoal. Entre eles, estão a falta de contratos de trabalhadores e divergências na quantidade de material distribuído.</p><p>O advogado disse ainda que as contas estão “ em ordem ” e que houve “ excesso de rigor ” do MPE. Afirmou ter pedido a impugnação do parecer . O TRE-SC ainda julgará as contas.</p><p>O Ministério Público Eleitoral pediu no sábado (12.dez.2026), ao Tribunal Regional Eleitoral de Santa Catarina a rejeição das contas de campanha do deputado federal eleito</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-5584-mil/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Parecer cita irregularidades em gastos de campanha do deputado eleito com contratos de comunicação e transporte"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Ministério Público Eleitoral pediu no sábado (12.dez.2026), ao Tribunal Regional Eleitoral de Santa Catarina a rejeição das contas de campanha do deputado federal eleito Jair Renan Bolsonaro (PL-SC), filho do ex-presidente Jair Bolsonaro (PL). O MPE também solicita a devolução de R$ 558,4 mil aos cofres públicos."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo o órgão, o valor equivale a 18,62% dos R$ 3 milhões em dinheiro público recebido pela campanha. Do total questionado, R$ 289.978,95 são do Fundo Eleitoral e R$ 268.472,26, do Fundo Partidário. A área técnica do TRE-SC identificou irregularidades em despesas com comunicação, transporte e contratação de pessoal."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Parte dos valores questionados está em contratos de comunicação digital e produção de conteúdo. De acordo com o MPE, a campanha pagou R$ 260 mil a 2 fornecedores e R$ 355 mil a uma 3ª empresa. Os prestadores apresentaram as mesmas agendas e publicações no perfil do candidato nas redes sociais, sem demonstrar o que cada um entregou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O MPE também questiona o pagamento antecipado de R$ 250 mil a uma empresa responsável pela gestão de frota e pelo transporte da equipe. Segundo o parecer, a campanha não apresentou contratos nem comprovantes de propriedade e pagamento relativos a 9 veículos de terceiros e 6 motoristas. Também não entregou notas fiscais de combustível."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/07/jair-renan-bolsonaro-santa-catarina.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-558-4-mil.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f766398608ce0b77",
+      "titulo": "STF começa a julgar nesta segunda-feira (14) ações que questionam implementação da escala 5x2",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "CBN - Política",
+      "urlFonte": "https://cbn.globo.com/politica/noticia/2026/12/13/stf-comeca-a-julgar-nesta-segunda-feira-14-acoes-que-questionam-implementacao-da-escala-5x2.ghtml",
+      "dataFonte": "2026-12-13T15:23:24.823Z",
+      "resumoFonte": "Ministros vão decidir se mantêm o cronograma de redução da jornada ou adiam a primeira etapa, prevista para quarta-feira (16). PGR defende mais prazo para adaptação das empresas, enquanto AGU pede a manutenção das regras.",
+      "imagem": "https://s2-cbn.glbimg.com/NEIyBD92_5NeSzu8zA-e5K_DIVs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/A/c/KArNEEROavFe0Y2glDdg/55505353267-1a5258fbfa-k.jpg",
+      "descobertaEm": "2026-12-13T16:18:44.493Z",
+      "reportagem": {
+        "titulo": "STF começa a julgar nesta segunda-feira (14) ações que questionam implementação da escala 5x2",
+        "slug": "stf-comeca-a-julgar-nesta-segunda-feira-14-acoes-que-questionam-implementacao-da-escala-5x",
+        "categoria": "Justiça",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/stf-comeca-a-julgar-nesta-segunda-feira-14-acoes-que-questionam-implementacao-da-escala-5x.jpg",
+        "resumo": "Ministros vão decidir se mantêm o cronograma de redução da jornada ou adiam a primeira etapa, prevista para quarta-feira (16). PGR defende mais prazo para adaptação das empresas, enquanto AGU pede a manutenção das regras.",
+        "conteudo": "<p>STF começa a julgar nesta segunda-feira (14) ações que questionam implementação da escala 5x2</p><h2>O contexto da decisão judicial</h2><p>O Supremo Tribunal Federal (STF) começa a julgar, nesta segunda-feira (14), as ações que questionam as regras de transição para a implementação da escala 5x2 no país.</p><p>A expectativa é de uma decisão sobre o calendário da redução da jornada de trabalho e as condições para que empresas e trabalhadores se adaptem ao novo modelo.</p><p>A votação será realizada em plenário virtual e deve terminar na terça-feira (15), véspera da data prevista para o início da primeira etapa da mudança.</p><h2>Detalhes e consequências do caso</h2><p>O julgamento reúne quatro ações diretas de inconstitucionalidade, relatadas pelo ministro Flávio Dino.</p><p>Entre os principais pontos em discussão estão o prazo para a adaptação das empresas, a distribuição das 42 horas semanais de trabalho em cinco dias e os efeitos da mudança sobre acordos e convenções coletivas.</p><p>Na sexta-feira (11), o procurador-geral Paulo Gonet se manifestou favoravelmente ao adiamento da primeira etapa da redução da jornada, marcada para começar na quarta-feira (16).</p><p>Para ele, o prazo de dois meses é insuficiente para que as empresas reorganizem as escalas de trabalho e garantam o segundo dia de descanso.</p><p>A posição de Gonet se alinha ao que defendem entidades empresariais, como a CNI e a Confederação Nacional do Comércio.</p><p>A advogada Luciana Diniz, da CNC, destaca o impacto especialmente para pequenos negócios: &quot;A gente tem que considerar que, pelo menos no nosso setor, cerca de 95% são microempresas e empresas de pequeno porte.</p><p>Como é que esses pequenos vão conseguir tanto absorver a questão dos custos, readequar as escalas, necessidade de horário de atendimento ou muitas vezes contratar ou reduzir equipes e, acima de tudo, ter segurança de que caminho que eles podem tomar?&quot;.</p><p>Já a AGU apresentou um contraponto à PGR. O órgão defendeu a validade do decreto presidencial e da portaria do Ministério do Trabalho que regulamentam a mudança.</p><p>A AGU argumenta que a emenda constitucional já garante os novos direitos e que o Executivo apenas estabeleceu orientações para colocar as regras em prática.</p><p>O presidente Lula criticou publicamente o parecer da PGR e defendeu que a mudança seja implementada no prazo previsto.</p><p>&quot;Eu estou vendo pela imprensa que a Federação do Comércio, a Federação da Indústria entraram junto ao Procurador-Geral na Suprema Corte pedindo para adiar a entrada em vigor do fim da escala 6x1.</p><p>Eu quero que todo mundo saiba: eu já fiz um decreto regulamentando, o Ministro do Trabalho já fez todas as portarias regulamentando, não tem necessidade nenhuma de atrasar.</p><p>Se tiver algum problema se resolve numa mesa de conversação&quot;, defendeu.</p><p>Quando a votação do caso no STF foi interrompida anteriormente, o placar estava em quatro votos a zero pela confirmação da liminar, com votos de Dino, Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia. Agora, todos os ministros deverão votar de novo.</p>",
+        "fonteNome": "CBN - Política",
+        "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/13/stf-comeca-a-julgar-nesta-segunda-feira-14-acoes-que-questionam-implementacao-da-escala-5x2.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "STF começa a julgar nesta segunda-feira (14) ações que questionam implementação da escala 5x2"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O Supremo Tribunal Federal (STF) começa a julgar, nesta segunda-feira (14), as ações que questionam as regras de transição para a implementação da escala 5x2 no país. A expectativa é de uma decisão sobre o calendário da redução da jornada de trabalho e as condições para que empresas e trabalhadores se adaptem ao novo modelo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A votação será realizada em plenário virtual e deve terminar na terça-feira (15), véspera da data prevista para o início da primeira etapa da mudança."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O julgamento reúne quatro ações diretas de inconstitucionalidade, relatadas pelo ministro Flávio Dino. Entre os principais pontos em discussão estão o prazo para a adaptação das empresas, a distribuição das 42 horas semanais de trabalho em cinco dias e os efeitos da mudança sobre acordos e convenções coletivas."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na sexta-feira (11), o procurador-geral Paulo Gonet se manifestou favoravelmente ao adiamento da primeira etapa da redução da jornada, marcada para começar na quarta-feira (16). Para ele, o prazo de dois meses é insuficiente para que as empresas reorganizem as escalas de trabalho e garantam o segundo dia de descanso."
+          }
+        ],
+        "imagemOriginal": "https://s2-cbn.glbimg.com/NEIyBD92_5NeSzu8zA-e5K_DIVs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/A/c/KArNEEROavFe0Y2glDdg/55505353267-1a5258fbfa-k.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/stf-comeca-a-julgar-nesta-segunda-feira-14-acoes-que-questionam-implementacao-da-escala-5x.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
     {
       "id": "87939d86be5cbffc",
       "titulo": "Congresso analisa vetos sobre carreiras públicas, segurança privada e transporte",
@@ -94,330 +905,6 @@
         ],
         "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2024/12/54213243035_99a108e049_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
         "imagemX": "https://img.noticiaes.com.br/lapis/congresso-analisa-vetos-sobre-carreiras-publicas-seguranca-privada-e-transporte.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0b7805376d5adfee",
-      "titulo": "Resultado da Loteria Federal 6125 (13/12): bilhete 005747 leva R$ 500 mil",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/resultado-da-loteria-federal-6125/",
-      "dataFonte": "2026-12-13T15:02:09.000Z",
-      "resumoFonte": "Veja os bilhetes premiados no concurso 6125 da Loteria Federal, de domingo (13/12), e quanto paga cada faixa.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-federal.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-13T15:18:37.478Z"
-    },
-    {
-      "id": "0f8d75e5f73ec373",
-      "titulo": "Vitória é a capital do Brasil com maior separação entre brancos e pretos, diz pesquisa",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa-1226",
-      "dataFonte": "2026-12-13T14:09:46.000Z",
-      "resumoFonte": "Na análise, os bairros Praia do Canto e Gurigica concentram os extremos da divisão racial e cor da pele",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794509567291_2025_08_20_prefeitura_inaugura_mirantes_no_parque_da_fonte_grande_2871834_article.webp",
-      "descobertaEm": "2026-12-13T15:18:37.478Z",
-      "reportagem": {
-        "titulo": "Vitória é a capital do Brasil com maior separação entre brancos e pretos, diz pesquisa",
-        "slug": "vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa",
-        "categoria": "Cidades",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa.jpg",
-        "resumo": "Na análise, os bairros Praia do Canto e Gurigica concentram os extremos da divisão racial e cor da pele",
-        "conteudo": "<p>Um estudo nacional coloca Vitória no top 3 das cidades do país com maior índice de separação racial.</p><h2>Os números do levantamento</h2><p>O levantamento inédito, realizado em 319 municípios com mais de 100 mil habitantes, mostra que a Capital do Espírito Santo aparece em terceiro lugar na divisão entre pretos e brancos, atrás apenas de Nova Lima, em Minas Gerais, e Niterói, no Rio de Janeiro.</p><p>Na análise das capitais, o recorte ainda identifica os bairros com maior concentração racial. Em Vitória, a Praia do Canto tem mais moradores brancos, enquanto Gurigica registra o outro extremo, com mais pessoas pretas.</p><p>Conforme informações do g1 , o Mapa da Segregação reúne indicadores de todos os municípios brasileiros, com base no Censo Demográfico, para compreender como a separação racial se distribui pelo país.</p><h2>Como interpretar os resultados</h2><p>O estudo foi realizado pelo Núcleo de Pesquisa e Formação em Raça, Gênero e Justiça Racial do Centro Brasileiro de Análise e Planejamento (Afro-Cebrap).</p><p>A pesquisa compara a presença de moradores negros nas vizinhanças de pessoas negras e brancas.</p><p>Segundo o levantamento, embora 56% da população brasileira seja negra, em média, pessoas brancas vivem em áreas com apenas 44% de moradores pretos ou pardos.</p><p>Entre os negros, a proporção média de vizinhos da mesma cor ou raça chega a 65%.</p><p>Evandro Alves, pesquisador do Afro-Cebrap, explica que o conceito de segregação racial aplicado no estudo não se resume à distribuição de pessoas brancas e negras pelo território.</p><p>Ele também está associado às diferentes possibilidades de usufruir a cidade e de ter acesso a serviços públicos.</p><p>“São pessoas que dividem a mesma cidade, mas de maneira muito distinta”, afirma.</p><p>Nova Lima (MG), na Região Metropolitana de Belo Horizonte, ocupa o primeiro lugar no índice de segregação. Na cidade, 55,9% dos moradores são negros, mas há lugares como Vila da Serra e Vale do Sereno, em que a proporção de pessoas brancas está entre 88% e 91%.</p><p>As duas regiões são marcadas pela presença de condomínios fechados, na divisa com o Belvedere, bairro mais branco de Belo Horizonte. Segundo Alves, o movimento de isolamento da população branca pode ser reforçado por determinados modelos de condomínios residenciais.</p><p>O pesquisador observa que a verticalização das cidades não é necessariamente um problema, porque pode favorecer a convivência e o compartilhamento dos espaços urbanos. No entanto, empreendimentos cercados por muros podem produzir o efeito contrário.</p><p>“É importante a gente pensar a arquitetura dessa verticalização para que ela seja promotora da diversidade, não da segregação”, diz o pesquisador.</p><p>Niterói (RJ) e Vitória (ES) aparecem na segunda e na terceira posições entre as cidades mais segregadas, respectivamente. Em seguida, estão Santana de Parnaíba (SP), Santa Cruz do Sul (RS) e Porto Alegre (RS).</p><p>Os 10 municípios com os maiores índices de segregação racial do Brasil estão localizados nas regiões Sul e Sudeste. O Estado de São Paulo concentra metade deles, com as cidades de Santana de Parnaíba, Santos, Campinas, Piracicaba e a capital paulista.</p><p>A pesquisa também identificou os 10 bairros com maior proporção de pessoas brancas nas capitais onde a maioria dos moradores são negros. Todos eles ficam concentrados em apenas três cidades: Salvador, Belo Horizonte e no Rio de Janeiro.</p><p>Foram analisados os bairros com mais de 5 mil habitantes em 24 capitais para entender onde a separação racial está mais evidente nessas cidades. É nesse recorte que aparecem Praia do Canto e Gurigica, em Vitória.</p><p>Segundo os pesquisadores, Rio Branco, Palmas e São Luís não têm divisão de bairros na base do IBGE, por isso, não entraram no levantamento.</p><p>Para Alves, mapear a distribuição racial da população pelo território é um passo necessário para compreender como essas desigualdades são mantidas e elaborar políticas públicas para enfrentá-las.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa-1226",
-        "fontesAdicionais": [
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          },
-          {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um estudo nacional coloca Vitória no top 3 das cidades do país com maior índice de separação racial. O levantamento inédito, realizado em 319 municípios com mais de 100 mil habitantes, mostra que a Capital do Espírito Santo aparece em terceiro lugar na divisão entre pretos e brancos, atrás apenas de Nova Lima, em Minas Gerais, e Niterói, no Rio de Janeiro."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Na análise das capitais, o recorte ainda identifica os bairros com maior concentração racial. Em Vitória, a Praia do Canto tem mais moradores brancos, enquanto Gurigica registra o outro extremo, com mais pessoas pretas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Conforme informações do g1 , o Mapa da Segregação reúne indicadores de todos os municípios brasileiros, com base no Censo Demográfico, para compreender como a separação racial se distribui pelo país. O estudo foi realizado pelo Núcleo de Pesquisa e Formação em Raça, Gênero e Justiça Racial do Centro Brasileiro de Análise e Planejamento (Afro-Cebrap)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A pesquisa compara a presença de moradores negros nas vizinhanças de pessoas negras e brancas. Segundo o levantamento, embora 56% da população brasileira seja negra, em média, pessoas brancas vivem em áreas com apenas 44% de moradores pretos ou pardos. Entre os negros, a proporção média de vizinhos da mesma cor ou raça chega a 65%."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Evandro Alves, pesquisador do Afro-Cebrap, explica que o conceito de segregação racial aplicado no estudo não se resume à distribuição de pessoas brancas e negras pelo território. Ele também está associado às diferentes possibilidades de usufruir a cidade e de ter acesso a serviços públicos."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794509567291_2025_08_20_prefeitura_inaugura_mirantes_no_parque_da_fonte_grande_2871834_article.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "32693fef765d390b",
-      "titulo": "Loteria Federal: confira o resultado do concurso 6125-5 sorteado neste domingo (13)",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/consumo/loteria-federal-confira-o-resultado-do-concurso-6123-9-sorteado-neste-domingo-13/",
-      "dataFonte": "2026-12-13T14:49:33.000Z",
-      "resumoFonte": "Imagem ilustrativa de bilhetes da Loteria Federal, inspirada nos modelos físicos comercializados pela Caixa. Os números, valores e demais informações exibidos não correspondem ao resultado do concurso. \" data-image-caption=\" Bilhetes da Loteria Federal; números e valores exibidos são meramente ilustrativos. Imagem gerada com uso de IA. \"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/loteria-federal-3.jpg",
-      "descobertaEm": "2026-12-13T15:18:37.478Z"
-    },
-    {
-      "id": "5d5a4e2647ac1573",
-      "titulo": "Lucas Braathen vence duas provas em dois dias e assume liderança da Copa do Mundo de esqui alpino",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui-alpino/",
-      "dataFonte": "2026-12-13T14:57:21.000Z",
-      "resumoFonte": "Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261212__E2BT7HJ__v1__MidRes__SkiAlpineWorldFraMenGiantSlalom.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-13T15:18:37.478Z",
-      "reportagem": {
-        "titulo": "Lucas Braathen vence duas provas em dois dias e assume liderança da Copa do Mundo de esqui alpino",
-        "slug": "lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui",
-        "categoria": "Esporte",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui.jpg",
-        "resumo": "Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).",
-        "conteudo": "<p>No dia seguinte à sua vitória no slalom gigante em Val d’Isère, o esquiador brasileiro Lucas Pinheiro Braathen venceu, neste domingo (13), a prova de slalom nesta estação dos Alpes franceses.</p><h2>As informações principais do assunto</h2><p>Assim como fez no sábado, o brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).</p><p>O suíço Loïc Meillard, que registrou o melhor tempo na primeira descida (50,65), não completou a segunda: ele sofreu uma queda já na reta final, entregando a vitória de bandeja para Lucas.</p><p>Apesar das condições da pista, que se tornavam cada vez mais difíceis, o brasileiro soube administrar sua vantagem para terminar à frente dos franceses Antoine Azzolin e Victor Muffat-Jeandet , segundo e terceiro colocados, respectivamente, com 80 e 97 centésimos de segundo de diferença para Lucas.</p><h2>Contexto e informações complementares</h2><p>“Foi uma segunda descida completamente insana. Assim como ontem, ao longo de todo o traçado, superar a ‘Face de Bellevarde’ (um trecho do percurso) foi um verdadeiro desafio”, explicou o brasileiro após a prova.</p><p>“É a primeira vez que venço duas corridas no mesmo fim de semana”, acrescentou, radiante, o campeão olímpico de slalom gigante de 2026.</p><p>Com as duas vitórias deste fim de semana, Lucas Pinheiro Braathen assume a liderança da classificação geral da Copa do Mundo de esqui alpino , somando 580 pontos, à frente dos suíços Marco Odermatt e Loïc Meillard (com 412 e 300 pontos, respectivamente).</p><p>Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).</p><p>Copa do Mundo Feminina 2027: dia, horário e local dos jogos do Brasil</p><p>Naná Silva, brasileira de 16 anos, vence Venus Williams por 2 sets a 0 em partida disputada em SP.</p><p>Naná Silva, promessa do tênis brasileiro, participou de jogo de exibição que ocoreu no Nubank Parque, em São Paulo</p><p>Mainz 05 x Freiburg hoje: onde assistir ao vivo e escalações</p><p>SpVgg Greuther Fürth x VfL Wolfsburg: onde assistir ao vivo, horário e escalações</p><p>Werder Bremen x Bayer Leverkusen: onde assistir ao vivo, horário e escalações</p><p>Hoffenheim x Bayern de Munique: onde assistir ao vivo, horário e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui-alpino/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "No dia seguinte à sua vitória no slalom gigante em Val d’Isère, o esquiador brasileiro Lucas Pinheiro Braathen venceu, neste domingo (13), a prova de slalom nesta estação dos Alpes franceses."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O suíço Loïc Meillard, que registrou o melhor tempo na primeira descida (50,65), não completou a segunda: ele sofreu uma queda já na reta final, entregando a vitória de bandeja para Lucas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Apesar das condições da pista, que se tornavam cada vez mais difíceis, o brasileiro soube administrar sua vantagem para terminar à frente dos franceses Antoine Azzolin e Victor Muffat-Jeandet , segundo e terceiro colocados, respectivamente, com 80 e 97 centésimos de segundo de diferença para Lucas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Foi uma segunda descida completamente insana. Assim como ontem, ao longo de todo o traçado, superar a ‘Face de Bellevarde’ (um trecho do percurso) foi um verdadeiro desafio”, explicou o brasileiro após a prova."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“É a primeira vez que venço duas corridas no mesmo fim de semana”, acrescentou, radiante, o campeão olímpico de slalom gigante de 2026."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261212__E2BT7HJ__v1__MidRes__SkiAlpineWorldFraMenGiantSlalom.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e4118b082bcb7095",
-      "titulo": "STF virou arquipélago de interesses políticos, com decisões de profundidade jurídica mínima, diz diretora da Faculdade de Direito da USP",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima-diz-diretora-da-faculdade-de-direito-da-usp.shtml",
-      "dataFonte": "2026-12-13T15:00:00.000Z",
-      "resumoFonte": "Quando Ana Elisa Bechara, diretora da Faculdade de Direito da USP (Universidade de São Paulo), fez sua graduação na instituição, nos anos 1990, os alunos estudavam os votos e os acórdãos do Supremo Tribunal Federal como referência. Hoje, ela diz, \"não há possibilidade\" de se fazer isso, porque as decisões refletem interesses políticos, \"e a…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/12/17970820956b1d4bef9fa36_1797082095_3x2_rt.jpg",
-      "descobertaEm": "2026-12-13T15:18:37.478Z",
-      "reportagem": {
-        "titulo": "STF virou arquipélago de interesses políticos, com decisões de profundidade jurídica mínima, diz diretora da Faculdade de Direito da USP",
-        "slug": "stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima",
-        "categoria": "Justiça",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima.jpg",
-        "resumo": "Ana Elisa Bechara afirma que revisão do Poder Judiciário brasileiro estará no centro do debate dos 200 anos do curso do Largo São Francisco, em 2027",
-        "conteudo": "<p>Quando Ana Elisa Bechara, diretora da Faculdade de Direito da USP (Universidade de São Paulo), fez sua graduação na instituição, nos anos 1990, os alunos estudavam os votos e os acórdãos do Supremo Tribunal Federal como referência.</p><h2>O contexto da decisão judicial</h2><p>Hoje, ela diz, &quot;não há possibilidade&quot; de se fazer isso, porque as decisões refletem interesses políticos, &quot;e a profundidade jurídica é mínima&quot;.</p><p>À Folha a diretora defende que o STF deve passar por uma &quot;reformulação importante&quot;, que considere o sistema de indicação dos ministros, a permanência e um código de ética.</p><p>Diz também que &quot;é lamentável, é nojento&quot; que a composição da corte seja quase exclusivamente masculina e que não haja negros.</p><h2>Detalhes e consequências do caso</h2><p>A revisão do Poder Judiciário estará no centro dos debates do bicentenário da faculdade, em 2027.</p><p>Fundado em 11 de agosto de 1827, o curso de direito tinha como propósito formar os quadros políticos brasileiros, o que, na avaliação de Bechara, reforçou, nas Arcadas, o machismo , bem como o racismo .</p><p>Aos 50, ela é a segunda mulher a dirigir a faculdade do Largo São Francisco nesses dois séculos.</p><p>Sua voz embarga ao relatar um episódio de machismo que sofreu ao decidir se candidatar à diretoria na gestão do bicentenário. &quot;Nojento&quot;, de novo, é o adjetivo que usa. &quot;Mas sei da importância de persistir&quot;, disse.</p><p>A São Francisco completa 200 anos em meio à crise de confiança do Judiciário e aos recentes episódios envolvendo o STF. Como o bicentenário debaterá esse tema? É um tema central para nós.</p><p>Essa crise é culpa do direito também, e a autocrítica é necessária. A politização da Justiça tem a ver com a ideia do que é o direito, e é lamentável que se resuma às relações de poder, a uma chave que vai abrindo portas, principalmente em uma sociedade tão desigual como a nossa.</p><p>O direito não é &quot;sou ministro, faço o que quero, eu negocio, beneficio, castigo, troco favor...&quot;.</p><p>A situação hoje é de insegurança jurídica, o que é um risco à democracia. Chegamos a um ponto em que, se alguém me pergunta que decisão eu acredito que será tomada [no STF], minha resposta é: &quot;Não tenho a menor ideia&quot;.</p><p>Isso é um absurdo. Não conseguimos prever porque as decisões têm um caráter muito mais político do que jurídico.</p><p>Para preencher as vagas do STF, os critérios da Constituição são reputação ilibada e notório saber jurídico. Quando se prioriza interesses políticos... ferrou. &quot;Você atende o meu interesse que atendo o seu.&quot;</p><p>Isso fez a corte chegar ao que chegou. Quando eu era estudante, estudávamos os votos, os acórdãos do STF, como referência. Hoje não há possibilidade de eu dar um acórdão [do STF] para os meus alunos analisarem. A profundidade jurídica é mínima.</p><p>O nosso modelo é o de indicação [pelo presidente da República], sabatina no Senado, e a pessoa nomeada fica até a aposentadoria compulsória, aos 75 anos.</p><p>O problema é quando a escolha passa por um filtro quase exclusivamente político, e não jurídico. Esse filtro político cria ilhas; hoje o STF é um arquipélago.</p><p>Cada um tem uma agenda específica e um poder na mão que sabe que é para sempre.</p><p>A sra. acha que deveria haver mandato no STF? Não tenho dúvida. Concentrar poder é péssimo.</p><p>É lamentável, é nojento que haja uma composição quase exclusivamente masculina, em uma sociedade majoritariamente feminina, e que não haja negros</p><p>E deveria haver cotas? É lamentável, é nojento que haja uma composição quase exclusivamente masculina, em uma sociedade majoritariamente feminina, e que não haja negros.</p><p>Falar em cota muitas vezes dá a entender que se passa por cima da excelência para se fazer uma escolha identitária. É mentira. As coisas não se excluem, elas se complementam.</p><p>Não tem mulheres e negros porque o mérito dessas pessoas acaba invisibilizado. Eu estou como diretora da faculdade não porque sou mulher, mas apesar de ser mulher.</p><p>A Cármen Lúcia está no STF não porque é mulher, mas apesar de ser mulher. É fundamental que o STF passe por uma recuperação ética e institucional.</p><p>Como fazer isso? É preciso haver uma reformulação importante. Do sistema de escolha, da permanência, de código de ética.</p><p>Se a faculdade nasceu com uma missão de formar os quadros políticos, temos que nos perguntar qual é nossa missão hoje. Isso exige revisão do Poder Judiciário e, sobretudo, a consciência do que é esse poder do direito.</p><p>Nossas alunas e nossos alunos têm que entender que o que vão exercer no futuro profissional é uma responsabilidade social.</p><p>No centro das polêmicas está o ministro Alexandre de Moraes , professor da São Francisco... Prefiro não personalizar [essa discussão].</p><p>A sra. relata que, em sua graduação, nos anos 1990, levantava a mão e um professor dizia: &quot;Você é mulher, pensa um pouco, daqui a pouco entende&quot;. Como avalia o machismo nas Arcadas?</p><p>Uma das alunas mais antigas, que se formou na década de 1950 e está com 94 anos, a dona Maria José, me contou que, muitas vezes, os professores convidavam as pouquíssimas mulheres para se retirarem das aulas.</p><p>Falavam que aquele tema não lhes interessava. Achavam que as mulheres estavam ali para se casar.</p><p>Minha mãe [aluna nos anos 1960, hoje com 83 anos] me conta que os professores diziam para as alunas saírem quando consideravam o assunto indecente, como crimes sexuais. Elas nem podiam entrar no centro acadêmico.</p><p>Ficavam no corredor. A primeira professora, Esther de Figueiredo Ferraz, ingressou em 1947, 120 anos após a fundação. Para prestar o concurso e entrar como docente, precisou impetrar um mandado de segurança.</p><p>Um dos examinadores falou: &quot;Não me importa quanto talento você tenha. Mulher não dá.&quot; Mesmo hoje, apesar de metade das turmas ser formada por mulheres, na docência somos só 17%.</p><p>Isso está relacionado também ao fato de a faculdade, ao ser fundada, ter como vocação formar a elite política? Exato. A vocação nunca foi ser uma escola técnica, mas a formação dos quadros políticos.</p><p>Isso é masculino, e até hoje é assim, aqui e no direito em geral. Lula vai indicar uma mulher para o STF ? Não vai, isso é o que menos interessa. A não ser que haja muita pressão social.</p><p>É um jogo de poder, e as mulheres estão fora. No circuito Brasília há o terceiro turno, em que os homens se reúnem para tomar uísque, fumar charuto e resolver questões. Não falo de ilegalidade, mas de política.</p><p>Não tem mulher tomando uísque e fumando charuto. E o que diriam de uma mulher que fizesse isso...</p><p>Um dia, um professor daqui acendeu um charuto, ofereceu para os colegas, olhou para mim, rindo: &quot;Você não quer, né?&quot; Respondi. &quot;Por que não?&quot; [risos] Foi para ele se conscientizar do estereótipo.</p><p>Criamos um grupo de professoras que sai para beber, dar risada e fumar charuto. Brinco que é sessão extraordinária da Congregação [órgão que toma as decisões na faculdade]. Isso não é trivial.</p><p>No universo patriarcal machista, é como se mulheres tivessem sempre que competir entre si pela atenção. Nós mulheres tivemos por muitos anos, na São Francisco, receio de conviver.</p><p>Começamos a conviver para falar da vida, dar risada, contar piada. Isso nos conecta, forma uma rede.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/educacao/2026/12/stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima-diz-diretora-da-faculdade-de-direito-da-usp.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Quando Ana Elisa Bechara, diretora da Faculdade de Direito da USP (Universidade de São Paulo), fez sua graduação na instituição, nos anos 1990, os alunos estudavam os votos e os acórdãos do Supremo Tribunal Federal como referência."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "À Folha a diretora defende que o STF deve passar por uma \"reformulação importante\", que considere o sistema de indicação dos ministros, a permanência e um código de ética. Diz também que \"é lamentável, é nojento\" que a composição da corte seja quase exclusivamente masculina e que não haja negros."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A revisão do Poder Judiciário estará no centro dos debates do bicentenário da faculdade, em 2027. Fundado em 11 de agosto de 1827, o curso de direito tinha como propósito formar os quadros políticos brasileiros, o que, na avaliação de Bechara, reforçou, nas Arcadas, o machismo , bem como o racismo ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Aos 50, ela é a segunda mulher a dirigir a faculdade do Largo São Francisco nesses dois séculos. Sua voz embarga ao relatar um episódio de machismo que sofreu ao decidir se candidatar à diretoria na gestão do bicentenário. \"Nojento\", de novo, é o adjetivo que usa. \"Mas sei da importância de persistir\", disse."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A São Francisco completa 200 anos em meio à crise de confiança do Judiciário e aos recentes episódios envolvendo o STF. Como o bicentenário debaterá esse tema? É um tema central para nós. Essa crise é culpa do direito também, e a autocrítica é necessária."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/12/17970820956b1d4bef9fa36_1797082095_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0fd182afd73c91e8",
-      "titulo": "Festival Geek acusa GCM de truculência após cancelamento de evento em SP",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/sao-paulo/festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp",
-      "dataFonte": "2026-12-13T13:10:20.000Z",
-      "resumoFonte": "Festival Geek acusa GCM de truculência após cancelamento de evento; Prefeitura diz que agiu dentro da legalidade",
-      "imagem": "https://i.metroimg.com/q8a8fzoyG1HhMgeexrcuLYVXkD2UFsmJEPGk3Xl31BE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/evento-detencao-organizador.jpg",
-      "descobertaEm": "2026-12-13T13:18:33.136Z",
-      "reportagem": {
-        "titulo": "Festival Geek acusa GCM de truculência após cancelamento de evento em SP",
-        "slug": "festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp",
-        "categoria": "Cultura",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp.jpg",
-        "resumo": "Festival Geek acusa GCM de truculência após cancelamento de evento; Prefeitura diz que agiu dentro da legalidade",
-        "conteudo": "<p>São Paulo — O Geek Festival Asiático, que ocorreria este sábado (12/12), em Limeira, interior de São Paulo , foi cancelado e um dos organizadores do evento foi detido pela Guarda Civil Municipal (GCM) da cidade.</p><h2>As informações principais do assunto</h2><p>A Prefeitura alega falta de alvará para uso do espaço ( veja nota completa abaixo).</p><p>A confusão está em torno suposto cancelamento do evento às pressas. Agentes da GCM foram mobilizados para ir ao evento e interromper qualquer atividade, o que teria gerado supostos episódios de agressão e truculência pela corporação municipal.</p><p>Organizador detido publicou explicação sobre episódio ao qual acusa GCM de truculência</p><h2>Detalhes e consequências do caso</h2><p>Expositores tiveram prejuízos, e entre os alimentícios, alimentos foram jogados fora e/ou doados</p><p>Festival diz que outras organizadoras também tiveram ferimentos durante confusão</p><p>Pedro Henrique, um dos organizadores do Geek Festival Asiático, foi detido e posteriormente liberado. Nas redes sociais, ele afirmou trabalhar há 10 anos com este tipo de evento, e lamentou o ocorrido.</p><p>Também ventilou hipótese de o evento ter sido cancelado por discordâncias políticas.</p><p>Cancelamento de evento: o Geek Festival Asiático, programado para ocorrer em 12 de dezembro em Limeira, foi cancelado por falta de alvará; Detenção de organizador: Pedro Henrique, um dos organizadores, foi detido pela Guarda Civil Municipal sob acusação de agressão e desobediência, sendo posteriormente liberado; Posição da Prefeitura: o Executivo municipal afirmou que o evento não cumpriu requisitos da Lei Municipal nº 5.095/2013 e teve liminar negada pela Justiça.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/sao-paulo/festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "São Paulo — O Geek Festival Asiático, que ocorreria este sábado (12/12), em Limeira, interior de São Paulo , foi cancelado e um dos organizadores do evento foi detido pela Guarda Civil Municipal (GCM) da cidade. A Prefeitura alega falta de alvará para uso do espaço ( veja nota completa abaixo)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A confusão está em torno suposto cancelamento do evento às pressas. Agentes da GCM foram mobilizados para ir ao evento e interromper qualquer atividade, o que teria gerado supostos episódios de agressão e truculência pela corporação municipal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Organizador detido publicou explicação sobre episódio ao qual acusa GCM de truculência"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Expositores tiveram prejuízos, e entre os alimentícios, alimentos foram jogados fora e/ou doados"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Festival diz que outras organizadoras também tiveram ferimentos durante confusão"
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/q8a8fzoyG1HhMgeexrcuLYVXkD2UFsmJEPGk3Xl31BE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/evento-detencao-organizador.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "c419c24c614eee99",
-      "titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-      "dataFonte": "2026-12-13T15:00:00.000Z",
-      "resumoFonte": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto por esses setores como uma forma de ampliar sua força no Legislativo para defender seus…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/05/13/17787027716a04d9b3e32a9_1778702771_3x2_rt.jpg",
-      "descobertaEm": "2026-12-13T15:18:37.478Z",
-      "reportagem": {
-        "titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
-        "slug": "lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-",
-        "categoria": "Política Nacional",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-.jpg",
-        "resumo": "Lobistas afirmam que a possibilidade de financiar novamente campanhas políticas será um mecanismo para reagir à pressão do governo Lula por alta de impostos",
-        "conteudo": "<p>A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana.</p><h2>O contexto do cenário político</h2><p>O financiamento privado é visto por esses setores como uma forma de ampliar sua força no Legislativo para defender seus interesses.</p><p>A autorização para que empresas voltem a financiar campanhas políticas foi aprovada numa reação à iniciativa do governo de cortar 30% do fundo eleitoral de R$ 5 bilhões. Apenas partidos como PT, PC do B e PSOL se posicionaram contra a volta do financiamento privado.</p><p>Lobistas ouvidos pela Folha sob condição de anonimato comemoraram a possibilidade de patrocinar novamente as candidaturas de políticos, de modo a influir mais nas decisões do Congresso e do Executivo.</p><h2>Informações e repercussões do episódio</h2><p>Segundo eles, a aprovação do pacote fiscal de modo expresso, quase sem debate, mostra que a força dos empresários está atualmente desgastada.</p><p>O ajuste fiscal aprovado nesta semana aumentará os impostos sobre bancos (de 20% para 25% da CSLL) e big techs (que pagarão 5% de Cide sobre seus rendimentos), dificultará a compensação de créditos tributários e acabará com a isenção de Imposto de Renda de investimentos em títulos do agronegócio (LCAs) e imobiliários (LCIs).</p><p>Representantes desses setores e de grandes empresas afirmam que as doações para campanhas darão um instrumento adicional para incentivar a eleição de bancadas robustas de parlamentares que podem defender seus interesses.</p><p>A relação dos lobbies empresariais com parlamentares se dá tanto pelo alinhamento ideológico e pelo convencimento técnico como também por ofertas de viagens, patrocínios e ingressos para eventos, além de protagonismo em ações ligadas ao setor e doações eleitorais feitas por donos dessas empresas.</p><p>Segundo lobistas, parte dessas iniciativas esbarra, muitas vezes, nos departamentos de compliance. Há também grupos que possuem seus próprios representantes no Congresso, como donos de empresas de um setor.</p><p>Não são raros, como já revelaram investigações da Polícia Federal ao longo dos últimos anos, relatos de instrumentos ilegais para influenciar o poder público, como doações de campanha via caixa dois e até pagamento de propina.</p><p>Foi no turbilhão de denúncias de corrupção reveladas pela operação Lava Jato que as doações empresariais foram proibidas pelo STF (Supremo Tribunal Federal), em 2015, por 8 votos a 3.</p><p>A ministra Cármen Lúcia afirmou que esse mecanismo privilegiava &quot;aquele que tem melhores contatos com empresas e representa esses interesses, e não o interesse de todo o povo&quot;. A maioria da corte entendeu que o dinheiro desequilibrava o jogo democrático.</p><p>Quando as doações eram permitidas, entre os setores mais ativos estavam bancos, mineradoras, empreiteiras e o agronegócio.</p><p>As transformações na economia nos últimos anos fizeram com que outros setores se destacassem na busca por influenciar a elaboração de leis e políticas públicas, como as grandes empresas de tecnologia, que nos Estados Unidos já destinam milhões de dólares para financiar candidaturas.</p><p>Os partidos do centrão e da direita defendem que as doações privadas são uma forma de diminuir a necessidade de dinheiro público nas campanhas, que deveria ser usado para outras finalidades, como melhorar educação, saúde e segurança.</p><p>Eles afirmam também que as doações empresariais com prestação de contas à Justiça Eleitoral darão mais transparência ao financiamento, permitindo indicar de forma transparente quais políticos atuam por qual setor e diminuindo o peso do caixa dois de empresas nas atuais campanhas.</p><p>Serviriam, ainda, como uma resposta ao financiamento de candidaturas pelo crime organizado e por facções.</p><p>Já integrantes de partidos de esquerda dizem que a volta das doações por empresas aumentará a influência do poder financeiro sobre as decisões e a formulação de políticas públicas.</p><p>Como exemplo, citam que um parlamentar patrocinado por planos de saúde poderia passar a atuar a favor dessas empresas, trabalhando para diminuir a cobertura dos seguros.</p><p>Nos bastidores, os próprios políticos alertam para outro risco com a volta das doações empresariais, que seria o direcionamento de emendas parlamentares para atender também aos interesses de doadores de campanha.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto por esses setores como uma forma de ampliar sua força no Legislativo para defender seus interesses."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A autorização para que empresas voltem a financiar campanhas políticas foi aprovada numa reação à iniciativa do governo de cortar 30% do fundo eleitoral de R$ 5 bilhões. Apenas partidos como PT, PC do B e PSOL se posicionaram contra a volta do financiamento privado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Lobistas ouvidos pela Folha sob condição de anonimato comemoraram a possibilidade de patrocinar novamente as candidaturas de políticos, de modo a influir mais nas decisões do Congresso e do Executivo. Segundo eles, a aprovação do pacote fiscal de modo expresso, quase sem debate, mostra que a força dos empresários está atualmente desgastada."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O ajuste fiscal aprovado nesta semana aumentará os impostos sobre bancos (de 20% para 25% da CSLL) e big techs (que pagarão 5% de Cide sobre seus rendimentos), dificultará a compensação de créditos tributários e acabará com a isenção de Imposto de Renda de investimentos em títulos do agronegócio (LCAs) e imobiliários (LCIs)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Representantes desses setores e de grandes empresas afirmam que as doações para campanhas darão um instrumento adicional para incentivar a eleição de bancadas robustas de parlamentares que podem defender seus interesses."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/05/13/17787027716a04d9b3e32a9_1778702771_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -481,6 +968,78 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "80892900b98e27dd",
+      "titulo": "A guerra perdida de Lula contra o Congresso",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/a-guerra-perdida-de-lula-contra-o-congresso/",
+      "dataFonte": "2026-12-13T13:22:38.000Z",
+      "resumoFonte": "Presidente reclama, recorre ao Supremo, promete confronto, mas não retoma o controle sobre as emendas parlamentares",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2024/05/liralula.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-13T14:18:33.045Z",
+      "reportagem": {
+        "titulo": "A guerra perdida de Lula contra o Congresso",
+        "slug": "a-guerra-perdida-de-lula-contra-o-congresso",
+        "categoria": "Política Nacional",
+        "data": "2026-12-13",
+        "imagem": "https://img.noticiaes.com.br/lapis/a-guerra-perdida-de-lula-contra-o-congresso.jpg",
+        "resumo": "Presidente reclama, recorre ao Supremo, promete confronto, mas não retoma o controle sobre as emendas parlamentares",
+        "conteudo": "<p>Na campanha eleitoral de 2022, Lula elegeu como uma de suas prioridades a redução do valor das emendas parlamentares e o fim do chamado orçamento secreto, que movimentou 65 bilhões de reais durante o governo de Jair Bolsonaro, a quem o petista derrotaria na corrida presidencial daquele ano.</p><h2>O contexto do cenário político</h2><p>Segundo Lula, o orçamento secreto &amp;mdash; verba pública destinada por deputados e senadores a seus redutos eleitorais sem um mínimo de transparência &amp;mdash; era uma “excrescência”, representava a usurpação do poder do presidente da República de executar o Orçamento e dava superpoderes aos parlamentares, especialmente à cúpula do Congresso.</p><p>Na ocasião, o petista chegou a comparar Arthur Lira (PP-AL), o então presidente da Câmara que se elegeu senador em outubro passado, a um “imperador do Japão”.</p><p>Empossado no Palácio do Planalto em 2023, Lula não conseguiu mudar o quadro. Sem força política no Legislativo, recorreu ao Supremo Tribunal Federal (STF), com quem estabeleceu uma aliança estratégica, para tentar retomar o controle de parte das emendas, mas só conseguiu decisões que suspenderam alguns pagamentos momentaneamente e criaram regras para garantir mais transparência no uso do mecanismo.</p><h2>Informações e repercussões do episódio</h2><p>Incomodado com a situação, o presidente retomou a ofensiva na campanha eleitoral deste ano.</p><p>Na oficialização de sua candidatura, declarou: “Vai ter briga com emenda parlamentar, vai ter briga com o papel que hoje tem o Poder Legislativo”.</p><p>E arrematou: “ Não posso aceitar que o presidente da República perca seus direitos”.</p><p>No terceiro mandato de Lula, as emendas chegaram à casa dos 50 bilhões de reais anuais, o equivalente a 20% dos recursos que podem ser usados livremente (ou não estão comprometidos com despesas obrigatórias).</p><p>Numa tentativa de retomar o controle das rédeas orçamentárias, o presidente propôs na segunda rodada de ajuste fiscal um corte de 30% no valor das emendas, que cairiam de 57,5 bilhões de reais para 40 bilhões de reais em 2027.</p><p>O governo sabia que não conseguiria um desconto dessa proporção, mas pensava em economizar pelo menos 11 bilhões de reais. Não teve força para isso.</p><p>Depois de muita negociação, deputados e senadores aceitaram abrir mão de pouco mais de 5 bilhões de reais. Reverter o empoderamento do Congresso nessa área, consolidado na gestão Bolsonaro, é uma guerra perdida para Lula.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/brasil/a-guerra-perdida-de-lula-contra-o-congresso/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Na campanha eleitoral de 2022, Lula elegeu como uma de suas prioridades a redução do valor das emendas parlamentares e o fim do chamado orçamento secreto, que movimentou 65 bilhões de reais durante o governo de Jair Bolsonaro, a quem o petista derrotaria na corrida presidencial daquele ano."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Segundo Lula, o orçamento secreto &mdash; verba pública destinada por deputados e senadores a seus redutos eleitorais sem um mínimo de transparência &mdash; era uma “excrescência”, representava a usurpação do poder do presidente da República de executar o Orçamento e dava superpoderes aos parlamentares, especialmente à cúpula do Congresso."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Empossado no Palácio do Planalto em 2023, Lula não conseguiu mudar o quadro. Sem força política no Legislativo, recorreu ao Supremo Tribunal Federal (STF), com quem estabeleceu uma aliança estratégica, para tentar retomar o controle de parte das emendas, mas só conseguiu decisões que suspenderam alguns pagamentos momentaneamente e criaram regras para garantir mais transparência no uso do mecanismo."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Incomodado com a situação, o presidente retomou a ofensiva na campanha eleitoral deste ano. Na oficialização de sua candidatura, declarou: “Vai ter briga com emenda parlamentar, vai ter briga com o papel que hoje tem o Poder Legislativo”. E arrematou: “ Não posso aceitar que o presidente da República perca seus direitos”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Numa tentativa de retomar o controle das rédeas orçamentárias, o presidente propôs na segunda rodada de ajuste fiscal um corte de 30% no valor das emendas, que cairiam de 57,5 bilhões de reais para 40 bilhões de reais em 2027. O governo sabia que não conseguiria um desconto dessa proporção, mas pensava em economizar pelo menos 11 bilhões de reais."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2024/05/liralula.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/a-guerra-perdida-de-lula-contra-o-congresso.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "0b7805376d5adfee",
+      "titulo": "Resultado da Loteria Federal 6125 (13/12): bilhete 005747 leva R$ 500 mil",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/resultado-da-loteria-federal-6125/",
+      "dataFonte": "2026-12-13T15:02:09.000Z",
+      "resumoFonte": "Veja os bilhetes premiados no concurso 6125 da Loteria Federal, de domingo (13/12), e quanto paga cada faixa.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-federal.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-13T15:18:37.478Z"
     },
     {
       "id": "00da1a79b4908933",
@@ -627,146 +1186,50 @@
       }
     },
     {
-      "id": "80892900b98e27dd",
-      "titulo": "A guerra perdida de Lula contra o Congresso",
-      "categoria": "Política Nacional",
+      "id": "0fd182afd73c91e8",
+      "titulo": "Festival Geek acusa GCM de truculência após cancelamento de evento em SP",
+      "categoria": "Cultura",
       "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/a-guerra-perdida-de-lula-contra-o-congresso/",
-      "dataFonte": "2026-12-13T13:22:38.000Z",
-      "resumoFonte": "Presidente reclama, recorre ao Supremo, promete confronto, mas não retoma o controle sobre as emendas parlamentares",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2024/05/liralula.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-13T14:18:33.045Z",
-      "reportagem": {
-        "titulo": "A guerra perdida de Lula contra o Congresso",
-        "slug": "a-guerra-perdida-de-lula-contra-o-congresso",
-        "categoria": "Política Nacional",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/a-guerra-perdida-de-lula-contra-o-congresso.jpg",
-        "resumo": "Presidente reclama, recorre ao Supremo, promete confronto, mas não retoma o controle sobre as emendas parlamentares",
-        "conteudo": "<p>Na campanha eleitoral de 2022, Lula elegeu como uma de suas prioridades a redução do valor das emendas parlamentares e o fim do chamado orçamento secreto, que movimentou 65 bilhões de reais durante o governo de Jair Bolsonaro, a quem o petista derrotaria na corrida presidencial daquele ano.</p><h2>O contexto do cenário político</h2><p>Segundo Lula, o orçamento secreto &amp;mdash; verba pública destinada por deputados e senadores a seus redutos eleitorais sem um mínimo de transparência &amp;mdash; era uma “excrescência”, representava a usurpação do poder do presidente da República de executar o Orçamento e dava superpoderes aos parlamentares, especialmente à cúpula do Congresso.</p><p>Na ocasião, o petista chegou a comparar Arthur Lira (PP-AL), o então presidente da Câmara que se elegeu senador em outubro passado, a um “imperador do Japão”.</p><p>Empossado no Palácio do Planalto em 2023, Lula não conseguiu mudar o quadro. Sem força política no Legislativo, recorreu ao Supremo Tribunal Federal (STF), com quem estabeleceu uma aliança estratégica, para tentar retomar o controle de parte das emendas, mas só conseguiu decisões que suspenderam alguns pagamentos momentaneamente e criaram regras para garantir mais transparência no uso do mecanismo.</p><h2>Informações e repercussões do episódio</h2><p>Incomodado com a situação, o presidente retomou a ofensiva na campanha eleitoral deste ano.</p><p>Na oficialização de sua candidatura, declarou: “Vai ter briga com emenda parlamentar, vai ter briga com o papel que hoje tem o Poder Legislativo”.</p><p>E arrematou: “ Não posso aceitar que o presidente da República perca seus direitos”.</p><p>No terceiro mandato de Lula, as emendas chegaram à casa dos 50 bilhões de reais anuais, o equivalente a 20% dos recursos que podem ser usados livremente (ou não estão comprometidos com despesas obrigatórias).</p><p>Numa tentativa de retomar o controle das rédeas orçamentárias, o presidente propôs na segunda rodada de ajuste fiscal um corte de 30% no valor das emendas, que cairiam de 57,5 bilhões de reais para 40 bilhões de reais em 2027.</p><p>O governo sabia que não conseguiria um desconto dessa proporção, mas pensava em economizar pelo menos 11 bilhões de reais. Não teve força para isso.</p><p>Depois de muita negociação, deputados e senadores aceitaram abrir mão de pouco mais de 5 bilhões de reais. Reverter o empoderamento do Congresso nessa área, consolidado na gestão Bolsonaro, é uma guerra perdida para Lula.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/brasil/a-guerra-perdida-de-lula-contra-o-congresso/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Na campanha eleitoral de 2022, Lula elegeu como uma de suas prioridades a redução do valor das emendas parlamentares e o fim do chamado orçamento secreto, que movimentou 65 bilhões de reais durante o governo de Jair Bolsonaro, a quem o petista derrotaria na corrida presidencial daquele ano."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo Lula, o orçamento secreto &mdash; verba pública destinada por deputados e senadores a seus redutos eleitorais sem um mínimo de transparência &mdash; era uma “excrescência”, representava a usurpação do poder do presidente da República de executar o Orçamento e dava superpoderes aos parlamentares, especialmente à cúpula do Congresso."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Empossado no Palácio do Planalto em 2023, Lula não conseguiu mudar o quadro. Sem força política no Legislativo, recorreu ao Supremo Tribunal Federal (STF), com quem estabeleceu uma aliança estratégica, para tentar retomar o controle de parte das emendas, mas só conseguiu decisões que suspenderam alguns pagamentos momentaneamente e criaram regras para garantir mais transparência no uso do mecanismo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Incomodado com a situação, o presidente retomou a ofensiva na campanha eleitoral deste ano. Na oficialização de sua candidatura, declarou: “Vai ter briga com emenda parlamentar, vai ter briga com o papel que hoje tem o Poder Legislativo”. E arrematou: “ Não posso aceitar que o presidente da República perca seus direitos”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Numa tentativa de retomar o controle das rédeas orçamentárias, o presidente propôs na segunda rodada de ajuste fiscal um corte de 30% no valor das emendas, que cairiam de 57,5 bilhões de reais para 40 bilhões de reais em 2027. O governo sabia que não conseguiria um desconto dessa proporção, mas pensava em economizar pelo menos 11 bilhões de reais."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2024/05/liralula.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/a-guerra-perdida-de-lula-contra-o-congresso.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/sao-paulo/festival-geek-acusa-gcm-de-truculencia-apos-cancelamento-de-evento-em-sp",
+      "dataFonte": "2026-12-13T13:10:20.000Z",
+      "resumoFonte": "Festival Geek acusa GCM de truculência após cancelamento de evento; Prefeitura diz que agiu dentro da legalidade",
+      "imagem": "https://i.metroimg.com/q8a8fzoyG1HhMgeexrcuLYVXkD2UFsmJEPGk3Xl31BE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/evento-detencao-organizador.jpg",
+      "descobertaEm": "2026-12-13T13:18:33.136Z"
     },
     {
-      "id": "703cea761ddf66df",
-      "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-      "categoria": "Economia",
+      "id": "32693fef765d390b",
+      "titulo": "Loteria Federal: confira o resultado do concurso 6125-5 sorteado neste domingo (13)",
+      "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-      "dataFonte": "2026-12-13T12:30:00.000Z",
-      "resumoFonte": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimentos do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel). De 2023 a 2026, o fundo destinou R$ 1,43 bilhão a projetos de tecnologia…",
-      "imagem": "https://imagens.ebc.com.br/YpT-RZ3OULlsMQmyyIFb1PkA3tw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/telemedicina_1901220146.jpg?itok=nEqzOFHh",
-      "descobertaEm": "2026-12-13T13:18:33.136Z",
-      "reportagem": {
-        "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-        "slug": "funttel-destina-r-1-43-bilhao-a-inovacao-em-telecomunicacoes",
-        "categoria": "Economia",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/funttel-destina-r-1-43-bilhao-a-inovacao-em-telecomunicacoes.jpg",
-        "resumo": "De 2023 a 2026, o fundo destinou R$ 1,43 bilhão a projetos de tecnologia e inovação no país, com mais de 160 operações de financiamento",
-        "conteudo": "<p>Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimentos do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel).</p><h2>Dados e contexto do setor</h2><p>De 2023 a 2026, o fundo destinou R$ 1,43 bilhão a projetos de tecnologia e inovação no país , com mais de 160 operações de financiamento em áreas como 5G, inteligência artificial e infraestrutura digital.</p><p>Os recursos foram aplicados por meio de parcerias com instituições como o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a Financiadora de Estudos e Projetos (Finep) e o Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD).</p><p>Segundo o Ministério das Comunicações, os investimentos buscam ampliar a infraestrutura de telecomunicações, estimular o desenvolvimento de tecnologias nacionais e levar soluções digitais a serviços públicos e empresas.</p><h2>Impactos e informações adicionais</h2><p>Um dos projetos financiados é o 5G Saúde, que utiliza a tecnologia 5G Open RAN para conectar pacientes atendidos pelo SUS em Miguel Alves, no Piauí, a especialistas da Beneficência Portuguesa, em São Paulo.</p><p>Com a ferramenta, exames cardíacos, como ecocardiogramas, podem ser transmitidos em tempo real para avaliação dos médicos.</p><p>A tecnologia permite que pacientes de municípios distantes dos grandes centros tenham acesso a profissionais especializados sem precisar se deslocar até hospitais de referência para a análise dos exames .</p><p>Segundo o ministro das Comunicações, Frederico de Siqueira Filho, o financiamento do Funttel é estratégico para ampliar a presença da tecnologia nacional e fortalecer a infraestrutura do setor.</p><p>Para a população, os investimentos resultam em inovações na saúde, na educação e nos negócios.</p><p>Outra frente de investimentos é a infraestrutura necessária para o armazenamento e o processamento de dados.</p><p>Em 2026, foi destinado R$ 1,3 bilhão a projetos de conectividade, redes avançadas e data centers , estruturas consideradas fundamentais para o funcionamento de serviços digitais.</p><p>Entre as iniciativas apoiadas está o projeto Prisma, desenvolvido pela Fundação CPQD, que recebeu R$ 46,3 milhões do Funttel.</p><p>A proposta prevê a criação de uma plataforma baseada em inteligência artificial para otimizar a distribuição e o processamento de dados entre diferentes infraestruturas computacionais.</p><p>A expectativa é aumentar a eficiência, a segurança e a sustentabilidade dos data centers brasileiros. O projeto também integra a estratégia de fortalecimento da autonomia tecnológica do país e de redução da dependência de soluções desenvolvidas no exterior.</p><p>Além da telemedicina e da infraestrutura digital, os financiamentos concedidos de 2023 a 2026 contemplaram projetos em diferentes segmentos das telecomunicações. Entre as áreas apoiadas estão:</p><p>No período, os investimentos anuais do Funttel cresceram R$ 83,7 milhões, alta superior a 26%, segundo os dados divulgados pelo Ministério das Comunicações.</p><p>Os aportes reforçam o papel do fundo no financiamento de pesquisas, no desenvolvimento de tecnologias nacionais e na expansão da infraestrutura de telecomunicações.</p><p>A expectativa é que os projetos contribuam para ampliar a conectividade e incorporar novas soluções tecnológicas a serviços utilizados pela população.</p><p>Cultura Anatel abre inscrições para concurso de fotos e vídeos dom, 13/12/2026 - 12:01</p><p>Geral Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas dom, 13/12/2026 - 11:57</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-        "fontesAdicionais": [
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          },
-          {
-            "nome": "Ministério da Fazenda",
-            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimentos do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "De 2023 a 2026, o fundo destinou R$ 1,43 bilhão a projetos de tecnologia e inovação no país , com mais de 160 operações de financiamento em áreas como 5G, inteligência artificial e infraestrutura digital."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os recursos foram aplicados por meio de parcerias com instituições como o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a Financiadora de Estudos e Projetos (Finep) e o Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo o Ministério das Comunicações, os investimentos buscam ampliar a infraestrutura de telecomunicações, estimular o desenvolvimento de tecnologias nacionais e levar soluções digitais a serviços públicos e empresas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Um dos projetos financiados é o 5G Saúde, que utiliza a tecnologia 5G Open RAN para conectar pacientes atendidos pelo SUS em Miguel Alves, no Piauí, a especialistas da Beneficência Portuguesa, em São Paulo."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/YpT-RZ3OULlsMQmyyIFb1PkA3tw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/telemedicina_1901220146.jpg?itok=nEqzOFHh",
-        "imagemX": "https://img.noticiaes.com.br/lapis/funttel-destina-r-1-43-bilhao-a-inovacao-em-telecomunicacoes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/consumo/loteria-federal-confira-o-resultado-do-concurso-6123-9-sorteado-neste-domingo-13/",
+      "dataFonte": "2026-12-13T14:49:33.000Z",
+      "resumoFonte": "Imagem ilustrativa de bilhetes da Loteria Federal, inspirada nos modelos físicos comercializados pela Caixa. Os números, valores e demais informações exibidos não correspondem ao resultado do concurso. \" data-image-caption=\" Bilhetes da Loteria Federal; números e valores exibidos são meramente ilustrativos. Imagem gerada com uso de IA. \"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/loteria-federal-3.jpg",
+      "descobertaEm": "2026-12-13T15:18:37.478Z"
     },
     {
-      "id": "68c35419d18f7b88",
-      "titulo": "Marcelo Teixeira é reeleito presidente do Santos e terá o 8º mandato no clube",
+      "id": "5d5a4e2647ac1573",
+      "titulo": "Lucas Braathen vence duas provas em dois dias e assume liderança da Copa do Mundo de esqui alpino",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/brasil/marcelo-teixeira-e-reeleito-presidente-do-santos-e-tera-o-8o-mandato-no-clube/",
-      "dataFonte": "2026-12-13T13:00:00.000Z",
-      "resumoFonte": "Marcelo Teixeira foi reeleito presidente do Santos para o triênio 2027-2029 neste sábado, 12. Com a vitória da chapa \"Aqui é Santos\", o dirigente emenda o 8º mandato à frente do clube paulista. + Leia mais notícias de Brasil em Oeste O pleito teve participação recorde, com 10.190 votos computados. Teixeira somou 6.061, o equivalente a 59,4% do…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Marcelo-Teixeira-2-aspect-ratio-512-320-1.webp",
-      "descobertaEm": "2026-12-13T13:18:33.136Z",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui-alpino/",
+      "dataFonte": "2026-12-13T14:57:21.000Z",
+      "resumoFonte": "Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261212__E2BT7HJ__v1__MidRes__SkiAlpineWorldFraMenGiantSlalom.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-13T15:18:37.478Z",
       "reportagem": {
-        "titulo": "Marcelo Teixeira é reeleito presidente do Santos e terá o 8º mandato no clube",
-        "slug": "marcelo-teixeira-e-reeleito-presidente-do-santos-e-tera-o-8-mandato-no-clube",
+        "titulo": "Lucas Braathen vence duas provas em dois dias e assume liderança da Copa do Mundo de esqui alpino",
+        "slug": "lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui",
         "categoria": "Esporte",
         "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/marcelo-teixeira-e-reeleito-presidente-do-santos-e-tera-o-8-mandato-no-clube.jpg",
-        "resumo": "Nova gestão terá de quitar dívidas e montar o time para a Libertadores",
-        "conteudo": "<p>Marcelo Teixeira foi reeleito presidente do Santos para o triênio 2027-2029 no dia 12 de dezembro de 2026, com a chapa &quot;Aqui é Santos&quot;, obtendo 6.061 votos, ou 59,4% do total de 10.190 votos. Ivan Luduvice e Maurício Maruca ficaram em segundo e terceiro lugares, respectivamente.</p><h2>As informações principais do assunto</h2><p>Marcelo Teixeira foi reeleito presidente do Santos para o triênio 2027-2029 neste sábado, 12. Com a vitória da chapa “Aqui é Santos”, o dirigente emenda o 8º mandato à frente do clube paulista.</p><p>O pleito teve participação recorde, com 10.190 votos computados. Teixeira somou 6.061, o equivalente a 59,4% do total. Ivan Luduvice ficou em segundo, com 2.732 votos, e Maurício Maruca, em terceiro, com 1.281.</p><p>Houve 116 votos nulos e em branco, e a abstenção chegou a 34%. No Conselho Deliberativo, o resultado dá a Teixeira 103 cadeiras, contra 47 de Luduvice.</p><h2>Contexto e informações complementares</h2><p>O advogado Fernando Bonavides segue como vice-presidente, e Neymar Pai permanece no cargo de CEO. O trio terá pela frente problemas financeiros e esportivos imediatos.</p><p>No caixa, a gestão precisará quitar quatro transfer bans registrados na Fifa, que somam mais de R$ 15 milhões em dívidas — o transfer ban impede o clube de registrar novos jogadores por causa de pendências, descumprimento de decisões ou infrações regulatórias.</p><p>“O maior desafio continuará sendo equacionar as nossas dívidas. Mas é um desafio que nós estamos à altura de cumprir”, disse Teixeira a jornalistas. “E, ao mesmo tempo, investir nas mais diversas áreas, como estamos fazendo nesses últimos três anos.”</p><p>No gramado, o Santos volta à Copa Libertadores depois de sete anos de ausência. Para disputar o torneio, a diretoria terá de resolver as renovações de Neymar, Arthur, Philippe Coutinho e Everton Cebolinha, além de buscar reforços.</p><p>Teixeira já comandou o Santos em 1992-1993, 2000-2001, 2002-2003, 2004-2005, 2006-2007 e 2008-2009, além do triênio de 2024 a 2026.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/brasil/marcelo-teixeira-e-reeleito-presidente-do-santos-e-tera-o-8o-mandato-no-clube/",
+        "imagem": "https://img.noticiaes.com.br/lapis/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui.jpg",
+        "resumo": "Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).",
+        "conteudo": "<p>No dia seguinte à sua vitória no slalom gigante em Val d’Isère, o esquiador brasileiro Lucas Pinheiro Braathen venceu, neste domingo (13), a prova de slalom nesta estação dos Alpes franceses.</p><h2>As informações principais do assunto</h2><p>Assim como fez no sábado, o brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).</p><p>O suíço Loïc Meillard, que registrou o melhor tempo na primeira descida (50,65), não completou a segunda: ele sofreu uma queda já na reta final, entregando a vitória de bandeja para Lucas.</p><p>Apesar das condições da pista, que se tornavam cada vez mais difíceis, o brasileiro soube administrar sua vantagem para terminar à frente dos franceses Antoine Azzolin e Victor Muffat-Jeandet , segundo e terceiro colocados, respectivamente, com 80 e 97 centésimos de segundo de diferença para Lucas.</p><h2>Contexto e informações complementares</h2><p>“Foi uma segunda descida completamente insana. Assim como ontem, ao longo de todo o traçado, superar a ‘Face de Bellevarde’ (um trecho do percurso) foi um verdadeiro desafio”, explicou o brasileiro após a prova.</p><p>“É a primeira vez que venço duas corridas no mesmo fim de semana”, acrescentou, radiante, o campeão olímpico de slalom gigante de 2026.</p><p>Com as duas vitórias deste fim de semana, Lucas Pinheiro Braathen assume a liderança da classificação geral da Copa do Mundo de esqui alpino , somando 580 pontos, à frente dos suíços Marco Odermatt e Loïc Meillard (com 412 e 300 pontos, respectivamente).</p><p>Brasileiro de 26 anos superou todos os seus rivais ao dominar a primeira descida, sendo um dos poucos participantes a completar o percurso em menos de 51 segundos (50,89).</p><p>Copa do Mundo Feminina 2027: dia, horário e local dos jogos do Brasil</p><p>Naná Silva, brasileira de 16 anos, vence Venus Williams por 2 sets a 0 em partida disputada em SP.</p><p>Naná Silva, promessa do tênis brasileiro, participou de jogo de exibição que ocoreu no Nubank Parque, em São Paulo</p><p>Mainz 05 x Freiburg hoje: onde assistir ao vivo e escalações</p><p>SpVgg Greuther Fürth x VfL Wolfsburg: onde assistir ao vivo, horário e escalações</p><p>Werder Bremen x Bayer Leverkusen: onde assistir ao vivo, horário e escalações</p><p>Hoffenheim x Bayern de Munique: onde assistir ao vivo, horário e escalações</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui-alpino/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -781,27 +1244,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Marcelo Teixeira foi reeleito presidente do Santos para o triênio 2027-2029 no dia 12 de dezembro de 2026, com a chapa \"Aqui é Santos\", obtendo 6.061 votos, ou 59,4% do total de 10.190 votos. Ivan Luduvice e Maurício Maruca ficaram em segundo e terceiro lugares, respectivamente."
+            "resposta": "No dia seguinte à sua vitória no slalom gigante em Val d’Isère, o esquiador brasileiro Lucas Pinheiro Braathen venceu, neste domingo (13), a prova de slalom nesta estação dos Alpes franceses."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Marcelo Teixeira foi reeleito presidente do Santos para o triênio 2027-2029 neste sábado, 12. Com a vitória da chapa “Aqui é Santos”, o dirigente emenda o 8º mandato à frente do clube paulista."
+            "resposta": "O suíço Loïc Meillard, que registrou o melhor tempo na primeira descida (50,65), não completou a segunda: ele sofreu uma queda já na reta final, entregando a vitória de bandeja para Lucas."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O pleito teve participação recorde, com 10.190 votos computados. Teixeira somou 6.061, o equivalente a 59,4% do total. Ivan Luduvice ficou em segundo, com 2.732 votos, e Maurício Maruca, em terceiro, com 1.281. Houve 116 votos nulos e em branco, e a abstenção chegou a 34%."
+            "resposta": "Apesar das condições da pista, que se tornavam cada vez mais difíceis, o brasileiro soube administrar sua vantagem para terminar à frente dos franceses Antoine Azzolin e Victor Muffat-Jeandet , segundo e terceiro colocados, respectivamente, com 80 e 97 centésimos de segundo de diferença para Lucas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O advogado Fernando Bonavides segue como vice-presidente, e Neymar Pai permanece no cargo de CEO. O trio terá pela frente problemas financeiros e esportivos imediatos."
+            "resposta": "“Foi uma segunda descida completamente insana. Assim como ontem, ao longo de todo o traçado, superar a ‘Face de Bellevarde’ (um trecho do percurso) foi um verdadeiro desafio”, explicou o brasileiro após a prova."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“O maior desafio continuará sendo equacionar as nossas dívidas. Mas é um desafio que nós estamos à altura de cumprir”, disse Teixeira a jornalistas. “E, ao mesmo tempo, investir nas mais diversas áreas, como estamos fazendo nesses últimos três anos.”"
+            "resposta": "“É a primeira vez que venço duas corridas no mesmo fim de semana”, acrescentou, radiante, o campeão olímpico de slalom gigante de 2026."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Marcelo-Teixeira-2-aspect-ratio-512-320-1.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/marcelo-teixeira-e-reeleito-presidente-do-santos-e-tera-o-8-mandato-no-clube.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/AFP__20261212__E2BT7HJ__v1__MidRes__SkiAlpineWorldFraMenGiantSlalom.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/lucas-braathen-vence-duas-provas-em-dois-dias-e-assume-lideranca-da-copa-do-mundo-de-esqui.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -987,66 +1450,6 @@
       }
     },
     {
-      "id": "36f32192b6f3bc80",
-      "titulo": "SpVgg Greuther Fürth x VfL Wolfsburg: onde assistir ao vivo, horário e escalações",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/spvgg-greuther-furth-x-vfl-wolfsburg-onde-assistir-13-12-2026/",
-      "dataFonte": "2026-12-13T12:31:04.000Z",
-      "resumoFonte": "Encontro entre SpVgg Greuther Fürth e VfL Wolfsburg acontece neste domingo (13)",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/spvgg-greuther-furth-x-vfl-wolfsburg-1576263.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-13T13:18:33.136Z",
-      "reportagem": {
-        "titulo": "SpVgg Greuther Fürth x VfL Wolfsburg: onde assistir ao vivo, horário e escalações",
-        "slug": "spvgg-greuther-furth-x-vfl-wolfsburg-onde-assistir-ao-vivo-horario-e-escalacoes",
-        "categoria": "Esporte",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/spvgg-greuther-furth-x-vfl-wolfsburg-onde-assistir-ao-vivo-horario-e-escalacoes.jpg",
-        "resumo": "Encontro entre SpVgg Greuther Fürth e VfL Wolfsburg acontece neste domingo (13)",
-        "conteudo": "<p>Fim de jogo: SpVgg Greuther Fürth 0 x 2 VfL Wolfsburg.</p><h2>As informações principais do assunto</h2><p>SpVgg Greuther Fürth e VfL Wolfsburg medem forças neste domingo (13), às 9h30 (horário de Brasília), no Sportpark Ronhof Thomas Sommer, pela 15ª rodada da segunda divisão do Campeonato Alemão 2026/27.</p><p>O SpVgg Greuther Fürth está em 16º lugar, com 13 pontos, dentro da zona de rebaixamento. Na última partida, o time perdeu para o 1. FC Kaiserslautern por 3 a 2. O time acumula uma vitória, um empate e três derrotas nos últimos cinco jogos da competição.</p><p>Do outro lado, o VfL Wolfsburg entra em campo como 5º colocado, com 23 pontos. No último compromisso, o time perdeu para o 1. FC Magdeburg por 3 a 0. O desempenho recente na competição soma duas vitórias, um empate e duas derrotas em cinco partidas.</p><h2>Contexto e informações complementares</h2><p>Em 06/02/2022, no último duelo entre os dois, o VfL Wolfsburg levou a melhor por 4 a 1, pela Bundesliga.</p><p>O jogo também tem transmissão da Jovem Pan, no canal Jovem Pan Esportes, no YouTube.</p><p>SpVgg Greuther Fürth x VfL Wolfsburg começa às 9h30 (horário de Brasília) neste domingo (13), 13/12/2026, no Sportpark Ronhof Thomas Sommer.</p><p>SpVgg Greuther Fürth (4-4-2): Florian Hellstern; J. Dehm, J. Heuer, Hendry Aron Blank, G. Itter; D. Srbeny, F. Ademi, D. Arifi, A. Keller; F. Klaus, O. Sillah. Técnico: H. Vogel.</p><p>VfL Wolfsburg (4-3-3): T. Wellenreuther; K. Fischer, H. Wahl, Cleiton, A. Zehnter; Vinicius Souza, F. Reese, Bence Dárdai; A. Bernhardsson, F. Hornby, A. Besio. Técnico: Tobias Strobl.</p><p>Jogos do dia, tabelas e estatísticas dos principais campeonatos estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Encontro entre SpVgg Greuther Fürth e VfL Wolfsburg acontece neste domingo (13)</p><p>Arminia Bielefeld x 1. FC Kaiserslautern: onde assistir ao vivo, horário e escalações</p><p>O Arminia Bielefeld é o 7º colocado, e o 1. FC Kaiserslautern, o 3º</p><p>Mainz 05 x Freiburg hoje: onde assistir ao vivo e escalações</p><p>Werder Bremen x Bayer Leverkusen: onde assistir ao vivo, horário e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/spvgg-greuther-furth-x-vfl-wolfsburg-onde-assistir-13-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Fim de jogo: SpVgg Greuther Fürth 0 x 2 VfL Wolfsburg."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "SpVgg Greuther Fürth e VfL Wolfsburg medem forças neste domingo (13), às 9h30 (horário de Brasília), no Sportpark Ronhof Thomas Sommer, pela 15ª rodada da segunda divisão do Campeonato Alemão 2026/27."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O SpVgg Greuther Fürth está em 16º lugar, com 13 pontos, dentro da zona de rebaixamento. Na última partida, o time perdeu para o 1. FC Kaiserslautern por 3 a 2. O time acumula uma vitória, um empate e três derrotas nos últimos cinco jogos da competição."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Do outro lado, o VfL Wolfsburg entra em campo como 5º colocado, com 23 pontos. No último compromisso, o time perdeu para o 1. FC Magdeburg por 3 a 0. O desempenho recente na competição soma duas vitórias, um empate e duas derrotas em cinco partidas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em 06/02/2022, no último duelo entre os dois, o VfL Wolfsburg levou a melhor por 4 a 1, pela Bundesliga."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/spvgg-greuther-furth-x-vfl-wolfsburg-1576263.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/spvgg-greuther-furth-x-vfl-wolfsburg-onde-assistir-ao-vivo-horario-e-escalacoes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "74947ff6bd3e9df5",
       "titulo": "Pai mata filho de 16 anos que tentava defender mãe e é denunciado pelo MP",
       "categoria": "Justiça",
@@ -1117,95 +1520,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "fe59e0f2308138b5",
-      "titulo": "Justiça nega pedido de Vorcaro para barrar cobrança de faturas de cartões de luxo",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/brasil/justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-faturas-de-cartoes-de-luxo/",
-      "dataFonte": "2026-12-13T13:01:05.000Z",
-      "resumoFonte": "Daniel Vorcaro após dar entrada no sistema prisional. Foto: Reprodução \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/03/vorcadopreso.avif\" />Defesa alegou que banqueiro não pôde pagar as faturas porque seus bens já estavam bloqueados por ordem do STF quando elas venceram; Para a Justiça, prisão não impede cobrança The post…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-      "descobertaEm": "2026-12-13T13:18:33.136Z",
-      "reportagem": {
-        "titulo": "Justiça nega pedido de Vorcaro para barrar cobrança de faturas de cartões de luxo",
-        "slug": "justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-faturas-de-cartoes-de-luxo",
-        "categoria": "Justiça",
-        "data": "2026-12-13",
-        "imagem": "https://img.noticiaes.com.br/lapis/justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-faturas-de-cartoes-de-luxo.jpg",
-        "resumo": "Defesa alegou que banqueiro não pôde pagar as faturas porque seus bens já estavam bloqueados por ordem do STF quando elas venceram; Para a Justiça, prisão não impede cobrança",
-        "conteudo": "<p>A Justiça de Minas Gerais rejeitou os pedidos de Daniel Vorcaro, ex-controlador do Banco Master, para suspender uma ação em que o Bradesco cobra R$ 887 mil em dívidas de três cartões de crédito de luxo.</p><h2>O contexto da decisão judicial</h2><p>A juíza Soraya Hassan Baz Láuar também negou o sigilo do processo e a realização de perícia para revisar os valores cobrados, segundo o Metrópoles.</p><p>A defesa alegou que Vorcaro não pôde pagar as faturas porque seus bens já estavam bloqueados por ordem do Supremo Tribunal Federal (STF) quando elas venceram. Os advogados também afirmaram que ele está preso e sem acesso ao celular.</p><p>Para a magistrada, contudo, as restrições patrimoniais não impedem o andamento da cobrança. A possibilidade de o Bradesco receber o valor poderá ser examinada posteriormente, caso a dívida seja reconhecida em sentença.</p><h2>Detalhes e consequências do caso</h2><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>O banco ajuizou a ação em abril de 2026, quando o débito era de R$ 834 mil. A cobrança envolve os cartões Mastercard Black Prime, Visa Aeternum e American Express Centurion.</p><p>Com juros, multa e correção monetária, o valor informado chegou a R$ 887 mil em maio.</p><p>Vorcaro afirma ter recursos no próprio Bradesco para quitar as faturas, mas o banco contesta o uso desse dinheiro para abater o débito.</p><p>Encerrada a fase de produção de provas, o Bradesco e a defesa de Vorcaro têm 15 dias para apresentar suas manifestações finais.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/brasil/justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-faturas-de-cartoes-de-luxo/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Justiça de Minas Gerais rejeitou os pedidos de Daniel Vorcaro, ex-controlador do Banco Master, para suspender uma ação em que o Bradesco cobra R$ 887 mil em dívidas de três cartões de crédito de luxo. A juíza Soraya Hassan Baz Láuar também negou o sigilo do processo e a realização de perícia para revisar os valores cobrados, segundo o Metrópoles."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A defesa alegou que Vorcaro não pôde pagar as faturas porque seus bens já estavam bloqueados por ordem do Supremo Tribunal Federal (STF) quando elas venceram. Os advogados também afirmaram que ele está preso e sem acesso ao celular."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para a magistrada, contudo, as restrições patrimoniais não impedem o andamento da cobrança. A possibilidade de o Bradesco receber o valor poderá ser examinada posteriormente, caso a dívida seja reconhecida em sentença."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O banco ajuizou a ação em abril de 2026, quando o débito era de R$ 834 mil. A cobrança envolve os cartões Mastercard Black Prime, Visa Aeternum e American Express Centurion. Com juros, multa e correção monetária, o valor informado chegou a R$ 887 mil em maio."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-faturas-de-cartoes-de-luxo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "8c7c294351dd5d68",
-      "titulo": "STF julga nesta semana as regras de transição para implementação da jornada 5×2",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/stf-julga-nesta-semana-as-regras-de-transicao-para-implementacao-da-jornada-5x2/",
-      "dataFonte": "2026-12-13T13:01:00.000Z",
-      "resumoFonte": "Em 12 de novembro, o ministro Flávio Dino concedeu liminar para manter o cronograma de transição da primeira etapa",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/55518667279_9d624ca727_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-13T13:18:33.136Z"
     }
   ],
-  "reapuradoEm": "2026-12-13T15:49:02.395Z",
+  "reapuradoEm": "2026-12-13T16:49:13.124Z",
   "diagnosticoReapuracao": {
-    "produzidas": 18,
+    "produzidas": 23,
     "jaProntas": 0,
-    "incompletas": 6,
+    "incompletas": 8,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 18,
+    "geradas": 23,
     "reaproveitadas": 0,
-    "puladas": 6,
+    "puladas": 8,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 18,
+    "r2": 23,
     "locais": 0
   },
-  "lapisEm": "2026-12-13T15:50:30.780Z"
+  "lapisEm": "2026-12-13T16:51:06.968Z"
 }
