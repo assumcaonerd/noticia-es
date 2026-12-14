@@ -1,52 +1,246 @@
 {
-  "geradoEm": "2026-12-14T18:49:00.242Z",
+  "geradoEm": "2026-12-14T19:48:51.510Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
-    "bloqueadas": 0,
+    "bloqueadas": 1,
     "bloqueadasEditoriais": 1,
-    "semImagem": 2,
+    "semImagem": 3,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 3,
-    "foraCategorias": 41
+    "foraCategorias": 49
   },
-  "quantidadeCandidatas": 33,
+  "quantidadeCandidatas": 23,
   "tentativasRecentes": {
-    "46f11f05bfc18767": 1797274140242,
-    "65d71d6f8021cd9e": 1797274140242,
-    "6eb0147c520284c6": 1797274140242,
-    "51494d94170a69e1": 1797274140242,
-    "00dae9630cc72a12": 1797274140242,
-    "45b55073e2a3f1f3": 1797274140242,
-    "556c8ac5c5d58820": 1797274140242,
-    "3f19747e1077bbfb": 1797274140242,
-    "6fc3499cac38ff03": 1797274140242,
-    "3e6c579825ecdb12": 1797274140242,
-    "40a8282712a5230e": 1797274140242,
-    "3c3618dd393880ba": 1797274140242,
-    "3fa0f913cbe9f0a2": 1797274140242,
-    "0e8c98e6623db9d1": 1797274140242,
-    "aff1a81d06fb31ad": 1797274140242,
-    "99d82feb4a7930aa": 1797274140242,
-    "b6e1f6be8c431e37": 1797274140242,
-    "dd320ab4aed42ca6": 1797274140242,
-    "c18a07327889972b": 1797274140242,
-    "94ed71262002ea7c": 1797274140242,
-    "365f13c941789a9b": 1797274140242,
-    "4fe77dee5ecef366": 1797274140242,
-    "a8e7f98e10d2461f": 1797274140242,
-    "00f46396cc62056e": 1797274140242,
-    "917c4e7af1eef0c3": 1797274140242,
-    "b219f9ef52e6862c": 1797274140242,
-    "92ba36c81e1ad9b7": 1797274140242,
-    "ecd3aa5b46fce7c4": 1797274140242,
-    "8a3afd00e74d966a": 1797274140242,
-    "8d9803a8bce0746e": 1797274140242,
-    "579a94a39d82511c": 1797274140242,
-    "4da8c42d7c6c8f1f": 1797274140242,
-    "3ddfb1de70fa3bc6": 1797274140242
+    "40a8282712a5230e": 1797277731510,
+    "0e8c98e6623db9d1": 1797277731510,
+    "aff1a81d06fb31ad": 1797277731510,
+    "b6e1f6be8c431e37": 1797277731510,
+    "365f13c941789a9b": 1797277731510,
+    "4fe77dee5ecef366": 1797277731510,
+    "a8e7f98e10d2461f": 1797277731510,
+    "00f46396cc62056e": 1797277731510,
+    "b219f9ef52e6862c": 1797277731510,
+    "8a3afd00e74d966a": 1797277731510,
+    "8d9803a8bce0746e": 1797277731510,
+    "579a94a39d82511c": 1797277731510,
+    "4da8c42d7c6c8f1f": 1797277731510,
+    "3197dfc9371e53e8": 1797277731510,
+    "875cd2e9d794d0d0": 1797277731510,
+    "63a333f45bcf6166": 1797277731510,
+    "b3174bb1055e0daa": 1797277731510,
+    "c70df11207934081": 1797277731510,
+    "36a0b67702775406": 1797277731510,
+    "04b5978ceeb0fcd4": 1797277731510,
+    "bd6b73f901609105": 1797277731510,
+    "7cc992fe107fc641": 1797277731510,
+    "4d994b64606085d6": 1797277731510
   },
   "candidatas": [
+    {
+      "id": "3197dfc9371e53e8",
+      "titulo": "O recado de embaixador da Venezuela que agradou empresários brasileiros",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/o-recado-de-embaixador-da-venezuela-que-agradou-empresarios-brasileiros/",
+      "dataFonte": "2026-12-14T19:04:07.000Z",
+      "resumoFonte": "Em evento do LIDE, Manuel Vadell afirmou que o governo venezuelano estabeleceu novas regras da economia para atrair capital privado",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Embaixador-Manuel.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-14T19:19:20.012Z"
+    },
+    {
+      "id": "875cd2e9d794d0d0",
+      "titulo": "EDP fecha a compra da Luz e Força Santa Maria e assume 100% do ES",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/colunas/abdo-filho/edp-compra-a-luz-e-forca-santa-maria-e-assume-100-do-es-1226",
+      "dataFonte": "2026-12-14T18:41:33.000Z",
+      "resumoFonte": "Há muito tempo que a multinacional EDP, responsável pela distribuição de energia em grande parte do Espírito Santo, queria comprar a distribuidora do Noroeste do Estado",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794510287216_2024_11_07_edp_opera_mais_de_66_mil_km_de_rede_eletrica_em_70_dos_78_municipios_do_es_2492740_article.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
+      "reportagem": {
+        "titulo": "EDP fecha a compra da Luz e Força Santa Maria e assume 100% do ES",
+        "slug": "edp-fecha-a-compra-da-luz-e-forca-santa-maria-e-assume-100-do-es",
+        "categoria": "Cidades",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/edp-fecha-a-compra-da-luz-e-forca-santa-maria-e-assume-100-do-es.jpg",
+        "resumo": "Há muito tempo que a multinacional EDP, responsável pela distribuição de energia em grande parte do Espírito Santo, queria comprar a distribuidora do Noroeste do Estado",
+        "conteudo": "<p>A EDP, concessionária responsável pela distribuição de energia elétrica no Espírito Santo, assinou a compra da Empresa Luz e Força Santa Maria (ELFSM),fornecedora em 11 municípios da região Noroeste capixaba.</p><h2>Dados e informações dos municípios</h2><p>Assim, o conglomerado português assume a distribuição de energia elétrica em todos os 78 municípios do Estado.</p><p>O negócio com Luz e Força, que tem mais de 25 sócios, foi fechado por pouco mais de 100 milhões de euros (algo perto de R$ 800 milhões).</p><p>O acordo ainda precisa passar pelos órgãos competentes, até lá, as duas empresas atuarão em conjunto na prestação do serviço.</p><h2>Contexto e diferenças locais</h2><p>Na visão da EDP, que há muitos anos namorava a concessionária do Noroeste capixaba , a operação reunirá duas distribuidoras com áreas de concessão complementares, criando oportunidades para a modernização da infraestrutura elétrica e o aumento da eficiência operacional.</p><p>“A aquisição da Santa Maria representa um marco importante para a EDP e para o Espírito Santo.</p><p>Estamos unindo competências e experiência de duas organizações de referência, para fortalecer a infraestrutura elétrica do Estado e apoiar seu desenvolvimento.</p><p>Nossa prioridade continuará sendo a excelência operacional, a qualidade do atendimento e o desenvolvimento de uma infraestrutura moderna para responder aos desafios do estado do Espírito Santo”, afirma o CEO da EDP na América do Sul, João Brito Martins.</p><p>Fundada há 80 anos, a Santa Maria atende 123 mil clientes e possui área de concessão em municípios estratégicos da região Noroeste, incluindo Colatina, São Gabriel da Palha, Pancas, Santa Teresa, Marilândia, São Roque do Canaã, Águia Branca, Alto Rio Novo, São Domingos do Norte, Vila Valério e Governador Lindenberg.</p><p>Todos os demais municípios do Estado são de responsabilidade da EDP.</p><p>A EDP, concessionária responsável pela distribuição de energia elétrica no Espírito Santo, assinou a compra da Empresa Luz e Força Santa Maria (ELFSM),fornecedora em 11 municípios da região Noroeste capixaba.</p><p>Assim, o conglomerado português assume a distribuição de energia elétrica em todos os 78 municípios do Estado.</p><p>O negócio com Luz e Força, que tem mais de 25 sócios, foi fechado por pouco mais de 100 milhões de euros (algo perto de R$ 800 milhões).</p><p>O acordo ainda precisa passar pelos órgãos competentes, até lá, as duas empresas atuarão em conjunto na prestação do serviço.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/colunas/abdo-filho/edp-compra-a-luz-e-forca-santa-maria-e-assume-100-do-es-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A EDP, concessionária responsável pela distribuição de energia elétrica no Espírito Santo, assinou a compra da Empresa Luz e Força Santa Maria (ELFSM),fornecedora em 11 municípios da região Noroeste capixaba."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Assim, o conglomerado português assume a distribuição de energia elétrica em todos os 78 municípios do Estado."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O negócio com Luz e Força, que tem mais de 25 sócios, foi fechado por pouco mais de 100 milhões de euros (algo perto de R$ 800 milhões)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O acordo ainda precisa passar pelos órgãos competentes, até lá, as duas empresas atuarão em conjunto na prestação do serviço."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na visão da EDP, que há muitos anos namorava a concessionária do Noroeste capixaba , a operação reunirá duas distribuidoras com áreas de concessão complementares, criando oportunidades para a modernização da infraestrutura elétrica e o aumento da eficiência operacional."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794510287216_2024_11_07_edp_opera_mais_de_66_mil_km_de_rede_eletrica_em_70_dos_78_municipios_do_es_2492740_article.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/edp-fecha-a-compra-da-luz-e-forca-santa-maria-e-assume-100-do-es.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "63a333f45bcf6166",
+      "titulo": "Ex-sócio do Master pediu ingressos de show para família de ACM Neto",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/master-delator-cita-ingressos-de-taylor-swift-para-familia-de-acm-neto",
+      "dataFonte": "2026-12-14T19:19:43.000Z",
+      "resumoFonte": "Fundador da Reag disse à PF que Augusto Lima, ex-sócio de Vorcaro, solicitou seis ingressos gratuitos para familiares do político",
+      "imagem": "https://i.metroimg.com/T3JENw20h1PRxe2uPCfMIYp9uWq7iQOhTlVPZImd2TA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/01/WhatsApp-Image-2026-01-27-at-11.21.23.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
+      "reportagem": {
+        "titulo": "Ex-sócio do Master pediu convites para família de ACM Neto ver Taylor Swift",
+        "slug": "ex-socio-do-master-pediu-convites-para-familia-de-acm-neto-ver-taylor-swift",
+        "categoria": "Cultura",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/ex-socio-do-master-pediu-convites-para-familia-de-acm-neto-ver-taylor-swift.jpg",
+        "resumo": "Fundador da Reag disse à PF que Augusto Lima, ex-sócio de Vorcaro, solicitou seis ingressos gratuitos para familiares do político",
+        "conteudo": "<p>O empresário Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, pediu ao fundador da Reag, João Carlos Mansur, ingressos para o show da cantora Taylor Swift destinados a familiares do ex-prefeito de Salvador ACM Neto (União Brasil).</p><h2>As informações principais do assunto</h2><p>A informação foi revelada por Mansur em depoimento à Polícia Federal (PF) em 19 de novembro, no qual detalhou informações apresentadas na delação premiada.</p><p>Segundo Mansur, Lima solicitou 12 ingressos para o show da cantora no Allianz Parque, em São Paulo. Metade seria destinada à família de ACM Neto e a outra metade, à do senador Jaques Wagner (PT-BA).</p><p>O fundador da Reag afirmou que Augusto pediu ingressos para dias diferentes, de modo que as famílias dos dois políticos não comparecessem ao show na mesma data.</p><h2>Contexto e informações complementares</h2><p>Mansur relatou que a Reag manteve, durante 10 anos, um camarote com 18 lugares no estádio. Os ingressos para shows e partidas de futebol eram distribuídos a clientes e funcionários da empresa.</p><p>Segundo o empresário, Lima afirmou que precisava fazer um “agrado” a alguns amigos ao solicitar os ingressos.</p><p>Mansur disse à PF que só tomou conhecimento da identidade dos convidados do ex-sócio de Vorcaro quando precisou informar os nomes completos e os CPFs deles no sistema de segurança do estádio, que utiliza reconhecimento facial.</p><p>Além disso, o fundador da Reag salientou que não houve pagamento pelos ingressos.</p><p>Em nota, a assessoria do ex-prefeito afirmou que ACM Neto jamais recebeu de Augusto Lima qualquer convite para o show da cantora norte-americana ou para qualquer outro evento musical.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/colunas/manoela-alcantara/master-delator-cita-ingressos-de-taylor-swift-para-familia-de-acm-neto",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O empresário Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, pediu ao fundador da Reag, João Carlos Mansur, ingressos para o show da cantora Taylor Swift destinados a familiares do ex-prefeito de Salvador ACM Neto (União Brasil)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A informação foi revelada por Mansur em depoimento à Polícia Federal (PF) em 19 de novembro, no qual detalhou informações apresentadas na delação premiada."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Segundo Mansur, Lima solicitou 12 ingressos para o show da cantora no Allianz Parque, em São Paulo. Metade seria destinada à família de ACM Neto e a outra metade, à do senador Jaques Wagner (PT-BA)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O fundador da Reag afirmou que Augusto pediu ingressos para dias diferentes, de modo que as famílias dos dois políticos não comparecessem ao show na mesma data."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Mansur relatou que a Reag manteve, durante 10 anos, um camarote com 18 lugares no estádio. Os ingressos para shows e partidas de futebol eram distribuídos a clientes e funcionários da empresa."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/T3JENw20h1PRxe2uPCfMIYp9uWq7iQOhTlVPZImd2TA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/01/WhatsApp-Image-2026-01-27-at-11.21.23.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/ex-socio-do-master-pediu-convites-para-familia-de-acm-neto-ver-taylor-swift.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b3174bb1055e0daa",
+      "titulo": "Homem rouba celular, faz criança refém e esfaqueia pedreiro no interior de SP",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/sao-paulo/homem-rouba-celular-faz-crianca-refem-e-esfaqueia-pedreiro-no-interior-de-sp",
+      "dataFonte": "2026-12-14T19:18:55.000Z",
+      "resumoFonte": "Suspeito roubou comerciante e fez criança refém para se proteger de moradores da região que tentavam o capturar. PM conseguiu conter o homem",
+      "imagem": "https://i.metroimg.com/-EGuH6DlRonTdj3xOGVtG5VxAEoixIcK3nSPDuKCLQk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/01/PMSP-Policia-Militar-de-Sao-Paulo-SP-Metropoles-10-2-e1794315440237.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
+      "reportagem": {
+        "titulo": "Homem rouba celular, faz criança refém e esfaqueia pedreiro no interior de SP",
+        "slug": "homem-rouba-celular-faz-crianca-refem-e-esfaqueia-pedreiro-no-interior-de-sp",
+        "categoria": "Tecnologia",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/homem-rouba-celular-faz-crianca-refem-e-esfaqueia-pedreiro-no-interior-de-sp.jpg",
+        "resumo": "Suspeito roubou comerciante e fez criança refém para se proteger de moradores da região que tentavam o capturar. PM conseguiu conter o homem",
+        "conteudo": "<p>São Paulo — Um homem foi preso depois de roubar o celular de um comerciante, fazer uma menina de 9 anos refém enquanto fugia e ferir um pedreiro com uma facada neste sábado (12/12), em São José do Rio Preto, no interior de São Paulo .</p><h2>Dados e contexto do setor</h2><p>Moradores da região tentaram conter o homem que ainda chegou a invadir uma farmácia e quebrar produtos.</p><p>Durante a ação, o suspeito estava acompanhado de outros dois homens quando abordou um comerciante de 38 anos, na saída de uma loja de celulares, e pediu que ele consertasse um aparelho.</p><h2>Impactos e informações adicionais</h2><p>A vítima teria recusado fazer o conserto, então o homem arrancou o celular das mãos dele, deu um soco em seu rosto e fugiu. Os outros dois envolvidos também avançaram contra o comerciante antes de deixarem o local.</p><p>Enquanto fugia, o suspeito agarrou uma menina de 9 anos que saía de um supermercado com o pai, aplicou uma gravata no pescoço dela e a usou para se proteger de moradores que tentavam o capturar.</p><p>Prisão em flagrante: um homem foi detido em 12 de dezembro, em São José do Rio Preto, após roubar um celular e ferir um pedreiro com uma faca; Ação criminosa: durante a fuga, o suspeito manteve uma menina de 9 anos como refém para evitar ser capturado por moradores; Estado do suspeito: o homem precisou de atendimento médico após ser imobilizado e permanece internado sob monitoramento da Polícia Militar.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/sao-paulo/homem-rouba-celular-faz-crianca-refem-e-esfaqueia-pedreiro-no-interior-de-sp",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "São Paulo — Um homem foi preso depois de roubar o celular de um comerciante, fazer uma menina de 9 anos refém enquanto fugia e ferir um pedreiro com uma facada neste sábado (12/12), em São José do Rio Preto, no interior de São Paulo . Moradores da região tentaram conter o homem que ainda chegou a invadir uma farmácia e quebrar produtos."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Durante a ação, o suspeito estava acompanhado de outros dois homens quando abordou um comerciante de 38 anos, na saída de uma loja de celulares, e pediu que ele consertasse um aparelho."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A vítima teria recusado fazer o conserto, então o homem arrancou o celular das mãos dele, deu um soco em seu rosto e fugiu. Os outros dois envolvidos também avançaram contra o comerciante antes de deixarem o local."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Prisão em flagrante: um homem foi detido em 12 de dezembro, em São José do Rio Preto, após roubar um celular e ferir um pedreiro com uma faca; Ação criminosa: durante a fuga, o suspeito manteve uma menina de 9 anos como refém para evitar ser capturado por moradores; Estado do suspeito: o homem precisou de atendimento médico após ser imobilizado e permanece internado sob monitoramento da Polícia Militar."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Prisão em flagrante: um homem foi detido em 12 de dezembro, em São José do Rio Preto, após roubar um celular e ferir um pedreiro com uma faca; Ação criminosa: durante a fuga, o suspeito manteve uma menina de 9 anos como refém para evitar ser capturado por moradores; Estado do suspeito: o homem precisou de atendimento médico após ser imobilizado e permanece internado sob monitoramento da Polícia Militar."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/-EGuH6DlRonTdj3xOGVtG5VxAEoixIcK3nSPDuKCLQk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/01/PMSP-Policia-Militar-de-Sao-Paulo-SP-Metropoles-10-2-e1794315440237.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/homem-rouba-celular-faz-crianca-refem-e-esfaqueia-pedreiro-no-interior-de-sp.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "c70df11207934081",
+      "titulo": "Fux denuncia ‘estrutura cartorária paralela’ de Moraes durante 7 anos no STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/no-ponto/fux-critica-estrutura-cartoraria-paralela-de-moraes/",
+      "dataFonte": "2026-12-14T18:36:15.000Z",
+      "resumoFonte": "Em voto sobre a proposta que proíbe a atuação de policiais como assessores dos ministros do Supremo Tribunal Federal (STF), nesta segunda-feira, 14, o ministro Luiz Fux citou o Inquérito das Fake News para denunciar a existência de uma “estrutura cartorária paralela” mantida por sete anos por Alexandre de Moraes. Conforme Fux, o funcionamento dessa…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/stf-910x568.jpg.webp",
+      "descobertaEm": "2026-12-14T19:19:20.012Z"
+    },
     {
       "id": "40a8282712a5230e",
       "titulo": "Orçamento 2027: comissão reduz previsão de ganhos com ajuste fiscal de Lula",
@@ -108,26 +302,38 @@
       }
     },
     {
-      "id": "3c3618dd393880ba",
-      "titulo": "No G20, Lula ataca ‘globalização neoliberal’ e critica ‘concentração de riqueza’",
+      "id": "aff1a81d06fb31ad",
+      "titulo": "Brasil mira europeus para amistosos em março; veja possíveis adversários",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/brasil-mira-europeus-para-amistosos-em-marco-veja-possiveis-adversarios/",
+      "dataFonte": "2026-12-14T17:46:37.000Z",
+      "resumoFonte": "CBF foi bastante criticada pela escolha dos adversários em outubro e novembro e agora busca enfrentar seleções mais bem colocadas no ranking",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/treino-selecao-singapura_7635ee-e1794400283347.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-14T18:19:00.906Z"
+    },
+    {
+      "id": "36a0b67702775406",
+      "titulo": "Embraer (EMBJ3): Santander elege ação como favorita do setor de transporte",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/mundo/lula-no-g20-globalizacao-neoliberal/",
-      "dataFonte": "2026-12-14T18:02:36.000Z",
-      "resumoFonte": "Na contramão da agenda econômica estabelecida pelo governo dos Estados Unidos para a cúpula do G20, em Miami, o presidente Lula dedicou seu discurso, nesta segunda-feira, 14, a criticar o liberalismo econômico e defender maior regulação dos mercados. Sem mencionar a situação econômica do Brasil, que enfrenta juros elevados, aumento da dívida…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/55707341522_ebaa00de1b_k.jpg.webp",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/embraer-embj3-santander-elege-acao-como-favorita-do-setor-de-transporte/",
+      "dataFonte": "2026-12-14T19:01:49.000Z",
+      "resumoFonte": "Aviação Comercial – E195-E2 Tech Eagle – Embraer \" data-image-caption=\" (Foto: Embraer / Divulgação) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/07/embraer-aviacao-E195-03.jpg?fit=1100%2C700&quality=70&strip=all\" />Banco espera revisões positivas à cerca do lucro e dos volumes da companhia The post Embraer (EMBJ3):…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/07/embraer-aviacao-E195-03.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
       "reportagem": {
-        "titulo": "No G20, Lula ataca 'globalização neoliberal' e critica 'concentração de riqueza'",
-        "slug": "no-g20-lula-ataca-globalizacao-neoliberal-e-critica-concentracao-de-riqueza",
+        "titulo": "Embraer (EMBJ3): Santander elege ação como favorita do setor de transporte",
+        "slug": "embraer-embj3-santander-elege-acao-como-favorita-do-setor-de-transporte",
         "categoria": "Economia",
         "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/no-g20-lula-ataca-globalizacao-neoliberal-e-critica-concentracao-de-riqueza.jpg",
-        "resumo": "Petista condenou suposta desregulamentação da economia e voltou a defender mudanças em organismos internacionais",
-        "conteudo": "<p>Durante a cúpula do G20 em Miami, em 14 de dezembro de 2026, o presidente Lula criticou o liberalismo econômico, defendendo mais regulação dos mercados e atribuindo ao modelo neoliberal a responsabilidade pela desigualdade social e crises econômicas.</p><h2>Dados e contexto do setor</h2><p>Ele destacou a disparidade entre os mais de 3 mil bilionários e os 800 milhões que vivem na pobreza, além de criticar a política comercial dos EUA sob Trump.</p><p>Na contramão da agenda econômica estabelecida pelo governo dos Estados Unidos para a cúpula do G20, em Miami, o presidente Lula dedicou seu discurso, nesta segunda-feira, 14, a criticar o liberalismo econômico e defender maior regulação dos mercados.</p><p>Sem mencionar a situação econômica do Brasil, que enfrenta juros elevados, aumento da dívida pública e desaceleração da atividade econômica, o petista voltou a atribuir ao liberalismo a responsabilidade pela desigualdade social e pelas crises econômicas mundiais.</p><h2>Impactos e informações adicionais</h2><p>“A globalização neoliberal fracassou, mas o unilateralismo não é alternativa”, afirmou Lula.</p><p>Diante de representantes das principais economias do mundo, o presidente brasileiro responsabilizou as elites globais pelo aumento da desigualdade social.</p><p>Na interpretação do petista, as medidas adotadas para enfrentar crises econômicas favoreceram grandes empresários, instituições financeiras e países desenvolvidos.</p><p>Lula também fez críticas ao crescimento do número de bilionários no mundo. Para sustentar sua argumentação, o petista contrapôs a existência de mais de 3 mil bilionários à de mais de 800 milhões de pessoas que, segundo ele, vivem na pobreza.</p><p>Nem mesmo o setor de inteligência artificial, uma das prioridades da agenda econômica da cúpula, escapou às ressalvas do presidente brasileiro, que colocou em dúvida a sustentabilidade financeira das empresas do segmento.</p><p>“Apostar na desregulamentação é uma receita para catástrofes”, declarou.</p><p>Sem mencionar diretamente o presidente norte-americano, Donald Trump, Lula criticou a imposição unilateral de tarifas comerciais. O petista associou essa política ao desabastecimento, à inflação e ao desemprego.</p><p>“Aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma”, afirmou.</p><p>O presidente brasileiro também contestou a composição do encontro. Além de criticar a ausência da África do Sul, Lula manifestou contrariedade à possibilidade de ingresso de mais um país europeu no grupo.</p><p>“Um G20 equilibrado não admite a ausência de um país fundador como a África do Sul”, disse.</p><p>O petista aproveitou a cúpula para reiterar antigas reivindicações de sua política externa. Entre elas, estão a redistribuição das cotas do Fundo Monetário Internacional e do Banco Mundial em benefício dos países emergentes.</p><p>Lula também defendeu a ideia de que uma mulher latino-americana assuma o comando da Organização das Nações Unidas e voltou a questionar o poder de veto dos integrantes permanentes do Conselho de Segurança da entidade.</p><p>“Só retornando ao multilateralismo encontraremos as chaves que perdemos”, concluiu Lula.</p><p>Em contraste com as propostas apresentadas pelo petista, a presidência norte-americana do G20 estabeleceu como prioridades o crescimento econômico, a redução de entraves regulatórios, a segurança energética e o estímulo à inovação tecnológica.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/mundo/lula-no-g20-globalizacao-neoliberal/",
+        "imagem": "https://img.noticiaes.com.br/lapis/embraer-embj3-santander-elege-acao-como-favorita-do-setor-de-transporte.jpg",
+        "resumo": "Banco espera revisões positivas à cerca do lucro e dos volumes da companhia",
+        "conteudo": "<p>Para o Santander, as perspectivas macroeconômicas globais e regionais para o setor de transporte e indústria estão com visibilidade reduzida nos próximos 12 meses. Em meio a tantas incertezas, os analistas decidiram calcular as estimativas com base em diferentes cenários.</p><h2>Dados e contexto do setor</h2><p>Considerando um potencial de revisões positivas nas estimativas do lucro do consenso do mercado, o banco escolheu a Embraer ( EMBJ3 ) como a principal recomendação do setor.</p><p>Essa avaliação leva em conta, principalmente, o possível aumento dos volumes e das margens nos segmentos de aviação executiva e defesa.</p><p>As estimativas de lucro antes de juros e impostos (Ebit, na sigla em inglês) do Santander para a Embraer estão entre 10% e 9% acima do consenso para 2028 e 2029, respectivamente.</p><h2>Impactos e informações adicionais</h2><p>Banco reduz estimativas para 2027 diante da perspectiva de menos lançamentos e margens menores no setor, enquanto vê maior resiliência nos resultados da Cyrela</p><p>A mesma visão positiva se estende para a expectativa de crescimento dos resultados. Entre 2027 e 2030, o banco espera que o lucro por ação (LPA) cresça a uma taxa anual de 25%.</p><p>Para o Santander, esse crescimento ainda deverá ser impulsionado pelo aumento dos volumes e das margens nos segmentos de aviação comercial, aviação executiva e de defesa e segurança.</p><p>Neste mesmo período, entre 2027 e 2030, o fluxo de caixa livre (FCF Yield) médio deve crescer cerca de 5%. O projeto de eVTOL da Eve e os possíveis grandes pedidos de aeronaves comerciais ou militares da Índia, ainda representam catalisadores relevantes para esse movimento.</p><p>Além da Embraer, o banco também selecionou a Motiva ( MOTV3 ), a Rumo ( RAIL3 ) e a WEG ( WEGE3 ) entre as principais recomendações.</p><p>A avaliação de diferentes cenários do Santander utilizou três metodologias distintas que observam a assimetria entre potencial de valorização e risco de desvalorização, a taxa interna de retorno (TIR) nos cenários otimista e pessimista e o FCF Yield simplificado.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/embraer-embj3-santander-elege-acao-como-favorita-do-setor-de-transporte/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -142,112 +348,112 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Durante a cúpula do G20 em Miami, em 14 de dezembro de 2026, o presidente Lula criticou o liberalismo econômico, defendendo mais regulação dos mercados e atribuindo ao modelo neoliberal a responsabilidade pela desigualdade social e crises econômicas."
+            "resposta": "Para o Santander, as perspectivas macroeconômicas globais e regionais para o setor de transporte e indústria estão com visibilidade reduzida nos próximos 12 meses. Em meio a tantas incertezas, os analistas decidiram calcular as estimativas com base em diferentes cenários."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Na contramão da agenda econômica estabelecida pelo governo dos Estados Unidos para a cúpula do G20, em Miami, o presidente Lula dedicou seu discurso, nesta segunda-feira, 14, a criticar o liberalismo econômico e defender maior regulação dos mercados."
+            "resposta": "Considerando um potencial de revisões positivas nas estimativas do lucro do consenso do mercado, o banco escolheu a Embraer ( EMBJ3 ) como a principal recomendação do setor."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Sem mencionar a situação econômica do Brasil, que enfrenta juros elevados, aumento da dívida pública e desaceleração da atividade econômica, o petista voltou a atribuir ao liberalismo a responsabilidade pela desigualdade social e pelas crises econômicas mundiais."
+            "resposta": "Essa avaliação leva em conta, principalmente, o possível aumento dos volumes e das margens nos segmentos de aviação executiva e defesa."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“A globalização neoliberal fracassou, mas o unilateralismo não é alternativa”, afirmou Lula."
+            "resposta": "As estimativas de lucro antes de juros e impostos (Ebit, na sigla em inglês) do Santander para a Embraer estão entre 10% e 9% acima do consenso para 2028 e 2029, respectivamente."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Diante de representantes das principais economias do mundo, o presidente brasileiro responsabilizou as elites globais pelo aumento da desigualdade social. Na interpretação do petista, as medidas adotadas para enfrentar crises econômicas favoreceram grandes empresários, instituições financeiras e países desenvolvidos."
+            "resposta": "Banco reduz estimativas para 2027 diante da perspectiva de menos lançamentos e margens menores no setor, enquanto vê maior resiliência nos resultados da Cyrela"
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/55707341522_ebaa00de1b_k.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/no-g20-lula-ataca-globalizacao-neoliberal-e-critica-concentracao-de-riqueza.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/07/embraer-aviacao-E195-03.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/embraer-embj3-santander-elege-acao-como-favorita-do-setor-de-transporte.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "3fa0f913cbe9f0a2",
-      "titulo": "Universitário perde movimentos após onda na 1ª vez no bodyboard em Vila Velha",
-      "categoria": "Cidades",
+      "id": "04b5978ceeb0fcd4",
+      "titulo": "Imposição de tarifas equivale a usar comércio como arma, diz Lula no G20",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha-1226",
-      "dataFonte": "2026-12-14T16:37:41.000Z",
-      "resumoFonte": "Amigos organizam campanha para ajudar o estudante de Marketing Frederico Pontoppidan, de 26 anos, que passou por cirurgia de emergência e segue internado na UTI",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797256340982_copia_de_template_radar_a_gazeta_7.jpg",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/imposicao-de-tarifas-equivale-a-usar-comercio-como-arma-diz-lula-no-g20/",
+      "dataFonte": "2026-12-14T18:41:25.000Z",
+      "resumoFonte": "Governo dos EUA tem utilizado barreiras comerciais sobre a importação de produtos de uma série de países, incluindo o Brasil",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2309871167-e1797268607685.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
       "reportagem": {
-        "titulo": "Universitário perde movimentos após onda na 1ª vez no bodyboard em Vila Velha",
-        "slug": "universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha",
-        "categoria": "Cidades",
+        "titulo": "Imposição de tarifas equivale a usar comércio como arma, diz Lula no G20",
+        "slug": "imposicao-de-tarifas-equivale-a-usar-comercio-como-arma-diz-lula-no-g20",
+        "categoria": "Economia",
         "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha.jpg",
-        "resumo": "Amigos organizam campanha para ajudar o estudante de Marketing Frederico Pontoppidan, de 26 anos, que passou por cirurgia de emergência e segue internado na UTI",
-        "conteudo": "<p>Morador de Vila Velha, Freddy, como é conhecido, estava acompanhado de um amigo, que percebeu que a prancha estava sozinha na superfície da água. O jovem foi encontrado desacordado, de bruços no mar e já ingerindo água.</p><h2>Dados e informações dos municípios</h2><p>Segundo as informações, ele não conseguia virar o corpo devido à perda imediata dos movimentos.</p><p>Outro banhista que estava no local ajudou a retirá-lo do mar. Frederico recebeu os primeiros atendimentos dos guarda-vidas até a chegada do Serviço de Atendimento Móvel de Urgência ( Samu ).</p><p>Em seguida, foi encaminhado ao Hospital Estadual de Urgência e Emergência (Heue), em Vitória.</p><h2>Contexto e diferenças locais</h2><p>De acordo com a mãe do jovem, a dona de casa Melissa Pontoppidan, Freddy foi diagnosticado com luxação e fratura nas vértebras cervicais C5 e C6.</p><p>Na quarta-feira (9), ele passou por uma cirurgia de emergência, durante a qual foi colocada uma placa de titânio para estabilizar as vértebras lesionadas e a C7.</p><p>Melissa explicou que o filho consegue movimentar parcialmente um dos braços e a cabeça, mas ainda não consegue se sustentar ou virar o corpo. Segundo ela, os médicos informaram que a preservação da sensibilidade pode ser um sinal positivo para a recuperação dos movimentos.</p><p>Atualmente, Frederico está internado na Unidade de Terapia Intensiva (UTI), intubado e sob sedação parcial, após apresentar desconforto respiratório.</p><p>Amigos do estudante estão organizando uma campanha de arrecadação de dinheiro para ajudar Frederico e a família a custear os cuidados necessários durante o tratamento.</p><p>A mãe do jovem também é responsável pelos cuidados da própria mãe, avó de Freddy, e conta com uma renda de apenas um salário mínimo.</p><p>Diante da necessidade de adquirir uma cama hospitalar, custear sessões de fisioterapia e outros suportes para a recuperação do estudante, os amigos se mobilizaram para arrecadar doações.</p><p>O Freddy não tem amigos, ele tem anjos na vida dele, muitos</p><p>A mãe contou que a meta inicial da campanha era arrecadar R$ 9 mil, mas, diante da mobilização, o valor chegou a R$ 13 mil. Agora, o objetivo foi ampliado para R$ 20 mil.</p><p>Além da vaquinha, os amigos também estão preparando a venda de palha italiana e arrecadando prêmios para uma rifa, como forma de ampliar as doações.</p><p>O amor pelo mar levou o estudante de Marketing Frederico Pontoppidan, de 26 anos, a experimentar o bodyboard pela primeira vez. No entanto, a experiência terminou de forma inesperada.</p><p>Ele foi atingido por uma onda de grande porte e sofreu uma lesão na coluna na terça-feira (8), na praia</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha-1226",
+        "imagem": "https://img.noticiaes.com.br/lapis/imposicao-de-tarifas-equivale-a-usar-comercio-como-arma-diz-lula-no-g20.jpg",
+        "resumo": "Governo dos EUA tem utilizado barreiras comerciais sobre a importação de produtos de uma série de países, incluindo o Brasil",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva afirmou nesta segunda-feira (14), ao discursar na abertura da cúpula do G20, na Flórida, que a utilização de tarifas comerciais equivale a usar o comércio como arma.</p><h2>Dados e contexto do setor</h2><p>&quot;Aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma. Transações comerciais devem pautar-se por benefícios mútuos, não disputas geopolíticas&quot;, disse Lula aos líderes presentes na cúpula, entre eles o presidente dos EUA, Donald Trump.</p><p>O governo norte-americano tem utilizado tarifas comerciais sobre a importação de produtos de uma série de países, incluindo o Brasil.</p><p>Na mais recente rodada, no final de novembro, os Estados Unidos propuseram a imposição de novas tarifas sobre produtos brasileiros, incluindo uma nova alíquota de 10% sobre aeronaves prontas.</p><h2>Impactos e informações adicionais</h2><p>Em julho, já haviam sido impostas tarifas sobre uma série de produtos, mesmo após meses de negociações entre autoridades norte-americanas e brasileiras.</p><p>No discurso desta segunda-feira, Lula alertou para a criação de uma nova bolha no mercado financeiro, desta vez relacionada à inteligência artificial .</p><p>&quot;A IA está enredada em uma perigosa promiscuidade acionária. Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas&quot;, afirmou Lula. &quot;Apostar na desregulamentação é uma receita para a catástrofe.&quot;</p><p>Lula também voltou a defender o multilateralismo, o fortalecimento da ONU e o equilíbrio entre as nações no G20 .</p><p>&quot;A globalização neoliberal fracassou. Mas o unilateralismo não é a alternativa &quot;, pontuou, defendendo o reforço de instituições como a Organização Mundial do Comércio (OMC), a redistribuição de cotas do Fundo Monetário Internacional (FMI) e do Banco Mundial, e a restauração da credibilidade da Organização das Nações Unidas (ONU), com a eleição de uma latino-americana para comandá-la.</p><p>&quot;Só retornando ao multilateralismo encontraremos as chaves que perdemos&quot;, afirmou.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/imposicao-de-tarifas-equivale-a-usar-comercio-como-arma-diz-lula-no-g20/",
         "fontesAdicionais": [
           {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
           },
           {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Morador de Vila Velha, Freddy, como é conhecido, estava acompanhado de um amigo, que percebeu que a prancha estava sozinha na superfície da água. O jovem foi encontrado desacordado, de bruços no mar e já ingerindo água. Segundo as informações, ele não conseguia virar o corpo devido à perda imediata dos movimentos."
+            "resposta": "O presidente Luiz Inácio Lula da Silva afirmou nesta segunda-feira (14), ao discursar na abertura da cúpula do G20, na Flórida, que a utilização de tarifas comerciais equivale a usar o comércio como arma."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Outro banhista que estava no local ajudou a retirá-lo do mar. Frederico recebeu os primeiros atendimentos dos guarda-vidas até a chegada do Serviço de Atendimento Móvel de Urgência ( Samu ). Em seguida, foi encaminhado ao Hospital Estadual de Urgência e Emergência (Heue), em Vitória."
+            "resposta": "\"Aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma. Transações comerciais devem pautar-se por benefícios mútuos, não disputas geopolíticas\", disse Lula aos líderes presentes na cúpula, entre eles o presidente dos EUA, Donald Trump."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De acordo com a mãe do jovem, a dona de casa Melissa Pontoppidan, Freddy foi diagnosticado com luxação e fratura nas vértebras cervicais C5 e C6. Na quarta-feira (9), ele passou por uma cirurgia de emergência, durante a qual foi colocada uma placa de titânio para estabilizar as vértebras lesionadas e a C7."
+            "resposta": "O governo norte-americano tem utilizado tarifas comerciais sobre a importação de produtos de uma série de países, incluindo o Brasil. Na mais recente rodada, no final de novembro, os Estados Unidos propuseram a imposição de novas tarifas sobre produtos brasileiros, incluindo uma nova alíquota de 10% sobre aeronaves prontas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Melissa explicou que o filho consegue movimentar parcialmente um dos braços e a cabeça, mas ainda não consegue se sustentar ou virar o corpo. Segundo ela, os médicos informaram que a preservação da sensibilidade pode ser um sinal positivo para a recuperação dos movimentos."
+            "resposta": "Em julho, já haviam sido impostas tarifas sobre uma série de produtos, mesmo após meses de negociações entre autoridades norte-americanas e brasileiras."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Atualmente, Frederico está internado na Unidade de Terapia Intensiva (UTI), intubado e sob sedação parcial, após apresentar desconforto respiratório."
+            "resposta": "No discurso desta segunda-feira, Lula alertou para a criação de uma nova bolha no mercado financeiro, desta vez relacionada à inteligência artificial ."
           }
         ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797256340982_copia_de_template_radar_a_gazeta_7.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha.jpg",
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2309871167-e1797268607685.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/imposicao-de-tarifas-equivale-a-usar-comercio-como-arma-diz-lula-no-g20.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "0e8c98e6623db9d1",
-      "titulo": "‘Uma perigosa promiscuidade acionária’: o alerta de Lula no G20 sobre a bolha de IA",
+      "id": "bd6b73f901609105",
+      "titulo": "Lula alerta para “bolha” na IA e risco de catástrofe sem regulação",
       "categoria": "Tecnologia",
       "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia/",
-      "dataFonte": "2026-12-14T18:09:32.000Z",
-      "resumoFonte": "Presidente compara endividamento massivo das big techs à crise global de 2008 e faz apelo por regulação digital",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/lula-g20-miami.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-governo/lula-alerta-para-bolha-na-ia-e-risco-de-catastrofe-sem-regulacao/",
+      "dataFonte": "2026-12-14T18:38:34.000Z",
+      "resumoFonte": "Em discurso no G20, presidente associa falta de regras a crises financeiras e critica modelo defendido pelo governo Trump",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/14/675x450/1_55708204741-c4f8403136-c-68431907.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
       "reportagem": {
-        "titulo": "‘Uma perigosa promiscuidade acionária’: o alerta de Lula no G20 sobre a bolha de IA",
-        "slug": "uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia",
+        "titulo": "Lula alerta para \"bolha\" na IA e risco de catástrofe sem regulação",
+        "slug": "lula-alerta-para-bolha-na-ia-e-risco-de-catastrofe-sem-regulacao",
         "categoria": "Tecnologia",
         "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia.jpg",
-        "resumo": "Presidente compara endividamento massivo das big techs à crise global de 2008 e faz apelo por regulação digital",
-        "conteudo": "<p>Diante dos líderes do G20, grupo que reúne as maiores economias do planeta, o presidente Luiz Inácio Lula da Silva alertou que o setor global de inteligência artificial caminha para a formação de uma bolha financeira .</p><h2>Dados e contexto do setor</h2><p>“A inteligência artificial está hoje enredada em uma perigosa promiscuidade acionária. Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas”, declarou Lula nesta segunda-feira, 14, durante a Cúpula do G20 em Miami, nos Estados Unidos.</p><p>Segundo o presidente, a prática desenfreada de captação de investimentos pelas big techs e a circulação do dinheiro entre poucas empresas do mesmo setor se assemelha à crise financeira global de 2008 .</p><p>Naquela ocasião, a bolha cresceu com a injeção massiva de dinheiro em ativos imobiliários artificialmente valorizados e estourou quando se revelou que os títulos não tinham valor concreto, levando bancos americanos à falência e derrubando as bolsas ao redor do planeta.</p><h2>Impactos e informações adicionais</h2><p>“Apostar na desregulamentação é uma receita para a catástrofe”, afirmou Lula, discursando em um painel do G20 intitulado, justamente, “Crescimento e Desregulamentação”.</p><p>O petista acrescentou que, após o estouro da bolha imobiliária, as elites dos países ricos “salvaram magnatas em vez de ajudar pessoas comuns” e “socorreram bancos em vez de fortalecer governos”.</p><p>As declarações no fórum global marcam mais um capítulo da guerra deflagrada pelo governo Lula contra as gigantes tecnológicas, cuja regulação avançou durante o terceiro mandato do petista e tornou-se um dos pilares de sua campanha à reeleição.</p><p>Desde 2025, o Brasil ampliou as responsabilidades das redes sociais sobre conteúdo ilícito na web; aprovou regras rígidas para a proteção de crianças e adolescentes nas plataformas; e, na última semana, avançou nos projetos de lei que regulamentam o poder de mercado das big techs e criam novos impostos para o setor digital.</p><p>O ápice da crise entre Planalto e big techs ocorreu durante as eleições presidenciais de 2026, tendo como principal pivô a Meta .</p><p>Ao longo do período eleitoral, a empresa do bilionário americano Mark Zuckerberg , que controla WhatsApp, Instagram e Facebook, foi recorrentemente acusada de favorecer conteúdos de campanha de Flávio Bolsonaro (PL), remover ou prejudicar publicações e perfis de apoio a Lula e impor barreiras ao uso de sua inteligência artificial para gerar material favorável ao petista.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/brasil/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia/",
+        "imagem": "https://img.noticiaes.com.br/lapis/lula-alerta-para-bolha-na-ia-e-risco-de-catastrofe-sem-regulacao.jpg",
+        "resumo": "Em discurso no G20, presidente associa falta de regras a crises financeiras e critica modelo defendido pelo governo Trump.",
+        "conteudo": "<p>Em discurso no G20, presidente associa falta de regras a crises financeiras e critica modelo defendido pelo governo Trump</p><h2>Dados e contexto do setor</h2><p>O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta 2ª feira (14.dez.2026) que apostar na desregulamentação da economia pode levar a uma catástrofe.</p><p>Durante a abertura da cúpula do G20, em Miami, nos Estados Unidos, o brasileiro associou a falta de regras ao surgimento de crises financeiras e afirmou que uma nova bolha pode estar se formando em torno da inteligência artificial.</p><p>“Apostar na desregulamentação é uma receita para a catástrofe. As elites globais já cometeram muitos erros ao lidar com turbulências econômicas” , declarou Lula diante do presidente norte-americano, Donald Trump (Partido Republicano), anfitrião do encontro.</p><h2>Impactos e informações adicionais</h2><p>A crítica foi feita durante uma mesa dedicada ao crescimento econômico e à desregulamentação. O tema opõe diferentes visões sobre o papel do Estado na economia e os limites da atuação dos mercados.</p><p>Trump defende a redução de regulações em diferentes setores da economia americana.</p><p>Lula comparou o cenário atual à crise financeira de 2008, que levou ao fortalecimento do G20 como fórum de coordenação econômica entre as principais economias desenvolvidas e emergentes.</p><p>O presidente afirmou que a inteligência artificial está envolvida em uma “perigosa promiscuidade acionária ”. Segundo ele, empresas estão adquirindo participações umas nas outras e recorrendo a dívidas para elevar seu valor de mercado.</p><p>Para Lula, a falta de regulamentação pode favorecer a formação de uma nova bolha financeira, com consequências para a economia mundial.</p><p>O presidente também criticou a atuação das elites globais diante de crises anteriores. Segundo ele, governos priorizaram o socorro a bancos e países ricos em vez de fortalecer governos e apoiar economias em desenvolvimento.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-governo/lula-alerta-para-bolha-na-ia-e-risco-de-catastrofe-sem-regulacao/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -262,66 +468,150 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Diante dos líderes do G20, grupo que reúne as maiores economias do planeta, o presidente Luiz Inácio Lula da Silva alertou que o setor global de inteligência artificial caminha para a formação de uma bolha financeira ."
+            "resposta": "Em discurso no G20, presidente associa falta de regras a crises financeiras e critica modelo defendido pelo governo Trump"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“A inteligência artificial está hoje enredada em uma perigosa promiscuidade acionária. Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas”, declarou Lula nesta segunda-feira, 14, durante a Cúpula do G20 em Miami, nos Estados Unidos."
+            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta 2ª feira (14.dez.2026) que apostar na desregulamentação da economia pode levar a uma catástrofe."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Segundo o presidente, a prática desenfreada de captação de investimentos pelas big techs e a circulação do dinheiro entre poucas empresas do mesmo setor se assemelha à crise financeira global de 2008 ."
+            "resposta": "“Apostar na desregulamentação é uma receita para a catástrofe. As elites globais já cometeram muitos erros ao lidar com turbulências econômicas” , declarou Lula diante do presidente norte-americano, Donald Trump (Partido Republicano), anfitrião do encontro."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“Apostar na desregulamentação é uma receita para a catástrofe”, afirmou Lula, discursando em um painel do G20 intitulado, justamente, “Crescimento e Desregulamentação”."
+            "resposta": "A crítica foi feita durante uma mesa dedicada ao crescimento econômico e à desregulamentação. O tema opõe diferentes visões sobre o papel do Estado na economia e os limites da atuação dos mercados. Trump defende a redução de regulações em diferentes setores da economia americana."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "As declarações no fórum global marcam mais um capítulo da guerra deflagrada pelo governo Lula contra as gigantes tecnológicas, cuja regulação avançou durante o terceiro mandato do petista e tornou-se um dos pilares de sua campanha à reeleição."
+            "resposta": "Lula comparou o cenário atual à crise financeira de 2008, que levou ao fortalecimento do G20 como fórum de coordenação econômica entre as principais economias desenvolvidas e emergentes."
           }
         ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/lula-g20-miami.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia.jpg",
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/14/675x450/1_55708204741-c4f8403136-c-68431907.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/lula-alerta-para-bolha-na-ia-e-risco-de-catastrofe-sem-regulacao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "aff1a81d06fb31ad",
-      "titulo": "Brasil mira europeus para amistosos em março; veja possíveis adversários",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/brasil-mira-europeus-para-amistosos-em-marco-veja-possiveis-adversarios/",
-      "dataFonte": "2026-12-14T17:46:37.000Z",
-      "resumoFonte": "CBF foi bastante criticada pela escolha dos adversários em outubro e novembro e agora busca enfrentar seleções mais bem colocadas no ranking",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/treino-selecao-singapura_7635ee-e1794400283347.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-14T18:19:00.906Z"
-    },
-    {
-      "id": "99d82feb4a7930aa",
-      "titulo": "“Povo sem Parlamento livre e independente, é povo escravo”",
+      "id": "7cc992fe107fc641",
+      "titulo": "Decisão do STF sobre supersalários gera remanejamento de penduricalhos, aponta estudo",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "O Antagonista - Capa",
-      "urlFonte": "https://oantagonista.com.br/brasil/povo-sem-parlamento-livre-e-independente-e-povo-escravo/",
-      "dataFonte": "2026-12-14T17:11:29.000Z",
-      "resumoFonte": "Marcel van Hattem criticou interferências no Supremo Tribunal Federal às vésperas de julgamento que pode torná-lo réu",
-      "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55673758071_0519b277a6_4k-scaled.jpg",
-      "descobertaEm": "2026-12-14T18:22:40.191Z"
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/brasil/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo/",
+      "dataFonte": "2026-12-14T19:01:35.000Z",
+      "resumoFonte": "Levantamento que compara contracheques antes e depois do julgamento no Supremo mostra que 23 tribunais registraram aumento nas remunerações de magistrados",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/55701417008_a4660a8183_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
+      "reportagem": {
+        "titulo": "Decisão do STF sobre supersalários gera remanejamento de penduricalhos, aponta estudo",
+        "slug": "decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo",
+        "categoria": "Justiça",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo.jpg",
+        "resumo": "Levantamento que compara contracheques antes e depois do julgamento no Supremo mostra que 23 tribunais registraram aumento nas remunerações de magistrados",
+        "conteudo": "<p>A decisão do Supremo Tribunal Federal (STF) para conter os supersalários no Judiciário reduziu em 24,9% o total líquido pago a magistrados em 40 tribunais.</p><h2>O contexto da decisão judicial</h2><p>Ainda assim, o contracheque mediano subiu em 23 dessas Cortes, entre elas todos os 17 Tribunais Regionais do Trabalho (TRTs) analisados.</p><p>A queda na despesa se deve principalmente à suspensão temporária de pagamentos retroativos. Excluídos esses créditos, a redução foi de apenas 6,4%.</p><p>Os dados são de um levantamento da Transparência Brasil, da República. org e do Movimento Pessoas à Frente, que comparou as folhas de julho a setembro de 2026, após a decisão do STF , com as do mesmo período de 2025.</p><h2>Detalhes e consequências do caso</h2><p>A soma dos rendimentos líquidos caiu de 3,81 bilhões de reais para 2,86 bilhões. Só os retroativos passaram de 763 milhões para 9,1 milhões de reais, uma queda de 99%.</p><p>A retomada desses pagamentos depende de auditoria e do aval do STF.</p><p>Os efeitos da decisão do STF variam segundo o ramo da Justiça. Na Justiça Estadual, 76% tiveram redução no líquido médio mensal. Na Justiça do Trabalho, 84% receberam mais, e quase metade teve aumento superior a 20%.</p><p>De modo geral, entre os 16. 993 magistrados que apareciam nas folhas dos dois trimestres, 39% passaram a receber mais.</p><p>A Constituição limita o holerite do funcionalismo público ao que ganha um ministro do STF, hoje 46. 366,19 reais brutos.</p><p>Ocorre que magistrados recebem auxílios que não entram no cálculo e que não sofrem incidência de imposto de renda.</p><p>São verbas indenizatórias e vantagens eventuais contadas fora do teto, abrindo caminho para os chamados supersalários.</p><p>A decisão do Supremo admite pagamentos acima dessa referência em determinadas rubricas, entre elas a parcela por antiguidade e um conjunto de indenizações, cada uma com limite próprio.</p><p>Nos 40 tribunais analisados, os lançamentos que identificavam expressamente benefícios vetados caíram de 738 milhões para 7,5 milhões de reais. A licença compensatória respondeu pela maior parte da queda.</p><p>No mesmo intervalo, a gratificação por exercício cumulativo de jurisdição passou de 151 milhões para 442 milhões de reais e virou a principal verba além do subsídio.</p><p>“O que saiu por uma porta entrou por outra”, avalia Jessika Moreira, diretora-executiva do Movimento Pessoas à Frente. “No fim, os penduricalhos não acabaram, só trocaram de nome”.</p><p>A parcela por antiguidade somou outros 189 milhões de reais em rubricas próprias. Em lançamentos que misturavam a parcela com a gratificação por acúmulo de jurisdição, foram pagos mais 243 milhões de reais.</p><p>A forma de divulgação impede saber quanto coube a cada benefício e se os limites aplicáveis foram respeitados.</p><p>O Tribunal de Justiça do Rio registrou a maior alta do rendimento líquido mediano entre os tribunais estaduais analisados, de 21,4%.</p><p>A verba lançada sob a rubrica de irredutibilidade do subsídio passou de 16,6 milhões para 63,5 milhões de reais. A gratificação por acúmulo de jurisdição quase dobrou, de 29,8 milhões para 58,3 milhões de reais.</p><p>As entidades responsáveis pelo estudo alertam que o efeito integral da decisão só poderá ser medido após 12 meses de vigência e com dados mais completos.</p><p>Dos 60 tribunais no escopo do estudo, apenas 40 tinham folhas comparáveis nos dois trimestres. Além disso, pagamentos como indenizações de férias e licenças-prêmio costumam se concentrar em outros meses do ano.</p><p>Para as organizações responsáveis pelo levantamento, é preciso aprovar uma lei nacional para substituir as regras transitórias definidas pelo STF e restringir as exceções ao teto a despesas efetivamente comprovadas.</p><p>“Quando o Supremo decide que uma verba é legítima, os tribunais passam a pagá-la no limite permitido, e quase sempre para todos”, critica Jessika Moreira.</p><p>“E há um risco de efeito em cadeia para outras carreiras, que costumam reivindicar o mesmo tratamento. é por isso que defendemos uma lei nacional, com uma lista fechada de verbas indenizatórias, pagas só com comprovação do gasto, critérios objetivos para o acúmulo de jurisdição e transparência total nos contracheques”.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/brasil/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A decisão do Supremo Tribunal Federal (STF) para conter os supersalários no Judiciário reduziu em 24,9% o total líquido pago a magistrados em 40 tribunais. Ainda assim, o contracheque mediano subiu em 23 dessas Cortes, entre elas todos os 17 Tribunais Regionais do Trabalho (TRTs) analisados."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os dados são de um levantamento da Transparência Brasil, da República. org e do Movimento Pessoas à Frente, que comparou as folhas de julho a setembro de 2026, após a decisão do STF , com as do mesmo período de 2025. A soma dos rendimentos líquidos caiu de 3,81 bilhões de reais para 2,86 bilhões."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Os efeitos da decisão do STF variam segundo o ramo da Justiça. Na Justiça Estadual, 76% tiveram redução no líquido médio mensal. Na Justiça do Trabalho, 84% receberam mais, e quase metade teve aumento superior a 20%. De modo geral, entre os 16. 993 magistrados que apareciam nas folhas dos dois trimestres, 39% passaram a receber mais."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A Constituição limita o holerite do funcionalismo público ao que ganha um ministro do STF, hoje 46. 366,19 reais brutos. Ocorre que magistrados recebem auxílios que não entram no cálculo e que não sofrem incidência de imposto de renda. São verbas indenizatórias e vantagens eventuais contadas fora do teto, abrindo caminho para os chamados supersalários."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Nos 40 tribunais analisados, os lançamentos que identificavam expressamente benefícios vetados caíram de 738 milhões para 7,5 milhões de reais. A licença compensatória respondeu pela maior parte da queda."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/55701417008_a4660a8183_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "46f11f05bfc18767",
-      "titulo": "Influenciador é morto a tiros durante transmissão ao vivo no Facebook",
-      "categoria": "Segurança Pública",
+      "id": "4d994b64606085d6",
+      "titulo": "Salários de juízes subiram em 23 tribunais após decisão do STF sobre penduricalhos, aponta estudo",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/mundo/influenciador-e-morto-a-tiros-durante-transmissao-ao-vivo-no-facebook/",
-      "dataFonte": "2026-12-14T16:44:41.000Z",
-      "resumoFonte": "Criador de conteúdo estava mostrando diferentes modelos de bonés aos seus seguidores em uma loja do bairro Las Heras quando foi vítima do ataque armado",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/6b20049c1f1707-31644488-1.webp?w=1000&h=562&crop=1",
-      "descobertaEm": "2026-12-14T17:18:51.089Z"
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+      "dataFonte": "2026-12-14T19:00:00.000Z",
+      "resumoFonte": "A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios. Leia mais (12/14/2026 - 16h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/09/14/17894365436aa8a27fbd7a3_1789436543_3x2_rt.jpg",
+      "descobertaEm": "2026-12-14T19:19:20.012Z",
+      "reportagem": {
+        "titulo": "Salários de juízes subiram em 23 tribunais após decisão do STF sobre penduricalhos, aponta estudo",
+        "slug": "salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-",
+        "categoria": "Justiça",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-.jpg",
+        "resumo": "Levantamento feito em 40 cortes do país aponta que benefícios proibidos pelo STF foram compensados por outras gratificações",
+        "conteudo": "<p>A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios.</p><h2>Os números do levantamento</h2><p>O dado está em levantamento feito em 40 cortes do país pelas entidades Transparência Brasil, Movimento Pessoas à Frente e República.org.</p><p>Os números dizem respeito aos contracheques de juízes entre julho e setembro deste ano em comparação com o mesmo período do ano passado.</p><p>A conclusão das entidades é de que a proibição pelo Supremo de determinadas verbas indenizatórias acabou sendo compensada por outros benefícios, e ao menos 39% dos magistrados passaram a ganhar mais do que recebiam anteriormente.</p><h2>Detalhes e consequências do caso</h2><p>O estudo considerou todos os tribunais do país que publicaram a íntegra dos valores repassados a seus integrantes no período analisado. Os 40 órgãos reúnem cerca de 70% dos magistrados do Brasil.</p><p>No geral, o custo com a remuneração líquida da magistratura no período analisado caiu de R$ 3,8 bilhões para R$ 2,9 bilhões.</p><p>As entidades alertam, porém, que a queda se deve principalmente à suspensão temporária de pagamentos retroativos que ainda podem ser retomados e, portanto, acabar com a economia registrada.</p><p>Sem os retroativos, diz o levantamento, a diferença entre os períodos anterior e posterior à decisão do Supremo teria caído apenas 6,4%.</p><p>&quot;A efetiva economia decorrente da tese será colocada à prova quando os retroativos, atualmente suspensos até que ocorra auditoria do CNJ e referendo do STF , voltarem a ser pagos&quot;, afirma a nota técnica assinada pelas entidades.</p><p>A redução de determinados benefícios, ao final, foi compensada pela criação de outros: o gasto com licença-compensatória, por exemplo, caiu de R$ 618 milhões para R$ 923 mil, enquanto a gratificação por exercício cumulativo de jurisdição quase triplicou e saltou de R$ 151 milhões para R$ 442 milhões.</p><p>Já a Parcela de Valorização por Tempo de Antiguidade na Carreira (PVTAC), criada pela tese aprovada pelo Supremo em março e que garante 5% do subsídio a cada cinco anos de atividade na magistratura, somou R$ 189 milhões pagos de forma própria.</p><p>Além disso, outros R$ 243 milhões foram pagos em lançamentos que juntam as duas verbas, e R$ 190 milhões em itens de pagamento que juntam a PVTAC ao adicional por tempo de serviço.</p><p>O aumento foi identificado em todos os 17 tribunais regionais do trabalho analisados, em cinco cortes estaduais e em uma federal, enquanto outros 14 tribunais estaduais e três militares registraram média salarial menor.</p><p>A diretora-executiva do Movimento Pessoas à Frente, Jessika Moreira, afirma que a &quot;decisão do STF não acabou com os supersalários, apenas trocou os penduricalhos de lugar&quot;.</p><p>&quot;Os valores das verbas que foram proibidas reapareceram com outras rubricas, como o exercício cumulativo de jurisdição, que quase triplicou.</p><p>Além disso, a queda que aparece agora se explica quase toda pela suspensão dos retroativos, que podem voltar a ser pagos a qualquer momento, já que estão apenas parados à espera de uma auditoria do CNJ e de um aval do STF, sem prazo definido&quot;, diz.</p><p>Ela afirma que os números apontam que uma lei que realmente consiga acabar com os supersalários precisa ir além da tese fixada pelo STF. &quot;O projeto deve trazer uma lista fechada de verbas indenizatórias, pagas só com comprovação do gasto, e submeter ao teto todo o resto&quot;, diz.</p><p>A conclusão do estudo é similar à de levantamento da Folha que analisou os salários dos juízes federais e apontou que, somados salário e auxílios, 48,6% dos integrantes de cinco dos seis tribunais federais do país tiveram uma média salarial superior ao que recebiam antes das novas regras impostas pelo Supremo.</p><p>O valor médio dos vencimentos nas cortes federais —excetuando o TRF-3 (Tribunal Regional Federal), que não disponibilizou os dados no portal do CNJ (Conselho Nacional de Justiça)— passou de R$ 60,9 mil para R$ 77,6 mil, um aumento de 27,4%.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O dado está em levantamento feito em 40 cortes do país pelas entidades Transparência Brasil, Movimento Pessoas à Frente e República.org."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Os números dizem respeito aos contracheques de juízes entre julho e setembro deste ano em comparação com o mesmo período do ano passado."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A conclusão das entidades é de que a proibição pelo Supremo de determinadas verbas indenizatórias acabou sendo compensada por outros benefícios, e ao menos 39% dos magistrados passaram a ganhar mais do que recebiam anteriormente."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O estudo considerou todos os tribunais do país que publicaram a íntegra dos valores repassados a seus integrantes no período analisado. Os 40 órgãos reúnem cerca de 70% dos magistrados do Brasil."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/09/14/17894365436aa8a27fbd7a3_1789436543_3x2_rt.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "b6e1f6be8c431e37",
@@ -334,138 +624,6 @@
       "resumoFonte": "Dirigentes se reuniram com Lula na semana passada. Partido já chegou a um entendimento com Planalto sobre cargos em outros escalões",
       "imagem": "https://i.metroimg.com/z2ZUBRQMShMbjX7leG5JLbbJlS0tKX0GDDiWytHX_E4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/renata-podemos.jpg",
       "descobertaEm": "2026-12-14T18:19:00.906Z"
-    },
-    {
-      "id": "dd320ab4aed42ca6",
-      "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
-      "dataFonte": "2026-12-14T17:23:11.000Z",
-      "resumoFonte": "O governo do presidente Luiz Inácio Lula da Silva tem mais avaliações negativas que positivas em oito das nove áreas analisadas pelo Instituto Ipsos-Ipec . A pesquisa, divulgada nesta segunda-feira, 14, mostra que só a educação tem saldo favorável. O combate à inflação e o controle dos gastos públicos são os setores com a pior avaliação. O…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Lula_Mulheres_STF-910x568.jpeg.webp",
-      "descobertaEm": "2026-12-14T18:19:00.906Z"
-    },
-    {
-      "id": "c18a07327889972b",
-      "titulo": "Havan abre loja em Fortaleza e chega a todos os Estados do Brasil",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/economia/havan-abre-loja-em-fortaleza-e-chega-a-todos-os-estados-do-brasil/",
-      "dataFonte": "2026-12-14T17:21:03.000Z",
-      "resumoFonte": "No último sábado, 12, foi inaugurada em Fortaleza a loja de número 203 da Havan , a primeira do Ceará. Em coletiva de imprensa realizada na sexta-feira 11, Luciano Hang, dono da empresa, disse que a unidade da capital cearense deverá faturar cerca de R$ 250 milhões por ano. Em sua conta no X, Hang, caracterizado com o seu personagem \"Capitão…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Havan-1.jpg.webp",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
-      "reportagem": {
-        "titulo": "Havan abre loja em Fortaleza e chega a todos os Estados do Brasil",
-        "slug": "havan-abre-loja-em-fortaleza-e-chega-a-todos-os-estados-do-brasil",
-        "categoria": "Economia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/havan-abre-loja-em-fortaleza-e-chega-a-todos-os-estados-do-brasil.jpg",
-        "resumo": "Luciano Hang, dono da empresa, disse que a unidade da capital cearense deverá faturar cerca de R$ 250 milhões por ano",
-        "conteudo": "<p>No último sábado, 12, foi inaugurada em Fortaleza a primeira loja da Havan no Ceará, a de número 203 da rede.</p><h2>Dados e contexto do setor</h2><p>O proprietário Luciano Hang afirmou que a unidade deve faturar cerca de R$ 250 milhões anuais e destacou a importância da inauguração, que atraiu um grande público, como um marco na história da empresa, que completa 40 anos.</p><p>A loja, que recebeu um investimento de R$ 100 milhões e gerou 200 empregos, possui 10 mil metros quadrados.</p><p>No último sábado, 12, foi inaugurada em Fortaleza a loja de número 203 da Havan , a primeira do Ceará. Em coletiva de imprensa realizada na sexta-feira 11, Luciano Hang, dono da empresa, disse que a unidade da capital cearense deverá faturar cerca de R$ 250 milhões por ano.</p><h2>Impactos e informações adicionais</h2><p>Em sua conta no X, Hang, caracterizado com o seu personagem “Capitão Brasil”, ressaltou que a Havan conquistou o país de Norte a Sul, mas ainda faltava uma peça: a cidade de Fortaleza.</p><p>Em outra postagem no X, Hang destacou que foi uma das maiores inaugurações da história da Havan, com recorde de público.</p><p>“Estamos muito felizes por concretizar o sonho de estar presentes em todos os estados brasileiros. Um marco ainda mais especial no ano em que a Havan completa 40 anos de história”, escreveu Hang.</p><p>“Obrigado ao povo cearense por nos receber de braços abertos e a todos os nossos colaboradores e clientes que fazem parte dessa grande trajetória”, complementou.</p><p>Na véspera da inauguração, durante a conversa com jornalistas, o empresário deixou claro o seu desejo de abrir mais lojas no Estado, citando o município de Juazeiro do Norte e dando ênfase ao potencial do interior do Ceará, além da própria Região Metropolitana de Fortaleza.</p><p>“No Ceará, essa é a nossa primeira loja. Quero investir mais no Ceará. Quantas lojas? Mais cinco, mais dez? Vamos vendo. Já vimos outras cidades no interior do Ceará, como Juazeiro”, comentou.</p><p>“Na Grande Fortaleza cabe muita loja. Precisamos testar uma loja e depois vamos colocando mais lojas e descobrindo mais terrenos”, completou.</p><p>A primeira loja da Havan na capital do Ceará recebeu um investimento de R$ 100 milhões e gerou 200 novos postos de trabalho. Com uma estrutura de 10 mil metros quadrados, a unidade é uma das maiores lojas da empresa no Brasil.</p><p>“Sempre sonhamos em vir para cá. Eu acho que está no momento certo”, disse Hang.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/economia/havan-abre-loja-em-fortaleza-e-chega-a-todos-os-estados-do-brasil/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "No último sábado, 12, foi inaugurada em Fortaleza a primeira loja da Havan no Ceará, a de número 203 da rede. O proprietário Luciano Hang afirmou que a unidade deve faturar cerca de R$ 250 milhões anuais e destacou a importância da inauguração, que atraiu um grande público, como um marco na história da empresa, que completa 40 anos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "No último sábado, 12, foi inaugurada em Fortaleza a loja de número 203 da Havan , a primeira do Ceará. Em coletiva de imprensa realizada na sexta-feira 11, Luciano Hang, dono da empresa, disse que a unidade da capital cearense deverá faturar cerca de R$ 250 milhões por ano."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Em sua conta no X, Hang, caracterizado com o seu personagem “Capitão Brasil”, ressaltou que a Havan conquistou o país de Norte a Sul, mas ainda faltava uma peça: a cidade de Fortaleza."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Em outra postagem no X, Hang destacou que foi uma das maiores inaugurações da história da Havan, com recorde de público."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Estamos muito felizes por concretizar o sonho de estar presentes em todos os estados brasileiros. Um marco ainda mais especial no ano em que a Havan completa 40 anos de história”, escreveu Hang. “Obrigado ao povo cearense por nos receber de braços abertos e a todos os nossos colaboradores e clientes que fazem parte dessa grande trajetória”, complementou."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Havan-1.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/havan-abre-loja-em-fortaleza-e-chega-a-todos-os-estados-do-brasil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "94ed71262002ea7c",
-      "titulo": "46% dos brasileiros esperam que situação financeira melhore em 2027, aponta Serasa",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/46-dos-brasileiros-esperam-que-situacao-financeira-melhore-em-2027-aponta-serasa/",
-      "dataFonte": "2026-12-14T18:19:07.000Z",
-      "resumoFonte": "Pesquisa mostra que 92% já se organizam para ter mais tranquilidade financeira, mas custo de vida e falta de reserva de emergência preocupam",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2018/02/economia-divida-20170111-0063.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
-      "reportagem": {
-        "titulo": "46% dos brasileiros esperam que situação financeira melhore em 2027, aponta Serasa",
-        "slug": "46-dos-brasileiros-esperam-que-situacao-financeira-melhore-em-2027-aponta-serasa",
-        "categoria": "Economia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/46-dos-brasileiros-esperam-que-situacao-financeira-melhore-em-2027-aponta-serasa.jpg",
-        "resumo": "Pesquisa mostra que 92% já se organizam para ter mais tranquilidade financeira, mas custo de vida e falta de reserva de emergência preocupam",
-        "conteudo": "<p>Os brasileiros estão mais otimistas em relação à vida financeira em 2027. é o que aponta uma pesquisa realizada pela Serasa em parceria com o Instituto Opinion Box, que investigou as expectativas e metas dos consumidores para o próximo ano.</p><h2>Os números do levantamento</h2><p>Segundo o levantamento, 46% dos entrevistados acreditam que 2027 será “muito melhor” do que 2026, um avanço de mais de 10 pontos percentuais em comparação com a edição anterior do estudo.</p><p>A confiança também aparece nos planos pessoais: 36% afirmam ter certeza de que vão realizar seus sonhos no próximo ano.</p><p>Além das expectativas positivas, os consumidores dizem estar adotando medidas para alcançar maior estabilidade financeira.</p><h2>Como interpretar os resultados</h2><p>De acordo com a pesquisa, 92% já estão se organizando para ter mais tranquilidade com o dinheiro em 2027, mesmo percentual registrado no levantamento anterior.</p><p>Entre as iniciativas mencionadas, 82% pretendem buscar educação financeira para melhorar a própria situação, alta de três pontos percentuais em um ano. Outros 79% afirmam que vão evitar contrair novas dívidas, avanço de dois pontos percentuais na comparação anual.</p><p>A expectativa de manter as contas em dia também é elevada. O levantamento mostra que 81% acreditam que conseguirão pagar seus compromissos financeiros pontualmente em 2027.</p><p>Desse grupo, 66% esperam quitar as despesas e ainda ter recursos para poupar ou investir. Outros 15% dizem que conseguirão pagar as contas, mas sem dinheiro sobrando.</p><p>Apesar do cenário de confiança, os entrevistados também apontam obstáculos para o planejamento financeiro. O aumento do custo de vida é a principal preocupação, citado por 35% dos participantes.</p><p>Na sequência aparecem a falta de uma reserva de emergência (30%), o medo de não conseguir pagar as dívidas (29%) e os imprevistos financeiros (28%).</p><p>“O brasileiro chega ao fim do ano com expectativas altas, o que pode ser positivo para transformar essa inspiração em ação.</p><p>Ao mesmo tempo, os dados mostram que estão atentos aos comportamentos e cenários que podem interferir no planejamento das finanças pessoais”, afirma Aline Vieira, especialista da Serasa em educação financeira.</p><p>A especialista recomenda que o planejamento comece pelo acompanhamento do orçamento, pela separação de uma quantia para emergências, mesmo que pequena, e pela priorização das dívidas com juros mais elevados.</p><p>Resolver pendências financeiras aparece no topo da lista de objetivos dos brasileiros para o próximo ano. Somadas, as intenções de limpar o nome, mencionada por 21% dos entrevistados, e quitar ou negociar dívidas, citada por 18%, representam 39% das principais metas financeiras.</p><p>O controle do orçamento também tem destaque: 20% afirmam que pretendem administrar melhor os gastos e manter as contas em dia.</p><p>A movimentação em busca de acordos para quitar débitos também aparece nos dados divulgados pela Serasa.</p><p>Segundo a empresa, foram fechados mais de 8 milhões de acordos durante o Feirão Serasa Limpa Nome, dos quais mais de 2,6 milhões em São Paulo.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/46-dos-brasileiros-esperam-que-situacao-financeira-melhore-em-2027-aponta-serasa/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Os brasileiros estão mais otimistas em relação à vida financeira em 2027. é o que aponta uma pesquisa realizada pela Serasa em parceria com o Instituto Opinion Box, que investigou as expectativas e metas dos consumidores para o próximo ano."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A confiança também aparece nos planos pessoais: 36% afirmam ter certeza de que vão realizar seus sonhos no próximo ano. Além das expectativas positivas, os consumidores dizem estar adotando medidas para alcançar maior estabilidade financeira."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Entre as iniciativas mencionadas, 82% pretendem buscar educação financeira para melhorar a própria situação, alta de três pontos percentuais em um ano. Outros 79% afirmam que vão evitar contrair novas dívidas, avanço de dois pontos percentuais na comparação anual."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A expectativa de manter as contas em dia também é elevada. O levantamento mostra que 81% acreditam que conseguirão pagar seus compromissos financeiros pontualmente em 2027. Desse grupo, 66% esperam quitar as despesas e ainda ter recursos para poupar ou investir. Outros 15% dizem que conseguirão pagar as contas, mas sem dinheiro sobrando."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Apesar do cenário de confiança, os entrevistados também apontam obstáculos para o planejamento financeiro. O aumento do custo de vida é a principal preocupação, citado por 35% dos participantes. Na sequência aparecem a falta de uma reserva de emergência (30%), o medo de não conseguir pagar as dívidas (29%) e os imprevistos financeiros (28%)."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2018/02/economia-divida-20170111-0063.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/46-dos-brasileiros-esperam-que-situacao-financeira-melhore-em-2027-aponta-serasa.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     },
     {
       "id": "365f13c941789a9b",
@@ -708,26 +866,26 @@
       }
     },
     {
-      "id": "917c4e7af1eef0c3",
-      "titulo": "Os recados de Lula a Trump em discurso no G20 na Flórida",
+      "id": "0e8c98e6623db9d1",
+      "titulo": "‘Uma perigosa promiscuidade acionária’: o alerta de Lula no G20 sobre a bolha de IA",
       "categoria": "Tecnologia",
       "radar": null,
       "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/mundo/os-recados-de-lula-a-trump-em-discurso-no-g20-na-florida/",
-      "dataFonte": "2026-12-14T18:02:46.000Z",
-      "resumoFonte": "Ele criticou tarifaços, ações unilaterais e desregulamentação do comércio internacional; também alertou para riscos de bolha financeira ligada à IA",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/05/lula-trump-jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "urlFonte": "https://veja.abril.com.br/brasil/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia/",
+      "dataFonte": "2026-12-14T18:09:32.000Z",
+      "resumoFonte": "Presidente compara endividamento massivo das big techs à crise global de 2008 e faz apelo por regulação digital",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/lula-g20-miami.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
       "descobertaEm": "2026-12-14T18:19:00.906Z",
       "reportagem": {
-        "titulo": "Os recados de Lula a Trump em discurso no G20 na Flórida",
-        "slug": "os-recados-de-lula-a-trump-em-discurso-no-g20-na-florida",
+        "titulo": "‘Uma perigosa promiscuidade acionária’: o alerta de Lula no G20 sobre a bolha de IA",
+        "slug": "uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia",
         "categoria": "Tecnologia",
         "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/os-recados-de-lula-a-trump-em-discurso-no-g20-na-florida.jpg",
-        "resumo": "Ele criticou tarifaços, ações unilaterais e desregulamentação do comércio internacional; também alertou para riscos de bolha financeira ligada à IA",
-        "conteudo": "<p>Em um discurso marcado por críticas indiretas à política econômica e comercial de Donald Trump , o presidente Luiz Inácio Lula da Silva (PT) defendeu o multilateralismo e condenou o uso de tarifas como instrumento de pressão geopolítica durante a cúpula de líderes do G20 , realizada nesta segunda-feira, 14, em Miami, na Flórida.</p><h2>Dados e contexto do setor</h2><p>Sem citar nominalmente o presidente americano, o petista fez uma série de advertências sobre os efeitos do protecionismo, das ações unilaterais e da desregulamentação da economia global &amp;mdash; temas que estão no centro da agenda do líder republicano.</p><p>Esta foi a nona participação de Lula em uma cúpula do grupo, criado para coordenar respostas a desafios econômicos globais em meio à crise financeira internacional de 2008.</p><p>Ao recuperar a trajetória do fórum, o brasileiro argumentou que o debate atual sobre crescimento econômico está procurando soluções no lugar errado.</p><h2>Impactos e informações adicionais</h2><p>Para ilustrar o raciocínio, recorreu a uma anedota: comparou o G20 a alguém que perde as chaves em um trecho escuro da rua, mas decide procurá-las debaixo de um poste de luz, onde é mais fácil enxergar.</p><p>Na avaliação do presidente, insistir em respostas como a desregulamentação e o combate ao excesso de capacidade produtiva é ignorar as verdadeiras causas dos problemas.</p><p>“Crescimento econômico depende de estabilidade, previsibilidade e confiança”, afirmou. Em seguida, apontou guerras e disputas comerciais como obstáculos a essas condições.</p><p>“Nada poderia ser mais contrário a esses objetivos do que guerras e tarifaços”, disse.</p><p>A crítica tem endereço conhecido. Desde que voltou à Casa Branca, Trump transformou a política tarifária em uma das principais ferramentas de sua estratégia econômica e diplomática, impondo taxas sobre produtos de diferentes parceiros para forçá-los a negociar em condições mais favoráveis aos Estados Unidos .</p><p>Lula condenou a prática e afirmou que medidas unilaterais provocam consequências que vão muito além das disputas entre governos, como desabastecimento, inflação e desemprego.</p><p>Lula também fez uma defesa enfática do princípio da nação mais favorecida, uma das bases do sistema multilateral de comércio.</p><p>A regra estabelece que vantagens comerciais concedidas a um país devem, em geral, ser estendidas aos demais integrantes da Organização Mundial do Comércio (OMC).</p><p>“Aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma”, declarou. Segundo ele, as transações internacionais devem ser orientadas por benefícios mútuos, e não por disputas geopolíticas.</p><p>Lula citou ainda uma estimativa da OMC segundo a qual a fragmentação do comércio mundial pode reduzir o PIB global em até 7% até 2050, com efeitos especialmente severos para os países do Sul Global.</p><p>Nesse ponto, o discurso avançou para outra crítica à ordem econômica internacional: a desigualdade no acesso a recursos financeiros.</p><p>Lula afirmou que os investimentos estrangeiros diretos em países em desenvolvimento atingiram o menor nível desde 2005 e que, pela primeira vez em duas décadas, os bancos multilaterais emprestaram menos recursos do que receberam em pagamentos.</p><p>Para o brasileiro, o endividamento elevado e os juros cobrados de países de renda baixa e média aprofundam distorções e transferem recursos das economias mais vulneráveis para as nações desenvolvidas.</p><p>O presidente também aproveitou a ocasião para questionar a composição do próprio G20.</p><p>Criticou a exclusão da áfrica do Sul , único país africano entre os membros originais do grupo, ao mesmo tempo que apontou a possibilidade de entrada de mais um país europeu.</p><p>“Um G20 equilibrado não admite a ausência de um país fundador como a áfrica do Sul”, afirmou.</p><p>Outro alerta apresentado por Lula foi o risco de uma nova bolha financeira, desta vez associada à inteligência artificial (IA) .</p><p>Em uma referência à crise de 2008, que nasceu de uma bolha imobiliária nos Estados Unidos, o presidente afirmou que a falta de regulamentação contribuiu para o crescimento de bolhas financeiras e disse enxergar sinais preocupantes no atual mercado de tecnologia.</p><p>Segundo ele, empresas do setor estão financiando umas às outras e recorrendo ao endividamento para inflar seus valores de mercado. “Apostar na desregulamentação é uma receita para a catástrofe”, advertiu.</p><p>Na parte final, Lula associou as distorções econômicas à concentração de renda e à desigualdade.</p><p>Disse que as respostas dadas pelas elites globais às crises anteriores privilegiaram magnatas e bancos em detrimento da população e dos países em desenvolvimento.</p><p>Como exemplo, mencionou a existência de mais de 3 mil bilionários no mundo, enquanto mais de 800 milhões de pessoas ainda vivem na pobreza.</p><p>“A globalização neoliberal fracassou. Mas o unilateralismo não é a alternativa”, resumiu, em outra alfinetada a Trump e sua política “America First”.</p><p>Como contraponto, defendeu o fortalecimento da OMC, a redistribuição de cotas no Fundo Monetário Internacional (FMI) e no Banco Mundial para ampliar a representação das economias emergentes e a recuperação da credibilidade da Organização das Nações Unidas (ONU).</p><p>Nesse último caso, voltou a defender a eleição de uma mulher latino-americana para o cargo de secretária-geral, em meio às críticas ao uso do poder de veto no Conselho de Segurança.</p><p>A mensagem central do discurso foi um apelo para que as grandes potências abandonem respostas isoladas e reforcem os mecanismos de cooperação internacional. “Só retornando ao multilateralismo encontraremos as chaves que perdemos”, concluiu Lula.</p>",
+        "imagem": "https://img.noticiaes.com.br/lapis/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia.jpg",
+        "resumo": "Presidente compara endividamento massivo das big techs à crise global de 2008 e faz apelo por regulação digital",
+        "conteudo": "<p>Diante dos líderes do G20, grupo que reúne as maiores economias do planeta, o presidente Luiz Inácio Lula da Silva alertou que o setor global de inteligência artificial caminha para a formação de uma bolha financeira .</p><h2>Dados e contexto do setor</h2><p>“A inteligência artificial está hoje enredada em uma perigosa promiscuidade acionária. Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas”, declarou Lula nesta segunda-feira, 14, durante a Cúpula do G20 em Miami, nos Estados Unidos.</p><p>Segundo o presidente, a prática desenfreada de captação de investimentos pelas big techs e a circulação do dinheiro entre poucas empresas do mesmo setor se assemelha à crise financeira global de 2008 .</p><p>Naquela ocasião, a bolha cresceu com a injeção massiva de dinheiro em ativos imobiliários artificialmente valorizados e estourou quando se revelou que os títulos não tinham valor concreto, levando bancos americanos à falência e derrubando as bolsas ao redor do planeta.</p><h2>Impactos e informações adicionais</h2><p>“Apostar na desregulamentação é uma receita para a catástrofe”, afirmou Lula, discursando em um painel do G20 intitulado, justamente, “Crescimento e Desregulamentação”.</p><p>O petista acrescentou que, após o estouro da bolha imobiliária, as elites dos países ricos “salvaram magnatas em vez de ajudar pessoas comuns” e “socorreram bancos em vez de fortalecer governos”.</p><p>As declarações no fórum global marcam mais um capítulo da guerra deflagrada pelo governo Lula contra as gigantes tecnológicas, cuja regulação avançou durante o terceiro mandato do petista e tornou-se um dos pilares de sua campanha à reeleição.</p><p>Desde 2025, o Brasil ampliou as responsabilidades das redes sociais sobre conteúdo ilícito na web; aprovou regras rígidas para a proteção de crianças e adolescentes nas plataformas; e, na última semana, avançou nos projetos de lei que regulamentam o poder de mercado das big techs e criam novos impostos para o setor digital.</p><p>O ápice da crise entre Planalto e big techs ocorreu durante as eleições presidenciais de 2026, tendo como principal pivô a Meta .</p><p>Ao longo do período eleitoral, a empresa do bilionário americano Mark Zuckerberg , que controla WhatsApp, Instagram e Facebook, foi recorrentemente acusada de favorecer conteúdos de campanha de Flávio Bolsonaro (PL), remover ou prejudicar publicações e perfis de apoio a Lula e impor barreiras ao uso de sua inteligência artificial para gerar material favorável ao petista.</p>",
         "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/mundo/os-recados-de-lula-a-trump-em-discurso-no-g20-na-florida/",
+        "fonteUrl": "https://veja.abril.com.br/brasil/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -742,27 +900,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Em um discurso marcado por críticas indiretas à política econômica e comercial de Donald Trump , o presidente Luiz Inácio Lula da Silva (PT) defendeu o multilateralismo e condenou o uso de tarifas como instrumento de pressão geopolítica durante a cúpula de líderes do G20 , realizada nesta segunda-feira, 14, em Miami, na Flórida."
+            "resposta": "Diante dos líderes do G20, grupo que reúne as maiores economias do planeta, o presidente Luiz Inácio Lula da Silva alertou que o setor global de inteligência artificial caminha para a formação de uma bolha financeira ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Sem citar nominalmente o presidente americano, o petista fez uma série de advertências sobre os efeitos do protecionismo, das ações unilaterais e da desregulamentação da economia global &mdash; temas que estão no centro da agenda do líder republicano."
+            "resposta": "“A inteligência artificial está hoje enredada em uma perigosa promiscuidade acionária. Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas”, declarou Lula nesta segunda-feira, 14, durante a Cúpula do G20 em Miami, nos Estados Unidos."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Esta foi a nona participação de Lula em uma cúpula do grupo, criado para coordenar respostas a desafios econômicos globais em meio à crise financeira internacional de 2008. Ao recuperar a trajetória do fórum, o brasileiro argumentou que o debate atual sobre crescimento econômico está procurando soluções no lugar errado."
+            "resposta": "Segundo o presidente, a prática desenfreada de captação de investimentos pelas big techs e a circulação do dinheiro entre poucas empresas do mesmo setor se assemelha à crise financeira global de 2008 ."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Na avaliação do presidente, insistir em respostas como a desregulamentação e o combate ao excesso de capacidade produtiva é ignorar as verdadeiras causas dos problemas. “Crescimento econômico depende de estabilidade, previsibilidade e confiança”, afirmou. Em seguida, apontou guerras e disputas comerciais como obstáculos a essas condições."
+            "resposta": "“Apostar na desregulamentação é uma receita para a catástrofe”, afirmou Lula, discursando em um painel do G20 intitulado, justamente, “Crescimento e Desregulamentação”."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A crítica tem endereço conhecido. Desde que voltou à Casa Branca, Trump transformou a política tarifária em uma das principais ferramentas de sua estratégia econômica e diplomática, impondo taxas sobre produtos de diferentes parceiros para forçá-los a negociar em condições mais favoráveis aos Estados Unidos ."
+            "resposta": "As declarações no fórum global marcam mais um capítulo da guerra deflagrada pelo governo Lula contra as gigantes tecnológicas, cuja regulação avançou durante o terceiro mandato do petista e tornou-se um dos pilares de sua campanha à reeleição."
           }
         ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2025/05/lula-trump-jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/os-recados-de-lula-a-trump-em-discurso-no-g20-na-florida.jpg",
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/lula-g20-miami.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/uma-perigosa-promiscuidade-acionaria-o-alerta-de-lula-no-g20-sobre-a-bolha-de-ia.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -778,126 +936,6 @@
       "resumoFonte": "O Instituto Nacional de Inteligência Artificial (Inia) vai começar a funcionar no Recife (PE) a partir da primeira semana de janeiro.O investimento inicial previsto é de R$ 120 milhões, com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e apoio da Financiadora de Estudos e Projetos (Finep). A iniciativa foi divulgada…",
       "imagem": "https://imagens.ebc.com.br/IzTMnMWfA40g5mC79IVh3NZJhhg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/14/brasil_pode_se_tornar_um_grande_celeiro_de_aplicacoes_diz_presidente_do_porto_digital02.jpg?itok=HWI3R8Ah",
       "descobertaEm": "2026-12-14T18:19:00.906Z"
-    },
-    {
-      "id": "92ba36c81e1ad9b7",
-      "titulo": "Vídeo: Lula critica guerras, tarifas e IA em discurso no G20; assista",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/video-lula-critica-guerras-tarifas-e-ia-em-discurso-no-g20-assista/",
-      "dataFonte": "2026-12-14T17:45:52.000Z",
-      "resumoFonte": "Em discurso na Cúpula do G20, Lula afirmou que guerras e tarifas prejudicam o crescimento e chamou desregulamentação da IA de \"receita para catástrofe\"",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2309871167-e1797268607685.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
-      "reportagem": {
-        "titulo": "Vídeo: Lula critica guerras, tarifas e IA em discurso no G20; assista",
-        "slug": "video-lula-critica-guerras-tarifas-e-ia-em-discurso-no-g20-assista",
-        "categoria": "Tecnologia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/video-lula-critica-guerras-tarifas-e-ia-em-discurso-no-g20-assista.jpg",
-        "resumo": "Em discurso na Cúpula do G20, Lula afirmou que guerras e tarifas prejudicam o crescimento e chamou desregulamentação da IA de \"receita para catástrofe\"",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) discursou nesta segunda-feira (14) durante a Cúpula do G20, realizada nos Estados Unidos.</p><h2>Dados e contexto do setor</h2><p>Em sua fala, ele criticou duramente as guerras e as tarifas comerciais, classificando-as como obstáculos ao crescimento econômico mundial, e alertou para os perigos da falta de regulamentação da inteligência artificial.</p><p>&quot; O G20 atua hoje como alguém que perde suas chaves em um ponto escuro da rua, mas decide procurá-las debaixo de um poste de luz, onde é mais fácil enxergar&quot;, afirmou. Segundo ele, buscar respostas na desregulamentação e no excesso de capacidade seria o caminho equivocado.</p><p>Lula foi enfático ao afirmar que o crescimento econômico depende de estabilidade, previsibilidade e consciência.</p><h2>Impactos e informações adicionais</h2><p>Ele acrescentou que ações unilaterais são condenáveis não apenas por afrontarem regras internacionais, mas também por gerarem &quot;graves consequências práticas de desabastecimento, inflação e desemprego&quot;.</p><p>Para Lula, &quot;aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma&quot; e que as transações comerciais devem pautar-se por benefícios mútuos, e não por disputas geopolíticas.</p><p>O líder brasileiro citou ainda dados da OMC (Organização Mundial do Comércio), segundo os quais a fragmentação do comércio pode reduzir o PIB mundial em até 7% até 2050, com o maior impacto sendo sentido pelo sul global.</p><p>&quot;Dívidas asfixiantes e juros extorsivos drenam recursos de países de renda baixa e média para nações desenvolvidas. Trata-se de uma distorção absurda&quot;, afirmou.</p><p>Lula fez um alerta sobre os riscos de uma nova bolha financeira, desta vez associada à inteligência artificial. Ele comparou a situação atual com a crise de 2008, cujas raízes, segundo ele, estavam em bolhas financeiras que cresceram na esteira da falta de regulamentação.</p><p>&quot;Apostar na desregulamentação é uma receita para catástrofe&quot;, sentenciou.</p><p>Lula também criticou o que chamou de equívocos das elites globais ao lidar com turbulências econômicas, afirmando que elas &quot;salvaram magnatas em vez de ajudar pessoas comuns&quot; e &quot;socorreram bancos em vez de fortalecer governos&quot;.</p><p>Ele apontou que o resultado foi mais desigualdade e concentração de renda, citando que, pela primeira vez na história, existem mais de 3 mil bilionários no mundo, enquanto a pobreza ainda aflige mais de 800 milhões de pessoas.</p><p>Ao encerrar seu discurso, Lula defendeu o retorno ao multilateralismo como caminho para superar os desafios globais. Ele propôs a redistribuição de cotas no FMI e no Banco Mundial para refletir o peso dos países emergentes e a restauração da credibilidade da ONU.</p><p>&quot;O G20 tem um papel muito importante a cumprir, mas para isso precisa lançar luz sobre os lugares certos&quot;, afirmou.</p><p>Lula critica guerras, tarifas e alerta sobre riscos da IA durante Cúpula da G20 | BASTIDORES CNN</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/video-lula-critica-guerras-tarifas-e-ia-em-discurso-no-g20-assista/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) discursou nesta segunda-feira (14) durante a Cúpula do G20, realizada nos Estados Unidos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em sua fala, ele criticou duramente as guerras e as tarifas comerciais, classificando-as como obstáculos ao crescimento econômico mundial, e alertou para os perigos da falta de regulamentação da inteligência artificial."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\" O G20 atua hoje como alguém que perde suas chaves em um ponto escuro da rua, mas decide procurá-las debaixo de um poste de luz, onde é mais fácil enxergar\", afirmou. Segundo ele, buscar respostas na desregulamentação e no excesso de capacidade seria o caminho equivocado."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Lula foi enfático ao afirmar que o crescimento econômico depende de estabilidade, previsibilidade e consciência. Ele acrescentou que ações unilaterais são condenáveis não apenas por afrontarem regras internacionais, mas também por gerarem \"graves consequências práticas de desabastecimento, inflação e desemprego\"."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para Lula, \"aceitar a discriminação tarifária entre os países equivale a usar o comércio como arma\" e que as transações comerciais devem pautar-se por benefícios mútuos, e não por disputas geopolíticas."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2309871167-e1797268607685.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/video-lula-critica-guerras-tarifas-e-ia-em-discurso-no-g20-assista.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ecd3aa5b46fce7c4",
-      "titulo": "No G20, Lula crítica bolha da IA e exclusão da África do Sul",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul/",
-      "dataFonte": "2026-12-14T17:37:42.000Z",
-      "resumoFonte": "Brazilian President Luiz Inacio Lula Da Silva attends a plenary session at the G20 Leaders’ Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 14, 2026. REUTERS/Jonathan Ernst \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-14T172205Z_1588759743_RC2T7PAYX9W4_RTRMADP_3_G20-SUMMIT.jpg?fit…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-14T172205Z_1588759743_RC2T7PAYX9W4_RTRMADP_3_G20-SUMMIT.jpg",
-      "descobertaEm": "2026-12-14T18:19:00.906Z",
-      "reportagem": {
-        "titulo": "No G20, Lula crítica bolha da IA e exclusão da África do Sul",
-        "slug": "no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul",
-        "categoria": "Tecnologia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul.jpg",
-        "resumo": "Presidente brasileiro também fez alertas para o uso da \"discriminação tarifária\" como arma entre países",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) alertou, nesta segunda-feira (14), para o risco de uma nova bolha financeira associada à Inteligência Artificial estar se formando na esteira da falta de regulamentação.</p><h2>Dados e contexto do setor</h2><p>A declaração ocorreu durante discurso no G20, que acontece em Miami, nos Estados Unidos.</p><p>“O G20 de líderes nasceu e se firmou em resposta à crise de 2008, e na raiz dessas crises estavam bolhas financeiras que cresceram na esteira da falta de regulamentação.</p><p>Uma nova bolha, desta vez associada à inteligência artificial, pode estar se formando. A IA está enredada em uma perigosa promiscuidade acionária”, destacou o petista.</p><h2>Impactos e informações adicionais</h2><p>Dirigente partidário se reuniu com presidente da República, Edinho Silva e Hugo Motta no sábado</p><p>“Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas. Apostar na desregulamentação é uma receita para a catástrofe “ , acrescentou.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>Durante o discurso, o presidente também criticou o que chamou de “discriminação tarifária” entre países, equivalendo a prática à utilização do comércio como arma.</p><p>Lula também criticou medidas unilaterais e afirmou que elas prejudicam a economia mundial, com consequências graves como o desabastecimento e a inflação.</p><p>“Pode ser mais simples buscar respostas em ideias como desregulamentação e excesso de capacidade. Mas não é aí que vamos encontrá-las. Crescimento econômico depende de estabilidade, previsibilidade e confiança”, acrescentou.</p><p>Lula aproveitou o tema para abordar a exclusão da África do Sul da Cúpula do G20, afirmando que um grupo equilibrado não permitirá a ausência de um país fundador. O país-membro não frequentou a cúpula após uma exclusão do presidente Donald Trump, que cedia o evento neste ano.</p><p>A exclusão ocorreu após Trump acusar o país de permitir um suposto genocídio de pessoas brancas e criticar as relações da África do Sul com o Irã, afirmando que seu líder apoiava o grupo Hamas.</p><p>Lula também citou números trazidos pela Organização Mundial do Comércio, que alerta que a fragmentação comercial entre países pode reduzir o Produto Interno Bruto mundial em até 7% até 2050.</p><p>O presidente destacou que, pela primeira vez em vinte anos, bancos multilaterais ofereceram menos fundo do que receberam de volta em pagamentos e que “dívidas asfixiantes e juros extorsivos” drenam recursos de países ainda em desenvolvimento, o que afeta mais drasticamente o Sul Global</p><p>“O acesso a fontes de financiamento está encolhendo. Os fluxos de investimento estrangeiro direto para países em desenvolvimento atingiram o menor patamar desde 2005”, destacou.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) alertou, nesta segunda-feira (14), para o risco de uma nova bolha financeira associada à Inteligência Artificial estar se formando na esteira da falta de regulamentação. A declaração ocorreu durante discurso no G20, que acontece em Miami, nos Estados Unidos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“O G20 de líderes nasceu e se firmou em resposta à crise de 2008, e na raiz dessas crises estavam bolhas financeiras que cresceram na esteira da falta de regulamentação. Uma nova bolha, desta vez associada à inteligência artificial, pode estar se formando. A IA está enredada em uma perigosa promiscuidade acionária”, destacou o petista."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Dirigente partidário se reuniu com presidente da República, Edinho Silva e Hugo Motta no sábado"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas. Apostar na desregulamentação é uma receita para a catástrofe “ , acrescentou."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-14T172205Z_1588759743_RC2T7PAYX9W4_RTRMADP_3_G20-SUMMIT.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     },
     {
       "id": "8a3afd00e74d966a",
@@ -977,7 +1015,7 @@
         "data": "2026-12-14",
         "imagem": "https://img.noticiaes.com.br/lapis/pgr-deixa-conclusao-da-analise-dos-relatorios-da-pf-de-relacoes-dos-ministros-do-stf-com-v.jpg",
         "resumo": "Segundo fontes da PGR, os documentos são extensos e o assunto é considerado sensível. Por isso, não haveria tempo suficiente para concluir a análise e apresentar uma manifestação ainda neste ano.",
-        "conteudo": "<p>PGR deixará conclusão da análise dos relatórios da PF de relações dos ministros do STF com Vorcaro para 2027</p><h2>O contexto da decisão judicial</h2><p>A Procuradoria-Geral da República deve deixar para 2027 a conclusão da análise dos relatórios da Polícia Federal sobre as possíveis relações de ministros do Supremo Tribunal Federal com Daniel Vorcaro, dono do Banco Master.</p><p>STF forma maioria para proibir delegados da PF nos gabinetes dos ministros Lula deve enviar ao Congresso nesta segunda (14) projeto para acabar com supersalários no serviço público</p><p>Segundo fontes da PGR, os documentos são extensos e o assunto é considerado sensível. Por isso, não haveria tempo suficiente para concluir a análise e apresentar uma manifestação ainda neste ano.</p><h2>Detalhes e consequências do caso</h2><p>O procurador-geral da República, Paulo Gonet, e a equipe responsável pelo caso Master já começaram a examinar as informações reunidas pela Polícia Federal.</p><p>Os relatórios foram enviados à PGR na última quinta-feira (10), pelo presidente do Supremo, ministro Edson Fachin. O ministro não estabeleceu um prazo para que o órgão se manifeste.</p><p>Segundo auxiliares de Gonet, não está descartada a possibilidade de pedir à Polícia Federal informações complementares. Mas essa necessidade ainda será avaliada pela cúpula da Procuradoria, depois de uma análise mais aprofundada do material.</p><p>Nos relatórios, os investigadores apontaram possíveis indícios de crimes relacionados à conduta dos ministros Alexandre de Moraes, Nunes Marques e Dias Toffoli. Já em relação ao ministro André Mendonça, a Polícia Federal informou que não encontrou elementos com relevância penal.</p><p>Todos os ministros citados negam ter cometido irregularidades.</p><p>A manifestação da PGR, por si só, não determina a abertura de uma investigação contra os ministros.</p><p>Mesmo que o órgão defenda essa medida, a decisão final caberá ao plenário do Supremo Tribunal Federal, que deverá analisar se autoriza ou não a abertura de uma investigação formal.</p><p>Diante de Trump, Lula condena uso de tarifas como &quot;armas&quot; e pede multilateralismo na cúpula do G20</p><p>Daniel Ortega concorre ao prêmio &#39;Tirano do Ano&#39;; desaprovação toma conta de governos pela América do Sul</p><p>Cleitinho critica pedido da PGR para adiamento do fim da escala 6x1: &#39;marquem seus deputados e senadores&#39;</p><p>Série britânica &#39;Tiptoe&#39; aborda o avanço do ódio e da intolerância</p>",
+        "conteudo": "<p>PGR deixará conclusão da análise dos relatórios da PF de relações dos ministros do STF com Vorcaro para 2027</p><h2>O contexto da decisão judicial</h2><p>A Procuradoria-Geral da República deve deixar para 2027 a conclusão da análise dos relatórios da Polícia Federal sobre as possíveis relações de ministros do Supremo Tribunal Federal com Daniel Vorcaro, dono do Banco Master.</p><p>STF forma maioria para proibir delegados da PF nos gabinetes dos ministros Lula deve enviar ao Congresso nesta segunda (14) projeto para acabar com supersalários no serviço público</p><p>Segundo fontes da PGR, os documentos são extensos e o assunto é considerado sensível. Por isso, não haveria tempo suficiente para concluir a análise e apresentar uma manifestação ainda neste ano.</p><h2>Detalhes e consequências do caso</h2><p>O procurador-geral da República, Paulo Gonet, e a equipe responsável pelo caso Master já começaram a examinar as informações reunidas pela Polícia Federal.</p><p>Os relatórios foram enviados à PGR na última quinta-feira (10), pelo presidente do Supremo, ministro Edson Fachin. O ministro não estabeleceu um prazo para que o órgão se manifeste.</p><p>Segundo auxiliares de Gonet, não está descartada a possibilidade de pedir à Polícia Federal informações complementares. Mas essa necessidade ainda será avaliada pela cúpula da Procuradoria, depois de uma análise mais aprofundada do material.</p><p>Nos relatórios, os investigadores apontaram possíveis indícios de crimes relacionados à conduta dos ministros Alexandre de Moraes, Nunes Marques e Dias Toffoli. Já em relação ao ministro André Mendonça, a Polícia Federal informou que não encontrou elementos com relevância penal.</p><p>Todos os ministros citados negam ter cometido irregularidades.</p><p>A manifestação da PGR, por si só, não determina a abertura de uma investigação contra os ministros.</p><p>Mesmo que o órgão defenda essa medida, a decisão final caberá ao plenário do Supremo Tribunal Federal, que deverá analisar se autoriza ou não a abertura de uma investigação formal.</p><p>Saiba a origem da palavra &#39;chique&#39; e a diferença entre &#39;chic&#39; e &#39;chiquê&#39;</p><p>Morre cacique Raoni, uma das principais lideranças indígenas do mundo</p><p>Diante de Trump, Lula condena uso de tarifas como &quot;armas&quot; e pede multilateralismo na cúpula do G20</p><p>Daniel Ortega concorre ao prêmio &#39;Tirano do Ano&#39;; desaprovação toma conta de governos pela América do Sul</p>",
         "fonteNome": "CBN - Política",
         "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/14/pgr-deixara-conclusao-da-analise-dos-relatorios-da-pf-de-relacoes-dos-ministros-do-stf-com-vorcaro-para-2027.ghtml",
         "fontesAdicionais": [
@@ -1037,7 +1075,7 @@
         "data": "2026-12-14",
         "imagem": "https://img.noticiaes.com.br/lapis/cleitinho-critica-pedido-da-pgr-para-adiamento-do-fim-da-escala-6x1-marquem-seus-deputados.jpg",
         "resumo": "Governador eleito por Minas Gerais publicou o vídeo em suas redes sociais",
-        "conteudo": "<p>Cleitinho critica pedido da PGR para adiamento do fim da escala 6x1: &#39;marquem seus deputados e senadores&#39;</p><h2>O contexto da decisão judicial</h2><p>O senador e governador eleito de Minas Gerais, Cleitinho Azevedo, do Republicanos, criticou o pedido da PGR, a Procuradoria-Geral da República, para adiar o início da transição do fim da escala 6x1.</p><p>Pela emenda constitucional, as novas regras devem começar a serem implantadas nesta quarta feira (16).</p><p>Em vídeo publicado nas redes sociais, o parlamentar cobrou dos deputados e senadores que votaram a favor da mudança uma reação contra a solicitação da PGR. Cleitinho também pediu à população que pressione os representantes do Congresso Nacional.</p><h2>Detalhes e consequências do caso</h2><p>&quot;Esse mês, agora, ia ser implantado a escala cinco por dois. Quem tem que se manifestar agora somos todos nós políticos. Eu ainda sou senador, eu votei, como todos os deputados federais e senadores votaram.</p><p>Então, que cada político, como eu, dê a cara para bater aqui e questione a PGR, porque ela está fazendo isso. Inclusive, isso vai ser julgado nesta semana.</p><p>Por isso, eu preciso da movimentação de cada um de vocês, que vocês marquem seus deputados federais, marquem os senadores para poder ir para cima da PGR, como eu estou fazendo&quot;, disse o governador eleito no vídeo.</p><p>No vídeo, o governador mineiro eleito também afirma que vai solicitar à Procuradoria que se manifeste contra os supersalários do Senado, como o caso de um servidor aposentado da casa que recebeu R$ 500 mil, ao invés de pedir o adiamento da jornada cinco por dois.</p><p>A declaração ocorreu pouco antes do início do julgamento pelo Supremo Tribunal Federal, no Plenário Virtual, das ações que questionam as novas regras da escala de trabalho no país.</p><p>No fim de semana, a PGR se manifestou favorável à prorrogação do prazo, enquanto a Advocacia Geral da União (AGU) apresentou parecer contrário à suspensão ou ao adiamento das novas regras.</p><p>O presidente Lula também questionou a medida em uma live realizada no último sábado (12).</p><p>Antes do início do julgamento no Supremo, o ministro Flávio Dino, relator do caso, decidiu antecipar o voto e defendeu a manutenção do calendário previsto.</p><p>Dino considerou constitucional a emenda aprovada pelo Congresso e afirmou que não existem motivos suficientes para alterar os prazos estabelecidos pelo Legislativo.</p><p>Caso todos os demais membros da Corte sigam o entendimento dele, a primeira etapa da transição deve, então, permanecer para esta quarta-feira.</p><p>Diante de Trump, Lula condena uso de tarifas como &quot;armas&quot; e pede multilateralismo na cúpula do G20</p><p>Daniel Ortega concorre ao prêmio &#39;Tirano do Ano&#39;; desaprovação toma conta de governos pela América do Sul</p><p>PGR deixará conclusão da análise dos relatórios da PF de relações dos ministros do STF com Vorcaro para 2027</p><p>Série britânica &#39;Tiptoe&#39; aborda o avanço do ódio e da intolerância</p>",
+        "conteudo": "<p>Cleitinho critica pedido da PGR para adiamento do fim da escala 6x1: &#39;marquem seus deputados e senadores&#39;</p><h2>O contexto da decisão judicial</h2><p>O senador e governador eleito de Minas Gerais, Cleitinho Azevedo, do Republicanos, criticou o pedido da PGR, a Procuradoria-Geral da República, para adiar o início da transição do fim da escala 6x1.</p><p>Pela emenda constitucional, as novas regras devem começar a serem implantadas nesta quarta feira (16).</p><p>Em vídeo publicado nas redes sociais, o parlamentar cobrou dos deputados e senadores que votaram a favor da mudança uma reação contra a solicitação da PGR. Cleitinho também pediu à população que pressione os representantes do Congresso Nacional.</p><h2>Detalhes e consequências do caso</h2><p>&quot;Esse mês, agora, ia ser implantado a escala cinco por dois. Quem tem que se manifestar agora somos todos nós políticos. Eu ainda sou senador, eu votei, como todos os deputados federais e senadores votaram.</p><p>Então, que cada político, como eu, dê a cara para bater aqui e questione a PGR, porque ela está fazendo isso. Inclusive, isso vai ser julgado nesta semana.</p><p>Por isso, eu preciso da movimentação de cada um de vocês, que vocês marquem seus deputados federais, marquem os senadores para poder ir para cima da PGR, como eu estou fazendo&quot;, disse o governador eleito no vídeo.</p><p>No vídeo, o governador mineiro eleito também afirma que vai solicitar à Procuradoria que se manifeste contra os supersalários do Senado, como o caso de um servidor aposentado da casa que recebeu R$ 500 mil, ao invés de pedir o adiamento da jornada cinco por dois.</p><p>A declaração ocorreu pouco antes do início do julgamento pelo Supremo Tribunal Federal, no Plenário Virtual, das ações que questionam as novas regras da escala de trabalho no país.</p><p>No fim de semana, a PGR se manifestou favorável à prorrogação do prazo, enquanto a Advocacia Geral da União (AGU) apresentou parecer contrário à suspensão ou ao adiamento das novas regras.</p><p>O presidente Lula também questionou a medida em uma live realizada no último sábado (12).</p><p>Antes do início do julgamento no Supremo, o ministro Flávio Dino, relator do caso, decidiu antecipar o voto e defendeu a manutenção do calendário previsto.</p><p>Dino considerou constitucional a emenda aprovada pelo Congresso e afirmou que não existem motivos suficientes para alterar os prazos estabelecidos pelo Legislativo.</p><p>Caso todos os demais membros da Corte sigam o entendimento dele, a primeira etapa da transição deve, então, permanecer para esta quarta-feira.</p><p>Morre cacique Raoni, uma das principais lideranças indígenas do mundo</p><p>Diante de Trump, Lula condena uso de tarifas como &quot;armas&quot; e pede multilateralismo na cúpula do G20</p><p>Daniel Ortega concorre ao prêmio &#39;Tirano do Ano&#39;; desaprovação toma conta de governos pela América do Sul</p>",
         "fonteNome": "CBN - Política",
         "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/14/cleitinho-critica-pedido-da-pgr-para-adiamento-do-fim-da-escala-6x1-marquem-seus-deputados-e-senadores.ghtml",
         "fontesAdicionais": [
@@ -1138,479 +1176,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "3ddfb1de70fa3bc6",
-      "titulo": "No G20, Lula pede restauração da ONU e mulher latina como secretária-geral",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-pede-restauracao-da-onu-e-mulher-latina-como-secretaria-geral/",
-      "dataFonte": "2026-12-14T17:24:29.000Z",
-      "resumoFonte": "Ele também criticou o que chamou de &quot;uso abusivo&quot; do veto do Conselho de Segurança das Nações Unidas, pontuando que isso tem tornado o órgão inoperante",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/lula-fala-g20-cupula-miami-2026.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-14T18:22:40.191Z",
-      "reportagem": {
-        "titulo": "No G20, Lula pede restauração da ONU e mulher latina como secretária-geral",
-        "slug": "no-g20-lula-pede-restauracao-da-onu-e-mulher-latina-como-secretaria-geral",
-        "categoria": "Justiça",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/no-g20-lula-pede-restauracao-da-onu-e-mulher-latina-como-secretaria-geral.jpg",
-        "resumo": "Ele também criticou o que chamou de \"uso abusivo\" do veto do Conselho de Segurança das Nações Unidas, pontuando que isso tem tornado o órgão inoperante",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) defendeu nesta segunda-feira (14) a restauração da credibilidade da ONU e a eleição de uma mulher latino-americana como secretária-geral das Nações Unidas durante discurso na Cúpula do G20, em Miami, na Flórida.</p><h2>O contexto da decisão judicial</h2><p>Segundo o líder brasileiro , essas e outras medidas ajudarão os países a encontrar soluções para desafios comuns.</p><p>Ele também criticou o que chamou de &quot;uso abusivo&quot; do veto do Conselho de Segurança da ONU, pontuando que isso tem tornado o órgão inoperante.</p><p>&quot;Só retornando ao multilateralismo encontraremos as chaves que perdemos&quot;, comentou.</p><h2>Detalhes e consequências do caso</h2><p>Para que uma candidatura à chefia da ONU avance, é preciso ter apoio de 9 dos 15 integrantes do Conselho de Segurança e nenhum veto dos cinco membros permanentes, que são Estados Unidos , China, Rússia, Reino Unido e França.</p><p>Depois, o nome passa por aprovação do plenário com todos os países membros da organização.</p><p>Nações da América Latina e do Caribe têm se mobilizado para eleger uma representante mulher . Em 81 anos, nenhum diplomata do continente chegou ao mais alto cargo da organização.</p><p>Nomes como Michele Bachelet, ex-presidente do Chile, e Rafael Grossi, o argentino que lidera a Agência Internacional de Energia Atômica, entraram em campanha, mas o nome que despontou à frente foi a economista costa-riquenha Rebeca Grynspan, ex-vice-presidente do país.</p><p>No entanto, nas últimas votações, ela tem enfrentado resistência de duas poderosas delegações do Conselho de Segurança: EUA e China.</p><p>Presidente Luiz Inácio Lula da Silva (PT) discursa durante Cúpula do G20 em Miami, nos Estados Unidos</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-pede-restauracao-da-onu-e-mulher-latina-como-secretaria-geral/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) defendeu nesta segunda-feira (14) a restauração da credibilidade da ONU e a eleição de uma mulher latino-americana como secretária-geral das Nações Unidas durante discurso na Cúpula do G20, em Miami, na Flórida."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo o líder brasileiro , essas e outras medidas ajudarão os países a encontrar soluções para desafios comuns."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ele também criticou o que chamou de \"uso abusivo\" do veto do Conselho de Segurança da ONU, pontuando que isso tem tornado o órgão inoperante."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "\"Só retornando ao multilateralismo encontraremos as chaves que perdemos\", comentou."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para que uma candidatura à chefia da ONU avance, é preciso ter apoio de 9 dos 15 integrantes do Conselho de Segurança e nenhum veto dos cinco membros permanentes, que são Estados Unidos , China, Rússia, Reino Unido e França."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/lula-fala-g20-cupula-miami-2026.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/no-g20-lula-pede-restauracao-da-onu-e-mulher-latina-como-secretaria-geral.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "65d71d6f8021cd9e",
-      "titulo": "G20: sem citar Trump, Lula diz que guerra e tarifaço barram o crescimento",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/brasil/g20-sem-citar-trump-lula-diz-que-guerra-e-tarifaco-barram-crescimento",
-      "dataFonte": "2026-12-14T17:16:06.000Z",
-      "resumoFonte": "Em discurso, Lula criticou ações unilaterais e afirmou que medidas do tipo provocam desabastecimento, inflação e desemprego",
-      "imagem": "https://i.metroimg.com/64dfeFhAbj3cut5sjdjDgcUIwDuN3E9HMZnAy4Igs_0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/lula-g20.jpg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z"
-    },
-    {
-      "id": "51494d94170a69e1",
-      "titulo": "O efeito pouco discutido do fim da escala 6×1 nos portos brasileiros",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/o-efeito-pouco-discutido-do-fim-da-escala-6x1-nos-portos-brasileiros/",
-      "dataFonte": "2026-12-14T17:00:59.000Z",
-      "resumoFonte": "Redução da jornada de trabalho abre uma brecha para a contratação de profissionais fora dos tradicionais cadastros de mão de obra portuária",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/07/1-abre-Conteineres-6-2048x1365.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "O efeito pouco discutido do fim da escala 6×1 nos portos brasileiros",
-        "slug": "o-efeito-pouco-discutido-do-fim-da-escala-6-1-nos-portos-brasileiros",
-        "categoria": "Economia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/o-efeito-pouco-discutido-do-fim-da-escala-6-1-nos-portos-brasileiros.jpg",
-        "resumo": "Redução da jornada de trabalho abre uma brecha para a contratação de profissionais fora dos tradicionais cadastros de mão de obra portuária",
-        "conteudo": "<p>O fim da escala 6&amp;times;1 está ajudando a mexer em uma das estruturas mais tradicionais do mercado de trabalho brasileiro: a contratação de mão de obra nos portos.</p><h2>O contexto da decisão judicial</h2><p>Em meio aos preparativos para a redução da jornada semanal, o ministro Alexandre de Moraes , do Supremo Tribunal Federal (STF), abriu caminho para que operadores portuários contratem, por prazo indeterminado, trabalhadores de fora dos cadastros dos órgãos gestores de mão de obra, os chamados Ogmos.</p><p>A decisão atende a uma ação movida por três entidades representativas do setor portuário, que questionam as restrições impostas à contratação desses profissionais.</p><p>Nos portos públicos, a autorização tem caráter excepcional e está vinculada às necessidades de recomposição das equipes decorrentes da nova jornada.</p><h2>Impactos e informações adicionais</h2><p>Os trabalhadores cadastrados continuam tendo prioridade nas contratações.</p><p>O tamanho dessa abertura de mercado dependerá, em boa medida, da necessidade de contratação de pessoal pelos operadores. A partir desta quarta-feira, 16, a jornada máxima semanal passa de 44 para 42 horas, com nova redução prevista para dezembro do ano que vem.</p><p>A mudança dá novo fôlego a uma antiga discussão entre empresários e trabalhadores do setor portuário.</p><p>Por uma dessas ironias das reformas legislativas brasileiras, uma mudança concebida para ampliar o descanso dos trabalhadores acabou criando uma oportunidade para flexibilizar as regras de contratação nos portos.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/o-efeito-pouco-discutido-do-fim-da-escala-6x1-nos-portos-brasileiros/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O fim da escala 6&times;1 está ajudando a mexer em uma das estruturas mais tradicionais do mercado de trabalho brasileiro: a contratação de mão de obra nos portos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A decisão atende a uma ação movida por três entidades representativas do setor portuário, que questionam as restrições impostas à contratação desses profissionais. Nos portos públicos, a autorização tem caráter excepcional e está vinculada às necessidades de recomposição das equipes decorrentes da nova jornada."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O tamanho dessa abertura de mercado dependerá, em boa medida, da necessidade de contratação de pessoal pelos operadores. A partir desta quarta-feira, 16, a jornada máxima semanal passa de 44 para 42 horas, com nova redução prevista para dezembro do ano que vem."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A mudança dá novo fôlego a uma antiga discussão entre empresários e trabalhadores do setor portuário. Por uma dessas ironias das reformas legislativas brasileiras, uma mudança concebida para ampliar o descanso dos trabalhadores acabou criando uma oportunidade para flexibilizar as regras de contratação nos portos."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A mudança dá novo fôlego a uma antiga discussão entre empresários e trabalhadores do setor portuário. Por uma dessas ironias das reformas legislativas brasileiras, uma mudança concebida para ampliar o descanso dos trabalhadores acabou criando uma oportunidade para flexibilizar as regras de contratação nos portos."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2025/07/1-abre-Conteineres-6-2048x1365.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/o-efeito-pouco-discutido-do-fim-da-escala-6-1-nos-portos-brasileiros.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "00dae9630cc72a12",
-      "titulo": "Proteção patrimonial deve fazer parte da conversa entre assessor e investidor",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/minhas-financas/protecao-patrimonial-assessor-de-investimentos-seguro/",
-      "dataFonte": "2026-12-14T16:30:00.000Z",
-      "resumoFonte": "Daiane Soares, da Olimpo Investimentos, com Carice Weber e Thiago Levy, da MAG Seguros (Foto: Reprodução/YouTube MAG Seguros) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Screenshot-4.png?fit=1245%2C704&quality=70&strip=all\" />Em videocast da MAG Seguros, sócia da Olimpo Investimentos defende que cabe ao assessor, e…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Screenshot-4.png?fit=1245%2C704&quality=70&strip=all",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "Proteção patrimonial deve fazer parte da conversa entre assessor e investidor",
-        "slug": "protecao-patrimonial-deve-fazer-parte-da-conversa-entre-assessor-e-investidor",
-        "categoria": "Economia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/protecao-patrimonial-deve-fazer-parte-da-conversa-entre-assessor-e-investidor.jpg",
-        "resumo": "Assessor de investimentos deve levar a proteção patrimonial à conversa com o cliente, defende sócia da Olimpo em videocast da MAG Seguros.",
-        "conteudo": "<p>Na conversa entre investidor e assessor, a rentabilidade da carteira costuma ocupar o centro da pauta.</p><h2>Dados e contexto do setor</h2><p>Já a proteção desse patrimônio diante de uma doença grave, de uma invalidez ou da morte do titular raramente recebe a mesma atenção.</p><p>Segundo pesquisa Fenaprevi/Datafolha divulgada em 2026 , só 18% dos brasileiros adultos têm seguro de vida .</p><p>Para Daiane Soares, sócia e assessora da Olimpo Investimentos, levar esse tema ao cliente é responsabilidade do assessor de investimentos , e não apenas do especialista em seguros do escritório.</p><h2>Impactos e informações adicionais</h2><p>Veja como o setor de seguros está se aproximando das novas gerações</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>“Se eu tiver um cliente dentro da carteira que me ligar a família falando que aconteceu um incidente e esse cliente não tinha seguro, eu acho que a culpa é minha, não é do meu head que não apresentou”, afirma.</p><p>A avaliação foi feita no quinto episódio do videocast “Na Mesma Mesa”, da MAG Seguros, com Carice Weber, diretora executiva comercial corporate do Grupo MAG, e Thiago Levy, diretor de parcerias financeiras da seguradora, fundada em 1835.</p><p>Credenciada à XP Investimentos, a Olimpo atende cerca de 4.000 clientes.</p><p>Daiane ressalva que a palavra final é do investidor. “A decisão a gente sabe que é sempre dele, mas trazer esse tema, eu acho que a responsabilidade é minha.”</p><p>Nos escritórios de assessoria, a conversa sobre seguro muitas vezes fica com o especialista. Na Olimpo, a parte técnica é do head de seguros. Para Thiago Levy, porém, o especialista não deve conduzir a abordagem sozinho.</p><p>“O head de seguro, na verdade, ele está no final da curva. Quem tem que levar todas as informações, quem tem que saber o momento exato, quem tem que saber a forma da abordagem, é sempre o assessor”, diz o diretor.</p><p>Na prática, Daiane conta que se reúne com o head de seguros antes de cada encontro com o cliente para alinhar perfil e estrutura familiar. Só depois ele entra com cálculos e produtos. Para ela, apenas agendar a reunião e deixar a condução com o especialista é delegar demais.</p><p>Thiago resume a lógica com uma palavra: “Eu acho que o seguro é mais um repertório pro assessor de investimento”.</p><p>Com 20 anos de atuação no mercado de seguros, Thiago afirma que proteger o patrimônio contra imprevistos, como invalidez e doenças graves, é tão importante quanto buscar retorno.</p><p>A integração entre proteção e rentabilidade também foi tema de outro episódio do videocast, que mostrou como o planejamento financeiro completo une seguros e investimentos para blindar o patrimônio .</p><p>Para Thiago, o pagamento do benefício é o momento de maior responsabilidade de uma seguradora. Por isso, ele defende que esses casos sejam mais divulgados entre assessores.</p><p>Segundo ele, quando a seguradora paga um benefício, evita que o cliente precise desinvestir ou sacar recursos em momentos inadequados. Muitas vezes, acrescenta, o valor recebido acaba voltando para a própria carteira.</p><p>Daiane cita exemplos recentes. Em um deles, o benefício foi pago em 30 dias. Em outro, o cliente havia contratado a apólice (o contrato do seguro) menos de quatro meses antes do sinistro (o evento coberto que dá direito à indenização).</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/minhas-financas/protecao-patrimonial-assessor-de-investimentos-seguro/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Na conversa entre investidor e assessor, a rentabilidade da carteira costuma ocupar o centro da pauta. Já a proteção desse patrimônio diante de uma doença grave, de uma invalidez ou da morte do titular raramente recebe a mesma atenção. Segundo pesquisa Fenaprevi/Datafolha divulgada em 2026 , só 18% dos brasileiros adultos têm seguro de vida ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Para Daiane Soares, sócia e assessora da Olimpo Investimentos, levar esse tema ao cliente é responsabilidade do assessor de investimentos , e não apenas do especialista em seguros do escritório."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Veja como o setor de seguros está se aproximando das novas gerações"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Se eu tiver um cliente dentro da carteira que me ligar a família falando que aconteceu um incidente e esse cliente não tinha seguro, eu acho que a culpa é minha, não é do meu head que não apresentou”, afirma."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Screenshot-4.png?fit=1245%2C704&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/protecao-patrimonial-deve-fazer-parte-da-conversa-entre-assessor-e-investidor.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "6eb0147c520284c6",
-      "titulo": "Ingressos da Copa Feminina 2027 custam a partir de R$ 30",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-sportsmkt/ingressos-da-copa-feminina-2027-custam-a-partir-de-r-30/",
-      "dataFonte": "2026-12-14T17:15:21.000Z",
-      "resumoFonte": "Pré-venda para clientes Visa começou nesta 2ª feira (14.dez); a partir de 21 de dezembro começa uma nova fase de vendas aberta a todos os torcedores",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/copa-do-mundo-feminina-2027-1200x675.jpg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "Ingressos da Copa Feminina 2027 custam a partir de R$ 30",
-        "slug": "ingressos-da-copa-feminina-2027-custam-a-partir-de-r-30",
-        "categoria": "Esporte",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/ingressos-da-copa-feminina-2027-custam-a-partir-de-r-30.jpg",
-        "resumo": "Pré-venda para clientes Visa começou nesta 2ª feira (14.dez); pacote com os 3 jogos foi vendido por R$ 205 na 1º fase.",
-        "conteudo": "<p>Pré-venda para clientes Visa começou nesta 2ª feira (14.dez); a partir de 21 de dezembro começa uma nova fase de vendas aberta a todos os torcedores</p><h2>As informações principais do assunto</h2><p>A Fifa iniciou nesta 2ª feira (14.dez.2026) a nova fase de venda de ingressos para a Copa do Mundo Feminina de 2027. A pré-venda é exclusiva para clientes Visa e vai até 21 de dezembro, às 6h.</p><p>A compra é feita por ordem de chegada e está sujeita à disponibilidade. Nesta etapa, os torcedores podem escolher ingressos individuais para os 64 jogos do torneio.</p><p>Os valores dos ingressos individuais variam conforme a cidade e a categoria dos assentos. São 3 opções: categoria 1, com os lugares mais caros; categoria 2, intermediária; e categoria 3, com os ingressos mais baratos. A Fifa não divulgou o preço de todos os bilhetes.</p><h2>Contexto e informações complementares</h2><p>Na 1º fase de vendas, realizada de 1º a 8 de dezembro, foram comercializados 596.521 ingressos .</p><p>A partir de 21 de dezembro, às 10h, começa uma nova fase de vendas aberta a todos os torcedores. A comercialização será feita pelo site da FIFA e vai até 23 de março de 2027, às 10h.</p><p>Para comprar, é necessário acessar a plataforma e entrar com uma conta FIFA ID. Quem ainda não tiver cadastro deverá criar um .</p><p>Os ingressos terão opção de meia-entrada, conforme a legislação. Crianças de até 2 anos não pagam. Também haverá entradas para pessoas com deficiência ou mobilidade reduzida, com possibilidade de solicitar bilhetes para acompanhantes.</p><p>A Copa do Mundo Feminina será disputada de 24 de junho a 25 de julho de 2027, em 8 cidades brasileiras: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.</p><p>O Maracanã, no Rio de Janeiro, receberá a abertura e a final do torneio. Será a 1º edição da competição realizada na América do Sul.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-sportsmkt/ingressos-da-copa-feminina-2027-custam-a-partir-de-r-30/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Pré-venda para clientes Visa começou nesta 2ª feira (14.dez); a partir de 21 de dezembro começa uma nova fase de vendas aberta a todos os torcedores"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Fifa iniciou nesta 2ª feira (14.dez.2026) a nova fase de venda de ingressos para a Copa do Mundo Feminina de 2027. A pré-venda é exclusiva para clientes Visa e vai até 21 de dezembro, às 6h. A compra é feita por ordem de chegada e está sujeita à disponibilidade. Nesta etapa, os torcedores podem escolher ingressos individuais para os 64 jogos do torneio."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os valores dos ingressos individuais variam conforme a cidade e a categoria dos assentos. São 3 opções: categoria 1, com os lugares mais caros; categoria 2, intermediária; e categoria 3, com os ingressos mais baratos. A Fifa não divulgou o preço de todos os bilhetes."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Na 1º fase de vendas, realizada de 1º a 8 de dezembro, foram comercializados 596.521 ingressos ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A partir de 21 de dezembro, às 10h, começa uma nova fase de vendas aberta a todos os torcedores. A comercialização será feita pelo site da FIFA e vai até 23 de março de 2027, às 10h."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/copa-do-mundo-feminina-2027-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/ingressos-da-copa-feminina-2027-custam-a-partir-de-r-30.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "45b55073e2a3f1f3",
-      "titulo": "Roberto Melo promete acabar com salários milionários no elenco do Inter",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/roberto-melo-promete-acabar-com-salarios-milionarios-no-elenco-do-inter",
-      "dataFonte": "2026-12-14T17:09:18.000Z",
-      "resumoFonte": "Após o rebaixamento, clube buscará acordos com representantes de atletas para reduzir os custos do futebol em 2027",
-      "imagem": "https://i.metroimg.com/GApeb2MGtuUeOmn5t6KVGyJdUOBVXHiNbvDVLBII_b8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/roberto-melo-inter.jpg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z"
-    },
-    {
-      "id": "556c8ac5c5d58820",
-      "titulo": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/futebol-internacional/fifa-abre-pre-venda-para-a-copa-do-mundo-feminina-de-2027-no-brasil-veja-detalhes/",
-      "dataFonte": "2026-12-14T17:05:59.000Z",
-      "resumoFonte": "A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/09/selecao-brasileira-feminina.jpg?w=1000&h=600&crop=1",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes",
-        "slug": "fifa-abre-pre-venda-para-a-copa-do-mundo-feminina-de-2027-no-brasil-veja-detalhes",
-        "categoria": "Esporte",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/fifa-abre-pre-venda-para-a-copa-do-mundo-feminina-de-2027-no-brasil-veja-detalhes.jpg",
-        "resumo": "A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas",
-        "conteudo": "<p>A Fifa iniciou nesta segunda-feira (14) a pré-venda exclusiva de ingressos para clientes Visa da Copa do Mundo Feminina da Fifa 2027, que será disputada no Brasil entre 24 de junho e 25 de julho de 2027.</p><h2>As informações principais do assunto</h2><p>A venda acontece pelo portal oficial FIFA.com/tickets , enquanto os pacotes oficiais de hospitalidade seguem em FIFA.com/hospitality desde sexta-feira (11) logo após o sorteio final do torneio.</p><p>A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas, permitindo que o público escolha jogos específicos sabendo antecipadamente os confrontos, as datas e os estádios-sede.</p><p>Na primeira etapa de comercialização, encerrada no último dia 8, 596.521 ingressos foram adquiridos por torcedores de 111 países.</p><h2>Contexto e informações complementares</h2><p>A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas</p><p>Copa do Mundo Feminina 2027: veja quem o Brasil vai enfrentar na fase de grupos</p><p>Jogo de estreia do Brasil será contra a Nova Zelândia, no dia 24 de junho, no Maracanã</p><p>Rodrygo se recupera de lesão no joelho e volta a treinar no Real após nove meses</p><p>Copa do Mundo Feminina: Brasil conhece nesta sexta-feira adversários do torneio</p><p>Daniel Alves comemora absolvição na Espanha: ‘Justiça foi feita&#39;</p><p>Christian Eriksen anuncia aposentadoria do futebol: &#39;Foi difícil chegar até aqui&#39;</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/futebol-internacional/fifa-abre-pre-venda-para-a-copa-do-mundo-feminina-de-2027-no-brasil-veja-detalhes/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Fifa iniciou nesta segunda-feira (14) a pré-venda exclusiva de ingressos para clientes Visa da Copa do Mundo Feminina da Fifa 2027, que será disputada no Brasil entre 24 de junho e 25 de julho de 2027."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas, permitindo que o público escolha jogos específicos sabendo antecipadamente os confrontos, as datas e os estádios-sede. Na primeira etapa de comercialização, encerrada no último dia 8, 596.521 ingressos foram adquiridos por torcedores de 111 países."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Copa do Mundo Feminina 2027: veja quem o Brasil vai enfrentar na fase de grupos"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Jogo de estreia do Brasil será contra a Nova Zelândia, no dia 24 de junho, no Maracanã"
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/09/selecao-brasileira-feminina.jpg?w=1000&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/fifa-abre-pre-venda-para-a-copa-do-mundo-feminina-de-2027-no-brasil-veja-detalhes.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "3f19747e1077bbfb",
-      "titulo": "Não houve constatação de irregularidade na atuação da juíza Paula Saide Casagrande",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/brasil/nao-houve-constatacao-de-irregularidade-na-atuacao-da-juiza-paula-saide-casagrande",
-      "dataFonte": "2026-12-14T17:12:30.000Z",
-      "resumoFonte": "Em cumprimento a decisão judicial, o Metrópoles corrige publicamente a reportagem veiculada em 23 de maio de 2025",
-      "imagem": "https://i.metroimg.com/PdOOewqy_6I6CIT9ho8dMO-KEQP_1VDlvrTALO21BD4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/05/21211127/1a-Vara-Civel-da-Comarca-de-Sorriso.jpg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z"
-    },
-    {
-      "id": "6fc3499cac38ff03",
-      "titulo": "Gilmar vê risco de “milícias” no STF e acusa Mendonça de invadir atribuições da PF",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/gilmar-ve-risco-de-milicias-no-stf-e-acusa-mendonca-de-invadir-atribuicoes-da-pf/",
-      "dataFonte": "2026-12-14T17:05:33.000Z",
-      "resumoFonte": "Imagem: Marcelo Camargo / Agência Brasil \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/09/Gilmar-Mendes.jpeg?fit=1103%2C702&quality=70&strip=all\" />Decano rebate críticas à proposta que proíbe atuação de policiais nos gabinetes e pede a Fachin adoção de medidas urgentes The post Gilmar vê risco de “milícias” no STF e acusa…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/09/Gilmar-Mendes.jpeg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "Gilmar vê risco de “milícias” no STF e acusa Mendonça de invadir atribuições da PF",
-        "slug": "gilmar-ve-risco-de-milicias-no-stf-e-acusa-mendonca-de-invadir-atribuicoes-da-pf",
-        "categoria": "Justiça",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/gilmar-ve-risco-de-milicias-no-stf-e-acusa-mendonca-de-invadir-atribuicoes-da-pf.jpg",
-        "resumo": "Decano rebate críticas à proposta que proíbe atuação de policiais nos gabinetes e pede a Fachin adoção de medidas urgentes",
-        "conteudo": "<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), afirmou nesta segunda-feira que a manutenção de policiais nos gabinetes de ministros da Corte pode resultar na criação de “verdadeiras milícias” dentro do tribunal.</p><h2>O contexto da decisão judicial</h2><p>Em um voto de 31 páginas, o decano fez duras críticas à atuação do ministro André Mendonça na condução das investigações sobre o Banco Master e as fraudes no INSS e acusou o ministro Luiz Fux de tentar obstruir a análise da proposta que restringe a presença desses profissionais no Supremo.</p><p>Autor da proposta de alteração do regimento interno da Corte, Gilmar pediu ao presidente do STF, Edson Fachin, que adote medidas administrativas urgentes para impedir que assessores de ministros exerçam funções próprias da Polícia Federal (PF), independentemente da conclusão do julgamento.</p><p>A análise da medida foi interrompida por um pedido de vista de Mendonça , mas o decano antecipou o voto, formando maioria a favor da proposta de alteração do regimento interno.</p><h2>Detalhes e consequências do caso</h2><p>Ministro contestou a proposta feita pelo decano Gilmar Mendes e questionou o fato de Fachin ter marcado um julgamento sobre o tema</p><p>“Um corpo de agentes treinados para investigar, com acesso irrestrito a dados sensíveis, sem controle externo e vinculado por lealdade pessoal a uma única autoridade tem nome.</p><p>Práticas dessa natureza, se toleradas, podem resultar na criação de verdadeiras milícias dentro de Gabinetes. Este Tribunal não foi concebido para abrigá-las. Foi concebido para combatê-las”, escreveu Gilmar.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>O voto explicita o grau de deterioração da relação entre os ministros em meio aos desdobramentos das investigações sobre o Master.</p><p>Ao defender sua proposta, Gilmar recorreu a relatórios de inteligência da PF que apontam supostas irregularidades na atuação de Mendonça e fez sucessivas comparações entre os métodos empregados nas investigações sob a relatoria do colega e os da Operação Lava-Jato.</p><p>O decano afirmou que seu objetivo é impedir que os gabinetes de ministros “se degenerem em delegacias de polícia, com inquisidores próprios conduzindo, de dentro dos gabinetes, investigações que deveriam ser tocadas pela autoridade policial”.</p><p>Submetida à análise do plenário, a proposta de alteração do Regimento Interno foi apresentada em 5 de setembro pelo ministro Gilmar Mendes e prevê o retorno imediato dos servidores atingidos pela medida aos respectivos órgãos de origem</p><p>Gilmar também atribuiu um viés eleitoral às práticas que motivaram a apresentação da proposta e afirmou que o Supremo foi arrastado para disputas internas da Polícia Federal, citando a tentativa de derrubada de integrantes da direção da corporação.</p><p>“Há quase quatro meses, desde o início do último período eleitoral, enfrentamos os efeitos nocivos dessa prática, que têm conduzido a uma cizânia nefasta.</p><p>Na esteira de procedimentos desse jaez, esta Corte hoje tem sido arrastada até mesmo para a barafunda de tacanhas disputas corporativas, como a tentativa de derrubada de diretores da Polícia Federal, entre outras situações esdrúxulas”, afirmou.</p><p>Ao longo do voto, Gilmar elencou uma série de práticas atribuídas a Mendonça em relatórios de inteligência da Polícia Federal, entre elas o acesso a dados brutos de investigações antes mesmo da análise pelos policiais, a interferência na escolha de alvos de medidas cautelares e a participação em tratativas de colaboração premiada.</p><p>Na avaliação do decano, a combinação entre a presença de delegados no gabinete do relator e o acesso antecipado ao material apreendido pela PF cria condições para o funcionamento de uma estrutura paralela de investigação, sem os mecanismos de controle aos quais a corporação está submetida.</p><p>“Quem garimpa a prova não pode ser o mesmo que lhe atribui valor. Registro, a propósito, um contraste que beira o insólito.</p><p>O Gabinete que reclama para si a integralidade do acervo bruto, antes mesmo da triagem policial, é o mesmo que não franqueia aos demais membros do Colegiado os autos dos procedimentos cujas decisões lhes submete a referendo.</p><p>Gilmar também acusou Mendonça de restringir o acesso dos próprios colegas aos processos sob sua relatoria, ao mesmo tempo em que exige da Polícia Federal o compartilhamento da íntegra do material obtido nas investigações.</p><p>“Tudo para o relator, antes de todos. Aos Pares, nem os autos. Assim não se supervisiona uma investigação. Assim se é dono dela”, disse.</p><p>Equipe responsável pelo caso Master já começou a examinar material da PF, mas não descarta necessidade de aprofundar apuraçõe</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/gilmar-ve-risco-de-milicias-no-stf-e-acusa-mendonca-de-invadir-atribuicoes-da-pf/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), afirmou nesta segunda-feira que a manutenção de policiais nos gabinetes de ministros da Corte pode resultar na criação de “verdadeiras milícias” dentro do tribunal."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Autor da proposta de alteração do regimento interno da Corte, Gilmar pediu ao presidente do STF, Edson Fachin, que adote medidas administrativas urgentes para impedir que assessores de ministros exerçam funções próprias da Polícia Federal (PF), independentemente da conclusão do julgamento."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ministro contestou a proposta feita pelo decano Gilmar Mendes e questionou o fato de Fachin ter marcado um julgamento sobre o tema"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Um corpo de agentes treinados para investigar, com acesso irrestrito a dados sensíveis, sem controle externo e vinculado por lealdade pessoal a uma única autoridade tem nome. Práticas dessa natureza, se toleradas, podem resultar na criação de verdadeiras milícias dentro de Gabinetes. Este Tribunal não foi concebido para abrigá-las."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/09/Gilmar-Mendes.jpeg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/gilmar-ve-risco-de-milicias-no-stf-e-acusa-mendonca-de-invadir-atribuicoes-da-pf.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "3e6c579825ecdb12",
-      "titulo": "Nunes Marques vota contra recurso de Bolsonaro sobre inelegibilidade fixada pelo TSE",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/nunes-marques-vota-contra-recurso-de-bolsonaro-sobre-inelegibilidade-fixada-pelo-tse/",
-      "dataFonte": "2026-12-14T16:49:15.000Z",
-      "resumoFonte": "O ex-presidente brasileiro Jair Bolsonaro deixa o hospital onde foi submetido a uma cirurgia de pele, autorizada pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal, após ser condenado pela maioria do STF por planejar um golpe para permanecer no poder após perder as eleições de 2022, em Brasília, Brasil, em 14 de setembro de 2025.…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-14T172119Z_1630398829_RC2TRGA5AELK_RTRMADP_3_BRAZIL-BOLSONARO_red.jpg",
-      "descobertaEm": "2026-12-14T17:18:51.089Z",
-      "reportagem": {
-        "titulo": "Nunes Marques vota contra recurso de Bolsonaro sobre inelegibilidade fixada pelo TSE",
-        "slug": "nunes-marques-vota-contra-recurso-de-bolsonaro-sobre-inelegibilidade-fixada-pelo-tse",
-        "categoria": "Justiça",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/nunes-marques-vota-contra-recurso-de-bolsonaro-sobre-inelegibilidade-fixada-pelo-tse.jpg",
-        "resumo": "Ex-presidente está inelegível até 2030 por abuso de poder político após reunião com diplomatas em 2022",
-        "conteudo": "<p>O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, votou contra o recurso do ex-presidente Jair Bolsonaro sobre sua inelegibilidade estabelecida pela Corte, que vai até 2030.</p><h2>O contexto da decisão judicial</h2><p>Nunes Marques é o relator do caso, que trata de abuso de poder político e uso indevido de meios de comunicação.</p><p>O julgamento é realizado em plenário virtual, e os outros seis ministros têm até o fim do dia 17 para registrarem seus votos.</p><p>Em junho de 2023, o TSE condenou, por cinco votos a dois, o ex-presidente a oito anos de inelegibilidade, contando a partir de 2022, ao entender que Bolsonaro usou do cargo de presidente da República para espalhar desinformação sobre o sistema eletrônico de votação, na tentativa de ter ganhos eleitorais, e atacar a Corte.</p><h2>Detalhes e consequências do caso</h2><p>Análise das contas do MP apontou irregularidades em 18,2% dos recursos públicos empregados na campanha do filho de Jair Bolsonaro</p><p>O processo foi iniciado após uma reunião do então presidente com diplomatas, em 2022, onde repetiu sua tese não comprovada de que o sistema eleitoral brasileiro pode ser fraudado</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>Entre os pontos citados por Bolsonaro na reunião, está uma invasão ao sistema, na qual hackers teriam ficado por oito meses dentro dos computadores do TSE e tido acesso a uma senha de um ministro da Corte.</p><p>O Tribunal negou, afirmando que investigações não concluíram por indícios de fraude em 2018.</p><p>Ex-primeira-dama tem deixado em aberto escolha entre Rogério Marinho (PL) e Tereza Cristina (PP) na disputa pela presidência da Casa; silêncio motivou críticas do filho de Bolsonaro</p><p>Neste recurso, o ex-presidente queria levar o caso para o Supremo Tribunal Federal (STF). O provimento do recurso já havia sido negado em dezembro de 2023, quando o relator do caso ainda era Alexandre de Moraes, que não está mais na Corte Eleitoral, e segue no STF.</p><p>No entanto, Bolsonaro também está inelegível ao menos até cumprir sua pena pela condenação no Supremo Tribunal Federal pela trama golpista após as eleições de 2022. No momento, a pena é de 27 anos e três meses, podendo ser recalculada a partir da Lei da Dosimetria.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/nunes-marques-vota-contra-recurso-de-bolsonaro-sobre-inelegibilidade-fixada-pelo-tse/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, votou contra o recurso do ex-presidente Jair Bolsonaro sobre sua inelegibilidade estabelecida pela Corte, que vai até 2030. Nunes Marques é o relator do caso, que trata de abuso de poder político e uso indevido de meios de comunicação."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em junho de 2023, o TSE condenou, por cinco votos a dois, o ex-presidente a oito anos de inelegibilidade, contando a partir de 2022, ao entender que Bolsonaro usou do cargo de presidente da República para espalhar desinformação sobre o sistema eletrônico de votação, na tentativa de ter ganhos eleitorais, e atacar a Corte."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Análise das contas do MP apontou irregularidades em 18,2% dos recursos públicos empregados na campanha do filho de Jair Bolsonaro"
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O processo foi iniciado após uma reunião do então presidente com diplomatas, em 2022, onde repetiu sua tese não comprovada de que o sistema eleitoral brasileiro pode ser fraudado"
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-14T172119Z_1630398829_RC2TRGA5AELK_RTRMADP_3_BRAZIL-BOLSONARO_red.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/nunes-marques-vota-contra-recurso-de-bolsonaro-sobre-inelegibilidade-fixada-pelo-tse.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-14T18:49:10.344Z",
+  "reapuradoEm": "2026-12-14T19:48:57.526Z",
   "diagnosticoReapuracao": {
-    "produzidas": 24,
+    "produzidas": 18,
     "jaProntas": 0,
-    "incompletas": 9,
+    "incompletas": 5,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 24,
+    "geradas": 18,
     "reaproveitadas": 0,
-    "puladas": 9,
+    "puladas": 5,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 24,
+    "r2": 18,
     "locais": 0
   },
-  "lapisEm": "2026-12-14T18:51:28.719Z"
+  "lapisEm": "2026-12-14T19:50:27.051Z"
 }
