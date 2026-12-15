@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T22:50:12.972Z",
+  "geradoEm": "2026-12-15T23:49:09.056Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
@@ -8,86 +8,323 @@
     "semImagem": 1,
     "duplicadasBasicas": 0,
     "duplicadasSemanticas": 1,
-    "foraCategorias": 37
+    "foraCategorias": 40
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "33a2026ebf270780": 1797375012972,
-    "530da45545c0676f": 1797375012972,
-    "4f1944b769ef8a88": 1797375012972,
-    "e4faae70388ca2f5": 1797375012972,
-    "13e63c66f6e8860d": 1797375012972,
-    "c66fe1aa438f238d": 1797371353459,
-    "d17ea1ddc16258cc": 1797375012972,
-    "ab9fd38c154f5641": 1797375012972,
-    "0b0e5b3aa31d9f4d": 1797375012972,
-    "3561973681f25b77": 1797375012972,
-    "2208cb845322b38b": 1797375012972,
-    "cc09731f3a5543f2": 1797371353459,
-    "88fa526e9ab133ca": 1797371353459,
-    "9b054d62249d2417": 1797371353459,
-    "aa2667e037f34e2c": 1797371353459,
-    "486b7171adf5123a": 1797371353459,
-    "1c1230fcbb9be18d": 1797375012972,
-    "e3b51de190b8f876": 1797375012972,
-    "b7265a5b7cae3922": 1797375012972,
-    "68a180430b903dba": 1797375012972,
-    "abbd39631fb26380": 1797375012972,
-    "d00477004ad513b2": 1797375012972,
-    "9287b7c29783f84c": 1797375012972,
-    "31bf9573199b2070": 1797375012972,
-    "5cfaf2a5c8edb3b5": 1797375012972,
-    "b0d8297daf788c5d": 1797375012972,
-    "1e482a17f085eb2c": 1797375012972,
-    "836fff9e299d35f7": 1797375012972,
-    "5bdbdfebc618a1dc": 1797375012972,
-    "2b76061fa99872d6": 1797375012972,
-    "f85e7e64bbf4b33f": 1797375012972,
-    "009fdd4c4f9bafda": 1797375012972,
-    "70ebf8cf1278e687": 1797375012972,
-    "fed03880615ef8bd": 1797375012972,
-    "765f749c273116e9": 1797375012972,
-    "5120b5032ebf5f80": 1797375012972,
-    "629403961b281b6f": 1797375012972,
-    "0ca5a556c19770d5": 1797375012972,
-    "6f03fb9b452b4eb0": 1797375012972
+    "1c1230fcbb9be18d": 1797378549056,
+    "b7265a5b7cae3922": 1797378549056,
+    "68a180430b903dba": 1797378549056,
+    "abbd39631fb26380": 1797378549056,
+    "d00477004ad513b2": 1797378549056,
+    "9287b7c29783f84c": 1797378549056,
+    "31bf9573199b2070": 1797378549056,
+    "5cfaf2a5c8edb3b5": 1797378549056,
+    "b0d8297daf788c5d": 1797378549056,
+    "836fff9e299d35f7": 1797378549056,
+    "5bdbdfebc618a1dc": 1797378549056,
+    "2b76061fa99872d6": 1797378549056,
+    "f85e7e64bbf4b33f": 1797378549056,
+    "009fdd4c4f9bafda": 1797378549056,
+    "70ebf8cf1278e687": 1797378549056,
+    "765f749c273116e9": 1797378549056,
+    "5120b5032ebf5f80": 1797378549056,
+    "629403961b281b6f": 1797375017672,
+    "0ca5a556c19770d5": 1797375017672,
+    "6f03fb9b452b4eb0": 1797375017672,
+    "dbe82e57d825d383": 1797378549056,
+    "4628e7e407073e62": 1797378549056,
+    "4e51327f7c70fb8c": 1797378549056,
+    "dbc42da474d912dd": 1797378549056,
+    "eae99c26af9c89fd": 1797378549056,
+    "a3cb71aab692b4b5": 1797378549056,
+    "7a729da0410f160b": 1797378549056,
+    "747b309df9c98c65": 1797378549056,
+    "4bcc06f7d57e0ed6": 1797378549056,
+    "7411bfa913e676d0": 1797378549056,
+    "23b16a91c6abe26a": 1797378549056,
+    "302b02c9aa51ef83": 1797378549056,
+    "2f4dcf80bc50ea19": 1797378549056,
+    "83a23a25e73ce6c7": 1797378549056,
+    "3296602f99849716": 1797378549056,
+    "dd737bc148f92212": 1797378549056
   },
   "candidatas": [
     {
-      "id": "1c1230fcbb9be18d",
-      "titulo": "Senado deve votar isenções de R$ 124 milhões para a Copa do Mundo Feminina",
+      "id": "dbe82e57d825d383",
+      "titulo": "Dupla confessa ter jogado rojão contra homem em situação de rua em Vitória; suspeitos foram liberados - TribunaOnline - Espirito Santo",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/dupla-confessa-ter-jogado-rojao-contra-homem-em-situacao-de-rua-em-vitoria-suspeitos-foram-liberados/",
+      "dataFonte": "2026-12-15T21:50:17.000Z",
+      "resumoFonte": "Um dos suspeitos é investigado por um caso semelhante também ocorrido em Jardim Camburi",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/rojao-1-og.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z"
+    },
+    {
+      "id": "4628e7e407073e62",
+      "titulo": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/senado-deve-votar-isencoes-de-r-124-milhoes-para-a-copa-do-mundo-feminina/",
-      "dataFonte": "2026-12-15T21:26:55.000Z",
-      "resumoFonte": "O Senado incluiu na pauta desta terça-feira, 15, o projeto do governo Lula que concede isenções tributárias à Fifa e a outras entidades envolvidas na Copa do Mundo Feminina de 2027, que vai ser disputada no Brasil. A estimativa é que a União deixe de arrecadar R$ 124 milhões em três anos. A Câmara aprovou o texto na semana passada. O PL 5.742/2026…",
-      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
-      "descobertaEm": "2026-12-15T22:18:58.442Z"
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+      "dataFonte": "2026-12-15T22:47:21.000Z",
+      "resumoFonte": "O Senado Federal aprovou nesta terça-feira (15) um que amplia a Lei da Reciprocidade Econômica e permite que o governo responda a tarifaços também com restrições a capitais, contratos públicos e concessões de empresas do país ou bloco responsável. O texto cria o marco legal da política industrial, tecnológica, de inovação e de comércio exterior.…",
+      "imagem": "https://s2-g1.glbimg.com/SYZfuCHnBt4A_nLNF49_G160L0c=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/r/kcH5qsQVuSwOClfVtx3A/neymar-2012-78-.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z"
     },
     {
-      "id": "e3b51de190b8f876",
-      "titulo": "Após quase 50 anos, loja tradicional do ES fecha as portas",
+      "id": "4e51327f7c70fb8c",
+      "titulo": "5×2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/colunas/leonel-ximenes/apos-quase-50-anos-loja-tradicional-do-es-fecha-as-portas-1226",
-      "dataFonte": "2026-12-15T20:49:50.000Z",
-      "resumoFonte": "Empresa teve sua sede leiloada, reabriu em outro ponto, mas agora anunciou a data definitiva do fechamento",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797370869035_ricardo.jpeg",
-      "descobertaEm": "2026-12-15T22:18:58.442Z"
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
+      "dataFonte": "2026-12-15T22:40:04.000Z",
+      "resumoFonte": "Em entrevista ao Hora H, Ricardo Alban avalia escala 5x2 e reforça que mudança eleva custo ao consumidor final",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/28114_EF95159CB9E2A183-4.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "5x2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
+        "slug": "5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni",
+        "categoria": "Economia",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni.jpg",
+        "resumo": "Em entrevista ao Hora H, Ricardo Alban avalia escala 5x2 e reforça que mudança eleva custo ao consumidor final",
+        "conteudo": "<p>O pedido de adiamento da implementação da escala 5x2 tinha como objetivo garantir uma transição mais tranquila às vésperas do Natal, esclarecer dúvidas sobre a nova jornada e dar mais previsibilidade ao setor produtivo, evitando possíveis repasses de custos aos consumidores.</p><h2>Dados e contexto do setor</h2><p>A avaliação é de Ricardo Alban, presidente da CNI (Confederação Nacional da Indústria), em entrevista ao Hora H .</p><p>Alban explicou que a entidade defendia um prazo adicional de 15, 20 ou 30 dias para reduzir os transtornos durante a adaptação ao novo modelo de trabalho.</p><p>O STF (Supremo Tribunal Federal) formou maioria , nesta terça-feira (15), para a implementação da escala 5x2 a partir de 16 de dezembro.</p><h2>Impactos e informações adicionais</h2><p>O presidente da CNI reconheceu que a entrada em vigor da nova jornada de trabalho estava, na prática, &quot;precificada&quot;. Segundo ele, a CNI não buscou o adiamento para inviabilizar a medida, mas para garantir maior clareza jurídica.</p><p>&quot;Nós pedimos para adiar não no intuito de achar que ia inviabilizar a implantação 5x2, mas para que a gente pudesse ter menos transtornos&quot;, afirmou.</p><p>Para Alban, pontos específicos da nova escala ainda geram dúvidas que poderão resultar em múltiplas interpretações na Justiça do Trabalho, especialmente em relação ao segundo dia não remunerado.</p><p>O presidente da CNI ressaltou que a figura do empresário não se resume ao grande empreendedor. &quot;Empresário não é só aquele bem-sucedido, aquele grande empresário, são os pequenos, são os médios, são os MEI&quot;, disse.</p><p>Alban ainda lembrou que Lula demonstrou carinho pelo MEI (Microempreendedor Individual) durante a campanha eleitoral e que, por isso, acredita que ele compreende a realidade do empreendedor.</p><p>&quot;Eu tenho certeza que ele entende perfeitamente a história da vida do empreendedor&quot;, declarou.</p><p>Ao ser questionado sobre a relação entre o Palácio do Planalto e o setor produtivo, Alban admitiu que o diálogo &quot;ficou em banho-maria&quot; nos últimos meses, especialmente diante das reformas conduzidas de forma acelerada.</p><p>No entanto, o presidente da CNI demonstrou otimismo com a chegada de Luiz Carlos Trabuco ao Ministério da Fazenda em 2027.</p><p>&quot;Eu quero crer, com a chegada de uma pessoa muito equilibrada, de muito bom senso, que conhece o mercado e de credibilidade, como o futuro ministro da Fazenda, que é o Trabuco, que esse diálogo deverá fluir com o setor produtivo&quot;, afirmou.</p><p>Alban alertou ainda para os sinais econômicos preocupantes: PIB negativo no terceiro trimestre, risco de recessão técnica e incertezas em torno da reforma tributária. Para ele, a convergência em soluções de interesse nacional depende, fundamentalmente, do diálogo.</p><p>&quot;Eu espero que o diálogo seja a condição sine qua non para que nós convergimos em soluções de interesse nacional&quot;, concluiu.</p><p>Trabuco precisa dialogar com o setor produtivo, diz presidente da CNI à CNN | HORA H</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O pedido de adiamento da implementação da escala 5x2 tinha como objetivo garantir uma transição mais tranquila às vésperas do Natal, esclarecer dúvidas sobre a nova jornada e dar mais previsibilidade ao setor produtivo, evitando possíveis repasses de custos aos consumidores."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Alban explicou que a entidade defendia um prazo adicional de 15, 20 ou 30 dias para reduzir os transtornos durante a adaptação ao novo modelo de trabalho."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O STF (Supremo Tribunal Federal) formou maioria , nesta terça-feira (15), para a implementação da escala 5x2 a partir de 16 de dezembro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O presidente da CNI reconheceu que a entrada em vigor da nova jornada de trabalho estava, na prática, \"precificada\". Segundo ele, a CNI não buscou o adiamento para inviabilizar a medida, mas para garantir maior clareza jurídica."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"Nós pedimos para adiar não no intuito de achar que ia inviabilizar a implantação 5x2, mas para que a gente pudesse ter menos transtornos\", afirmou. Para Alban, pontos específicos da nova escala ainda geram dúvidas que poderão resultar em múltiplas interpretações na Justiça do Trabalho, especialmente em relação ao segundo dia não remunerado."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/28114_EF95159CB9E2A183-4.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "b7265a5b7cae3922",
-      "titulo": "Natal de Janja no Alvorada tem R$ 8,9 milhões da Lei Rouanet",
+      "id": "dbc42da474d912dd",
+      "titulo": "Bicicletas elétricas em Guarapari: proibição na orla",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/bicicletas-eletricas-guarapari-proibicao/",
+      "dataFonte": "2026-12-15T22:42:08.000Z",
+      "resumoFonte": "Bicicletas elétricas em Guarapari terão circulação proibida nos calçadões, ciclovias da orla e faixas de areia a partir de 26 de dezembro.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/09/Blitz-da-bike-eletrica-flagra-abusos-no-transito0033013300202609071002-og.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "Bicicletas elétricas em Guarapari: proibição na orla",
+        "slug": "bicicletas-eletricas-em-guarapari-proibicao-na-orla",
+        "categoria": "Cidades",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/bicicletas-eletricas-em-guarapari-proibicao-na-orla.jpg",
+        "resumo": "Bicicletas elétricas em Guarapari terão circulação proibida nos calçadões, ciclovias da orla e faixas de areia a partir de 26 de dezembro.",
+        "conteudo": "<p>Guarapari , principal destino das excursões turísticas rodoviárias que chegam ao Espírito Santo , vai proibir a circulação de bicicletas e patinetes elétricos nos calçadões e nas ciclovias de toda a sua orla marítima a partir do próximo dia 26 , em plena temporada de verão e às vésperas das festas de Réveillon.</p><h2>Dados e informações dos municípios</h2><p>A medida consta do Decreto nº 631/2026 , assinado pelo prefeito Rodrigo Lemos Borges e publicado no Diário Oficial dos Municípios na última sexta-feira (11).</p><p>Com as novas regras, moradores e turistas que utilizam bicicletas e patinetes elétricos terão de mudar seus hábitos de circulação pelas praias.</p><p>A proibição abrange as orlas da Praia do Morro, Centro, Castanheiras, Areia Preta, Meaípe, Enseada Azul, Setiba e demais áreas litorâneas do município. As ciclovias, ciclofaixas e ciclorrotas da orla serão destinadas exclusivamente à circulação de bicicletas convencionais.</p><h2>Contexto e diferenças locais</h2><p>Além das bicicletas e dos patinetes elétricos, a restrição vale para outros equipamentos de mobilidade individual autopropelidos, como skates elétricos, monociclos e hoverboards.</p><p>Também ficará proibida a circulação desses veículos nas faixas de areia das praias, independentemente do horário.</p><p>Entre as justificativas apresentadas pela prefeitura está a necessidade de preservar a integridade física de pedestres, ciclistas e condutores em áreas de grande concentração de turistas.</p><p>Nas ruas que margeiam as praias, as bicicletas e os patinetes elétricos poderão circular pela pista de rolamento, desde que sejam vias locais ou coletoras com limite de velocidade de até 40 km/h .</p><p>Os condutores deverão trafegar pelo lado direito da pista, no mesmo sentido dos demais veículos.</p><p>Nos locais onde a circulação for proibida, os usuários poderão se deslocar empurrando os veículos, com o motor desligado e dando prioridade aos pedestres.</p><p>As restrições não se aplicam aos equipamentos destinados exclusivamente à locomoção de pessoas com deficiência ou com mobilidade comprometida.</p><p>O decreto estabelece um prazo de 15 dias , contados a partir da publicação, para que a prefeitura instale a sinalização e realize campanhas educativas de orientação aos usuários.</p><p>A fiscalização ficará a cargo dos agentes municipais de trânsito, que poderão atuar em conjunto com outros órgãos de segurança pública.</p><p>A aplicação de multas pelo descumprimento das novas restrições ficará condicionada à instalação da sinalização regulamentar.</p><p>Guarapari lidera o ranking estadual de desembarques de passageiros de ônibus e micro-ônibus fretados.</p><p>Segundo dados do Observatório do Turismo da Secretaria de Estado do Turismo (Setur), o município recebeu 184.900 passageiros nessa modalidade em 2025, cerca de 40% do total registrado no Espírito Santo .</p><p>O movimento foi quase 40% superior ao de Vitória , segunda colocada no ranking, com 132.252 passageiros.</p><p>Guarapari manteve a liderança em 2026. Somente entre julho e setembro deste ano, mesmo fora da temporada de verão, o município recebeu 31.969 passageiros de veículos fretados, um crescimento de 6,8% em relação ao mesmo período do ano passado.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/cotidiano/bicicletas-eletricas-guarapari-proibicao/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Guarapari , principal destino das excursões turísticas rodoviárias que chegam ao Espírito Santo , vai proibir a circulação de bicicletas e patinetes elétricos nos calçadões e nas ciclovias de toda a sua orla marítima a partir do próximo dia 26 , em plena temporada de verão e às vésperas das festas de Réveillon."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A medida consta do Decreto nº 631/2026 , assinado pelo prefeito Rodrigo Lemos Borges e publicado no Diário Oficial dos Municípios na última sexta-feira (11). Com as novas regras, moradores e turistas que utilizam bicicletas e patinetes elétricos terão de mudar seus hábitos de circulação pelas praias."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A proibição abrange as orlas da Praia do Morro, Centro, Castanheiras, Areia Preta, Meaípe, Enseada Azul, Setiba e demais áreas litorâneas do município. As ciclovias, ciclofaixas e ciclorrotas da orla serão destinadas exclusivamente à circulação de bicicletas convencionais."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Além das bicicletas e dos patinetes elétricos, a restrição vale para outros equipamentos de mobilidade individual autopropelidos, como skates elétricos, monociclos e hoverboards."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Também ficará proibida a circulação desses veículos nas faixas de areia das praias, independentemente do horário."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/09/Blitz-da-bike-eletrica-flagra-abusos-no-transito0033013300202609071002-og.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/bicicletas-eletricas-em-guarapari-proibicao-na-orla.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "eae99c26af9c89fd",
+      "titulo": "‘Vingadores: Doutor Destino’ aposta na nostalgia, mas será que a Marvel consegue recuperar sua grandiosidade?",
       "categoria": "Cultura",
       "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-governo/natal-de-janja-no-alvorada-tem-r-89-milhoes-da-lei-rouanet/",
-      "dataFonte": "2026-12-15T21:49:00.000Z",
-      "resumoFonte": "Petrobras destinou R$ 5 milhões ao festival, que também tem apoio da BB Seguros; Presidência não informa se aportou dinheiro de alguma outra forma",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/NatalAlvorada-Lula-Janja-ArvoreDeNatal-PalacioDaAlvorada-76-1200x675.jpg",
-      "descobertaEm": "2026-12-15T22:18:58.442Z"
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua-grandiosidade/",
+      "dataFonte": "2026-12-15T23:01:00.000Z",
+      "resumoFonte": "Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/image_3e3a50.png?w=800&h=450&crop=1",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "‘Vingadores: Doutor Destino’ aposta na nostalgia, mas será que a Marvel consegue recuperar sua grandiosidade?",
+        "slug": "vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua",
+        "categoria": "Cultura",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua.jpg",
+        "resumo": "Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas",
+        "conteudo": "<p>Com Robert Downey Jr. como o grande vilão, produção dos irmãos Russo reúne diferentes gerações de heróis, entrega sequências grandiosas, mas enfrenta questionamentos sobre ritmo, roteiro e excesso de personagens.</p><h2>As informações principais do assunto</h2><p>A Marvel decidiu jogar alto. Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas: reunir diferentes gerações de personagens em uma batalha contra um dos vilões mais importantes dos quadrinhos.</p><p>Vingadores: Doutor Destino chega com a responsabilidade de devolver à franquia o status de grande acontecimento cinematográfico.</p><p>Mas será que reunir tantos personagens conhecidos é suficiente para repetir o fenômeno de outros capítulos da saga?</p><h2>Contexto e informações complementares</h2><p>O retorno dos irmãos Joe e Anthony Russo à direção aumenta naturalmente as expectativas.</p><p>Afinal, a dupla esteve à frente de dois dos filmes mais importantes da história da Marvel: Vingadores: Guerra Infinita e Vingadores: Ultimato.</p><p>Agora, os cineastas recebem a missão de repetir a fórmula de um grande evento cinematográfico, com um elenco gigantesco e personagens que representam diferentes fases do estúdio.</p><p>A grande aposta, evidentemente, está em Robert Downey Jr. Depois de eternizar Tony Stark, o ator retorna ao universo Marvel em uma posição completamente diferente: como Victor von Doom, o Doutor Destino.</p><p>A escalação é, sem dúvida, um dos elementos mais interessantes da produção. Existe uma curiosidade natural em acompanhar um artista tão associado ao herói mais popular da franquia interpretando justamente uma de suas maiores ameaças.</p><p>E Downey Jr. parece compreender o tamanho dessa responsabilidade. O personagem ganha uma presença ameaçadora, com uma atmosfera mais sombria e uma postura que ajuda a estabelecer o peso do antagonista.</p><p>A escolha funciona como um dos principais atrativos do longa, embora também carregue um desafio: fazer o público enxergar Victor von Doom como uma figura independente, e não apenas como uma versão alternativa de Tony Stark.</p><p>Outro grande trunfo está no encontro entre diferentes gerações de heróis. A presença de integrantes dos Vingadores, do Quarteto Fantástico e dos X-Men transforma o filme em uma celebração de diferentes períodos da cultura dos super-heróis no cinema.</p><p>Para quem acompanha esse universo há anos, algumas combinações são especialmente empolgantes. Existe uma força emocional em rever personagens e acompanhar interações que, durante muito tempo, pareciam impossíveis.</p><p>Entretanto, é justamente nesse ponto que a produção começa a encontrar algumas dificuldades. Com tantos personagens disputando espaço, nem todos conseguem receber o desenvolvimento necessário.</p><p>Em determinados momentos, a sensação é de que o filme está mais preocupado em acomodar participações e entregar encontros aguardados do que em aprofundar os conflitos que realmente sustentam a história.</p><p>O ritmo também merece atenção. Apesar de começar com uma proposta grandiosa e apresentar momentos de bastante impacto, a narrativa nem sempre consegue manter a mesma intensidade.</p><p>Algumas sequências parecem se alongar mais do que deveriam, enquanto determinados acontecimentos não recebem o peso dramático necessário.</p><p>É um problema especialmente perceptível em uma produção que precisa equilibrar tantos núcleos e personagens.</p><p>Visualmente, o longa também divide opiniões. As batalhas possuem escala e ambição, mas nem todos os efeitos especiais apresentam o acabamento esperado de uma produção desse tamanho.</p><p>A Marvel já estabeleceu um padrão bastante elevado para seus grandes eventos, e qualquer irregularidade acaba ficando mais evidente quando a expectativa é tão alta.</p><p>Isso não significa que faltem momentos de entretenimento. Pelo contrário: a produção tem sequências capazes de provocar entusiasmo, especialmente quando coloca personagens de diferentes universos dividindo a tela.</p><p>O problema é que o espetáculo, por si só, não sustenta uma boa história. A nostalgia pode funcionar como combustível, mas não deveria ser o principal motor de uma narrativa.</p><p>Existe ainda uma questão inevitável: Vingadores: Doutor Destino precisa funcionar por conta própria, e não apenas como uma longa preparação para Vingadores: Guerras Secretas, previsto para 2027.</p><p>Quando uma produção parece mais preocupada em preparar o próximo capítulo do que em desenvolver sua própria identidade, a experiência cinematográfica perde parte de sua força.</p><p>No fim, o novo filme representa uma tentativa importante de reposicionar a Marvel.</p><p>Robert Downey Jr. oferece um atrativo poderoso, os irmãos Russo conhecem a dimensão desse universo e o encontro entre diferentes gerações de heróis tem potencial para movimentar novamente o público.</p><p>Ainda assim, a produção deixa claro que reunir personagens queridos não é o mesmo que construir uma história memorável.</p><p>A Marvel já provou que sabe transformar filmes em acontecimentos mundiais. O desafio agora é voltar a fazer com que o público se importe não apenas com quem aparece na tela, mas também com o que acontece com esses personagens.</p><p>Doutor Destino pode até representar uma nova esperança para o estúdio, mas a franquia ainda precisa provar que consegue recuperar a magia que fez seus maiores filmes entrarem para a história do cinema.</p><p>Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas</p><p>Vendas do ‘The Town Card’ começam nesta terça às 12h; veja valores e como comprar</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua-grandiosidade/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Com Robert Downey Jr. como o grande vilão, produção dos irmãos Russo reúne diferentes gerações de heróis, entrega sequências grandiosas, mas enfrenta questionamentos sobre ritmo, roteiro e excesso de personagens."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A Marvel decidiu jogar alto. Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas: reunir diferentes gerações de personagens em uma batalha contra um dos vilões mais importantes dos quadrinhos."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O retorno dos irmãos Joe e Anthony Russo à direção aumenta naturalmente as expectativas. Afinal, a dupla esteve à frente de dois dos filmes mais importantes da história da Marvel: Vingadores: Guerra Infinita e Vingadores: Ultimato."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A grande aposta, evidentemente, está em Robert Downey Jr. Depois de eternizar Tony Stark, o ator retorna ao universo Marvel em uma posição completamente diferente: como Victor von Doom, o Doutor Destino. A escalação é, sem dúvida, um dos elementos mais interessantes da produção."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "E Downey Jr. parece compreender o tamanho dessa responsabilidade. O personagem ganha uma presença ameaçadora, com uma atmosfera mais sombria e uma postura que ajuda a estabelecer o peso do antagonista."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/image_3e3a50.png?w=800&h=450&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a3cb71aab692b4b5",
+      "titulo": "Ministério do Esporte repudia fala de deputada sobre futebol feminino",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/grande-angular/ministerio-do-esporte-repudia-fala-de-deputada-sobre-futebol-feminino",
+      "dataFonte": "2026-12-15T23:11:24.000Z",
+      "resumoFonte": "Pasta reagiu a declarações de Clarissa Tércio (PP-PE), deputada bolsonarista que disse achar “feio” mulheres jogando futebol",
+      "imagem": "https://i.metroimg.com/iDvvCk8PgjC-NbP9mAAGfIeM8VU6dBvi1EAC4xUFf_A/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/clarissa-tercio-kayo-magalhaes-cam.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z"
+    },
+    {
+      "id": "7a729da0410f160b",
+      "titulo": "MPF cobra decisão urgente contra queimadas no Pará após 2ª morte por fumaça",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/brasil/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca",
+      "dataFonte": "2026-12-15T23:18:37.000Z",
+      "resumoFonte": "MPF pede que Justiça analise medidas emergenciais sem esperar prazo adicional concedido à União, ao estado e a municípios",
+      "imagem": "https://i.metroimg.com/kDejJqtnyH1BJi50UMctwwzSBFa6G5qTEhCJjYMymmg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "MPF cobra decisão urgente contra queimadas no Pará após 2ª morte por fumaça",
+        "slug": "mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2-morte-por-fumaca",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2-morte-por-fumaca.jpg",
+        "resumo": "MPF pede que Justiça analise medidas emergenciais sem esperar prazo adicional concedido à União, ao estado e a municípios",
+        "conteudo": "<p>O Ministério Público Federal (MPF) pediu à Justiça Federal, nessa segunda-feira (14/12), que analise imediatamente as medidas emergenciais para combater os incêndios florestais no Pará .</p><h2>O contexto da decisão judicial</h2><p>O órgão quer que a decisão não espere o fim do prazo adicional de 10 dias concedido à União, ao governo estadual, a 28 municípios e a quatro órgãos federais para se manifestarem no processo.</p><p>O MPF ressaltou que Santarém, no oeste do Pará, já registrou duas mortes por intoxicação provocada pela fumaça das queimadas. O órgão argumenta que o cenário exige medidas urgentes para proteger a população atingida.</p><p>Segundo o Ministério Público, povos indígenas, quilombolas e ribeirinhos de 13 regiões críticas enfrentam falta de água potável, destruição de plantações e insegurança alimentar.</p><h2>Detalhes e consequências do caso</h2><p>As comunidades também estariam respirando fumaça tóxica sem proteção adequada e combatendo incêndios por conta própria, sem treinamento ou equipamentos.</p><p>O prazo adicional foi concedido em audiência realizada em 9 de dezembro, em uma ação na qual o MPF cobra uma resposta coordenada da União, do Pará, dos municípios e de órgãos federais.</p><p>Na ocasião, a análise dos pedidos urgentes foi adiada, mas a Justiça permitiu que o órgão voltasse a acioná-la em situações emergenciais.</p><p>O MPF também apontou atrasos na liberação de recursos federais para atender as cidades atingidas. Em Santarém, R$ 2,3 milhões foram autorizados pela União, mas, até 7 de dezembro, o município ainda não podia utilizar o dinheiro.</p><p>Outros 13 municípios paraenses acumulam mais de R$ 10 milhões em recursos aprovados, mas não pagos, para enfrentar a estiagem e os incêndios, segundo dados da Secretaria Nacional de Proteção e Defesa Civil citados pelo órgão.</p><p>Pedido do MPF: o órgão solicitou à Justiça Federal em 14 de dezembro que analise medidas urgentes contra incêndios no Pará, sem aguardar o prazo de 10 dias concedido aos entes federativos; Situação local: Santarém registrou duas mortes por intoxicação por fumaça, enquanto comunidades enfrentam falta de água e insegurança alimentar; Recursos federais: o MPF aponta atrasos na liberação de R$ 2,3 milhões para Santarém e mais de R$ 10 milhões para outros 13 municípios.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/brasil/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Ministério Público Federal (MPF) pediu à Justiça Federal, nessa segunda-feira (14/12), que analise imediatamente as medidas emergenciais para combater os incêndios florestais no Pará ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O órgão quer que a decisão não espere o fim do prazo adicional de 10 dias concedido à União, ao governo estadual, a 28 municípios e a quatro órgãos federais para se manifestarem no processo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O MPF ressaltou que Santarém, no oeste do Pará, já registrou duas mortes por intoxicação provocada pela fumaça das queimadas. O órgão argumenta que o cenário exige medidas urgentes para proteger a população atingida."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Segundo o Ministério Público, povos indígenas, quilombolas e ribeirinhos de 13 regiões críticas enfrentam falta de água potável, destruição de plantações e insegurança alimentar. As comunidades também estariam respirando fumaça tóxica sem proteção adequada e combatendo incêndios por conta própria, sem treinamento ou equipamentos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O prazo adicional foi concedido em audiência realizada em 9 de dezembro, em uma ação na qual o MPF cobra uma resposta coordenada da União, do Pará, dos municípios e de órgãos federais. Na ocasião, a análise dos pedidos urgentes foi adiada, mas a Justiça permitiu que o órgão voltasse a acioná-la em situações emergenciais."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/kDejJqtnyH1BJi50UMctwwzSBFa6G5qTEhCJjYMymmg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2-morte-por-fumaca.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "68a180430b903dba",
@@ -102,88 +339,460 @@
       "descobertaEm": "2026-12-15T22:18:58.442Z"
     },
     {
-      "id": "abbd39631fb26380",
-      "titulo": "TRE de SE desaprova contas da campanha de cotado a Meio Ambiente no Lula 4",
-      "categoria": "Justiça",
+      "id": "747b309df9c98c65",
+      "titulo": "Comissão aprova Desenrola 3.0 e amplia compra de dívidas pela União",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/milena-teixeira/tre-de-se-desaprova-contas-da-campanha-de-cotado-a-meio-ambiente-no-lula-4",
-      "dataFonte": "2026-12-15T22:10:14.000Z",
-      "resumoFonte": "Tribunal identificou falhas na prestação de contas, incluindo uso irregular de recursos do fundo eleitoral e omissão de despesas",
-      "imagem": "https://i.metroimg.com/30oSSTHejXfacT_cy3alw4Tbr1nwfeAlatTHEc6cpbw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/09/23205023/Marcio-Macedo-3.jpg",
-      "descobertaEm": "2026-12-15T22:18:58.442Z"
-    },
-    {
-      "id": "530da45545c0676f",
-      "titulo": "TCES manda Vitória corrigir falhas antes de licitar estacionamento rotativo",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/tces-manda-vitoria-corrigir-falhas-antes-de-licitar-estacionamento-rotativo-1226",
-      "dataFonte": "2026-12-15T21:01:21.000Z",
-      "resumoFonte": "Entre os problemas estão regras sobre reajuste de tarifas e renovação do tempo de estacionamento; concessão prevê receita estimada em R$ 53 milhões",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669818141_midias_jpg_2017_07_18_foto_5202985.jpg",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao/",
+      "dataFonte": "2026-12-15T22:39:40.000Z",
+      "resumoFonte": "A aquisição poderá incluir dívidas bancárias e não bancárias com valor original inferior a R$ 10.000 e atraso entre 720 e 1.645 dias",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/Design-sem-nome-2026-12-15T175057.207-1200x675.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
       "reportagem": {
-        "titulo": "TCES manda Vitória corrigir falhas antes de licitar estacionamento rotativo",
-        "slug": "tces-manda-vitoria-corrigir-falhas-antes-de-licitar-estacionamento-rotativo",
-        "categoria": "Cidades",
+        "titulo": "Comissão aprova Desenrola 3.0 e amplia compra de dívidas pela União",
+        "slug": "comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao",
+        "categoria": "Política Nacional",
         "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/tces-manda-vitoria-corrigir-falhas-antes-de-licitar-estacionamento-rotativo.jpg",
-        "resumo": "Entre os problemas estão regras sobre reajuste de tarifas e renovação do tempo de estacionamento; concessão prevê receita estimada em R$ 53 milhões",
-        "conteudo": "<p>O Plenário do Tribunal de Contas do Espírito Santo (TCES) realizou julgamento, nesta terça-feira (15), sobre a nova licitação de concessão do sistema de estacionamento rotativo pago de Vitória e determinou que a prefeitura da Capital tome providências para alterar sete inconsistências verificadas nos documentos.</p><h2>Dados e informações dos municípios</h2><p>O estacionamento rotativo da cidade não funciona desde 29 de agosto deste ano , quando o contrato com a concessionária chegou ao fim.</p><p>O encerramento se deu três meses após o TCES apontar irregularidades relacionadas à empresa responsável pela gestão do serviço.</p><p>O tribunal, então, acompanha o edital da licitação a fim de evitar vícios que possam prejudicar a operação.</p><h2>Como interpretar os resultados</h2><p>A nova empresa com a qual se pretende firmar um contrato de cinco anos deverá operar 5.592 vagas. A receita estimada é de R$ 53 milhões. Vence a disputa a concorrente que oferecer à prefeitura o maior percentual do faturamento.</p><p>A Prefeitura de Vitória foi procurada pela reportagem de A Gazeta para comentar a decisão e explicar quais medidas vai adotar, mas não se manifestou até o momento desta publicação. O espaço segue aberto.</p><p>Conforme o voto do relator do processo, conselheiro Sérgio Aboudib, seguido por unanimidade, as providências a serem adotadas pela Secretaria Municipal de Transportes, Trânsito e Infraestrutura Urbana (Setran) deverão ser feitas antes da publicação da licitação e comprovadas à Corte.</p><p>Em um primeiro relatório, a área técnica do TCES apontou 16 modificações a serem realizadas. A prefeitura e a Setran, então, apresentaram esclarecimentos e revisaram os documentos da licitação.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/tces-manda-vitoria-corrigir-falhas-antes-de-licitar-estacionamento-rotativo-1226",
+        "imagem": "https://img.noticiaes.com.br/lapis/comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao.jpg",
+        "resumo": "A aquisição poderá ser de dívidas bancárias e não bancárias com valor inferior a R$ 10.000 e atraso entre 720 e 1.645 dias.",
+        "conteudo": "<p>A aquisição poderá incluir dívidas bancárias e não bancárias com valor original inferior a R$ 10.000 e atraso entre 720 e 1.645 dias</p><h2>O contexto do cenário político</h2><p>A comissão mista do Congresso Nacional aprovou nesta 3ª feira (15.dez.2026), em votação simbólica, a MP (medida provisória) 1.393 de 2026 , que inclui os MEIs (microempreendedores individuais) no Desenrola Brasil 3.0 .</p><p>A proposta segue para análise do plenário da Câmara dos Deputados. Leia a íntegra do relatório (PDF — 251 kb).</p><p>O relatório do senador Cid Gomes (PSB-CE) amplia o alcance do programa de renegociação de dívidas ao incluir os MEIs entre os beneficiários.</p><h2>Informações e repercussões do episódio</h2><p>Também autoriza a União a comprar carteiras de crédito inadimplidas de FIDCs (fundos de investimento em direitos creditórios) e de outros cessionários de crédito.</p><p>O governo do presidente Luiz Inácio Lula da Silva (PT) lançou o Desenrola Brasil 3.0 em 25 de setembro de 2026.</p><p>O programa foi criado para renegociar dívidas de pessoas físicas com instituições financeiras e é voltado a famílias com débitos em atraso há pelo menos 2 anos e no máximo 4,5 anos.</p><p>A medida cria uma modalidade de renegociação com descontos e parcelamentos. Para viabilizar as operações, autoriza a União a comprar carteiras de crédito inadimplidas das instituições financeiras por meio de leilões.</p><p>A execução poderá ficar a cargo de uma instituição financeira federal ou do Tesouro Nacional.</p><p>O limite de R$ 15 bilhões estabelecido pela MP funciona como um teto de autorização para a compra das carteiras, e não como uma obrigação de desembolso integral pelo governo.</p><p>A compra poderá envolver dívidas bancárias e não bancárias com valor original inferior a R$ 10.000 e atraso superior a 720 dias e inferior a 1.645 dias, considerados a partir de 25 de setembro de 2026.</p><p>O texto estabelece desconto mínimo de 90% sobre o valor dos créditos negociados na venda das carteiras. As condições de pagamento, à vista ou parcelado, serão disciplinadas pelo CMN (Conselho Monetário Nacional).</p><p>O prazo de adesão ao programa vai até 30 de junho de 2028.</p><p>O projeto de lei de conversão autoriza a integralização adicional de cotas da União no FGHab (Fundo Garantidor da Habitação Popular), no valor de R$ 750 milhões. O fundo poderá garantir operações de crédito habitacional no âmbito do Minha Casa, Minha Vida.</p><p>O relatório também estabelece que a comissão e os demais encargos de seguros cobrados do mutuário não poderão ultrapassar 10% do valor da prestação mensal.</p><p>O texto amplia os prazos para a novação de dívidas do FCVS (Fundo de Compensação de Variações Salariais). As instituições terão até 30 de junho de 2027 para apresentar à Caixa Econômica Federal pedidos de habilitação de contratos.</p><p>Também poderão ser incluídos na novação créditos já calculados e marcados como auditados até 31 de dezembro de 2028. O relatório estabelece um procedimento simplificado de análise, que poderá alcançar contratos rejeitados, sinalizados ou ainda pendentes de avaliação.</p><p>A adesão ao procedimento deverá ser feita em até 60 dias da publicação da lei. O texto define desconto de 11,1% sobre o valor líquido do crédito. Para concluir a novação, será necessário desistir de ações judiciais relacionadas aos contratos abrangidos.</p><p>O parecer também permite que créditos do FCVS sejam usados para quitar débitos tributários e não tributários constituídos até 31 de dezembro de 2026, inclusive obrigações de terceiros, conforme as condições estabelecidas no texto.</p><p>O relatório altera as multas aplicadas por elevação de preços sem justa causa na comercialização de combustíveis, biocombustíveis e derivados de petróleo.</p><p>Para importadores, produtores, distribuidores e transportadores-revendedores-retalhistas, as penalidades passam a variar de R$ 20.000 a R$ 500 milhões. Para revendedores varejistas, o intervalo será de R$ 5.000 a R$ 1 milhão.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-congresso/comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao/",
         "fontesAdicionais": [
           {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
           },
           {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Plenário do Tribunal de Contas do Espírito Santo (TCES) realizou julgamento, nesta terça-feira (15), sobre a nova licitação de concessão do sistema de estacionamento rotativo pago de Vitória e determinou que a prefeitura da Capital tome providências para alterar sete inconsistências verificadas nos documentos."
+            "resposta": "A aquisição poderá incluir dívidas bancárias e não bancárias com valor original inferior a R$ 10.000 e atraso entre 720 e 1.645 dias"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O estacionamento rotativo da cidade não funciona desde 29 de agosto deste ano , quando o contrato com a concessionária chegou ao fim. O encerramento se deu três meses após o TCES apontar irregularidades relacionadas à empresa responsável pela gestão do serviço."
+            "resposta": "A comissão mista do Congresso Nacional aprovou nesta 3ª feira (15.dez.2026), em votação simbólica, a MP (medida provisória) 1.393 de 2026 , que inclui os MEIs (microempreendedores individuais) no Desenrola Brasil 3.0 . A proposta segue para análise do plenário da Câmara dos Deputados. Leia a íntegra do relatório (PDF — 251 kb)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A nova empresa com a qual se pretende firmar um contrato de cinco anos deverá operar 5.592 vagas. A receita estimada é de R$ 53 milhões. Vence a disputa a concorrente que oferecer à prefeitura o maior percentual do faturamento."
+            "resposta": "O relatório do senador Cid Gomes (PSB-CE) amplia o alcance do programa de renegociação de dívidas ao incluir os MEIs entre os beneficiários. Também autoriza a União a comprar carteiras de crédito inadimplidas de FIDCs (fundos de investimento em direitos creditórios) e de outros cessionários de crédito."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A Prefeitura de Vitória foi procurada pela reportagem de A Gazeta para comentar a decisão e explicar quais medidas vai adotar, mas não se manifestou até o momento desta publicação. O espaço segue aberto."
+            "resposta": "O governo do presidente Luiz Inácio Lula da Silva (PT) lançou o Desenrola Brasil 3.0 em 25 de setembro de 2026. O programa foi criado para renegociar dívidas de pessoas físicas com instituições financeiras e é voltado a famílias com débitos em atraso há pelo menos 2 anos e no máximo 4,5 anos."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Conforme o voto do relator do processo, conselheiro Sérgio Aboudib, seguido por unanimidade, as providências a serem adotadas pela Secretaria Municipal de Transportes, Trânsito e Infraestrutura Urbana (Setran) deverão ser feitas antes da publicação da licitação e comprovadas à Corte."
+            "resposta": "A medida cria uma modalidade de renegociação com descontos e parcelamentos. Para viabilizar as operações, autoriza a União a comprar carteiras de crédito inadimplidas das instituições financeiras por meio de leilões. A execução poderá ficar a cargo de uma instituição financeira federal ou do Tesouro Nacional."
           }
         ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669818141_midias_jpg_2017_07_18_foto_5202985.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/tces-manda-vitoria-corrigir-falhas-antes-de-licitar-estacionamento-rotativo.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/Design-sem-nome-2026-12-15T175057.207-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "13e63c66f6e8860d",
-      "titulo": "Brasil não assina declaração do G20 divulgada pela Casa Branca após cúpula de Trump",
-      "categoria": "Esporte",
+      "id": "4bcc06f7d57e0ed6",
+      "titulo": "Senado aprova projeto que permite que lojas divulguem vídeos de furtos",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/brasil-nao-assina-declaracao-do-g20-divulgada-pela-casa-branca-apos-cupula-de-trump/",
-      "dataFonte": "2026-12-15T20:57:44.000Z",
-      "resumoFonte": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa na segunda sessão plenária, dedicada ao setor de energia, durante a Cúpula de Líderes do G20, realizada no clube de golfe Trump National Doral Miami, em Doral, na Flórida, Estados Unidos, em 15 de dezembro de 2026. REUTERS/Jonathan Ernst — IMAGENS DO DIA \"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-15T192921Z_1716036656_RC2J8PA48UDK_RTRMADP_3_G20-SUMMIT.jpg",
-      "descobertaEm": "2026-12-15T21:18:31.025Z"
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml",
+      "dataFonte": "2026-12-15T22:21:28.000Z",
+      "resumoFonte": "O Senado Federal aprovou nesta terça-feira (15) um projeto que autoriza a divulgação, por lojas ou qualquer comércio, de vídeos de um flagrante de um crime, como furto ou assalto, por exemplo. 🔎Como os senadores mudaram o conteúdo da proposta, o texto precisa passar por uma nova rodada de votação na Câmara dos Deputados. Após esta etapa, vai para…",
+      "imagem": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
+      "descobertaEm": "2026-12-15T23:18:29.553Z"
+    },
+    {
+      "id": "7411bfa913e676d0",
+      "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Agência Brasil - Economia",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+      "dataFonte": "2026-12-15T22:28:00.000Z",
+      "resumoFonte": "A bolsa de valores fechou esta terça-feira (15) em queda, abaixo dos 163 mil pontos, e renovou a menor cotação de encerramento desde janeiro. O índice foi pressionado principalmente pelas ações de petroleiras e de bancos e pelo mercado externo. No câmbio, o dólar chegou a superar R$ 5,80, mas perdeu força e terminou praticamente estável, perto de…",
+      "imagem": "https://imagens.ebc.com.br/J1s9VLw3udVm8bUyu_s0hnBSBug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1037_1.jpg?itok=0kwDCPe7",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+        "slug": "bolsa-volta-a-cair-e-fecha-no-menor-nivel-desde-janeiro",
+        "categoria": "Economia",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/bolsa-volta-a-cair-e-fecha-no-menor-nivel-desde-janeiro.jpg",
+        "resumo": "No câmbio, o dólar chegou a superar R$ 5,80, mas perdeu força e terminou praticamente estável, perto de R$ 5,77.",
+        "conteudo": "<p>A bolsa de valores fechou esta terça-feira (15) em queda, abaixo dos 163 mil pontos, e renovou a menor cotação de encerramento desde janeiro. O índice foi pressionado principalmente pelas ações de petroleiras e de bancos e pelo mercado externo.</p><h2>Dados e contexto do setor</h2><p>No câmbio, o dólar chegou a superar R$ 5,80, mas perdeu força e terminou praticamente estável, perto de R$ 5,77. O petróleo caiu diante das perspectivas de excesso de oferta global em 2027.</p><p>Principal índice da B3, o Ibovespa recuou 0,66%, aos 162.465,66 pontos. Com o resultado, renovou a mínima de fechamento desde meados de janeiro.</p><p>Durante o pregão, o indicador chegou a 164.703,35 pontos na máxima. O volume financeiro somava R$ 24,6 bilhões antes dos ajustes finais.</p><h2>Como interpretar os resultados</h2><p>As ações de maior peso, especialmente de petroleiras e de bancos, pressionaram o índice. O mercado brasileiro também permaneceu cauteloso, com menor disposição dos investidores para assumir riscos.</p><p>No cenário doméstico, a ata da última reunião do Comitê de Política Monetária (Copom) destacou o enfraquecimento da atividade econômica, mas voltou a apontar a desancoragem das expectativas de inflação como motivo para manter uma postura cautelosa.</p><p>Os principais índices de Wall Street fecharam em baixa, próximos das mínimas da sessão. O Dow Jones (das empresas industriais) perdeu quase 800 pontos e recuou 1,62%. O S&amp;P 500 (das 500 maiores empresas) caiu 1,3%. O Nasdaq (das empresas de tecnologia) teve baixa de 0,87%.</p><p>No Dow Jones, 28 das 30 ações encerraram o pregão em queda. O índice também apagou os ganhos acumulados no ano, em meio às preocupações com a atividade econômica dos Estados Unidos.</p><p>O dólar à vista encerrou o dia praticamente estável, com leve queda de 0,01%, cotado a R$ 5,773. No início da sessão, porém, a moeda norte-americana superou R$ 5,80 e atingiu a máxima de R$ 5,811, com alta de 0,65%, por volta das 11h10.</p><p>A divisa perdeu força ao longo do pregão e zerou os ganhos. No acumulado do ano, registra valorização de 5,17%.</p><p>No exterior, o índice do dólar, que mede o desempenho da moeda diante de uma cesta de seis divisas, caía 0,17%, aos 105,730 pontos, às 17h06.</p><p>A ata do Copom destacou que o ambiente de expectativas de inflação desancoradas exige uma política monetária restritiva por mais tempo. Na semana anterior, o Banco Central havia mantido a Selic em 13,75% ao ano, sem indicar os próximos passos.</p><p>Os contratos futuros do petróleo fecharam em queda, pressionados pelas expectativas de que a oferta global supere a demanda em 2027.</p><p>Referência para as negociações internacionais, o barril do tipo Brent para fevereiro recuou 1,9%, para US$ 83,17.</p><p>O petróleo do tipo WTI para janeiro, referência nos Estados Unidos, caiu 1,86%, a 76,08 o barril.</p><p>A Agência Internacional de Energia (AIE) projeta excedente de oferta no próximo ano. A possibilidade de recomposição dos estoques comerciais e estratégicos, porém, pode absorver parte desse volume adicional.</p>",
+        "fonteNome": "Agência Brasil - Economia",
+        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+        "fontesAdicionais": [
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          },
+          {
+            "nome": "Ministério da Fazenda",
+            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A bolsa de valores fechou esta terça-feira (15) em queda, abaixo dos 163 mil pontos, e renovou a menor cotação de encerramento desde janeiro. O índice foi pressionado principalmente pelas ações de petroleiras e de bancos e pelo mercado externo."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "No câmbio, o dólar chegou a superar R$ 5,80, mas perdeu força e terminou praticamente estável, perto de R$ 5,77. O petróleo caiu diante das perspectivas de excesso de oferta global em 2027."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Principal índice da B3, o Ibovespa recuou 0,66%, aos 162.465,66 pontos. Com o resultado, renovou a mínima de fechamento desde meados de janeiro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Durante o pregão, o indicador chegou a 164.703,35 pontos na máxima. O volume financeiro somava R$ 24,6 bilhões antes dos ajustes finais."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As ações de maior peso, especialmente de petroleiras e de bancos, pressionaram o índice. O mercado brasileiro também permaneceu cauteloso, com menor disposição dos investidores para assumir riscos."
+          }
+        ],
+        "imagemOriginal": "https://imagens.ebc.com.br/J1s9VLw3udVm8bUyu_s0hnBSBug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1037_1.jpg?itok=0kwDCPe7",
+        "imagemX": "https://img.noticiaes.com.br/lapis/bolsa-volta-a-cair-e-fecha-no-menor-nivel-desde-janeiro.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "23b16a91c6abe26a",
+      "titulo": "Brasil fica fora da pré-seleção de Melhor Filme Internacional do Oscar 2027",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/brasil-fica-fora-da-pre-selecao-de-melhor-filme-internacional-do-oscar-2027/",
+      "dataFonte": "2026-12-15T22:55:01.000Z",
+      "resumoFonte": "Após duas edições consecutivas com produções brasileiras entre os indicados, país não consegue avançar com “Feito Pipa”; Adolpho Veloso, porém, mantém o Brasil na disputa em outra categoria",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/02/oscar-2024.png?w=1001&h=600&crop=1",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "Brasil fica fora da pré-seleção de Melhor Filme Internacional do Oscar 2027",
+        "slug": "brasil-fica-fora-da-pre-selecao-de-melhor-filme-internacional-do-oscar-2027",
+        "categoria": "Cultura",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/brasil-fica-fora-da-pre-selecao-de-melhor-filme-internacional-do-oscar-2027.jpg",
+        "resumo": "Após duas edições consecutivas com produções brasileiras entre os indicados, país não consegue avançar com “Feito Pipa”; Adolpho Veloso, porém, mantém o Brasil na disputa em outra categoria",
+        "conteudo": "<p>O cinema brasileiro sofreu um revés na corrida pelo Oscar 2027. A Academia de Artes e Ciências Cinematográficas de Hollywood divulgou nesta terça-feira (15) a lista de pré-selecionados da 99ª edição da premiação, e “Feito Pipa”, escolhido para representar o Brasil na categoria de Melhor Filme Internacional, ficou de fora da seleção.</p><h2>As informações principais do assunto</h2><p>Com isso, o país perde a oportunidade de conquistar uma terceira indicação consecutiva na categoria.</p><p>Dirigido por Allan Deberton, o longa estava entre os 104 filmes elegíveis para disputar uma das 15 vagas da pré-lista.</p><p>A produção, estrelada por Yuri Gomes, Teca Pereira e Lázaro Ramos, acompanha Gugu, um menino de 11 anos que encontra na avó Dilma sua principal referência de afeto e acolhimento.</p><h2>Contexto e informações complementares</h2><p>Quando a saúde da idosa começa a se deteriorar, o garoto precisa enfrentar a possibilidade de se afastar da pessoa que sempre lhe ofereceu segurança.</p><p>A produção teve uma trajetória internacional importante antes mesmo da campanha pelo Oscar.</p><p>O filme estreou no Festival de Berlim, onde conquistou o Urso de Cristal de Melhor Filme e o Grande Prêmio do Júri Internacional da mostra Generation Kplus.</p><p>Também recebeu reconhecimento no Festival de Cinema de Gramado e no Festival de Havana.</p><p>Além da relevância artística, “Feito Pipa” carregava um marco para o audiovisual nacional: foi o primeiro longa-metragem cearense escolhido para representar o Brasil na disputa por uma vaga no Oscar.</p><p>A ausência chama a atenção especialmente pelo momento recente vivido pelo cinema brasileiro em Hollywood.</p><p>Em 2025, “Ainda Estou Aqui”, de Walter Salles, conquistou uma indicação a Melhor Filme Internacional e venceu a categoria, levando o primeiro Oscar da história do Brasil.</p><p>A produção também concorreu a Melhor Filme e rendeu a Fernanda Torres uma indicação a Melhor Atriz.</p><p>Na edição seguinte, “O Agente Secreto”, de Kleber Mendonça Filho, manteve o país em evidência, com indicações em quatro categorias, incluindo Melhor Filme, Melhor Filme Internacional, Melhor Ator, para Wagner Moura, e Melhor Direção de Elenco.</p><p>A expectativa era de que “Feito Pipa” desse continuidade a esse movimento e mantivesse o Brasil entre os destaques da principal premiação do cinema mundial. A eliminação na fase preliminar, no entanto, interrompe a sequência na categoria internacional.</p><p>Apesar da ausência de “Feito Pipa”, o Brasil não desapareceu completamente da corrida pelo Oscar 2027.</p><p>O diretor de fotografia Adolpho Veloso entrou na pré-lista de Melhor Fotografia pelo trabalho em “Rainha ao Mar”, drama estrelado por Juliette Binoche.</p><p>Ele já havia concorrido à estatueta na edição anterior por “Sonhos de Trem”.</p><p>O estúdio brasileiro Zombie Studio também aparece na disputa, com o curta-metragem de animação “18 Months”.</p><p>A lista divulgada pela Academia contempla 12 categorias, e a presença de profissionais brasileiros mostra que o país continua participando de diferentes etapas da produção cinematográfica internacional, mesmo sem avançar na principal aposta nacional de Melhor Filme Internacional.</p><p>Os indicados oficiais ao Oscar 2027 serão anunciados em 21 de janeiro. Já a cerimônia da 99ª edição está marcada para 14 de março de 2027.</p><p>Após duas edições consecutivas com produções brasileiras entre os indicados, país não consegue avançar com “Feito Pipa”; Adolpho Veloso, porém, mantém o Brasil na disputa em outra categoria</p><p>Vendas do ‘The Town Card’ começam nesta terça às 12h; veja valores e como comprar</p><p>Novo trailer de ‘Nárnia: O Sobrinho do Mago’ revela voz de Aslan; saiba quem interpreta o leão</p><p>Meryl Streep dá voz ao personagem mais emblemático da saga na nova prévia da adaptação dirigida por Greta Gerwig, que também apresenta imagens inéditas da criação de Nárnia</p><p>7 curiosidades sobre ‘The Chosen’: série fenômeno mundial</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/brasil-fica-fora-da-pre-selecao-de-melhor-filme-internacional-do-oscar-2027/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O cinema brasileiro sofreu um revés na corrida pelo Oscar 2027. A Academia de Artes e Ciências Cinematográficas de Hollywood divulgou nesta terça-feira (15) a lista de pré-selecionados da 99ª edição da premiação, e “Feito Pipa”, escolhido para representar o Brasil na categoria de Melhor Filme Internacional, ficou de fora da seleção."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Dirigido por Allan Deberton, o longa estava entre os 104 filmes elegíveis para disputar uma das 15 vagas da pré-lista. A produção, estrelada por Yuri Gomes, Teca Pereira e Lázaro Ramos, acompanha Gugu, um menino de 11 anos que encontra na avó Dilma sua principal referência de afeto e acolhimento."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A produção teve uma trajetória internacional importante antes mesmo da campanha pelo Oscar. O filme estreou no Festival de Berlim, onde conquistou o Urso de Cristal de Melhor Filme e o Grande Prêmio do Júri Internacional da mostra Generation Kplus. Também recebeu reconhecimento no Festival de Cinema de Gramado e no Festival de Havana."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Além da relevância artística, “Feito Pipa” carregava um marco para o audiovisual nacional: foi o primeiro longa-metragem cearense escolhido para representar o Brasil na disputa por uma vaga no Oscar."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A ausência chama a atenção especialmente pelo momento recente vivido pelo cinema brasileiro em Hollywood. Em 2025, “Ainda Estou Aqui”, de Walter Salles, conquistou uma indicação a Melhor Filme Internacional e venceu a categoria, levando o primeiro Oscar da história do Brasil."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/02/oscar-2024.png?w=1001&h=600&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/brasil-fica-fora-da-pre-selecao-de-melhor-filme-internacional-do-oscar-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "302b02c9aa51ef83",
+      "titulo": "PGR vê provas suficientes para acusar Moro de calúnia contra Gilmar",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/grande-angular/pgr-ve-provas-suficientes-para-acusar-moro-de-calunia-contra-gilmar",
+      "dataFonte": "2026-12-15T23:17:14.000Z",
+      "resumoFonte": "Gonet afirma que o vídeo de Moro contra Gilmar não tem edição e rejeita perícia e investigação sobre sua divulgação",
+      "imagem": "https://i.metroimg.com/nBJsgy4ZNAvzT_IqlMM9uQ8D6dvAQTiqoxAp66I4Nz4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2023/11/28164531/Gilmar-Mendes-e-Sergio-Moro-e1797376611406.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z"
+    },
+    {
+      "id": "2f4dcf80bc50ea19",
+      "titulo": "Reunião do PT tem revés a Quaquá e críticas a possíveis nomeações de Lula",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
+      "dataFonte": "2026-12-15T23:05:00.000Z",
+      "resumoFonte": "A reunião da executiva nacional do PT realizada nesta terça-feira (15) decidiu, com 17 votos favoráveis, 4 contrários e 2 abstenções, abrir um processo na comissão de ética da legenda contra o vice-presidente da sigla e prefeito de Maricá (RJ), Washington Quaquá. Leia mais (12/15/2026 - 20h05)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2025/07/06/1751824801686ab9a170650_1751824801_3x2_xl.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "Reunião do PT tem revés a Quaquá e críticas a possíveis nomeações de Lula",
+        "slug": "reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.jpg",
+        "resumo": "Indicações de Rafael Fonteles para o MEC e de Rui Costa para Minas e Energia geram resistência",
+        "conteudo": "<p>A reunião da executiva nacional do PT realizada nesta terça-feira (15) decidiu, com 17 votos favoráveis, 4 contrários e 2 abstenções, abrir um processo na comissão de ética da legenda contra o vice-presidente da sigla e prefeito de Maricá (RJ), Washington Quaquá.</p><h2>O contexto da decisão judicial</h2><p>O encontro da cúpula do partido também foi marcado por críticas às eventuais nomeações pelo presidente Lula (PT) do governador do Piauí, Rafael Fonteles , e do senador eleito Rui Costa (PT-BA) para o primeiro escalão da Esplanada dos Ministérios.</p><p>A avaliação é de que não seria correto o chefe do Executivo piauiense deixar de assumir o cargo para o qual foi eleito em outubro deste ano para chefiar o Ministério da Educação —possibilidade que tem crescido nos bastidores— ou outra posição ministerial.</p><p>Em relação a Rui Costa, uma corrente da legenda entende que senadores que não têm suplentes do PT deveriam permanecer no Legislativo.</p><h2>Detalhes e consequências do caso</h2><p>No caso do ex-governador da Bahia, há uma articulação em curso para que ele assuma o Ministério de Minas e Energia —caso isso se concretize, o substituto no Congresso seria Ronaldo Carletto (Avante).</p><p>O ex-deputado Henrique Fontana e a deputada eleita Gleide Andrade (PT-MG), por sua vez, fizeram um discurso alinhado no sentido de demonstrar preocupação com a possível ausência de Fernando Haddad (PT) no governo e defenderam que o presidente retome o diálogo com o ex-ministro da Fazenda e ex-prefeito de São Paulo.</p><p>Favorito para assumir a Casa Civil no quarto mandato de Lula, o senador Camilo Santana foi alvo de duras críticas dos dirigentes do PT por ter apresentado uma emenda à PEC (proposta de emenda à Constituição) do ajuste que propunha alterar o fim da escala 6x1 e determinar que o descanso semanal extra não seria mais remunerado.</p><p>A avaliação é que a condução de Camilo Santana no debate foi desastrosa. No último fim de semana, Lula fez críticas públicas à atuação do senador. &quot;Eu liguei pra ele: ‘Você sabe o que você fez?</p><p>Então, retire isso logo, meu caro, porque você vai ser massacrado’. Ele retirou&quot;, afirmou.</p><p>Em relação a Quaquá, foram contrários à abertura de processo os deputados Gleidi Andrade e Jilmar Tatto, a petista do Amazonas Anne Moura e Claudinha Lima, indicada à direção do partido pelo senador Beto Faro.</p><p>As abstenções foram do senador Humberto Costa (PT-PE) e do deputado Rubens Jr (PT-MA).</p><p>Quaquá afirmou à Folha que não participou da reunião e disse que &quot;não tem cabimento abrir comissão de ética por opinião&quot;. &quot;O PT não é um partido autoritário. Estão fazendo luta interna.</p><p>Como eu estou em clima de Natal, só vou abrir guerra, se necessário, no ano que vem. Acho até que tem gente no PT que precisa ser escrutinado por comissões de ética, mas não é meu caso&quot;, disse.</p><p>O prefeito foi alvo de diversas representações internas no PT nos últimos anos, três delas foram aprovadas nesta terça (15).</p><p>Uma delas foi pela publicação de foto ao lado do ex-ministro da saúde Eduardo Pazuello, em 2023, outra por declarações em defesa dos irmãos Domingos e Chiquinho Brazão, acusados de mandar matar Marielle Franco, e também por elogios à operação policial do Rio de Janeiro que acabou com mais de 120 mortes.</p><p>Em janeiro deste ano, a Executiva Nacional havia decidido criar uma comissão de dirigentes para tentar resolver o impasse politicamente, em vez de deliberar diretamente sobre a admissibilidade dos pedidos.</p><p>A reunião da executiva nacional do PT realizada nesta terça-feira (15) decidiu, com 17 votos favoráveis, 4 contrários e 2 abstenções, abrir um processo na comissão de ética da legenda contra o vice-presidente da sigla e prefeito de Maricá (RJ), Washington Quaquá.</p><p>O encontro da cúpula do partido também foi marcado por críticas às eventuais nomeações pelo presidente Lula (PT) do governador do Piauí, Rafael Fonteles , e do senador eleito Rui Costa (PT-BA) para o primeiro escalão da Esplanada dos Ministérios.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A reunião da executiva nacional do PT realizada nesta terça-feira (15) decidiu, com 17 votos favoráveis, 4 contrários e 2 abstenções, abrir um processo na comissão de ética da legenda contra o vice-presidente da sigla e prefeito de Maricá (RJ), Washington Quaquá."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O encontro da cúpula do partido também foi marcado por críticas às eventuais nomeações pelo presidente Lula (PT) do governador do Piauí, Rafael Fonteles , e do senador eleito Rui Costa (PT-BA) para o primeiro escalão da Esplanada dos Ministérios."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A avaliação é de que não seria correto o chefe do Executivo piauiense deixar de assumir o cargo para o qual foi eleito em outubro deste ano para chefiar o Ministério da Educação —possibilidade que tem crescido nos bastidores— ou outra posição ministerial."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em relação a Rui Costa, uma corrente da legenda entende que senadores que não têm suplentes do PT deveriam permanecer no Legislativo. No caso do ex-governador da Bahia, há uma articulação em curso para que ele assuma o Ministério de Minas e Energia —caso isso se concretize, o substituto no Congresso seria Ronaldo Carletto (Avante)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O ex-deputado Henrique Fontana e a deputada eleita Gleide Andrade (PT-MG), por sua vez, fizeram um discurso alinhado no sentido de demonstrar preocupação com a possível ausência de Fernando Haddad (PT) no governo e defenderam que o presidente retome o diálogo com o ex-ministro da Fazenda e ex-prefeito de São Paulo."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2025/07/06/1751824801686ab9a170650_1751824801_3x2_xl.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "83a23a25e73ce6c7",
+      "titulo": "STF se divide sobre pedido de Paes que pode levar eleição no Rio ao segundo turno",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/stf-se-divide-sobre-pedido-de-paes-que-pode-levar-eleicao-no-rio-ao-segundo-turno/",
+      "dataFonte": "2026-12-15T22:46:18.000Z",
+      "resumoFonte": "Cármen Lúcia e Flávio Dino divergiram sobre ação do PSD",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/12/MINISTRA-CARMEN-LUCIA-JULGAMENTO-54919113261-.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "STF se divide sobre pedido de Paes que pode levar eleição no Rio ao segundo turno",
+        "slug": "stf-se-divide-sobre-pedido-de-paes-que-pode-levar-eleicao-no-rio-ao-segundo-turno",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/stf-se-divide-sobre-pedido-de-paes-que-pode-levar-eleicao-no-rio-ao-segundo-turno.jpg",
+        "resumo": "A ministra Cármen Lúcia e o ministro Flávio Dino apresentaram nesta terça-feira, 15, seus votos sobre o pedido do PSD que contesta o resultado da eleição no Rio de Janeiro. Os magistrados divergiram: Lúcia defendeu a extinção do processo movido pela coligação de Eduardo Paes (PSD), enquanto Dino considerou que o caso deve ser analisado pela Corte. Com isso, o placar está em quatro votos pelo encerramento da ação e do",
+        "conteudo": "<p>A ministra Cármen Lúcia e o ministro Flávio Dino apresentaram nesta terça-feira, 15, seus votos sobre o pedido do PSD que contesta o resultado da eleição no Rio de Janeiro.</p><h2>O contexto da decisão judicial</h2><p>Os magistrados divergiram: Lúcia defendeu a extinção do processo movido pela coligação de Eduardo Paes (PSD), enquanto Dino considerou que o caso deve ser analisado pela Corte.</p><p>Com isso, o placar está em quatro votos pelo encerramento da ação e dois pela continuidade do julgamento. Ainda faltam os votos de Luiz Fux , Nunes Marques , André Mendonça e do presidente do tribunal, Edson Fachin .</p><p>Os ministros têm até o fim do dia para registrar suas posições no plenário virtual, a menos que haja pedido de vista ou destaque, o que pode suspender a votação.</p><h2>Detalhes e consequências do caso</h2><p>Para que uma das posições prevaleça, são necessários seis votos. A extinção do processo depende, portanto, de mais dois votos entre os quatro restantes.</p><p>Já a decisão de levar o caso adiante exigiria o apoio de todos os ministros que ainda não se manifestaram. Além de Cármen Lúcia, votaram pelo encerramento da ação Cristiano Zanin, Alexandre de Moraes e Dias Toffoli.</p><p>No grupo contrário, que defende a análise do pedido, estão Flávio Dino e Gilmar Mendes.</p><p>Caso o julgamento termine empatado em cinco a cinco, há duas possibilidades: o desempate pelo presidente do tribunal, Edson Fachin, ou a suspensão temporária da decisão.</p><p>A apuração dos votos no Rio de Janeiro terminou inicialmente sem que nenhum candidato alcançasse a maioria necessária para vencer no primeiro turno.</p><p>Naquele momento, Douglas Ruas (PL) aparecia na liderança, com 49,27% dos votos, seguido por Eduardo Paes (PSD), com 42,75%, e Anthony Garotinho (Republicanos), com 3,17%.</p><p>Embora seu nome estivesse nas urnas, Garotinho não poderia assumir o cargo, pois sua candidatura havia sido indeferida pelo Tribunal Regional Eleitoral do Rio de Janeiro (TRE-RJ) 24 dias antes da votação.</p><p>Três dias depois da apuração, o Tribunal Superior Eleitoral ( TSE ) decidiu que os votos recebidos por Garotinho não deveriam ser considerados no resultado oficial.</p><p>Com a exclusão dos 274.411 votos do candidato do Republicanos, o percentual de Ruas subiu de 49,27% para 50,88%, garantindo-lhe a vitória em primeiro turno.</p><p>A coligação de Eduardo Paes, no entanto, contesta esse critério e defende que os votos de Garotinho deveriam ter sido incluídos na base de cálculo, o que levaria à realização de um segundo turno.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/stf-se-divide-sobre-pedido-de-paes-que-pode-levar-eleicao-no-rio-ao-segundo-turno/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A ministra Cármen Lúcia e o ministro Flávio Dino apresentaram nesta terça-feira, 15, seus votos sobre o pedido do PSD que contesta o resultado da eleição no Rio de Janeiro. Os magistrados divergiram: Lúcia defendeu a extinção do processo movido pela coligação de Eduardo Paes (PSD), enquanto Dino considerou que o caso deve ser analisado pela Corte."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Para que uma das posições prevaleça, são necessários seis votos. A extinção do processo depende, portanto, de mais dois votos entre os quatro restantes. Já a decisão de levar o caso adiante exigiria o apoio de todos os ministros que ainda não se manifestaram."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A apuração dos votos no Rio de Janeiro terminou inicialmente sem que nenhum candidato alcançasse a maioria necessária para vencer no primeiro turno. Naquele momento, Douglas Ruas (PL) aparecia na liderança, com 49,27% dos votos, seguido por Eduardo Paes (PSD), com 42,75%, e Anthony Garotinho (Republicanos), com 3,17%."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Três dias depois da apuração, o Tribunal Superior Eleitoral ( TSE ) decidiu que os votos recebidos por Garotinho não deveriam ser considerados no resultado oficial. Com a exclusão dos 274.411 votos do candidato do Republicanos, o percentual de Ruas subiu de 49,27% para 50,88%, garantindo-lhe a vitória em primeiro turno."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Três dias depois da apuração, o Tribunal Superior Eleitoral ( TSE ) decidiu que os votos recebidos por Garotinho não deveriam ser considerados no resultado oficial. Com a exclusão dos 274.411 votos do candidato do Republicanos, o percentual de Ruas subiu de 49,27% para 50,88%, garantindo-lhe a vitória em primeiro turno."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2025/12/MINISTRA-CARMEN-LUCIA-JULGAMENTO-54919113261-.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/stf-se-divide-sobre-pedido-de-paes-que-pode-levar-eleicao-no-rio-ao-segundo-turno.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "3296602f99849716",
+      "titulo": "Início da reforma tributária pode ficar para abril de 2027",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
+      "dataFonte": "2026-12-15T22:38:46.000Z",
+      "resumoFonte": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/poder-entrevista-Heleno-Torres-15-dez-2026-03-1200x675.jpg",
+      "descobertaEm": "2026-12-15T23:18:29.553Z",
+      "reportagem": {
+        "titulo": "Início da reforma tributária pode ficar para abril de 2027",
+        "slug": "inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027.jpg",
+        "resumo": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS.",
+        "conteudo": "<p>Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS</p><h2>O contexto da decisão judicial</h2><p>O advogado tributarista Heleno Torres afirmou que são grandes as chances de o início da vigência da reforma tributária ficar para abril de 2027.</p><p>Torres defende a aprovação de uma PEC (proposta de emenda à Constituição) a partir de 2ª feira (21.dez.2026) para transferir o início da CBS (Contribuição sobre Bens e Serviços) de janeiro para abril.</p><p>O tributo substituirá o PIS (Programa de Integração Social) e a Cofins (Contribuição para o Financiamento da Seguridade Social).</p><h2>Detalhes e consequências do caso</h2><p>Há PECs em tramitação no Congresso sobre o tema que poderiam ter a tramitação acelerada. O prazo é exíguo. Mas Torres citou o fato de que Congresso aprovou a PEC do ajuste fiscal na 5ª feira (10.dez) com tramitação de apenas 4 dias.</p><p>Uma alternativa seria decisão do STF (Supremo Tribunal Federal). Há ADIs (ações diretas de inconstitucionalidade) sobre o tema na Corte apresentadas por confederações que representam setores empresariais. “ O ideal é que seja uma PEC, em homenagem ao Congresso ”, disse Torres.</p><p>Saíram em dezembro de 2026 aproximadamente 80 atos normativos sobre a reforma. Heleno avalia que as empresas não conseguirão operacionalizar as mudanças nas duas semanas restantes até o final do ano. “ Não é crível ”, disse.</p><p>O início da vigência da CBS em abril usaria o princípio da anterioridade na Constituição. O prazo de 90 dias poderia ser aplicado nesse caso entre início da vigência da lei e a cobrança do imposto. “ Não é adiamento ”, disse o tributarista.</p><p>O advogado disse que a reforma tributária tende a levar inicialmente a alta de preços. Estima que depois de 3 meses de vigência os preços deverão cair por acomodação do novo sistema e aumento da concorrência.</p><p>Ele avalia, porém, que o ideal seria o aumento da tolerância de inflação para 2027 para até 6%. O novo limite, disse, poderia ser estabelecido na LDO (Lei de Diretrizes Orçamentárias) a ser aprovada pelo Congresso.</p><p>A meta de inflação atualmente é 3%, com tolerância de até 4,5%. O IPCA (Índice de Preços ao Consumidor Amplo) acumulado em 12 meses em novembro de 2026 ficou em 4,82%.</p><p>Torres, professor da Faculdade de Direito da USP (Universidade de São Paulo), é um dos advogados mais influentes de Brasília.</p><p>Na 5ª feira (10.dez) houve uma festa na casa dele para 400 pessoas depois da diplomação do presidente Luiz Inácio Lula da Silva (PT) no Tribunal Superior Eleitoral. Lula compareceu.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O advogado tributarista Heleno Torres afirmou que são grandes as chances de o início da vigência da reforma tributária ficar para abril de 2027."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Torres defende a aprovação de uma PEC (proposta de emenda à Constituição) a partir de 2ª feira (21.dez.2026) para transferir o início da CBS (Contribuição sobre Bens e Serviços) de janeiro para abril. O tributo substituirá o PIS (Programa de Integração Social) e a Cofins (Contribuição para o Financiamento da Seguridade Social)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Há PECs em tramitação no Congresso sobre o tema que poderiam ter a tramitação acelerada. O prazo é exíguo. Mas Torres citou o fato de que Congresso aprovou a PEC do ajuste fiscal na 5ª feira (10.dez) com tramitação de apenas 4 dias."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Uma alternativa seria decisão do STF (Supremo Tribunal Federal). Há ADIs (ações diretas de inconstitucionalidade) sobre o tema na Corte apresentadas por confederações que representam setores empresariais. “ O ideal é que seja uma PEC, em homenagem ao Congresso ”, disse Torres."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/poder-entrevista-Heleno-Torres-15-dez-2026-03-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "dd737bc148f92212",
+      "titulo": "Setor de IA critica marco legal e vê vantagem para big techs",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-tech/setor-de-ia-critica-marco-legal-e-ve-vantagem-para-big-techs/",
+      "dataFonte": "2026-12-15T21:56:43.000Z",
+      "resumoFonte": "Associação afirma que regras para treinamento de modelos e sanções podem favorecer plataformas estrangeiras; o relator da proposta na Câmara, Aguinaldo Ribeiro, articula para levar o texto à votação",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/inteligencia-artificial-gemini-1200x675.jpg",
+      "descobertaEm": "2026-12-15T22:18:58.442Z",
+      "reportagem": {
+        "titulo": "Setor de IA critica marco legal e vê vantagem para big techs",
+        "slug": "setor-de-ia-critica-marco-legal-e-ve-vantagem-para-big-techs",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/setor-de-ia-critica-marco-legal-e-ve-vantagem-para-big-techs.jpg",
+        "resumo": "Associação afirma que regras para treinamento de modelos e sanções podem favorecer grandes plataformas estrangeiras.",
+        "conteudo": "<p>Associação afirma que regras para treinamento de modelos e sanções podem favorecer plataformas estrangeiras; o relator da proposta na Câmara, Aguinaldo Ribeiro, articula para levar o texto à votação</p><h2>O contexto da decisão judicial</h2><p>A tentativa do deputado Aguinaldo Ribeiro (PP-PB) de destravar a votação do marco legal da inteligência artificial na Câmara, com o objetivo de assumir o MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços), enfrenta resistência de entidades do setor.</p><p>A Abria (Associação Brasileira de Inteligência Artificial) afirma que o projeto, da forma como está, pode prejudicar o desenvolvimento de startups nacionais e concentrar o mercado nas grandes plataformas estrangeiras.</p><p>Em nota técnica divulgada nesta 3ª feira (15.dez), a entidade critica principalmente as regras sobre direitos autorais, treinamento de modelos de inteligência artificial e sanções.</p><h2>Detalhes e consequências do caso</h2><p>Para a associação, as exigências estipuladas no PL 2.338 de 2023 podem elevar os custos de desenvolvimento de tecnologia no Brasil e reduzir a capacidade de competição das empresas nacionais.</p><p>O alerta é feito frente à movimentação de Aguinaldo, relator da proposta na Câmara, para colocar o texto em votação.</p><p>Como mostrou o Poder360 , o deputado tenta destravar a discussão em uma pauta de interesse do governo de Luiz Inácio Lula da Silva (PT), em um momento em que seu nome é cotado para assumir o MDIC.</p><p>Segundo a Abria, o Brasil tem 475 startups de inteligência artificial mapeadas. Essas empresas captaram US$ 449 milhões em 2026, volume superior ao registrado em todo o ano anterior, de acordo com levantamento da Headline em parceria com a AWS.</p><p>A entidade afirma que o projeto estabelece regras mais rígidas que as adotadas pela União Europeia e critica a possibilidade de aprovação sem uma discussão adequada com a sociedade civil.</p><p>Para a associação, a proposta também corre o risco de ficar defasada diante da velocidade de evolução da tecnologia.</p><p>“ O texto já nasce velho e defasado. Basta ver o quanto a IA evoluiu nos últimos meses para imaginar o atraso de uma lei escrita há mais de um ano “, afirma Rodrigo Scotti, presidente da Abria.</p><p>Um dos principais pontos de preocupação é o capítulo sobre direitos autorais. O projeto restringe a mineração de dados para treinamento de modelos a usos não comerciais e estabelece regras de remuneração aos titulares dos conteúdos utilizados.</p><p>Na avaliação da associação, as medidas podem encarecer o treinamento de modelos em português e com conteúdos brasileiros.</p><p>Grandes plataformas internacionais teriam maior capacidade de negociar licenças e absorver os custos, enquanto startups e universidades enfrentariam mais dificuldades para desenvolver tecnologia própria.</p><p>A Abria também questiona o regime de sanções e as obrigações de documentação e governança. O projeto estipula multas de até 2% do faturamento, limitadas a R$ 50 milhões por infração, além de exigências que, segundo a entidade, podem atingir até modelos abertos e gratuitos.</p><p>Para a associação, o resultado pode ser o aumento da dependência brasileira de ferramentas desenvolvidas no exterior, em vez da formação de uma indústria nacional de inteligência artificial. “ Seremos um pária nesse mercado em relação ao resto do mundo “, afirma Scotti.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-tech/setor-de-ia-critica-marco-legal-e-ve-vantagem-para-big-techs/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Associação afirma que regras para treinamento de modelos e sanções podem favorecer plataformas estrangeiras; o relator da proposta na Câmara, Aguinaldo Ribeiro, articula para levar o texto à votação"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A tentativa do deputado Aguinaldo Ribeiro (PP-PB) de destravar a votação do marco legal da inteligência artificial na Câmara, com o objetivo de assumir o MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços), enfrenta resistência de entidades do setor."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Em nota técnica divulgada nesta 3ª feira (15.dez), a entidade critica principalmente as regras sobre direitos autorais, treinamento de modelos de inteligência artificial e sanções."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O alerta é feito frente à movimentação de Aguinaldo, relator da proposta na Câmara, para colocar o texto em votação. Como mostrou o Poder360 , o deputado tenta destravar a discussão em uma pauta de interesse do governo de Luiz Inácio Lula da Silva (PT), em um momento em que seu nome é cotado para assumir o MDIC."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Segundo a Abria, o Brasil tem 475 startups de inteligência artificial mapeadas. Essas empresas captaram US$ 449 milhões em 2026, volume superior ao registrado em todo o ano anterior, de acordo com levantamento da Headline em parceria com a AWS."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/inteligencia-artificial-gemini-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/setor-de-ia-critica-marco-legal-e-ve-vantagem-para-big-techs.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1c1230fcbb9be18d",
+      "titulo": "Senado deve votar isenções de R$ 124 milhões para a Copa do Mundo Feminina",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/senado-deve-votar-isencoes-de-r-124-milhoes-para-a-copa-do-mundo-feminina/",
+      "dataFonte": "2026-12-15T21:26:55.000Z",
+      "resumoFonte": "O Senado incluiu na pauta desta terça-feira, 15, o projeto do governo Lula que concede isenções tributárias à Fifa e a outras entidades envolvidas na Copa do Mundo Feminina de 2027, que vai ser disputada no Brasil. A estimativa é que a União deixe de arrecadar R$ 124 milhões em três anos. A Câmara aprovou o texto na semana passada. O PL 5.742/2026…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2026-12-15T22:18:58.442Z"
     },
     {
       "id": "d00477004ad513b2",
@@ -486,66 +1095,6 @@
       }
     },
     {
-      "id": "1e482a17f085eb2c",
-      "titulo": "Ibovespa tem 4ª queda seguida e fecha abaixo dos 163 mil com Petrobras e bancos",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/ibovespa-tem-4a-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos/",
-      "dataFonte": "2026-12-15T21:42:58.000Z",
-      "resumoFonte": "ações índices queda baixa mercados bolsa \" data-image-caption=\" Ações e Bolsa em queda (Shutterstock) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2019/10/shutterstock_82482805-1.png?fit=1280%2C853&quality=70&strip=all\" />Investidores ficam à espera de desdobramentos políticos e econômicos que justifiquem novas movimentações…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-      "descobertaEm": "2026-12-15T22:18:58.442Z",
-      "reportagem": {
-        "titulo": "Ibovespa tem 4ª queda seguida e fecha abaixo dos 163 mil com Petrobras e bancos",
-        "slug": "ibovespa-tem-4-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos",
-        "categoria": "Economia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/ibovespa-tem-4-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos.jpg",
-        "resumo": "Investidores ficam à espera de desdobramentos políticos e econômicos que justifiquem novas movimentações nas carteiras",
-        "conteudo": "<p>⁠O Ibovespa fechou abaixo ‌de 163 mil pontos nesta terça-feira, pressionado ‌principalmente pela queda das blue chips Petrobras e Itaú Unibanco, com investidores ainda ⁠cautelosos ‌em relação ⁠à bolsa brasileira, com menor disposição para assumir riscos.</p><h2>Dados e contexto do setor</h2><p>Em um dia de poucos catalisadores no Brasil e no exterior, o Ibovespa registrou a quarta queda consecutiva, com os investidores à espera de desdobramentos políticos e econômicos que justifiquem novas movimentações nas carteiras.</p><p>O volume financeiro continua chamando a atenção: em queda desde novembro, faz com que qualquer ajuste de grandes alocadores provoque distorções no preço das ações.</p><p>A ata da última reunião de política ​monetária do Banco Central destacou o enfraquecimento ​da economia, mas repetiu que a desancoragem das expectativas recomenda cautela.</p><h2>Impactos e informações adicionais</h2><p>Nos minutos finais da sessão, o Ibovespa acelerou as perdas e terminou na mínima de 162.465,66 pontos (-0,66%), renovando ⁠mínima de ​fechamento desde janeiro, depois de tocar a máxima no dia de 164.703,35 pontos.</p><p>O giro financeiro foi de R$ 17 bilhões, contra uma média de R$ 30 bilhões. A principal pressão sobre o índice veio da Petrobras ( PETR3 ; PETR4 ), que caiu mais de 1%, em linha com o petróleo (-1,9%), além dos bancos, com destaque para o Itaú ( ITUB4 ; -1,9%).</p><p>A proximidade das festas de fim de ano e a redução da atividade dos investidores institucionais devem contribuir para manter o giro financeiro deprimido nas próximas sessões.</p><p>O gestor da RTI Vertex, Rodrigo Tamer, já descarta a possibilidade de um rali de encerramento de ano.</p><p>“A partir da semana que vem, o mercado começa a tirar o pé, os clientes se afastam e os institucionais deixam de abrir posições novas.”</p><p>Índices nos EUA fecham em baixa, após inflação e Nvidia</p><p>Além da frustração com o pacote fiscal aprovado pelo Congresso, o ambiente de juros elevados no Brasil e as perspectivas de novas altas das taxas nos Estados Unidos reduzem a atratividade da renda variável neste momento.</p><p>No caso das bolsas americanas, há ainda o risco de uma correção mais intensa das ações de tecnologia, diante das dúvidas sobre os retornos dos elevados investimentos em inteligência artificial, observa o sócio e economista-chefe da Bravonte Capital, Eduardo Velho.</p><p>“Essa dinâmica dos cenários tem condicionado o deslocamento de recursos para aplicações em renda fixa e ativos dolarizados em detrimento da bolsa”, afirma Velho.</p><p>Ele mantém a perspectiva de flexibilização da política monetária em 2027, mas condiciona o movimento à adoção e à intensidade das medidas estruturais de ajuste fiscal pela nova equipe econômica.</p><p>Por ora, a perspectiva de prolongamento da Selic em 13,75% ao ano, combinada aos sinais de enfraquecimento da atividade econômica, compromete o desempenho das ações de setores cíclicos.</p><p>A ata do Comitê de Política Monetária (Copom), divulgada nesta terça-feira, teve pouca repercussão nos negócios por confirmar uma percepção já incorporada aos preços dos ativos.</p><p>“Considerei a ata dura, mas sem surpresa. Na prática, o crédito continua caro e a renda fixa segue atraente, o que tira parte do interesse pela Bolsa”, diz o estrategista de investimentos e sócio-fundador da Boa Brasil Capital, Marcos Bassani, que também aponta o crescimento da economia chinesa abaixo do esperado como um fator de pressão sobre as ações ligadas ao minério de ferro.</p><p>Bassani trabalha com uma faixa de oscilação entre 160 mil e 167 mil pontos para o Ibovespa. “Para melhorar de verdade, o estrangeiro precisa voltar e o governo precisa mostrar mais compromisso com as contas públicas”, diz.</p><p>O Citi reiterou visão neutra para as ações brasileiras, citando um cenário macroeconômico desafiador, em relatório enviado a clientes na noite de segunda-feira, enquanto pesquisa de Gestores de Fundos da América Latina do Bank of America (BofA) publicada nesta terça-feira mostrou que investidores estão mais pessimistas em relação à economia e aos lucros das empresas no país.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/ibovespa-tem-4a-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "⁠O Ibovespa fechou abaixo ‌de 163 mil pontos nesta terça-feira, pressionado ‌principalmente pela queda das blue chips Petrobras e Itaú Unibanco, com investidores ainda ⁠cautelosos ‌em relação ⁠à bolsa brasileira, com menor disposição para assumir riscos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em um dia de poucos catalisadores no Brasil e no exterior, o Ibovespa registrou a quarta queda consecutiva, com os investidores à espera de desdobramentos políticos e econômicos que justifiquem novas movimentações nas carteiras."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A ata da última reunião de política ​monetária do Banco Central destacou o enfraquecimento ​da economia, mas repetiu que a desancoragem das expectativas recomenda cautela."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Nos minutos finais da sessão, o Ibovespa acelerou as perdas e terminou na mínima de 162.465,66 pontos (-0,66%), renovando ⁠mínima de ​fechamento desde janeiro, depois de tocar a máxima no dia de 164.703,35 pontos. O giro financeiro foi de R$ 17 bilhões, contra uma média de R$ 30 bilhões."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A proximidade das festas de fim de ano e a redução da atividade dos investidores institucionais devem contribuir para manter o giro financeiro deprimido nas próximas sessões. O gestor da RTI Vertex, Rodrigo Tamer, já descarta a possibilidade de um rali de encerramento de ano."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/ibovespa-tem-4-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "836fff9e299d35f7",
       "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
       "categoria": "Economia",
@@ -563,7 +1112,7 @@
         "data": "2026-12-15",
         "imagem": "https://img.noticiaes.com.br/lapis/a-um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2.jpg",
         "resumo": "Dados do Ministério do Trabalho e Emprego (MTE) mostram que, dos 36.878 instrumentos coletivos registrados, 19.634 (53,24%) já estão em conformidade com a Emenda Constitucional 141/2026, que instituiu a escala 5x2.",
-        "conteudo": "<p>Mais da metade dos acordos e convenções coletivas de trabalho em vigor no país já está adaptada às novas regras da jornada 5x2, que começam a valer nesta quarta-feira (16).</p><h2>Dados e contexto do setor</h2><p>Segundo dados do Ministério do Trabalho e Emprego (MTE) a que a Agência Brasil teve acesso, dos 36.878 instrumentos coletivos registrados, 19.634 (53,24%) estão em conformidade com a Emenda Constitucional 141/2026.</p><p>Os outros 17.244 instrumentos (46,76%) ainda não estão adequados às novas regras. O levantamento considera tanto os acordos que já previam jornadas menores quanto aqueles negociados para atender à mudança.</p><p>De 1º de novembro a 14 de dezembro, foram registrados 5.349 novos instrumentos coletivos. Desses, 903 tratam especificamente da adequação à emenda.</p><h2>Impactos e informações adicionais</h2><p>O MTE identificou uma aceleração nas negociações nas últimas semanas. A participação dos acordos relacionados à mudança no total de registros semanais evoluiu da seguinte forma:</p><p>A nova regra extingue a escala 6x1 e estabelece o modelo 5x2 , com cinco dias de trabalho e dois de descanso semanal remunerado, preferencialmente aos domingos.</p><p>A implementação será gradual, sem redução salarial. As principais mudanças são:</p><p>As empresas que cumprirem os limites estabelecidos pela emenda não precisam formalizar acordos ou convenções coletivas para adotar a escala 5x2.</p><p>A exigência de negociação ocorre quando o empregador pretende implementar jornadas ou escalas diferentes das previstas na nova legislação, inclusive em categorias com regimes específicos de trabalho.</p><p>As regras também contemplam atividades que funcionam aos domingos e feriados, além de jornadas especiais, como a escala 12x36, observadas as disposições legais e as negociações coletivas aplicáveis.</p><p>Com a entrada em vigor da emenda, nesta quarta-feira (16), as cláusulas de acordos coletivos que estabelecem a escala 6x1 deixam de ter validade quando incompatíveis com as novas regras.</p><p>Justiça Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs ter, 15/12/2026 - 19:33</p><p>Saúde Brasil chega a quase 3 mil casos de mpox em 2026 ter, 15/12/2026 - 19:29</p><p>Economia Bolsa volta a cair e fecha no menor nível desde janeiro ter, 15/12/2026 - 19:28</p><p>Justiça Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF ter, 15/12/2026 - 19:19</p><p>Esportes Inter contrata técnico Jair Ventura para campanha na Série B de 2027 ter, 15/12/2026 - 19:12</p><p>Economia Tempo médio de espera do INSS cai para 21 dias em dezembro ter, 15/12/2026 - 18:50</p>",
+        "conteudo": "<p>Mais da metade dos acordos e convenções coletivas de trabalho em vigor no país já está adaptada às novas regras da jornada 5x2, que começam a valer nesta quarta-feira (16).</p><h2>Dados e contexto do setor</h2><p>Segundo dados do Ministério do Trabalho e Emprego (MTE) a que a Agência Brasil teve acesso, dos 36.878 instrumentos coletivos registrados, 19.634 (53,24%) estão em conformidade com a Emenda Constitucional 141/2026.</p><p>Os outros 17.244 instrumentos (46,76%) ainda não estão adequados às novas regras. O levantamento considera tanto os acordos que já previam jornadas menores quanto aqueles negociados para atender à mudança.</p><p>De 1º de novembro a 14 de dezembro, foram registrados 5.349 novos instrumentos coletivos. Desses, 903 tratam especificamente da adequação à emenda.</p><h2>Impactos e informações adicionais</h2><p>O MTE identificou uma aceleração nas negociações nas últimas semanas. A participação dos acordos relacionados à mudança no total de registros semanais evoluiu da seguinte forma:</p><p>A nova regra extingue a escala 6x1 e estabelece o modelo 5x2 , com cinco dias de trabalho e dois de descanso semanal remunerado, preferencialmente aos domingos.</p><p>A implementação será gradual, sem redução salarial. As principais mudanças são:</p><p>As empresas que cumprirem os limites estabelecidos pela emenda não precisam formalizar acordos ou convenções coletivas para adotar a escala 5x2.</p><p>A exigência de negociação ocorre quando o empregador pretende implementar jornadas ou escalas diferentes das previstas na nova legislação, inclusive em categorias com regimes específicos de trabalho.</p><p>As regras também contemplam atividades que funcionam aos domingos e feriados, além de jornadas especiais, como a escala 12x36, observadas as disposições legais e as negociações coletivas aplicáveis.</p><p>Com a entrada em vigor da emenda, nesta quarta-feira (16), as cláusulas de acordos coletivos que estabelecem a escala 6x1 deixam de ter validade quando incompatíveis com as novas regras.</p><p>Internacional Brasil não assina documento final do G20 divulgado pela Casa Branca ter, 15/12/2026 - 20:02</p><p>Justiça Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs ter, 15/12/2026 - 19:33</p><p>Saúde Brasil chega a quase 3 mil casos de mpox em 2026 ter, 15/12/2026 - 19:29</p><p>Economia Bolsa volta a cair e fecha no menor nível desde janeiro ter, 15/12/2026 - 19:28</p><p>Justiça Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF ter, 15/12/2026 - 19:19</p><p>Esportes Inter contrata técnico Jair Ventura para campanha na Série B de 2027 ter, 15/12/2026 - 19:12</p>",
         "fonteNome": "Agência Brasil - Economia",
         "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
         "fontesAdicionais": [
@@ -702,6 +1251,66 @@
       }
     },
     {
+      "id": "b7265a5b7cae3922",
+      "titulo": "Natal de Janja no Alvorada tem R$ 8,9 milhões da Lei Rouanet",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-governo/natal-de-janja-no-alvorada-tem-r-89-milhoes-da-lei-rouanet/",
+      "dataFonte": "2026-12-15T21:49:00.000Z",
+      "resumoFonte": "Petrobras destinou R$ 5 milhões ao festival, que também tem apoio da BB Seguros; Presidência não informa se aportou dinheiro de alguma outra forma",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/NatalAlvorada-Lula-Janja-ArvoreDeNatal-PalacioDaAlvorada-76-1200x675.jpg",
+      "descobertaEm": "2026-12-15T22:18:58.442Z",
+      "reportagem": {
+        "titulo": "Natal de Janja no Alvorada tem R$ 8,9 milhões da Lei Rouanet",
+        "slug": "natal-de-janja-no-alvorada-tem-r-8-9-milhoes-da-lei-rouanet",
+        "categoria": "Cultura",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/natal-de-janja-no-alvorada-tem-r-8-9-milhoes-da-lei-rouanet.jpg",
+        "resumo": "Petrobras destinou R$ 5 milhões ao festival, que tem apoio da BB Seguros; Presidência não informa se aportou dinheiro.",
+        "conteudo": "<p>Petrobras destinou R$ 5 milhões ao festival, que também tem apoio da BB Seguros; Presidência não informa se aportou dinheiro de alguma outra forma</p><h2>As informações principais do assunto</h2><p>O festival de Natal idealizado pela primeira-dama, Janja Lula da Silva , no Palácio da Alvorada, em Brasília, tem um orçamento de R$ 8,9 milhões para ser captado via Lei Rouanet .</p><p>O projeto esperava inicialmente R$ 12,7 milhões, autorizados em portaria publicada no Diário Oficial da União de 9 de novembro. O valor foi reduzido depois em 30% pela produtora responsável pelo evento, a Natalis Empreendimentos Culturais Ltda . Eis a íntegra (PDF – 328 kB).</p><p>A Petrobras disse ao Poder360 que destinará R$ 5 milhões ao festival. O montante equivale a 56,1% do orçamento do projeto. A BB Seguros também é apoiadora do evento, mas não informou o valor do aporte.</p><h2>Contexto e informações complementares</h2><p>O projeto foi enquadrado no artigo 18 da Rouanet , que permite às empresas deduzir integralmente os valores aportados do Imposto de Renda devido, respeitados os limites legais. Trata-se de um mecanismo de renúncia fiscal da União.</p><p>Além do patrocínio incentivado, a Petrobras informou que terá gastos adicionais com a ativação para divulgação de sua marca. O montante é inferior a 5% do valor do contrato, ou seja, menos de R$ 250 mil.</p><p>O patrocínio da estatal foi concedido por escolha direta, sem edital público de seleção de projetos.</p><p>Segundo a estatal, a modalidade é utilizada para identificar projetos que ofereçam oportunidades de “visibilidade de marca e que sejam de interesse público” .</p><p>Ainda não está claro se há outras despesas relacionadas ao festival custeadas diretamente pela Presidência da República. O Poder360 questionou o órgão, mas não obteve resposta até a publicação desta reportagem. Este texto será atualizado caso alguma manifestação seja recebida.</p><p>O Natal Alvorada , como foi batizado o festival, foi inaugurado pelo presidente Luiz Inácio Lula da Silva (PT) e pela primeira-dama no sábado (12.dez).</p><p>A presidente da Petrobras, Magda Chambriard, atribuiu a Janja a iniciativa de realizar o evento durante seu discurso na cerimônia de inauguração. Ouça a íntegra . Lula elogiou a ideia e disse que pretende realizar uma celebração ainda maior em 2027.</p><p>A estrutura montada na residência oficial do presidente da República inclui uma árvore de Natal de 23 metros de altura, instalações de arte, projeções audiovisuais e um bosque iluminado. A programação também conta com apresentações musicais.</p><p>Segundo a Petrobras , a expectativa é de que o evento receba 250 mil visitantes até 5 de janeiro de 2027. A entrada é gratuita.</p><p>Apesar de o evento já ter sido inaugurado, o Salic (Sistema de Apoio às Leis de Incentivo à Cultura), do Ministério da Cultura, não registrava a captação de recursos para o projeto até a tarde desta 3ª feira (15.dez).</p><p>O sistema também indicava que o projeto ainda estava em fase de análise técnica.</p><p>Ao Poder360 , o ministério declarou que as informações são atualizadas à medida que os depósitos bancários são processados e os recibos de patrocínio, emitidos.</p><p>A pasta afirmou também que a legislação permite às produtoras iniciar a realização dos eventos com recursos próprios, por sua conta e risco, e serem ressarcidas posteriormente com os valores captados pela Lei Rouanet. Eis a íntegra da instrução normativa nº 29 de 2026 .</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-governo/natal-de-janja-no-alvorada-tem-r-89-milhoes-da-lei-rouanet/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Petrobras destinou R$ 5 milhões ao festival, que também tem apoio da BB Seguros; Presidência não informa se aportou dinheiro de alguma outra forma"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O festival de Natal idealizado pela primeira-dama, Janja Lula da Silva , no Palácio da Alvorada, em Brasília, tem um orçamento de R$ 8,9 milhões para ser captado via Lei Rouanet ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O projeto esperava inicialmente R$ 12,7 milhões, autorizados em portaria publicada no Diário Oficial da União de 9 de novembro. O valor foi reduzido depois em 30% pela produtora responsável pelo evento, a Natalis Empreendimentos Culturais Ltda . Eis a íntegra (PDF – 328 kB)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A Petrobras disse ao Poder360 que destinará R$ 5 milhões ao festival. O montante equivale a 56,1% do orçamento do projeto. A BB Seguros também é apoiadora do evento, mas não informou o valor do aporte."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O projeto foi enquadrado no artigo 18 da Rouanet , que permite às empresas deduzir integralmente os valores aportados do Imposto de Renda devido, respeitados os limites legais. Trata-se de um mecanismo de renúncia fiscal da União."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/NatalAlvorada-Lula-Janja-ArvoreDeNatal-PalacioDaAlvorada-76-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/natal-de-janja-no-alvorada-tem-r-8-9-milhoes-da-lei-rouanet.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "70ebf8cf1278e687",
       "titulo": "Curta brasileiro sobre adoção por casal gay é pré-selecionado ao Oscar 2027",
       "categoria": "Cultura",
@@ -757,66 +1366,6 @@
         ],
         "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-11-2.jpg?quality=70&strip=info&resize=1200,630&crop=1",
         "imagemX": "https://img.noticiaes.com.br/lapis/curta-brasileiro-sobre-adocao-por-casal-gay-e-pre-selecionado-ao-oscar-2027.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "fed03880615ef8bd",
-      "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos, como diz fundador da Anthropic?",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "BBC Brasil",
-      "urlFonte": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
-      "dataFonte": "2026-12-15T22:02:42.000Z",
-      "resumoFonte": "O cofundador da empresa de IA Jack Clark afirmou que progresso da tecnologia já supera a compreensão humana, mas sua declaração foi refutada por outros especialistas da área.",
-      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8ec0/live/b4449490-f8d2-11f1-b1df-b36f4258840e.jpg",
-      "descobertaEm": "2026-12-15T22:18:58.442Z",
-      "reportagem": {
-        "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos, como diz fundador da Anthropic?",
-        "slug": "a-singularidade-comecou-tecnologia-ja-e-mais-inteligente-que-humanos-como-diz-fundador-da-",
-        "categoria": "Tecnologia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/a-singularidade-comecou-tecnologia-ja-e-mais-inteligente-que-humanos-como-diz-fundador-da-.jpg",
-        "resumo": "O cofundador da empresa de IA Jack Clark afirmou que progresso da tecnologia já supera a compreensão humana, mas sua declaração foi refutada por outros especialistas da área.",
-        "conteudo": "<p>A singularidade — um momento hipotético em que a tecnologia se torna mais inteligente que os humanos — já chegou, de acordo com Jack Clark , cofundador britânico da gigante de inteligência artificial (IA) Anthropic.</p><h2>Dados e contexto do setor</h2><p>&quot;O que tem ocupado todo o meu tempo na Anthropic agora é me preparar para a singularidade, que acreditamos ter começado neste verão [no Hemisfério Norte]&quot;, disse ele.</p><p>Clark citou os recentes avanços matemáticos possibilitados pela IA como prova disso e afirmou que uma onda de descobertas semelhantes varreria as ciências.</p><p>Ele discursou a respeito em Londres, em uma conferência organizada pela empresa.</p><h2>Impactos e informações adicionais</h2><p>No mês passado, um matemático afirmou ter usado o modelo Claude, da Anthropic, para resolver a hipótese de Riemann , que intriga os especialistas há 170 anos.</p><p>A descoberta levantou questões sobre o futuro do conhecimento humano e também alimentou preocupações sobre o que pode acontecer com criptografia , que também se baseia em problemas matemáticos muito complexos que até agora se mostraram insolúveis para os humanos.</p><p>&quot;De repente, a ciência da matemática está muito à frente da capacidade humana de compreender os avanços&quot;, disse Clark.</p><p>Sam Altman, o chefe da empresa rival OpenAI, também afirmou acreditar que a singularidade está muito próxima.</p><p>No entanto, alguns descartaram essas declarações como mera propaganda dos produtos das empresas.</p><p>Gina Neff, professora de IA responsável na Queen Mary University, disse que o termo era ficção científica.</p><p>&quot;O que precisamos, em vez disso, é de transparência e responsabilidade por parte das empresas que desenvolvem essa tecnologia poderosa, e de um controle democrático mais amplo sobre as escolhas que moldarão nosso futuro coletivo&quot;, disse ela.</p><p>&quot;A inteligência artificial certamente está fazendo coisas que os humanos não entendem, e isso já acontece há anos&quot;, disse a escritora e apresentadora Stephanie Hare.</p><p>&quot;Mas, pelo que entendo da singularidade, em sua definição, a inteligência artificial supera todos os humanos em todas as tarefas. Estamos longe disso.&quot;</p><p>A definição de singularidade também tende a incluir a chegada da autoaperfeiçoamento recursivo (RSI, na sigla em inglês)— modelos de IA que podem se desenvolver sem a intervenção humana.</p><p>Isso ainda não ocorreu, mas há preocupações de que, quando acontecer, a tecnologia será muito difícil de manter sob controle.</p><p>As preocupações em torno disso fazem parte de um conjunto mais amplo de ansiedades que tomou conta do mundo da tecnologia em 2026, com figuras importantes do setor — incluindo os chefes da Anthropic — defendendo uma regulamentação mais rigorosa da IA.</p>",
-        "fonteNome": "BBC Brasil",
-        "fonteUrl": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A singularidade — um momento hipotético em que a tecnologia se torna mais inteligente que os humanos — já chegou, de acordo com Jack Clark , cofundador britânico da gigante de inteligência artificial (IA) Anthropic."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "\"O que tem ocupado todo o meu tempo na Anthropic agora é me preparar para a singularidade, que acreditamos ter começado neste verão [no Hemisfério Norte]\", disse ele."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Clark citou os recentes avanços matemáticos possibilitados pela IA como prova disso e afirmou que uma onda de descobertas semelhantes varreria as ciências."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Ele discursou a respeito em Londres, em uma conferência organizada pela empresa."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No mês passado, um matemático afirmou ter usado o modelo Claude, da Anthropic, para resolver a hipótese de Riemann , que intriga os especialistas há 170 anos."
-          }
-        ],
-        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8ec0/live/b4449490-f8d2-11f1-b1df-b36f4258840e.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/a-singularidade-comecou-tecnologia-ja-e-mais-inteligente-que-humanos-como-diz-fundador-da-.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -882,6 +1431,18 @@
       }
     },
     {
+      "id": "abbd39631fb26380",
+      "titulo": "TRE de SE desaprova contas da campanha de cotado a Meio Ambiente no Lula 4",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/milena-teixeira/tre-de-se-desaprova-contas-da-campanha-de-cotado-a-meio-ambiente-no-lula-4",
+      "dataFonte": "2026-12-15T22:10:14.000Z",
+      "resumoFonte": "Tribunal identificou falhas na prestação de contas, incluindo uso irregular de recursos do fundo eleitoral e omissão de despesas",
+      "imagem": "https://i.metroimg.com/30oSSTHejXfacT_cy3alw4Tbr1nwfeAlatTHEc6cpbw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/09/23205023/Marcio-Macedo-3.jpg",
+      "descobertaEm": "2026-12-15T22:18:58.442Z"
+    },
+    {
       "id": "5120b5032ebf5f80",
       "titulo": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
       "categoria": "Justiça",
@@ -940,573 +1501,9 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "629403961b281b6f",
-      "titulo": "STF põe fim ao pagamento do auxílio-transporte a membros do MPRJ",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj/",
-      "dataFonte": "2026-12-15T21:50:37.000Z",
-      "resumoFonte": "Benefício concedido a juízes e membros do Ministério Público do Rio de Janeiro é proibido por unanimidade no STF (Supremo Tribunal Federal)",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/stf-plenario-ministros.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-15T22:18:58.442Z",
-      "reportagem": {
-        "titulo": "STF põe fim ao pagamento do auxílio-transporte a membros do MPRJ",
-        "slug": "stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj.jpg",
-        "resumo": "Benefício concedido a juízes e membros do Ministério Público do Rio de Janeiro é proibido por unanimidade no STF (Supremo Tribunal Federal)",
-        "conteudo": "<p>O STF (Supremo Tribunal Federal) decidiu por unanimidade acabar com a &quot;indenização de transporte&quot; , valor concedido a juízes e membros do MPRJ (Ministério Público do Estado do Rio de Janeiro) para custear o deslocamento entre casa e trabalho.</p><h2>O contexto da decisão judicial</h2><p>O caso foi relatado na Corte pelo ministro André Mendonça.</p><p>A decisão foi tomada durante julgamento conjunto das ADIs (Ações Diretas de Inconstitucionalidade) 6459 e 6480 , que questionavam leis, resoluções estaduais e normas do CNJ (Conselho Nacional de Justiça) e do CNMP (Conselho Nacional do Ministério Público) que regulamentavam o benefício no estado do Rio de Janeiro.</p><h2>Detalhes e consequências do caso</h2><p>Após a decisão do Supremo, ficam proibidas interpretações que permitam o pagamento desse auxílio a magistrados por configurar pagamento de valores fora do teto constitucional .</p><p>A indenização pelo deslocamento estava prevista para integrantes do MPRJ desde 2003 e foi regulamentada em 2013. Dois anos depois, o TJRJ (Tribunal de Justiça do Estado do Rio de Janeiro) estendeu o benefício a magistrados de primeiro grau.</p><p>O auxílio era pago mensalmente sem necessidade de comprovação do valor gasto para o deslocamento, o que para Mendonça contraria o regime constitucional de subsídio, que prevê pagamento de agentes públicos em parcela única e tem como objetivo facilitar a fiscalização dos gastos públicos .</p><p>Como mostrou a CNN , o Tribunal de Justiça fluminense foi a Corte que mais desembolsou verbas classificadas como &quot;penduricalhos&quot; a magistrados até junho deste ano , segundo dados do Portal de Remuneração da Magistratura, do CNJ.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O STF (Supremo Tribunal Federal) decidiu por unanimidade acabar com a \"indenização de transporte\" , valor concedido a juízes e membros do MPRJ (Ministério Público do Estado do Rio de Janeiro) para custear o deslocamento entre casa e trabalho. O caso foi relatado na Corte pelo ministro André Mendonça."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A decisão foi tomada durante julgamento conjunto das ADIs (Ações Diretas de Inconstitucionalidade) 6459 e 6480 , que questionavam leis, resoluções estaduais e normas do CNJ (Conselho Nacional de Justiça) e do CNMP (Conselho Nacional do Ministério Público) que regulamentavam o benefício no estado do Rio de Janeiro."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Após a decisão do Supremo, ficam proibidas interpretações que permitam o pagamento desse auxílio a magistrados por configurar pagamento de valores fora do teto constitucional ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A indenização pelo deslocamento estava prevista para integrantes do MPRJ desde 2003 e foi regulamentada em 2013. Dois anos depois, o TJRJ (Tribunal de Justiça do Estado do Rio de Janeiro) estendeu o benefício a magistrados de primeiro grau."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O auxílio era pago mensalmente sem necessidade de comprovação do valor gasto para o deslocamento, o que para Mendonça contraria o regime constitucional de subsídio, que prevê pagamento de agentes públicos em parcela única e tem como objetivo facilitar a fiscalização dos gastos públicos ."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/stf-plenario-ministros.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0ca5a556c19770d5",
-      "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-      "dataFonte": "2026-12-15T21:50:00.000Z",
-      "resumoFonte": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da Previdência Social (CNPS). Em fevereiro, o prazo era de 59 dias e, em agosto, de 34 dias. Apesar da redução no tempo de análise, o número de requerimentos…",
-      "imagem": "https://imagens.ebc.com.br/eULPLQ9t6I1RVxVxkH1La9b_rCM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/09052025-pzzb8406.jpg?itok=7PVSDE4b",
-      "descobertaEm": "2026-12-15T22:18:58.442Z",
-      "reportagem": {
-        "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
-        "slug": "tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro.jpg",
-        "resumo": "Número de pedidos pendentes volta a crescer e chega a 1,23 milhão. Governo implementou uma série de medidas para acelerar a análise dos requerimentos.",
-        "conteudo": "<p>O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da Previdência Social (CNPS).</p><h2>O contexto da decisão judicial</h2><p>Em fevereiro, o prazo era de 59 dias e, em agosto, de 34 dias.</p><p>Apesar da redução no tempo de análise, o número de requerimentos pendentes voltou a crescer pelo segundo mês consecutivo. Em novembro, o estoque chegou a 1,231 milhão de pedidos, ante 1,215 milhão em outubro e 1,208 milhão em setembro.</p><p>Do total de pedidos pendentes em novembro, 122 mil (9,9%) aguardavam resposta havia mais de 45 dias.</p><h2>Detalhes e consequências do caso</h2><p>O crescimento do número de pedidos foi registrado após o governo anunciar, em setembro, que havia zerado a fila do INSS .</p><p>Na ocasião, o Ministério da Previdência passou a considerar como referência a capacidade mensal de análise do instituto, não mais o critério de pedidos não respondidos há mais de 45 dias.</p><p>Mesmo com a alta recente, o estoque de requerimentos acumula redução de 60,7% em relação a fevereiro, quando chegou a 3,128 milhões.</p><p>A demanda pelos serviços do INSS também aumentou. De janeiro a novembro de 2026, a média mensal de novos requerimentos de benefícios previdenciários e assistenciais chegou a 1,3 milhão, crescimento de 40% em comparação com 2023, quando eram registrados 897 mil pedidos por mês.</p><p>No mesmo período, a média mensal de concessões alcançou 741 mil benefícios, alta de 48% em relação aos 501 mil registrados mensalmente em 2023.</p><p>Para acelerar a análise dos requerimentos, o governo implementou uma série de medidas, entre elas:</p><p>Segundo o Ministério da Previdência, a redução do tempo de espera também gerou economia estimada em R$ 14,6 bilhões com pagamentos retroativos de benefícios.</p><p>O balanço do CNPS também apresentou os resultados do ressarcimento de descontos associativos indevidos em benefícios previdenciários.</p><p>Até o momento, aproximadamente 5,15 milhões de aposentados e pensionistas receberam os valores de volta. O montante devolvido chega a R$ 3,65 bilhões.</p><p>Saúde Brasil chega a quase 3 mil casos de mpox em 2026 ter, 15/12/2026 - 19:29</p><p>Economia Bolsa volta a cair e fecha no menor nível desde janeiro ter, 15/12/2026 - 19:28</p><p>Justiça Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF ter, 15/12/2026 - 19:19</p><p>Esportes Inter contrata técnico Jair Ventura para campanha na Série B de 2027 ter, 15/12/2026 - 19:12</p><p>Economia Tempo médio de espera do INSS cai para 21 dias em dezembro ter, 15/12/2026 - 18:50</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da Previdência Social (CNPS). Em fevereiro, o prazo era de 59 dias e, em agosto, de 34 dias."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Apesar da redução no tempo de análise, o número de requerimentos pendentes voltou a crescer pelo segundo mês consecutivo. Em novembro, o estoque chegou a 1,231 milhão de pedidos, ante 1,215 milhão em outubro e 1,208 milhão em setembro."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Do total de pedidos pendentes em novembro, 122 mil (9,9%) aguardavam resposta havia mais de 45 dias."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O crescimento do número de pedidos foi registrado após o governo anunciar, em setembro, que havia zerado a fila do INSS . Na ocasião, o Ministério da Previdência passou a considerar como referência a capacidade mensal de análise do instituto, não mais o critério de pedidos não respondidos há mais de 45 dias."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Mesmo com a alta recente, o estoque de requerimentos acumula redução de 60,7% em relação a fevereiro, quando chegou a 3,128 milhões."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/eULPLQ9t6I1RVxVxkH1La9b_rCM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/09052025-pzzb8406.jpg?itok=7PVSDE4b",
-        "imagemX": "https://img.noticiaes.com.br/lapis/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "6f03fb9b452b4eb0",
-      "titulo": "Cármen Lúcia vota para validar lei da dosimetria, e placar no STF vai a 7 a 0",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/politica/carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0/",
-      "dataFonte": "2026-12-15T21:36:59.000Z",
-      "resumoFonte": "Julgamento virtual encerra nesta terça-feira (15); Bolsonaro pode ser beneficiado com a manutenção da legislação",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/04/carminha-ABR.jpg?w=788&h=600&crop=1",
-      "descobertaEm": "2026-12-15T22:18:58.442Z",
-      "reportagem": {
-        "titulo": "Cármen Lúcia vota para validar lei da dosimetria, e placar no STF vai a 7 a 0",
-        "slug": "carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0.jpg",
-        "resumo": "Julgamento virtual encerra nesta terça-feira (15); Bolsonaro pode ser beneficiado com a manutenção da legislação",
-        "conteudo": "<p>A ministra Cármen Lúcia , do Supremo Tribunal Federal (STF), votou nesta terça-feira (15) pela constitucionalidade da Lei da Dosimetria , que estabelece critérios mais brandos para o cálculo das penas e a progressão de regime de condenados por crimes contra o Estado Democrático de Direito .</p><h2>O contexto da decisão judicial</h2><p>Em seu voto, Cármen Lúcia disse que a medida não se configura uma “anistia camuflada” . Também destacou que a norma não “esvazia a competência penal do Estado” .</p><p>O relator, o ministro Alexandre de Moraes, votou pela manutenção da legislação . Os magistrados Cristiano Zanin, Dias Toffoli, Flávio Dino, Gilmar Mendes e Kassio Nunes Marques acompanharam o entendimento .</p><p>O julgamento no Plenário virtual encerra às 23h59 desta terça-feira. Faltam votar os ministros André Mendonça, Luiz Fux, além do presidente da Corte, Edson Fachin .</p><h2>Detalhes e consequências do caso</h2><p>Dino apontou ressalvas ao votar . Embora tenha identificado falhas técnicas na legislação, o ministro considerou que os problemas não são suficientes para justificar sua declaração de inconstitucionalidade .</p><p>O magistrado defendeu a prerrogativa do Congresso Nacional de estabelecer critérios para a aplicação das penas e destacou o princípio constitucional segundo o qual leis penais mais benéficas devem retroagir, inclusive para réus já condenados.</p><p>Entre os pontos criticados pelo ministro estão a proibição da soma das penas pelos crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito quando praticados no mesmo contexto, além da redução do tempo necessário para a progressão de regime .</p><p>Dino argumentou, entretanto, que a legislação não configura uma anistia , uma vez que preserva os crimes, as condenações e a aplicação de punições aos envolvidos.</p><p>“Reitero: mantenho a lei, apesar de seus defeitos técnicos, por ter duas características: a) não veicula anistia, que seria absolutamente inconstitucional; b) é uma lei nova que abranda, mas não exclui punições”, afirmou o ministro.</p><p>Dino também fez um “apelo ao legislador” para que o Congresso Nacional corrija as deficiências identificadas .</p><p>Em seu voto, recorreu à técnica jurídica da “lei ainda constitucional”, que permite uma nova análise da norma caso seus efeitos práticos demonstrem que a redução das punições compromete a proteção das instituições democráticas.</p><p>A Lei nº 15.402/2026 foi promulgada em maio deste ano, após o Congresso Nacional derrubar o veto integral do presidente Luiz Inácio Lula da Silva (PT).</p><p>A legislação altera dispositivos do Código Penal e da Lei de Execução Penal e pode beneficiar o ex-presidente Jair Bolsonaro e outros condenados pelos atos de 8 de janeiro de 2023 e pela tentativa de golpe de Estado .</p><p>Entre as principais mudanças está a possibilidade de progressão de regime após o cumprimento de um sexto da pena para condenados por crimes contra o Estado Democrático de Direito, observados os demais requisitos legais.</p><p>A norma também prevê a redução das penas de um terço a dois terços para determinados crimes praticados em contexto de multidão , desde que o condenado não tenha exercido papel de liderança ou financiamento.</p><p>O Supremo analisa quatro ações diretas de inconstitucionalidade (ADIs) apresentadas pela Associação Brasileira de Imprensa (ABI), pelo PDT e pelas federações PSOL-Rede e PT-PCdoB-PV.</p><p>A formação de maioria pela constitucionalidade da lei não implica a redução imediata das penas . A aplicação das novas regras dependerá da conclusão do julgamento e da análise individual das condenações.</p><p>Julgamento virtual encerra nesta terça-feira (15); Bolsonaro pode ser beneficiado com a manutenção da legislação</p><p>Gilmar Mendes acompanha Dino, e STF tem 4 a 0 pela implantação da 5×2</p><p>Cármen Lúcia acompanha Dino, e STF tem 3 a 0 pela implantação da 5×2</p><p>Relator Flávio Dino defende início da nova jornada na quarta-feira (16); julgamento virtual será concluído na terça-feira (15)</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/politica/carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A ministra Cármen Lúcia , do Supremo Tribunal Federal (STF), votou nesta terça-feira (15) pela constitucionalidade da Lei da Dosimetria , que estabelece critérios mais brandos para o cálculo das penas e a progressão de regime de condenados por crimes contra o Estado Democrático de Direito . O placar na Corte está em 7 a 0."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em seu voto, Cármen Lúcia disse que a medida não se configura uma “anistia camuflada” . Também destacou que a norma não “esvazia a competência penal do Estado” ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O relator, o ministro Alexandre de Moraes, votou pela manutenção da legislação . Os magistrados Cristiano Zanin, Dias Toffoli, Flávio Dino, Gilmar Mendes e Kassio Nunes Marques acompanharam o entendimento ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O julgamento no Plenário virtual encerra às 23h59 desta terça-feira. Faltam votar os ministros André Mendonça, Luiz Fux, além do presidente da Corte, Edson Fachin ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Dino apontou ressalvas ao votar . Embora tenha identificado falhas técnicas na legislação, o ministro considerou que os problemas não são suficientes para justificar sua declaração de inconstitucionalidade ."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/04/carminha-ABR.jpg?w=788&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "d17ea1ddc16258cc",
-      "titulo": "Senado pode votar PEC do fim da reeleição nesta terça-feira",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/senado-pode-votar-pec-do-fim-da-reeleicao-nesta-terca-feira/",
-      "dataFonte": "2026-12-15T21:10:19.000Z",
-      "resumoFonte": "Se o texto for aprovado pelos senadores, a matéria vai para a Câmara dos Deputados",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/08/55383988199_93d667b0be_k.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-15T21:18:31.025Z"
-    },
-    {
-      "id": "ab9fd38c154f5641",
-      "titulo": "Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
-      "dataFonte": "2026-12-15T20:48:00.000Z",
-      "resumoFonte": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições gerais e municipais a partir de 2034, estabelecendo um mandato de cinco anos para todos os cargos. Leia…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/10/17969345616b1b0ba184f49_1796934561_3x2_rt.jpg",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre",
-        "slug": "senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indic",
-        "categoria": "Política Nacional",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indic.jpg",
-        "resumo": "Proposta proíbe reeleição de prefeitos, governadores e presidentes e estabelece mandatos de cinco anos",
-        "conteudo": "<p>O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições gerais e municipais a partir de 2034, estabelecendo um mandato de cinco anos para todos os cargos.</p><h2>O contexto do cenário político</h2><p>A PEC, que tem o apoio de Alcolumbre, foi aprovada pela CCJ (Comissão de Constituição e Justiça) do Senado em maio de 2025 e está pronta para deliberação no plenário. Se aprovada pelo Senado, a proposta ainda precisa ser aprovada na Câmara dos Deputados para entrar em vigor.</p><p>Tanto no Senado como na Câmara, uma PEC precisa do apoio de três quintos dos congressistas (49 de 81 senadores ou 308 de 513 deputados) em dois turnos de votação.</p><p>A bancada do MDB pressiona para que a matéria seja incluída na pauta do Senado nesta terça-feira (15), mas a oposição pediu ao menos mais um dia para a análise do texto, indicando preocupação com mudanças de última hora no plenário.</p><h2>Informações e repercussões do episódio</h2><p>De qualquer forma, o líder da oposição, Rogério Marinho ( PL -RN), afirmou que sua bancada é favorável ao fim da reeleição.</p><p>O relator da PEC, senador Marcelo Castro (MDB-PI), ficou responsável por conversar com líderes partidários na tentativa de alcançar consenso para a votação nesta terça ou até o fim da semana.</p><p>O Congresso entra em recesso a partir de sexta-feira (18) e, nesta semana, analisa uma pauta extensa de projetos pendentes, incluindo a Lei Orçamentária de 2027.</p><p>Além de acabar com a reeleição para todos os cargos do Poder Executivo, a proposta aprovada na CCJ unifica as eleições gerais e municipais.</p><p>Hoje, há eleição a cada dois anos, ora para presidente, governadores, senadores, deputados federais e estaduais, ora para prefeitos e vereadores.</p><p>A PEC também fixa o mandato de cinco anos para todos os cargos do Poder Executivo, senadores, deputados federais, deputados estaduais e vereadores.</p><p>Para unificar as eleições gerais e municipais a partir de 2034, a proposta estabelece um período de transição para os eleitos em 2028 e 2030.</p><p>&quot;Há uma solicitação aprovada para que a gente possa debater a PEC do fim da reeleição e da coincidência de mandatos. [...] Esse assunto já está mais do que na hora de nós apreciarmos.</p><p>O Brasil todo fala disso. [...] Todo mundo fala que ninguém aguenta mais eleição de dois em dois anos no Brasil; vamos ver se o que falam vai se refletir no voto, simples assim&quot;, disse Alcolumbre.</p><p>O presidente do Senado recomendou a Castro que &quot;converse com os líderes para a gente ter uma oportunidade de votar em primeiro e segundo turno hoje e encaminhar para a Câmara dos Deputados&quot;.</p><p>Segundo o texto, os prefeitos eleitos em 2028 não poderão ser reeleitos e terão um mandato de seis anos, assim como os vereadores eleitos. Ou seja, a eleição municipal seguinte seria em 2034.</p><p>Na eleição de 2030, o presidente e governadores eleitos não poderiam se reeleger e teriam mandato de quatro anos, com nova eleição geral, unificada à municipal, em 2034.</p><p>Atualmente, os senadores têm mandato de oito anos e, portanto, teriam o mandato reduzido para cinco anos.</p><p>Com a PEC, os três senadores de cada estado seriam eleitos nas eleições gerais, ao contrário do que ocorre hoje —com alternância na renovação de um terço e dois terços das cadeiras a cada pleito.</p><p>Para o Senado, a transição funcionaria da seguinte forma: um terço dos senadores seriam eleitos em 2030 com mandato de nove anos. Em 2034, seriam eleitos dois terços, com mandato de cinco anos. A renovação simultânea das 81 cadeiras aconteceria só em 2039.</p><p>A eleição de 2026, realizada segundo as regras atuais (com possibilidade de reeleição e mandato de quatro anos), não poderia ser modificada pela PEC, que trata apenas das eleições futuras.</p><p>O fim da reeleição se tornou uma bandeira da oposição na eleição presidencial de outubro, com o senador Flávio Bolsonaro (PL-RJ), candidato derrotado por Lula (PT), defendendo a medida.</p><p>Flávio chegou a apresentar, em março, uma PEC própria , que atingia apenas a reeleição para o Palácio do Planalto.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições gerais e municipais a partir de 2034, estabelecendo um mandato de cinco anos para todos os cargos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A PEC, que tem o apoio de Alcolumbre, foi aprovada pela CCJ (Comissão de Constituição e Justiça) do Senado em maio de 2025 e está pronta para deliberação no plenário. Se aprovada pelo Senado, a proposta ainda precisa ser aprovada na Câmara dos Deputados para entrar em vigor."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Tanto no Senado como na Câmara, uma PEC precisa do apoio de três quintos dos congressistas (49 de 81 senadores ou 308 de 513 deputados) em dois turnos de votação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A bancada do MDB pressiona para que a matéria seja incluída na pauta do Senado nesta terça-feira (15), mas a oposição pediu ao menos mais um dia para a análise do texto, indicando preocupação com mudanças de última hora no plenário."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "De qualquer forma, o líder da oposição, Rogério Marinho ( PL -RN), afirmou que sua bancada é favorável ao fim da reeleição."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/10/17969345616b1b0ba184f49_1796934561_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indic.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "33a2026ebf270780",
-      "titulo": "Miriam Leitão fala sobre reação do público após deixar a Globo",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/celebridades/miriam-leitao-fala-sobre-reacao-do-publico-apos-deixar-a-globo",
-      "dataFonte": "2026-12-15T21:09:12.000Z",
-      "resumoFonte": "Jornalista encerrou o contrato com a TV Globo e a GloboNews após 31 anos na empresa. Desligamento foi confirmado em 4 de dezembro",
-      "imagem": "https://i.metroimg.com/UA52kZRRTrlEOZTpMHjYv3uKC_cCmYLTKBrtgU_70iY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/miriam-leitao-globonews-mal-estar2.jpg",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "Miriam Leitão fala sobre reação do público após deixar a Globo",
-        "slug": "miriam-leitao-fala-sobre-reacao-do-publico-apos-deixar-a-globo",
-        "categoria": "Economia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/miriam-leitao-fala-sobre-reacao-do-publico-apos-deixar-a-globo.jpg",
-        "resumo": "Jornalista encerrou o contrato com a TV Globo e a GloboNews após 31 anos na empresa. Desligamento foi confirmado em 4 de dezembro",
-        "conteudo": "<p>A saída de Miriam Leitão da TV Globo e da GloboNews, após 31 anos na empresa, surpreendeu telespectadores e provocou diferentes reações nas redes sociais. Nesta terça-feira (15/12), a jornalista comentou o carinho que recebeu do público desde o anúncio do desligamento.</p><h2>Dados e contexto do setor</h2><p>Miriam entrou no Grupo Globo em 1991, pelo jornal O Globo, e migrou para a televisão em 1995. Ao longo da carreira, consolidou uma trajetória de destaque no jornalismo econômico e passou pelos principais telejornais da emissora.</p><p>Durante participação no Sem Censura, da TV Brasil, ela contou que as mensagens de apoio a ajudaram a compreender o momento que está vivendo. “Muita gente me mandou mensagens pelos mais variados canais da biosfera. E o recado foi recebido: ‘Fique firme, é isso’”, comentou.</p><p>A Dança de Elisa, de Miriam Leitão, é lançado pela editora Intrínseca e tem 224 páginas. O livro é vendido, em sua versão impressa, por R$ 69,90.</p><h2>Impactos e informações adicionais</h2><p>A jornalista conversou com o Metrópoles sobre a obra.</p><p>Míriam publicou 16 livros, entre obras de não ficção, romances, crônicas e literatura infantil.</p><p>Foi eleita em abril de 2025 para ocupar a cadeira 7, anteriormente pertencente ao cineasta Cacá Diegues.</p><p>A jornalista também admitiu que não esperava uma demonstração tão expressiva de carinho, especialmente diante das críticas frequentes nas redes sociais.</p><p>“Eu não tinha a menor ideia disso e realmente foi muito forte e muito impactante. Muito acolhedor, me senti acolhida. Eu não sei explicar ainda. Ainda não estou com palavras para explicar o que eu senti e o que eu tenho sentido”, mencionou.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/celebridades/miriam-leitao-fala-sobre-reacao-do-publico-apos-deixar-a-globo",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A saída de Miriam Leitão da TV Globo e da GloboNews, após 31 anos na empresa, surpreendeu telespectadores e provocou diferentes reações nas redes sociais. Nesta terça-feira (15/12), a jornalista comentou o carinho que recebeu do público desde o anúncio do desligamento."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Miriam entrou no Grupo Globo em 1991, pelo jornal O Globo, e migrou para a televisão em 1995. Ao longo da carreira, consolidou uma trajetória de destaque no jornalismo econômico e passou pelos principais telejornais da emissora."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Durante participação no Sem Censura, da TV Brasil, ela contou que as mensagens de apoio a ajudaram a compreender o momento que está vivendo. “Muita gente me mandou mensagens pelos mais variados canais da biosfera. E o recado foi recebido: ‘Fique firme, é isso’”, comentou."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Dança de Elisa, de Miriam Leitão, é lançado pela editora Intrínseca e tem 224 páginas. O livro é vendido, em sua versão impressa, por R$ 69,90."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A jornalista conversou com o Metrópoles sobre a obra."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/UA52kZRRTrlEOZTpMHjYv3uKC_cCmYLTKBrtgU_70iY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/miriam-leitao-globonews-mal-estar2.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/miriam-leitao-fala-sobre-reacao-do-publico-apos-deixar-a-globo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0b0e5b3aa31d9f4d",
-      "titulo": "Bitcoin cai 0,75% no dia e é negociado a US$ 45.352,92 nesta terça-feira (15/12)",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/bitcoin-hoje-15-12-2026/",
-      "dataFonte": "2026-12-15T21:02:01.000Z",
-      "resumoFonte": "O bitcoin cai 0,75% no dia e é negociado a US$ 45.352,92.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/o-bitcoin-dourado-nas-maos-do-correio.jpg?w=1000&h=630&crop=1",
-      "descobertaEm": "2026-12-15T21:18:31.025Z"
-    },
-    {
-      "id": "4f1944b769ef8a88",
-      "titulo": "Novo trailer de ‘Nárnia: O Sobrinho do Mago’ revela voz de Aslan; saiba quem interpreta o leão",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/novo-trailer-de-narnia-o-sobrinho-do-mago-revela-voz-de-aslan-saiba-quem-interpreta-o-leao/",
-      "dataFonte": "2026-12-15T21:14:30.000Z",
-      "resumoFonte": "Meryl Streep dá voz ao personagem mais emblemático da saga na nova prévia da adaptação dirigida por Greta Gerwig, que também apresenta imagens inéditas da criação de Nárnia",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/image_8defd9.png?w=804&h=603&crop=1",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "Novo trailer de ‘Nárnia: O Sobrinho do Mago’ revela voz de Aslan; saiba quem interpreta o leão",
-        "slug": "novo-trailer-de-narnia-o-sobrinho-do-mago-revela-voz-de-aslan-saiba-quem-interpreta-o-leao",
-        "categoria": "Cultura",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/novo-trailer-de-narnia-o-sobrinho-do-mago-revela-voz-de-aslan-saiba-quem-interpreta-o-leao.jpg",
-        "resumo": "Meryl Streep dá voz ao personagem mais emblemático da saga na nova prévia da adaptação dirigida por Greta Gerwig, que também apresenta imagens inéditas da criação de Nárnia",
-        "conteudo": "<p>A Netflix divulgou nesta terça-feira (15) um novo trailer de “Nárnia: O Sobrinho do Mago”, adaptação do universo fantástico criado por C. S. Lewis.</p><h2>As informações principais do assunto</h2><p>Além de apresentar cenas inéditas da produção, a prévia revela pela primeira vez a voz de Aslan, o icônico leão responsável pela criação de Nárnia.</p><p>A personagem ganha vida na versão original com a interpretação de Meryl Streep.</p><p>Dirigido e roteirizado por Greta Gerwig, conhecida por “Barbie” e “Adoráveis Mulheres”, o longa aposta em uma história de origem para explorar como surgiu o mundo mágico que conquistou gerações de leitores e espectadores.</p><h2>Contexto e informações complementares</h2><p>O trailer mostra os primeiros passos de Digory Kirke, interpretado por David McKenna, e Polly Plummer, vivida por Beatrice Campbell, em uma jornada que os leva a diferentes universos.</p><p>É nesse percurso que os protagonistas chegam a Nárnia e testemunham o nascimento do reino por meio da canção de Aslan.</p><p>A prévia também destaca a presença de Jadis, personagem de Emma Mackey, que representa uma ameaça ao novo mundo.</p><p>Daniel Craig aparece como tio André, figura responsável por colocar as crianças em contato com os anéis mágicos que permitem viajar entre realidades.</p><p>A participação de Meryl Streep como Aslan é um dos principais destaques da produção.</p><p>A atriz assume a voz de uma figura fundamental para a mitologia da saga, papel que ficou conhecido no cinema pela interpretação de Liam Neeson nas adaptações anteriores.</p><p>O novo filme apresenta uma releitura do personagem dentro de uma história ambientada muito antes dos acontecimentos de “O Leão, a Feiticeira e o Guarda-Roupa”.</p><p>Publicado em 1955, “O Sobrinho do Mago” foi o sexto livro lançado da série “As Crônicas de Nárnia”, mas apresenta acontecimentos anteriores aos demais volumes.</p><p>A narrativa acompanha a origem do reino e explica elementos importantes da mitologia criada por C. S. Lewis, incluindo o surgimento de alguns de seus símbolos mais conhecidos.</p><p>A produção também conta com Carey Mulligan, Ciarán Hinds, Kobna Holdbrook-Smith, Denise Gough e Susan Wokoma no elenco. Esta é a primeira adaptação cinematográfica da obra, que agora chega às telas sob o olhar de Greta Gerwig.</p><p>“Nárnia: O Sobrinho do Mago” estreia nos cinemas brasileiros em 11 de fevereiro de 2027, com distribuição da Sony Pictures.</p><p>O lançamento marca o retorno de uma das franquias de fantasia mais conhecidas do cinema, desta vez com a proposta de levar o público ao início de toda a história.</p><p>Meryl Streep dá voz ao personagem mais emblemático da saga na nova prévia da adaptação dirigida por Greta Gerwig, que também apresenta imagens inéditas da criação de Nárnia</p><p>Morre aos 87 anos Lee Majors, ícone da TV em ‘O Homem de Seis Milhões de Dólares’</p><p>‘Vingadores: Doutor Destino’ tem cena pós-créditos?</p><p>Novo filme da Marvel apresenta uma única cena após os créditos e mantém a tradição de antecipar os próximos passos do universo de super-heróis</p><p>7 curiosidades sobre ‘The Chosen’: série fenômeno mundial</p><p>SBT encerra &#39;A Praça é Nossa&#39; após Carlos Alberto de Nóbrega decidir se aposentar</p><p>‘Harry Potter’: Daniel Rigby revela que novo Tio Válter será mais assustador na série da HBO</p><p>Prime Video divulga trailer de ‘Bloodaxe’, nova série dos criadores de ‘Vikings’</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/novo-trailer-de-narnia-o-sobrinho-do-mago-revela-voz-de-aslan-saiba-quem-interpreta-o-leao/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Netflix divulgou nesta terça-feira (15) um novo trailer de “Nárnia: O Sobrinho do Mago”, adaptação do universo fantástico criado por C. S. Lewis. Além de apresentar cenas inéditas da produção, a prévia revela pela primeira vez a voz de Aslan, o icônico leão responsável pela criação de Nárnia."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Dirigido e roteirizado por Greta Gerwig, conhecida por “Barbie” e “Adoráveis Mulheres”, o longa aposta em uma história de origem para explorar como surgiu o mundo mágico que conquistou gerações de leitores e espectadores."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "É nesse percurso que os protagonistas chegam a Nárnia e testemunham o nascimento do reino por meio da canção de Aslan. A prévia também destaca a presença de Jadis, personagem de Emma Mackey, que representa uma ameaça ao novo mundo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A participação de Meryl Streep como Aslan é um dos principais destaques da produção. A atriz assume a voz de uma figura fundamental para a mitologia da saga, papel que ficou conhecido no cinema pela interpretação de Liam Neeson nas adaptações anteriores."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Publicado em 1955, “O Sobrinho do Mago” foi o sexto livro lançado da série “As Crônicas de Nárnia”, mas apresenta acontecimentos anteriores aos demais volumes. A narrativa acompanha a origem do reino e explica elementos importantes da mitologia criada por C. S. Lewis, incluindo o surgimento de alguns de seus símbolos mais conhecidos."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/10/image_8defd9.png?w=804&h=603&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/novo-trailer-de-narnia-o-sobrinho-do-mago-revela-voz-de-aslan-saiba-quem-interpreta-o-leao.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "3561973681f25b77",
-      "titulo": "‘Vingadores: Doutor Destino’ tem cena pós-créditos?",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-tem-cena-pos-creditos/",
-      "dataFonte": "2026-12-15T20:55:53.000Z",
-      "resumoFonte": "Novo filme da Marvel apresenta uma única cena após os créditos e mantém a tradição de antecipar os próximos passos do universo de super-heróis",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/05/vingadoreas.jpg?w=1144&h=600&crop=1",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "‘Vingadores: Doutor Destino’ tem cena pós-créditos?",
-        "slug": "vingadores-doutor-destino-tem-cena-pos-creditos",
-        "categoria": "Cultura",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-tem-cena-pos-creditos.jpg",
-        "resumo": "Novo filme da Marvel apresenta uma única cena após os créditos e mantém a tradição de antecipar os próximos passos do universo de super-heróis",
-        "conteudo": "<p>“Vingadores: Doutor Destino” tem apenas uma cena pós-créditos. O novo longa da Marvel mantém um dos elementos mais tradicionais do Universo Cinematográfico Marvel (MCU), mas reduz o número de sequências extras em comparação com outras produções do estúdio.</p><h2>As informações principais do assunto</h2><p>A cena aparece após o encerramento dos créditos e funciona como um complemento à história apresentada no filme.</p><p>Embora o conteúdo seja mantido em segredo, a sequência desperta a curiosidade sobre os próximos movimentos da franquia, especialmente diante da importância de “Doutor Destino” para o futuro dos Vingadores.</p><p>Interpretado por Robert Downey Jr., o vilão é o centro de uma produção que reúne personagens de diferentes gerações e amplia as conexões entre histórias já conhecidas pelo público.</p><h2>Contexto e informações complementares</h2><p>Nesse contexto, a cena extra também pode oferecer pistas sobre os caminhos que a Marvel pretende seguir nos próximos filmes.</p><p>Um dos principais pontos de atenção é a ligação com “Vingadores: Guerras Secretas”, previsto para 2027 e considerado um dos projetos centrais da próxima fase do estúdio.</p><p>Para quem pretende assistir ao longa, a recomendação é permanecer na sala até o fim dos créditos. Apesar de contar com apenas uma sequência adicional, o momento pode trazer informações relevantes para entender o futuro do MCU.</p><p>Novo filme da Marvel apresenta uma única cena após os créditos e mantém a tradição de antecipar os próximos passos do universo de super-heróis</p><p>‘O Assassinato de JonBenét Ramsey’: minissérie da Netflix revisita crime que chocou os Estados Unidos</p><p>Produção estrelada por Melissa McCarthy e Clive Owen reconstrói a morte de uma menina de seis anos, as suspeitas contra os pais e os erros de uma investigação cercada pelo assédio da imprensa</p><p>SBT encerra &#39;A Praça é Nossa&#39; após Carlos Alberto de Nóbrega decidir se aposentar</p><p>‘Harry Potter’: Daniel Rigby revela que novo Tio Válter será mais assustador na série da HBO</p><p>Prime Video divulga trailer de ‘Bloodaxe’, nova série dos criadores de ‘Vikings’</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-tem-cena-pos-creditos/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "“Vingadores: Doutor Destino” tem apenas uma cena pós-créditos. O novo longa da Marvel mantém um dos elementos mais tradicionais do Universo Cinematográfico Marvel (MCU), mas reduz o número de sequências extras em comparação com outras produções do estúdio."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A cena aparece após o encerramento dos créditos e funciona como um complemento à história apresentada no filme. Embora o conteúdo seja mantido em segredo, a sequência desperta a curiosidade sobre os próximos movimentos da franquia, especialmente diante da importância de “Doutor Destino” para o futuro dos Vingadores."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Interpretado por Robert Downey Jr., o vilão é o centro de uma produção que reúne personagens de diferentes gerações e amplia as conexões entre histórias já conhecidas pelo público. Nesse contexto, a cena extra também pode oferecer pistas sobre os caminhos que a Marvel pretende seguir nos próximos filmes."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Um dos principais pontos de atenção é a ligação com “Vingadores: Guerras Secretas”, previsto para 2027 e considerado um dos projetos centrais da próxima fase do estúdio."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para quem pretende assistir ao longa, a recomendação é permanecer na sala até o fim dos créditos. Apesar de contar com apenas uma sequência adicional, o momento pode trazer informações relevantes para entender o futuro do MCU."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/05/vingadoreas.jpg?w=1144&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-tem-cena-pos-creditos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e4faae70388ca2f5",
-      "titulo": "Córrego transborda em mesma avenida que motorista de app morreu em 2025",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/sao-paulo/corrego-transborda-em-mesma-avenida-que-motorista-de-app-morreu-em-2025",
-      "dataFonte": "2026-12-15T21:06:56.000Z",
-      "resumoFonte": "As chuvas que atingiram a capital paulista, na noite dessa segunda-feira (14/12) inundaram a Avenida General Edgar Facó, na zona norte",
-      "imagem": "https://i.metroimg.com/kFSxdyESdj1tYzmKjrV8WT_lHHZsfoEn3pjmXbtAdKY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-44.jpg",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "Córrego transborda em mesma avenida que motorista de app morreu em 2025",
-        "slug": "corrego-transborda-em-mesma-avenida-que-motorista-de-app-morreu-em-2025",
-        "categoria": "Tecnologia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/corrego-transborda-em-mesma-avenida-que-motorista-de-app-morreu-em-2025.jpg",
-        "resumo": "As chuvas que atingiram a capital paulista, na noite dessa segunda-feira (14/12) inundaram a Avenida General Edgar Facó, na zona norte",
-        "conteudo": "<p>São Paulo — O córrego que margeia a Avenida General Edgar Facó, na região da Freguesia do Ó , zona norte de São Paulo , voltou a transbordar e invadiu a pista durante o temporal que atingiu a capital paulista , na noite dessa segunda-feira (14/12).</p><h2>Dados e contexto do setor</h2><p>No mesmo endereço, uma motorista de aplicativo morreu submersa dentro do carro durante outra enchente , em fevereiro de 2025.</p><p>Imagens registradas nas redes sociais mostram a força da correnteza no córrego. O grande volume de água transbordou e causou transtornos no trânsito.</p><p>No ano passado, a motorista de aplicativo, Janaína de Souza Maia, de 47 anos, ficou presa dentro de seu carro e teve o veículo arrastado pela correnteza , na Avenida General Edgar Facó, durante um forte temporal.</p><h2>Impactos e informações adicionais</h2><p>Segundo o Corpo de Bombeiros , Janaína ficou submersa no interior do veículo e foi retirada por uma bombeira civil.</p><p>A agente realizou manobras de Reanimação Cardiopulmonar (RCP) na vítima desacordada. No entanto, ela não resistiu e morreu no local.</p><p>À época, o prefeito da capital, Ricardo Nunes (MDB) , afirmou que a “drenagem funcionou” na Avenida Edgar Facó. Segundo ele, a situação no local se normalizou 30 minutos após chuva que alagou a região e ocasionou a morte de Janaína.</p><p>“Ali é uma região que aquele córrego que passa no meio dela deságua no rio. A gente teve uma situação de que em 30 minutos depois da chuva já voltou à normalidade a drenagem.</p><p>Eu estava acompanhando pelo Smart Sampa [sistema de monitoramento por câmeras] e foram 25 minutos para diminuir a questão do transbordamento.</p><p>Então, a drenagem funcionou, mas o volume de água altíssimo numa região que é uma baixada acabou levando um volume muito grande de água”, disse o prefeito, durante coletiva de imprensa.</p><p>Transbordamento em São Paulo: o córrego da Avenida General Edgar Facó, na zona norte, transbordou e invadiu a pista durante temporal em 14 de dezembro; Histórico no local: em fevereiro de 2025, a motorista Janaína de Souza Maia, de 47 anos, morreu submersa em seu veículo no mesmo endereço durante enchente; Declaração de Ricardo Nunes: o prefeito da capital afirmou, na época do óbito, que a drenagem na região funcionou e a situação normalizou 30 minutos após a chuva.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/sao-paulo/corrego-transborda-em-mesma-avenida-que-motorista-de-app-morreu-em-2025",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "São Paulo — O córrego que margeia a Avenida General Edgar Facó, na região da Freguesia do Ó , zona norte de São Paulo , voltou a transbordar e invadiu a pista durante o temporal que atingiu a capital paulista , na noite dessa segunda-feira (14/12)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Imagens registradas nas redes sociais mostram a força da correnteza no córrego. O grande volume de água transbordou e causou transtornos no trânsito."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "No ano passado, a motorista de aplicativo, Janaína de Souza Maia, de 47 anos, ficou presa dentro de seu carro e teve o veículo arrastado pela correnteza , na Avenida General Edgar Facó, durante um forte temporal. Segundo o Corpo de Bombeiros , Janaína ficou submersa no interior do veículo e foi retirada por uma bombeira civil."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A agente realizou manobras de Reanimação Cardiopulmonar (RCP) na vítima desacordada. No entanto, ela não resistiu e morreu no local."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "À época, o prefeito da capital, Ricardo Nunes (MDB) , afirmou que a “drenagem funcionou” na Avenida Edgar Facó. Segundo ele, a situação no local se normalizou 30 minutos após chuva que alagou a região e ocasionou a morte de Janaína."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/kFSxdyESdj1tYzmKjrV8WT_lHHZsfoEn3pjmXbtAdKY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-44.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/corrego-transborda-em-mesma-avenida-que-motorista-de-app-morreu-em-2025.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "2208cb845322b38b",
-      "titulo": "Vídeo mostra deputado baiano jogando celular em quintal em ação",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/nacional/brasil/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao/",
-      "dataFonte": "2026-12-15T20:44:16.000Z",
-      "resumoFonte": "Neto Coelho tentou descartar provas ao ser alvo de mandado judicial em investigação contra grupo criminoso",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/depuatdo-e-vereador-preso-bahia.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-15T21:18:31.025Z",
-      "reportagem": {
-        "titulo": "Vídeo mostra deputado baiano jogando celular em quintal em ação",
-        "slug": "video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao",
-        "categoria": "Tecnologia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao.jpg",
-        "resumo": "Neto Coelho tentou descartar provas ao ser alvo de mandado judicial em investigação contra grupo criminoso",
-        "conteudo": "<p>Um vídeo obtido pela CNN Brasi l mostra o deputado estadual da Bahia Neto Coelho (PDT) descartando o celular e o atirando em um quintal, para apagar as provas durante seu mandado judicial.</p><h2>Dados e contexto do setor</h2><p>As ações do político estão sendo analisadas e apuradas pela polícia juntamente as informações que tentaram ser descartadas. O grupo liderado pelo deputado é investigado pelos crimes de lavagem de dinheiro , receptação e tráfico interestadual de drogas.</p><p>O deputado estadual eleito pela Bahia Neto Coelho (PDT) e o pai, o vereador Jailson Silva de Oliveira (PP), do município de Paulo Afonso, foram presos na manhã desta quinta-feira (10).</p><p>Os políticos foram apontados como os principais líderes de um grupo criminoso interestadual. De acordo com a investigação, o parlamentar eleito para o primeiro mandato foi capturado em Salvador e o vereador, em Paulo Afonso.</p><h2>Impactos e informações adicionais</h2><p>A operação deflagrada nesta quinta-feira teve início em 2025 e, no último ano, revelou uma rede interestadual voltada à receptação qualificada de peças automotivas, lavagem de capitais e tráfico de drogas .</p><p>Para além das detenções dos políticos, equipes policiais cumpriram buscas no gabinete do vereador na Câmara Municipal de Paulo Afonso, em imóveis residenciais, propriedades rurais, empresas e depósitos.</p><p>A CNN Brasil tenta contato com a defesa dos envolvidos. O espaço segue aberto.</p><p>O deputado Bahia Neto Coelho foi flagrado descartando seu celular</p><p>• Instagram/Neto Coelho/Câmara Municipal de Paulo Afonso</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/nacional/brasil/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
-          },
-          {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um vídeo obtido pela CNN Brasi l mostra o deputado estadual da Bahia Neto Coelho (PDT) descartando o celular e o atirando em um quintal, para apagar as provas durante seu mandado judicial."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "As ações do político estão sendo analisadas e apuradas pela polícia juntamente as informações que tentaram ser descartadas. O grupo liderado pelo deputado é investigado pelos crimes de lavagem de dinheiro , receptação e tráfico interestadual de drogas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O deputado estadual eleito pela Bahia Neto Coelho (PDT) e o pai, o vereador Jailson Silva de Oliveira (PP), do município de Paulo Afonso, foram presos na manhã desta quinta-feira (10)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Os políticos foram apontados como os principais líderes de um grupo criminoso interestadual. De acordo com a investigação, o parlamentar eleito para o primeiro mandato foi capturado em Salvador e o vereador, em Paulo Afonso."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A operação deflagrada nesta quinta-feira teve início em 2025 e, no último ano, revelou uma rede interestadual voltada à receptação qualificada de peças automotivas, lavagem de capitais e tráfico de drogas ."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/depuatdo-e-vereador-preso-bahia.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2026-12-15T22:50:17.672Z",
+  "reapuradoEm": "2026-12-15T23:49:17.852Z",
   "diagnosticoReapuracao": {
     "produzidas": 22,
     "jaProntas": 0,
@@ -1522,5 +1519,5 @@
     "r2": 22,
     "locais": 0
   },
-  "lapisEm": "2026-12-15T22:52:16.185Z"
+  "lapisEm": "2026-12-15T23:51:10.208Z"
 }
