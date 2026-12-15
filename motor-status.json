@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T06:18:26.408Z",
+  "atualizadoEm": "2026-12-15T07:18:15.840Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 64,
+  "novasPautas": 65,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -140,11 +140,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,11 +196,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 3,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -254,17 +250,13 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -323,7 +315,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 11,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -376,7 +368,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-15T06:20:26.168Z",
+    "atualizadoEm": "2026-12-15T07:21:39.967Z",
     "novas": 0,
     "fontes": [
       {
@@ -437,7 +429,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-15T06:20:41.359Z",
+    "atualizadoEm": "2026-12-15T07:21:55.244Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,13 +445,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-15T06:20:42.235Z",
+    "atualizadoEm": "2026-12-15T07:21:56.365Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-15T06:20:52.816Z",
+    "atualizadoEm": "2026-12-15T07:22:06.918Z",
     "novas": 0,
     "fontes": [
       {
