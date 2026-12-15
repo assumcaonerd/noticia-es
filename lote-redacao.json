@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2026-12-15T05:41:58.409Z",
+  "geradoEm": "2026-12-15T05:49:24.826Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
-    "totalPendentes": 80,
+    "totalPendentes": 77,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 1,
     "semImagem": 1,
@@ -10,94 +10,127 @@
     "duplicadasSemanticas": 0,
     "foraCategorias": 50
   },
-  "quantidadeCandidatas": 28,
+  "quantidadeCandidatas": 25,
   "tentativasRecentes": {
-    "42f2282625495e71": 1797313318409,
-    "00fcfc16fc1d95a9": 1797313318409,
-    "bbadb9b380fd4943": 1797313318409,
-    "c726a779d47f6a7f": 1797313318409,
-    "7996d4d57d46c137": 1797313318409,
-    "95c049f7cab43ffa": 1797313318409,
-    "208d2d1afd1488e5": 1797313318409,
-    "f9ce45b2e334923c": 1797313318409,
-    "2743f30dc213d94f": 1797313318409,
-    "697bc6524bb919ee": 1797313318409,
-    "c6df6bcb4aad49d5": 1797313318409,
-    "04608518fb7f583c": 1797313318409,
-    "8fd29d0ec92e7548": 1797313318409,
-    "513e09a90b523deb": 1797313318409,
-    "fc38b0505a191b78": 1797313318409,
-    "2b6a45cabdc810d4": 1797313318409,
-    "a0c34d1cffe9da43": 1797313318409,
-    "b32cfb6456b384fb": 1797313318409,
-    "3064f8733b212966": 1797313318409,
-    "d1e5c59c1b8b5af2": 1797313318409,
-    "3cdaada3ee0be8be": 1797313318409,
-    "deff08e8d02ad791": 1797313318409,
-    "1571ce3856e6a65c": 1797313318409,
-    "4aa7d6ae4ee862fb": 1797313318409,
-    "3fa71aeee06e2ce7": 1797313318409,
-    "8c9eb718867236b4": 1797313318409,
-    "e676850704410796": 1797313318409,
-    "362381db51c910da": 1797313318409
+    "42f2282625495e71": 1797313764826,
+    "00fcfc16fc1d95a9": 1797313764826,
+    "bbadb9b380fd4943": 1797313764826,
+    "c726a779d47f6a7f": 1797313764826,
+    "7996d4d57d46c137": 1797313764826,
+    "95c049f7cab43ffa": 1797313764826,
+    "208d2d1afd1488e5": 1797313764826,
+    "f9ce45b2e334923c": 1797313764826,
+    "2743f30dc213d94f": 1797313764826,
+    "697bc6524bb919ee": 1797313764826,
+    "c6df6bcb4aad49d5": 1797313764826,
+    "04608518fb7f583c": 1797313764826,
+    "8fd29d0ec92e7548": 1797313764826,
+    "513e09a90b523deb": 1797313764826,
+    "fc38b0505a191b78": 1797313764826,
+    "2b6a45cabdc810d4": 1797313764826,
+    "a0c34d1cffe9da43": 1797313764826,
+    "b32cfb6456b384fb": 1797313764826,
+    "3064f8733b212966": 1797313764826,
+    "d1e5c59c1b8b5af2": 1797313764826,
+    "3cdaada3ee0be8be": 1797313764826,
+    "1571ce3856e6a65c": 1797313764826,
+    "4aa7d6ae4ee862fb": 1797313764826,
+    "3fa71aeee06e2ce7": 1797313764826,
+    "e676850704410796": 1797313764826
   },
   "candidatas": [
     {
-      "id": "8c9eb718867236b4",
-      "titulo": "\"Lista da vergonha\": reuniões em mandarim excluíam funcionários brasileiros",
+      "id": "208d2d1afd1488e5",
+      "titulo": "Homem em situação de rua é atingido por rojão enquanto dormia em calçada em Vitória - TribunaOnline - Espirito Santo",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homem-em-situacao-de-rua-e-atingido-por-rojao-enquanto-dormia-em-calcada-em-vitoria/",
+      "dataFonte": "2026-12-15T00:25:59.000Z",
+      "resumoFonte": "Vítima sofreu queimaduras graves nas costas e teve o tímpano rompido após duas pessoas em uma motocicleta arremessarem o artefato explosivo contra ela, em Jardim da Penha",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/rojao-og.jpg",
+      "descobertaEm": "2026-12-15T01:18:40.860Z"
+    },
+    {
+      "id": "42f2282625495e71",
+      "titulo": "Lula chama jornalista de ‘imbecil’ por crítica a canal de Janones",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/lula-ataca-jornalista-demetriomagnoli-imprensa/",
+      "dataFonte": "2026-12-14T23:33:34.000Z",
+      "resumoFonte": "O presidente Luiz Inácio Lula da Silva chamou de “imbecil” o jornalista que classificou o canal de WhatsApp “Exército do Lula” como uma “milícia digital”. O petista deu a declaração no último sábado, 12, durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG), responsável pela iniciativa. O alvo da declaração foi o…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2026-12-15T00:19:25.550Z"
+    },
+    {
+      "id": "d1e5c59c1b8b5af2",
+      "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
       "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/sao-paulo/lista-da-vergonha-reunioes-em-mandarim-excluiam-funcionarios-brasileiros",
-      "dataFonte": "2026-12-15T05:15:21.000Z",
-      "resumoFonte": "Empresa chinesa com unidades no interior de SP pratica discriminação reiterada a funcionários brasileiros, diz o MPT",
-      "imagem": "https://i.metroimg.com/m-mG5IzAhamW4BF_sOYYVFUv68_pPcxaL0O8kZVfGWM/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/empresa-chinesa-mpt-assedio-moral.jpg",
-      "descobertaEm": "2026-12-15T05:18:32.382Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
+      "dataFonte": "2026-12-15T02:53:03.000Z",
+      "resumoFonte": "Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/governo-lula-avaliacao-negativa-8-areas-14-dez-2026-02-1200x675.jpg",
+      "descobertaEm": "2026-12-15T03:18:59.302Z"
+    },
+    {
+      "id": "00fcfc16fc1d95a9",
+      "titulo": "Dupla joga rojão contra homem que dormia na calçada em Jardim da Penha",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha-1226",
+      "dataFonte": "2026-12-14T23:35:04.000Z",
+      "resumoFonte": "Homem em situação de rua teve parte da roupa incendiada após a explosão; ataque ocorreu na madrugada desta segunda-feira (14), em Vitória, e foi registrado por uma câmera de segurança",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797290068137_template_radar_a_gazeta_13.png",
+      "descobertaEm": "2026-12-15T00:19:25.550Z",
       "reportagem": {
-        "titulo": "\"Lista da vergonha\": reuniões em mandarim excluíam funcionários brasileiros",
-        "slug": "lista-da-vergonha-reunioes-em-mandarim-excluiam-funcionarios-brasileiros",
-        "categoria": "Economia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/lista-da-vergonha-reunioes-em-mandarim-excluiam-funcionarios-brasileiros.jpg",
-        "resumo": "Empresa chinesa com unidades no interior de SP pratica discriminação reiterada a funcionários brasileiros, diz o MPT",
-        "conteudo": "<p>São Paulo — A empresa chinesa Longping High-Tech Biotecnologia Ltda , alvo de liminar da Justiça do trabalho por manter uma “lista da vergonha” que expõe trabalhadores, realizava reuniões em mandarim para excluir funcionários brasileiros , segundo denúncias apuradas pelo Ministério Público do Trabalho ( MPT ).</p><h2>O contexto da decisão judicial</h2><p>A Vara de Cravinhos do Tribunal Regional do Trabalho da 15ª Região ( TRT-15 ) aceitou parcialmente, em 4 de dezembro, a tutela provisória de urgência requerida pelo MPT e impôs uma série de determinações à multinacional, que tem duas unidades no interior de São Paulo : em Cravinhos e em Jardinópolis .</p><p>A investigação do MPT sobre a Longping High-Tech durou cinco anos e contou com relatos de empregados e ex-funcionários de diferentes setores e níveis hierárquicos.</p><p>Eles revelaram um ambiente de trabalho marcado por gestão por estresse, cobranças agressivas com gritos, batidas na mesa e o uso de expressões depreciativas.</p><h2>Impactos e informações adicionais</h2><p>Entre os indícios apontados no inquérito civil estão a divulgação pública de uma chamada “lista da vergonha” no aplicativo corporativo Microsoft Teams para expor quem não atingia metas, além da imposição de jornadas extenuantes, sobretudo nos períodos de plantio e colheita.</p><p>A investigação do MPT descobriu ainda que a empresa pratica discriminação de forma reiterada contra empregados brasileiros em todas as suas unidades no território nacional.</p><p>Nas reuniões corporativas, os imigrantes falavam em mandarim para excluir trabalhadores brasileiros de assuntos diretamente ligados às suas funções. Eles também afirmavam que os brasileiros “só gostam de samba e carnaval” .</p><p>Durante o processo, a empresa alegou possuir código de conduta e um canal aberto a denúncias . Apesar disso, os relatos persistiram ao longo dos cinco anos de acompanhamento do MPT, até 2026.</p><p>A companhia também se recusou por duas vezes (em 2021 e em julho deste ano) a firmar um Termo de Ajustamento de Conduta (TAC).</p><p>Esse contexto levou a Justiça do trabalho a concluir que as medidas internas adotadas não foram eficazes para conter os riscos psicossociais no ambiente laboral .</p><p>“Embora a ré tenha noticiado no inquérito civil a existência formal de programa de integridade, código de conduta e canal de denúncias, a persistência dos relatos até o ano de 2026 e a recusa reiterada em firmar Termo de Ajustamento de Conduta (em 2021 e em julho de 2026) evidenciam que as medidas internas adotadas até o momento não se mostraram suficientes para estancar os riscos psicossociais no meio ambiente laboral”, afirmou o juíz Sérgio Milito Barea.</p><p>O valor da causa fixado em R$ 3 milhões, com previsão de multa no valor de R$ 20 mil para cada nova infração da empresa ( veja abaixo ). Cabe recurso da decisão.</p><p>Na decisão, o magistrado determinou que a Longping High-Tech se abstenha, por meio de seus sócios, diretores, gerentes, coordenadores, líderes ou qualquer representante, “de praticar, consentir ou tolerar atos de assédio moral, humilhação, ameaça, xingamento, desqualificação pessoal ou profissional, gritos, batidas na mesa ou qualquer forma de coação psicológica contra seus trabalhadores”.</p><p>Ele determinou ainda o fim de critérios discriminatórios baseados em nacionalidade, origem, naturalidade ou gênero nos processos de admissão, distribuição de tarefas, avaliação de desempenho, remuneração variável, promoção, punição, transferência ou dispensa; e de expor nominalmente trabalhadores que não atingirem metas, ficando expressamente proibida a divulgação de listas depreciativas (a exemplo da denominada “Lista da Vergonha”), rankings constrangedores ou mensagens vexatórias em aplicativos corporativos (como Microsoft Teams), murais ou reuniões.</p><p>A decisão também proíbe dispensa, punição, transferência, rebaixa ou alteração de metas e condições de trabalho em retaliação “a qualquer trabalhador que tenha prestado depoimento no inquérito civil, formulado denúncia interna ou externa, ou participado de investigações sobre assédio e discriminação”.</p><p>Por fim, o juiz determina que as reuniões com empregados brasileiros sejam conduzidas em língua portuguesa ou contem com tradução/interpretação simultânea e adequada, ficando vedado o uso de idioma estrangeiro como mecanismo de exclusão; e a preservação de todos os dados pertinentes ao processo.</p><p>As informações de potencial uso judicial incluem todas as mensagens, gravações de reuniões, e-mails, avaliações de desempenho, planos de metas, relatórios de PLR, registros de jornada, dados de rotatividade (turnover), denúncias internas, apurações de compliance e documentos de rescisão contratual relacionados aos fatos narrados na inicial, inclusive os dados armazenados em contas corporativas do Microsoft Teams.</p><p>O magistrado deu o prazo de 60 dias para que a empresa documente e dê transparência aos critérios utilizados para a fixação e revisão de metas individuais; para a realização de treinamento obrigatório a todos os empregados e gestores abordando a prevenção ao assédio moral; e a garantia da efetividade e independência do canal de denúncias.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/sao-paulo/lista-da-vergonha-reunioes-em-mandarim-excluiam-funcionarios-brasileiros",
+        "titulo": "Dupla joga rojão contra homem que dormia na calçada em Jardim da Penha",
+        "slug": "dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha",
+        "categoria": "Cidades",
+        "data": "2026-12-14",
+        "imagem": "https://img.noticiaes.com.br/lapis/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha.jpg",
+        "resumo": "Homem em situação de rua teve parte da roupa incendiada após a explosão; ataque ocorreu na madrugada desta segunda-feira (14), em Vitória, e foi registrado por uma câmera de segurança",
+        "conteudo": "<p>Um homem em situação de rua foi alvo de um ataque enquanto dormia na calçada de um prédio em Jardim da Penha, Vitória .</p><h2>Dados e informações dos municípios</h2><p>Uma dupla que estava em uma motocicleta lançou um rojão contra a vítima por volta das 2h40 da madrugada desta segunda-feira (14). O ataque foi registrado por uma câmera de segurança.</p><p>Durante a explosão, parte da roupa do homem pegou fogo.</p><p>Nas imagens, é possível observar que a vítima estava deitada junto à fachada do edifício, com alguns pertences ao lado, quando duas pessoas chegaram em uma motocicleta. A dupla parou na rua, e um dos ocupantes desceu do veículo e arremessou o artefato em direção ao homem.</p><h2>Contexto e diferenças locais</h2><p>Após lançar o rojão, o suspeito correu de volta para a motocicleta e a dupla deixou o local. Com a explosão, uma nuvem de fumaça se espalhou pela calçada. O homem se levantou e retirou a camiseta para apagar as chamas.</p><p>Moradores do edifício relataram à reportagem de A Gazeta que, após o ataque, foram encontrados vestígios de sangue na calçada. Segundo eles, é comum que pessoas em situação de rua utilizem aquele trecho para dormir e se abrigar da chuva, devido à cobertura da fachada do prédio.</p><p>Até a publicação desta reportagem, não havia informações sobre a identidade da vítima, se ela sofreu ferimentos ou se recebeu atendimento médico.</p><p>A reportagem de A Gazeta também recebeu relatos de situações semelhantes envolvendo pessoas em situação de rua em outros pontos da Capital. Um dos episódios teria ocorrido na Rua Cleto Nunes, em frente ao antigo prédio da Justiça do Trabalho.</p><p>Segundo o relato recebido pela reportagem, por volta das 23h30 de domingo (13), foi ouvido o estrondo de um rojão. Logo depois, uma pessoa em situação de rua foi vista se queixando de dores antes de deixar o local.</p><p>Até o momento, não há confirmação de que os episódios tenham relação entre si ou tenham sido praticados pelas mesmas pessoas.</p><p>A Polícia Militar e a Guarda Civil Municipal de Vitória foram procuradas pela reportagem para esclarecer as circunstâncias dos casos e informar se houve registro das ocorrências, atendimento às vítimas ou identificação dos suspeitos.</p><p>Não houve retorno até a publicação desta reportagem. O texto será atualizado assim que houver manifestação.</p><p>A reportagem de A Gazeta também recebeu relatos de situações semelhantes envolvendo pessoas em situação de rua em outros pontos da Capital.</p><p>Um dos episódios teria ocorrido na Rua Cleto Nunes, em frente ao antigo prédio da Justiça do Trabalho. Segundo o relato recebido pela reportagem, por volta das 23h30 de domingo (13), foi ouvido o estrondo de um rojão.</p><p>Logo depois, uma pessoa em situação de rua foi vista se queixando de dores antes de deixar o local.</p><p>Até o momento, não há confirmação de que os episódios tenham relação entre si ou tenham sido praticados pelas mesmas pessoas.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha-1226",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           },
           {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "São Paulo — A empresa chinesa Longping High-Tech Biotecnologia Ltda , alvo de liminar da Justiça do trabalho por manter uma “lista da vergonha” que expõe trabalhadores, realizava reuniões em mandarim para excluir funcionários brasileiros , segundo denúncias apuradas pelo Ministério Público do Trabalho ( MPT )."
+            "resposta": "Um homem em situação de rua foi alvo de um ataque enquanto dormia na calçada de um prédio em Jardim da Penha, Vitória . Uma dupla que estava em uma motocicleta lançou um rojão contra a vítima por volta das 2h40 da madrugada desta segunda-feira (14). O ataque foi registrado por uma câmera de segurança. Durante a explosão, parte da roupa do homem pegou fogo."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Vara de Cravinhos do Tribunal Regional do Trabalho da 15ª Região ( TRT-15 ) aceitou parcialmente, em 4 de dezembro, a tutela provisória de urgência requerida pelo MPT e impôs uma série de determinações à multinacional, que tem duas unidades no interior de São Paulo : em Cravinhos e em Jardinópolis ."
+            "resposta": "Nas imagens, é possível observar que a vítima estava deitada junto à fachada do edifício, com alguns pertences ao lado, quando duas pessoas chegaram em uma motocicleta. A dupla parou na rua, e um dos ocupantes desceu do veículo e arremessou o artefato em direção ao homem."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A investigação do MPT sobre a Longping High-Tech durou cinco anos e contou com relatos de empregados e ex-funcionários de diferentes setores e níveis hierárquicos. Eles revelaram um ambiente de trabalho marcado por gestão por estresse, cobranças agressivas com gritos, batidas na mesa e o uso de expressões depreciativas."
+            "resposta": "Após lançar o rojão, o suspeito correu de volta para a motocicleta e a dupla deixou o local. Com a explosão, uma nuvem de fumaça se espalhou pela calçada. O homem se levantou e retirou a camiseta para apagar as chamas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Entre os indícios apontados no inquérito civil estão a divulgação pública de uma chamada “lista da vergonha” no aplicativo corporativo Microsoft Teams para expor quem não atingia metas, além da imposição de jornadas extenuantes, sobretudo nos períodos de plantio e colheita."
+            "resposta": "Moradores do edifício relataram à reportagem de A Gazeta que, após o ataque, foram encontrados vestígios de sangue na calçada. Segundo eles, é comum que pessoas em situação de rua utilizem aquele trecho para dormir e se abrigar da chuva, devido à cobertura da fachada do prédio."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A investigação do MPT descobriu ainda que a empresa pratica discriminação de forma reiterada contra empregados brasileiros em todas as suas unidades no território nacional."
+            "resposta": "Até a publicação desta reportagem, não havia informações sobre a identidade da vítima, se ela sofreu ferimentos ou se recebeu atendimento médico."
           }
         ],
-        "imagemOriginal": "https://i.metroimg.com/m-mG5IzAhamW4BF_sOYYVFUv68_pPcxaL0O8kZVfGWM/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/empresa-chinesa-mpt-assedio-moral.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lista-da-vergonha-reunioes-em-mandarim-excluiam-funcionarios-brasileiros.jpg",
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797290068137_template_radar_a_gazeta_13.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -163,90 +196,6 @@
       }
     },
     {
-      "id": "208d2d1afd1488e5",
-      "titulo": "Homem em situação de rua é atingido por rojão enquanto dormia em calçada em Vitória - TribunaOnline - Espirito Santo",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/policia/homem-em-situacao-de-rua-e-atingido-por-rojao-enquanto-dormia-em-calcada-em-vitoria/",
-      "dataFonte": "2026-12-15T00:25:59.000Z",
-      "resumoFonte": "Vítima sofreu queimaduras graves nas costas e teve o tímpano rompido após duas pessoas em uma motocicleta arremessarem o artefato explosivo contra ela, em Jardim da Penha",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/rojao-og.jpg",
-      "descobertaEm": "2026-12-15T01:18:40.860Z"
-    },
-    {
-      "id": "42f2282625495e71",
-      "titulo": "Lula chama jornalista de ‘imbecil’ por crítica a canal de Janones",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/lula-ataca-jornalista-demetriomagnoli-imprensa/",
-      "dataFonte": "2026-12-14T23:33:34.000Z",
-      "resumoFonte": "O presidente Luiz Inácio Lula da Silva chamou de “imbecil” o jornalista que classificou o canal de WhatsApp “Exército do Lula” como uma “milícia digital”. O petista deu a declaração no último sábado, 12, durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG), responsável pela iniciativa. O alvo da declaração foi o…",
-      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
-      "descobertaEm": "2026-12-15T00:19:25.550Z"
-    },
-    {
-      "id": "00fcfc16fc1d95a9",
-      "titulo": "Dupla joga rojão contra homem que dormia na calçada em Jardim da Penha",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha-1226",
-      "dataFonte": "2026-12-14T23:35:04.000Z",
-      "resumoFonte": "Homem em situação de rua teve parte da roupa incendiada após a explosão; ataque ocorreu na madrugada desta segunda-feira (14), em Vitória, e foi registrado por uma câmera de segurança",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797290068137_template_radar_a_gazeta_13.png",
-      "descobertaEm": "2026-12-15T00:19:25.550Z",
-      "reportagem": {
-        "titulo": "Dupla joga rojão contra homem que dormia na calçada em Jardim da Penha",
-        "slug": "dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha",
-        "categoria": "Cidades",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha.jpg",
-        "resumo": "Homem em situação de rua teve parte da roupa incendiada após a explosão; ataque ocorreu na madrugada desta segunda-feira (14), em Vitória, e foi registrado por uma câmera de segurança",
-        "conteudo": "<p>Um homem em situação de rua foi alvo de um ataque enquanto dormia na calçada de um prédio em Jardim da Penha, Vitória .</p><h2>Dados e informações dos municípios</h2><p>Uma dupla que estava em uma motocicleta lançou um rojão contra a vítima por volta das 2h40 da madrugada desta segunda-feira (14). O ataque foi registrado por uma câmera de segurança.</p><p>Durante a explosão, parte da roupa do homem pegou fogo.</p><p>Nas imagens, é possível observar que a vítima estava deitada junto à fachada do edifício, com alguns pertences ao lado, quando duas pessoas chegaram em uma motocicleta. A dupla parou na rua, e um dos ocupantes desceu do veículo e arremessou o artefato em direção ao homem.</p><h2>Contexto e diferenças locais</h2><p>Após lançar o rojão, o suspeito correu de volta para a motocicleta e a dupla deixou o local. Com a explosão, uma nuvem de fumaça se espalhou pela calçada. O homem se levantou e retirou a camiseta para apagar as chamas.</p><p>Moradores do edifício relataram à reportagem de A Gazeta que, após o ataque, foram encontrados vestígios de sangue na calçada. Segundo eles, é comum que pessoas em situação de rua utilizem aquele trecho para dormir e se abrigar da chuva, devido à cobertura da fachada do prédio.</p><p>Até a publicação desta reportagem, não havia informações sobre a identidade da vítima, se ela sofreu ferimentos ou se recebeu atendimento médico.</p><p>A reportagem de A Gazeta também recebeu relatos de situações semelhantes envolvendo pessoas em situação de rua em outros pontos da Capital. Um dos episódios teria ocorrido na Rua Cleto Nunes, em frente ao antigo prédio da Justiça do Trabalho.</p><p>Segundo o relato recebido pela reportagem, por volta das 23h30 de domingo (13), foi ouvido o estrondo de um rojão. Logo depois, uma pessoa em situação de rua foi vista se queixando de dores antes de deixar o local.</p><p>Até o momento, não há confirmação de que os episódios tenham relação entre si ou tenham sido praticados pelas mesmas pessoas.</p><p>A Polícia Militar e a Guarda Civil Municipal de Vitória foram procuradas pela reportagem para esclarecer as circunstâncias dos casos e informar se houve registro das ocorrências, atendimento às vítimas ou identificação dos suspeitos.</p><p>Não houve retorno até a publicação desta reportagem. O texto será atualizado assim que houver manifestação.</p><p>A reportagem de A Gazeta também recebeu relatos de situações semelhantes envolvendo pessoas em situação de rua em outros pontos da Capital.</p><p>Um dos episódios teria ocorrido na Rua Cleto Nunes, em frente ao antigo prédio da Justiça do Trabalho. Segundo o relato recebido pela reportagem, por volta das 23h30 de domingo (13), foi ouvido o estrondo de um rojão.</p><p>Logo depois, uma pessoa em situação de rua foi vista se queixando de dores antes de deixar o local.</p><p>Até o momento, não há confirmação de que os episódios tenham relação entre si ou tenham sido praticados pelas mesmas pessoas.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha-1226",
-        "fontesAdicionais": [
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          },
-          {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um homem em situação de rua foi alvo de um ataque enquanto dormia na calçada de um prédio em Jardim da Penha, Vitória . Uma dupla que estava em uma motocicleta lançou um rojão contra a vítima por volta das 2h40 da madrugada desta segunda-feira (14). O ataque foi registrado por uma câmera de segurança. Durante a explosão, parte da roupa do homem pegou fogo."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Nas imagens, é possível observar que a vítima estava deitada junto à fachada do edifício, com alguns pertences ao lado, quando duas pessoas chegaram em uma motocicleta. A dupla parou na rua, e um dos ocupantes desceu do veículo e arremessou o artefato em direção ao homem."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Após lançar o rojão, o suspeito correu de volta para a motocicleta e a dupla deixou o local. Com a explosão, uma nuvem de fumaça se espalhou pela calçada. O homem se levantou e retirou a camiseta para apagar as chamas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Moradores do edifício relataram à reportagem de A Gazeta que, após o ataque, foram encontrados vestígios de sangue na calçada. Segundo eles, é comum que pessoas em situação de rua utilizem aquele trecho para dormir e se abrigar da chuva, devido à cobertura da fachada do prédio."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Até a publicação desta reportagem, não havia informações sobre a identidade da vítima, se ela sofreu ferimentos ou se recebeu atendimento médico."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797290068137_template_radar_a_gazeta_13.png",
-        "imagemX": "https://img.noticiaes.com.br/lapis/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "2b6a45cabdc810d4",
       "titulo": "Palmeiras, Flamengo e Fluminense serão cabeças de chave na Libertadores 2027",
       "categoria": "Esporte",
@@ -307,124 +256,16 @@
       }
     },
     {
-      "id": "deff08e8d02ad791",
-      "titulo": "AGU pede a Fachin que retire da Segunda Turma julgamento sobre comando da PF",
+      "id": "1571ce3856e6a65c",
+      "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "O Antagonista - Capa",
-      "urlFonte": "https://oantagonista.com.br/brasil/agu-pede-a-fachin-para-tirar-segunda-turma-de-julgamento-sobre-comando-da-pf/",
-      "dataFonte": "2026-12-15T00:18:51.000Z",
-      "resumoFonte": "Governo Lula solicita que o presidente do STF mantenha a cúpula mesmo se a Corte confirmar afastamento",
-      "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55660730936_4d33194e2d_o-e1795778951405-1280x720.jpg",
-      "descobertaEm": "2026-12-15T03:21:46.899Z",
-      "reportagem": {
-        "titulo": "AGU pede a Fachin que retire da Segunda Turma julgamento sobre comando da PF",
-        "slug": "agu-pede-a-fachin-que-retire-da-segunda-turma-julgamento-sobre-comando-da-pf",
-        "categoria": "Justiça",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/agu-pede-a-fachin-que-retire-da-segunda-turma-julgamento-sobre-comando-da-pf.jpg",
-        "resumo": "Governo Lula solicita que o presidente do STF mantenha a cúpula mesmo se a Corte confirmar afastamento",
-        "conteudo": "<p>Governo Lula solicita que o presidente do STF mantenha a cúpula mesmo se a Corte confirmar afastamento</p><h2>O contexto da decisão judicial</h2><p>A Advocacia-Geral da União (AGU) pediu nesta segunda-feira, 14, ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que retire da Segunda Turma o julgamento sobre o afastamento do diretor-geral da Polícia Federal (PF), Andrei Rodrigue s, e do diretor de Inteligência Policial da corporação.</p><p>A análise do caso deve ser retomada na terça-feira, 15.</p><p>Em manifestação assinada pelo advogado-geral da União, Jorge Messias , o governo também pede que Fachin garanta a permanência dos dirigentes da PF nos cargos, mesmo que a Segunda Turma venha a confirmar, total ou parcialmente, a decisão do ministro André Mendonça que determinou o afastamento da cúpula da corporação , em setembro.</p><h2>Detalhes e consequências do caso</h2><p>A decisão de Mendonça foi proferida no âmbito dos desdobramentos das investigações sobre o Banco Master.</p><p>“A retomada do julgamento perante a Segunda Turma, sem prévia definição acerca da subsistência dos efeitos da contracautela, poderá gerar incertezas quanto à exigibilidade dos comandos judiciais suspensos e, consequentemente, quanto à permanência dos atuais dirigentes da Polícia Federal no exercício de suas funções”, afirma a AGU.</p><p>Em setembro, Mendonça determinou o afastamento preventivo dos dirigentes da PF. No dia seguinte, Fachin suspendeu os efeitos da decisão, após ser acionado pela AGU.</p><p>O órgão alegou que a existência de conflitos e sobreposições entre procedimentos em tramitação no Supremo representava uma ameaça à ordem pública e à integridade da própria Corte.</p><p>Na última quinta-feira, 10, Fachin devolveu a Mendonça a relatoria do caso.</p><p>O julgamento foi pautado pelo presidente da Segunda Turma, ministro Luiz Fux, após Gilmar Mendes devolver, também na quinta-feira, o pedido de vista que havia interrompido a discussão.</p><p>O decano já comunicou que não estará presente na sessão desta terça-feira. Ao devolver os autos, Gilmar afirmou entender que o julgamento pela Segunda Turma perdeu o objeto diante das decisões posteriores de Fachin.</p><p>Ele também defendeu que a controvérsia seja examinada pelo plenário do STF.</p><p>O argumento do decano foi utilizado pela AGU na manifestação enviada a Fachin nesta segunda-feira.</p><p>“Reconhecer que o pronunciamento do órgão fracionário pudesse, por si só, restabelecer a eficácia da decisão suspensa equivaleria a admitir a revisão dos efeitos de decisão da Presidência por órgão ao qual o Regimento Interno não atribui competência recursal para tanto” , diz a AGU.</p><p>O órgão também cita uma manifestação apresentada em outubro pela Procuradoria-Geral da República (PGR), que defendeu a manutenção da suspensão do afastamento dos dirigentes da PF e a análise da controvérsia pelo plenário, em vez da Segunda Turma.</p><p>Segundo a AGU, a PGR considerou insuficientes os elementos apresentados na decisão de Mendonça para individualizar a participação dos diretores da corporação nos fatos investigados e demonstrar os riscos concretos decorrentes da permanência deles nos cargos.</p><p>Adicione O Antagonista como Fonte Preferida no Google</p>",
-        "fonteNome": "O Antagonista - Capa",
-        "fonteUrl": "https://oantagonista.com.br/brasil/agu-pede-a-fachin-para-tirar-segunda-turma-de-julgamento-sobre-comando-da-pf/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Governo Lula solicita que o presidente do STF mantenha a cúpula mesmo se a Corte confirmar afastamento"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Advocacia-Geral da União (AGU) pediu nesta segunda-feira, 14, ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que retire da Segunda Turma o julgamento sobre o afastamento do diretor-geral da Polícia Federal (PF), Andrei Rodrigue s, e do diretor de Inteligência Policial da corporação."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A análise do caso deve ser retomada na terça-feira, 15."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Em manifestação assinada pelo advogado-geral da União, Jorge Messias , o governo também pede que Fachin garanta a permanência dos dirigentes da PF nos cargos, mesmo que a Segunda Turma venha a confirmar, total ou parcialmente, a decisão do ministro André Mendonça que determinou o afastamento da cúpula da corporação , em setembro."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A decisão de Mendonça foi proferida no âmbito dos desdobramentos das investigações sobre o Banco Master."
-          }
-        ],
-        "imagemOriginal": "https://cdn.oantagonista.com/uploads/2026/11/55660730936_4d33194e2d_o-e1795778951405-1280x720.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/agu-pede-a-fachin-que-retire-da-segunda-turma-julgamento-sobre-comando-da-pf.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "362381db51c910da",
-      "titulo": "Não Somos Corruptos: autora quer desmontar mitos sobre a Lei Rouanet",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/entretenimento/nao-somos-corruptos-autora-quer-desmontar-mitos-sobre-a-lei-rouanet",
-      "dataFonte": "2026-12-15T05:00:59.000Z",
-      "resumoFonte": "Priscila Seixas lança o livro Não Somos Corruptos nesta terça-feira (15/12) em celebração aos 35 anos da Lei Rouanet",
-      "imagem": "https://i.metroimg.com/hoO-WmOiEExr-ba9BY07cGB2P5890Kaz9p11guD8gi8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/priscila-seixas-lanca-o-livro-nao-somos-corruptos.jpeg",
-      "descobertaEm": "2026-12-15T05:18:32.382Z",
-      "reportagem": {
-        "titulo": "Não Somos Corruptos: autora quer desmontar mitos sobre a Lei Rouanet",
-        "slug": "nao-somos-corruptos-autora-quer-desmontar-mitos-sobre-a-lei-rouanet",
-        "categoria": "Cultura",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/nao-somos-corruptos-autora-quer-desmontar-mitos-sobre-a-lei-rouanet.jpg",
-        "resumo": "Priscila Seixas lança o livro Não Somos Corruptos nesta terça-feira (15/12) em celebração aos 35 anos da Lei Rouanet",
-        "conteudo": "<p>A associação entre a Lei Rouanet e a corrupção é o ponto de partida do livro Não Somos Corruptos, da produtora cultural Priscila Seixas (foto em destaque) .</p><h2>As informações principais do assunto</h2><p>Lançado nesta terça-feira (15/12), ele celebra os 35 anos da legislação e investiga como o mecanismo de incentivo à cultura passou a ser associado à ideia de favorecimento político e uso indevido de recursos públicos, além de analisar o impacto da desinformação na imagem do setor cultural brasileiro.</p><p>O livro é resultado da tese de doutorado que Priscila desenvolveu entre 2019 e 2023 sobre a midiatização da Lei Rouanet .</p><p>A pesquisa examina a instrumentalização política e ideológica da cultura, a circulação de notícias falsas e as mudanças no setor durante as diferentes gestões do período.</p><h2>Contexto e informações complementares</h2><p>A autora também aborda as contradições do mecanismo e os desafios para democratizar o acesso aos recursos destinados à produção cultural.</p><p>“Estabeleceu-se no senso comum a ideia de que a Lei Rouanet é um instrumento corrupto e que servia de mamata para um partido político.</p><p>Não Somos Corruptos passa justamente por esses tópicos que envolvem política cultural e desinformação”, destaca a autora em entrevista ao Metrópoles .</p><p>A ideia de transformar a pesquisa em livro surgiu em 2018, quando Priscila decidiu retomar os estudos sobre a legislação para entender em que momento o mecanismo de incentivo fiscal passou a ser associado à corrupção no debate público.</p><p>“Pensei: ‘precisamos falar sobre isso. Por que, em que momento, falar da Lei Rouanet passou a significar falar de corrupção, de artista e de mamata? ‘”, conta.</p><p>Entre os episódios que contribuíram para intensificar as críticas à legislação, a produtora destaca a Operação Boca Livre, em 2016, que investigou desvios de recursos públicos por meio da Lei Rouanet, e uma declaração do então deputado federal Eduardo Bolsonaro.</p><p>Na ocasião, ele afirmou: “O que temos visto, na cara de pau, foi o governo de Dilma Rousseff querendo comprar a classe artística… A teta acabou, secou”.</p><p>“Essa onda iniciada em 2016, e que ganhou força no período eleitoral de 2018, levou à proliferação de notícias em muitas plataformas que não estavam muito comprometidas com a verdade, mas com a polêmica gerada pela utilização dos recursos da cultura”, explica.</p><p>Além de investigar a construção dessa imagem negativa, Não Somos Corruptos apresenta uma análise sobre o funcionamento econômico da Lei Rouanet.</p><p>Para Priscila, a legislação deve ser compreendida como um mecanismo de investimento na economia, e não como uma simples destinação de dinheiro público.</p><p>“Descobri que a lei de incentivo, na verdade, é um investimento do governo, porque ele destina uma parte dos impostos à cultura por meio dos incentivos fiscais.</p><p>Mas a produção cultural devolve em dobro, na verdade, sete vezes mais, segundo pesquisas recentes da FGV. Então, está muito longe de ser um instrumento que tira recursos da nossa economia.</p><p>Na verdade, ele investe e injeta recursos nela “, explica.</p><p>Apesar das controvérsias e dos desafios enfrentados pelo setor, Priscila também destaca a projeção internacional da cultura brasileira.</p><p>Entre os exemplos recentes estão as conquistas do cinema nacional, com Ainda Estou Aqui e O Agente Secreto , além do reconhecimento da música brasileira em premiações internacionais.</p><p>“Ver nossa política cultural fortalecida, apesar da descontinuidade das políticas culturais, como diz Albino Rubim, é algo que move grande parte da minha existência enquanto ativista e produtora cultural.</p><p>Nosso país é muito criativo. Acho que, quanto mais potencializamos aquilo que foi silenciado, mais ganhamos evidência”, conta.</p><p>A produtora também questiona a associação generalizada entre artistas brasileiros e o uso da Lei Rouanet . Como exemplo, cita a cantora Anitta , que conquistou reconhecimento internacional sem recorrer ao fomento.</p><p>“A gente vê a Anitta ganhando o Grammy, e ela nunca utilizou a Lei de Incentivo Fiscal. Acho que nossa cultura é, de fato, muito potente, e não apenas naquilo que conseguimos aplaudir por causa de um Oscar. Temos uma potência nos territórios”, acrescenta.</p><p>Para Priscila, o reconhecimento da produção cultural brasileira precisa ir além das premiações e alcançar também as manifestações artísticas presentes nos diferentes territórios do país .</p><p>A autora espera que o livro contribua para ampliar a compreensão sobre a importância da cultura e afastar estigmas que ainda permanecem no imaginário coletivo.</p><p>“Somos um povo criativo que, quando está unido, tem uma voz difícil de silenciar.</p><p>Então, acho que o livro apresenta um caminho para que exerçamos mais nossa cidadania cultural e para que percebamos cada vez mais a cultura nessa posição central, como aliada do nosso país.</p><p>Acho que existe também esse desejo de desmistificar algo que ainda se estabelece muitas vezes pelo senso comum: essa relação da cultura com o campo da corrupção”, finaliza.</p><p>Para ficar por dentro de tudo sobre o universo dos famosos e do entretenimento siga o perfil Metrópoles Fun no Instagram .</p><p>Lançamento de livro: a produtora cultural Priscila Seixas lançou a obra Não Somos Corruptos, que analisa a imagem da Lei Rouanet; Temas abordados: o livro investiga a associação da lei a casos de corrupção, o impacto da desinformação no setor cultural e os desafios da democratização do acesso aos recursos; Apuração da autora: em entrevista ao Metrópoles , Priscila Seixas afirma que o mecanismo funciona como investimento econômico para a cultura.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/entretenimento/nao-somos-corruptos-autora-quer-desmontar-mitos-sobre-a-lei-rouanet",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A associação entre a Lei Rouanet e a corrupção é o ponto de partida do livro Não Somos Corruptos, da produtora cultural Priscila Seixas (foto em destaque) ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O livro é resultado da tese de doutorado que Priscila desenvolveu entre 2019 e 2023 sobre a midiatização da Lei Rouanet . A pesquisa examina a instrumentalização política e ideológica da cultura, a circulação de notícias falsas e as mudanças no setor durante as diferentes gestões do período."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Estabeleceu-se no senso comum a ideia de que a Lei Rouanet é um instrumento corrupto e que servia de mamata para um partido político. Não Somos Corruptos passa justamente por esses tópicos que envolvem política cultural e desinformação”, destaca a autora em entrevista ao Metrópoles ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A ideia de transformar a pesquisa em livro surgiu em 2018, quando Priscila decidiu retomar os estudos sobre a legislação para entender em que momento o mecanismo de incentivo fiscal passou a ser associado à corrupção no debate público. “Pensei: ‘precisamos falar sobre isso."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Entre os episódios que contribuíram para intensificar as críticas à legislação, a produtora destaca a Operação Boca Livre, em 2016, que investigou desvios de recursos públicos por meio da Lei Rouanet, e uma declaração do então deputado federal Eduardo Bolsonaro."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/hoO-WmOiEExr-ba9BY07cGB2P5890Kaz9p11guD8gi8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/priscila-seixas-lanca-o-livro-nao-somos-corruptos.jpeg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/nao-somos-corruptos-autora-quer-desmontar-mitos-sobre-a-lei-rouanet.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+      "dataFonte": "2026-12-15T03:00:00.000Z",
+      "resumoFonte": "Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) deve concluir nesta terça-feira (15) o julgamento de quatro ações que questionam a regra de transição para o início da nova jornada de trabalho com o modelo da escala 5 x 2. Três ministros – o relator Flávio Dino e os ministros Alexandre de Moraes e…",
+      "imagem": "https://s2-g1.glbimg.com/xDR0okAxrqdfkDzU6YZjeypcqbg=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/c/96uC2bTymm5LzQzPNP1g/fellipe-sampaio-stf.jpg",
+      "descobertaEm": "2026-12-15T03:18:59.302Z"
     },
     {
       "id": "c726a779d47f6a7f",
@@ -496,115 +337,7 @@
       "dataFonte": "2026-12-15T02:00:53.000Z",
       "resumoFonte": "Apesar das pendências nas Casas, líderes do governo no Congresso negaram a possibilidade de convocação extraordinária. Leia no Poder360.",
       "imagem": "https://static.poder360.com.br/uploads/2026/11/Congresso-Nacional-Fachada-Senado-Camara-dos-Deputados-1200x675.jpg",
-      "descobertaEm": "2026-12-15T02:18:59.949Z",
-      "reportagem": {
-        "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento até 5ª feira",
-        "slug": "alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5-feira",
-        "categoria": "Política Nacional",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5-feira.jpg",
-        "resumo": "Apesar das pendências nas Casas, líderes do governo no Congresso negaram a possibilidade de convocação extraordinária.",
-        "conteudo": "<p>Apesar das pendências nas Casas, líderes do governo no Congresso negaram a possibilidade de convocação extraordinária</p><h2>O contexto do cenário político</h2><p>O presidente em exercício, Geraldo Alckmin (PSB), reuniu-se, nesta 2ª feira (14.dez.2026), com os presidentes da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), para organizar um esforço concentrado até 5ª feira (17.dez), visando a encerrar o ano legislativo de 2026.</p><p>O governo tem no radar a votação da LDO (Lei de Diretrizes Orçamentárias) e da LOA (Lei Orçamentária Anual), em sessão do Congresso, além de uma lista de cerca de 25 projetos prioritários.</p><p>Em entrevista a jornalistas, os líderes do governo no Congresso que estavam presentes na reunião, o deputado Paulo Pimenta (PT-RS) e o senador Randolfe Rodrigues (PT-AP), afirmaram que uma convocação extraordinária em janeiro foi rejeitada e que a proximidade do fim de 2026 deve deixar pautas importantes para o próximo ano.</p><h2>Informações e repercussões do episódio</h2><p>Entre elas, o projeto que limita os supersalários no funcionalismo público e as indicações de autoridades para embaixadas e para o Banco Central .</p><p>Apesar de a equipe econômica já ter finalizado o texto que combate os supersalários, o envio da proposta ao Congresso foi temporariamente pausado. Segundo Pimenta, a reunião desta 2ª feira (14.dez) tratou apenas de procedimentos, sem entrar no mérito do projeto.</p><p>A decisão sobre o envio ou não do texto ainda neste ano só será tomada após Alckmin repassar o panorama político ao presidente Luiz Inácio Lula da Silva (PT), que retorna a Brasília na 4ª feira (16.dez). Caso seja enviado, o projeto iniciará sua tramitação pela Câmara.</p><p>Para destravar a pauta da última semana, o governo elencou uma série de propostas que pretende aprovar nas duas Casas:</p><p>Por outro lado, o Planalto confirmou que a proposta sobre a quarentena de dirigentes de estatais e agências reguladoras não figura entre as prioridades do governo para esta semana.</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Apesar das pendências nas Casas, líderes do governo no Congresso negaram a possibilidade de convocação extraordinária"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O presidente em exercício, Geraldo Alckmin (PSB), reuniu-se, nesta 2ª feira (14.dez.2026), com os presidentes da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), para organizar um esforço concentrado até 5ª feira (17.dez), visando a encerrar o ano legislativo de 2026."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O governo tem no radar a votação da LDO (Lei de Diretrizes Orçamentárias) e da LOA (Lei Orçamentária Anual), em sessão do Congresso, além de uma lista de cerca de 25 projetos prioritários."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Em entrevista a jornalistas, os líderes do governo no Congresso que estavam presentes na reunião, o deputado Paulo Pimenta (PT-RS) e o senador Randolfe Rodrigues (PT-AP), afirmaram que uma convocação extraordinária em janeiro foi rejeitada e que a proximidade do fim de 2026 deve deixar pautas importantes para o próximo ano."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Apesar de a equipe econômica já ter finalizado o texto que combate os supersalários, o envio da proposta ao Congresso foi temporariamente pausado. Segundo Pimenta, a reunião desta 2ª feira (14.dez) tratou apenas de procedimentos, sem entrar no mérito do projeto."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/Congresso-Nacional-Fachada-Senado-Camara-dos-Deputados-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5-feira.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "d1e5c59c1b8b5af2",
-      "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
-      "dataFonte": "2026-12-15T02:53:03.000Z",
-      "resumoFonte": "Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/governo-lula-avaliacao-negativa-8-areas-14-dez-2026-02-1200x675.jpg",
-      "descobertaEm": "2026-12-15T03:18:59.302Z",
-      "reportagem": {
-        "titulo": "Governo Lula tem avaliação negativa em 8 de 9 áreas, diz Ipsos-Ipec",
-        "slug": "governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec",
-        "categoria": "Economia",
-        "data": "2026-12-14",
-        "imagem": "https://img.noticiaes.com.br/lapis/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec.jpg",
-        "resumo": "Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação.",
-        "conteudo": "<p>Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação</p><h2>Os números do levantamento</h2><p>O governo do presidente Luiz Inácio Lula da Silva (PT) tem avaliação negativa superior à positiva em 8 das 9 áreas analisadas pela pesquisa Ipsos-Ipec, divulgada nesta 2ª feira (14.dez.2026).</p><p>A educação é a única em que a proporção de entrevistados que consideram a atuação do governo ótima ou boa (41%) supera a dos que a classificam como ruim ou péssima (34%). Eis a íntegra (PDF – 565 kB).</p><p>O combate à inflação e o controle e corte dos gastos públicos registram os maiores percentuais de avaliações negativas, com 47% cada. Segurança pública aparece em seguida com 46% de rejeição.</p><h2>Como interpretar os resultados</h2><p>A pesquisa ouviu 2.000 eleitores de 3 a 7 de dezembro em 131 municípios. A margem de erro é de 2 pontos percentuais e o nível de confiança é de 95%.</p><p>Os dados mostram, porém, uma redução das avaliações negativas nas 9 áreas em relação ao levantamento anterior, realizado em setembro. A maior queda foi registrada na política externa, de 45% para 35%.</p><p>No controle e corte dos gastos públicos, o percentual de avaliações ruins ou péssimas passou de 54% para 47%.</p><p>Na educação, a proporção de avaliações positivas avançou de 35% para 41%, enquanto a negativa passou de 41% para 34%.</p><p>No combate à fome e à pobreza, a avaliação ótima ou boa subiu de 34% para 37%, enquanto a ruim ou péssima caiu de 43% para 38%.</p><p>No combate ao desemprego, os índices passaram de 45% para 38% na avaliação negativa.</p><p>No meio ambiente, a avaliação positiva permaneceu em 31%, enquanto a negativa caiu de 42% para 37%.</p><p>Na saúde, a percepção positiva passou de 31% para 30%, a negativa recuou de 47% para 42%.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Educação é a única categoria com mais avaliações positivas; inflação e gastos públicos lideram os índices de insatisfação"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O governo do presidente Luiz Inácio Lula da Silva (PT) tem avaliação negativa superior à positiva em 8 das 9 áreas analisadas pela pesquisa Ipsos-Ipec, divulgada nesta 2ª feira (14.dez.2026)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O combate à inflação e o controle e corte dos gastos públicos registram os maiores percentuais de avaliações negativas, com 47% cada. Segurança pública aparece em seguida com 46% de rejeição."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A pesquisa ouviu 2.000 eleitores de 3 a 7 de dezembro em 131 municípios. A margem de erro é de 2 pontos percentuais e o nível de confiança é de 95%."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Os dados mostram, porém, uma redução das avaliações negativas nas 9 áreas em relação ao levantamento anterior, realizado em setembro. A maior queda foi registrada na política externa, de 45% para 35%."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/governo-lula-avaliacao-negativa-8-areas-14-dez-2026-02-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "descobertaEm": "2026-12-15T02:18:59.949Z"
     },
     {
       "id": "513e09a90b523deb",
@@ -979,18 +712,6 @@
       }
     },
     {
-      "id": "1571ce3856e6a65c",
-      "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-      "dataFonte": "2026-12-15T03:00:00.000Z",
-      "resumoFonte": "Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) deve concluir nesta terça-feira (15) o julgamento de quatro ações que questionam a regra de transição para o início da nova jornada de trabalho com o modelo da escala 5 x 2. Três ministros – o relator Flávio Dino e os ministros Alexandre de Moraes e…",
-      "imagem": "https://s2-g1.glbimg.com/xDR0okAxrqdfkDzU6YZjeypcqbg=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/c/96uC2bTymm5LzQzPNP1g/fellipe-sampaio-stf.jpg",
-      "descobertaEm": "2026-12-15T03:18:59.302Z"
-    },
-    {
       "id": "4aa7d6ae4ee862fb",
       "titulo": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
       "categoria": "Justiça",
@@ -1195,21 +916,21 @@
       }
     }
   ],
-  "reapuradoEm": "2026-12-15T05:42:02.356Z",
+  "reapuradoEm": "2026-12-15T05:49:30.646Z",
   "diagnosticoReapuracao": {
-    "produzidas": 17,
+    "produzidas": 12,
     "jaProntas": 0,
-    "incompletas": 11,
+    "incompletas": 13,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 17,
+    "geradas": 12,
     "reaproveitadas": 0,
-    "puladas": 11,
+    "puladas": 13,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 17,
+    "r2": 12,
     "locais": 0
   },
-  "lapisEm": "2026-12-15T05:43:27.134Z"
+  "lapisEm": "2026-12-15T05:50:33.052Z"
 }
