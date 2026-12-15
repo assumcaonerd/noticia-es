@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T03:18:59.302Z",
+  "atualizadoEm": "2026-12-15T04:18:26.656Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 64,
+  "novasPautas": 58,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -140,9 +140,11 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": false,
-      "erro": "https://ipbvit.org.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -196,21 +198,25 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 3,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
       "ok": false,
-      "erro": "https://eshoje.com.br/noticias/politica/ -> fetch failed",
+      "erro": "https://eshoje.com.br/noticias/politica/ -> 403 Forbidden",
       "capa": false
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -370,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-15T03:22:23.858Z",
+    "atualizadoEm": "2026-12-15T04:20:43.419Z",
     "novas": 5,
     "fontes": [
       {
@@ -431,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-15T03:22:27.355Z",
+    "atualizadoEm": "2026-12-15T04:20:44.814Z",
     "novas": 0,
     "fontes": [
       {
@@ -447,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-15T03:22:28.686Z",
+    "atualizadoEm": "2026-12-15T04:20:45.738Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-15T03:22:39.240Z",
+    "atualizadoEm": "2026-12-15T04:20:56.313Z",
     "novas": 0,
     "fontes": [
       {
