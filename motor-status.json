@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T16:22:57.141Z",
+  "atualizadoEm": "2026-12-15T17:19:18.805Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 80,
+  "novasPautas": 71,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -61,7 +61,7 @@
     {
       "fonte": "A Gazeta - Polícia",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "capa": false,
       "rota": "https://www.agazeta.com.br/es/policia",
       "fallback": false
@@ -140,11 +140,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,11 +196,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 2,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -212,11 +208,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -254,10 +248,8 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
@@ -269,7 +261,7 @@
     {
       "fonte": "Agência Brasil - Política",
       "ok": true,
-      "encontrados": 2,
+      "encontrados": 0,
       "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
       "fallback": false
     },
@@ -290,14 +282,14 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 7,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -323,7 +315,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 10,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -376,7 +368,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-15T16:25:47.712Z",
+    "atualizadoEm": "2026-12-15T17:23:21.361Z",
     "novas": 4,
     "fontes": [
       {
@@ -437,7 +429,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-15T16:25:49.823Z",
+    "atualizadoEm": "2026-12-15T17:23:24.052Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,14 +445,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-15T16:25:54.276Z",
+    "atualizadoEm": "2026-12-15T17:23:25.883Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-15T16:26:04.841Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-15T17:23:36.440Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
