@@ -1,55 +1,240 @@
 {
-  "geradoEm": "2026-12-16T15:49:53.335Z",
+  "geradoEm": "2026-12-16T16:49:27.946Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 1,
-    "semImagem": 4,
+    "bloqueadasEditoriais": 2,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 0,
-    "foraCategorias": 39
+    "duplicadasSemanticas": 3,
+    "foraCategorias": 33
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "72c5872839203fcc": 1797436193335,
-    "4656ab0c587e5497": 1797436193335,
-    "f8ddb6a21b05d778": 1797436193335,
-    "d4afea9becced06e": 1797432646950,
-    "25bdde994ba10792": 1797436193335,
-    "1ae5f5a4e9ce6cd1": 1797436193335,
-    "5094cf04accfe71f": 1797436193335,
-    "c701d7275a64ed4a": 1797436193335,
-    "35100574d6d3d35c": 1797436193335,
-    "9888f8b9e7f95668": 1797436193335,
-    "6dda35969f00f74b": 1797436193335,
-    "45ecd1b2d252584a": 1797436193335,
-    "3969e01ee624c241": 1797432646950,
-    "ef80498714ec2f4b": 1797432646950,
-    "46af7bd2b5fce366": 1797436193335,
-    "545f57397d5162b2": 1797436193335,
-    "a0b55633d9e5c5ec": 1797436193335,
-    "5c6fd3d3b606efb1": 1797436193335,
-    "ae8d85b7ab7522e4": 1797436193335,
-    "bf1db88c3d69bb88": 1797436193335,
-    "010b957e1acf04cf": 1797436193335,
-    "ae7b3be659b79b31": 1797436193335,
-    "0e51a71a5c9c95e7": 1797436193335,
-    "62ada374b987890c": 1797436193335,
-    "ce7990fb046fccaf": 1797436193335,
-    "8a9200db80c0044b": 1797436193335,
-    "7d0de70afd9685b2": 1797436193335,
-    "027b96c38ba9648f": 1797436193335,
-    "6b1f0c759500e8b2": 1797436193335,
-    "fa5b7698193f2515": 1797436193335,
-    "f84538f3023bbeff": 1797436193335,
-    "8144afbbba0374f5": 1797436193335,
-    "54ef4cd6196876f0": 1797436193335,
-    "98185beea27600c7": 1797436193335,
-    "bda5f9670e2056d1": 1797436193335,
-    "0337dfdc4f4f3e1b": 1797436193335
+    "d4afea9becced06e": 1797439767946,
+    "46af7bd2b5fce366": 1797439767946,
+    "545f57397d5162b2": 1797439767946,
+    "5c6fd3d3b606efb1": 1797439767946,
+    "ae8d85b7ab7522e4": 1797436201560,
+    "bf1db88c3d69bb88": 1797436201560,
+    "010b957e1acf04cf": 1797436201560,
+    "ae7b3be659b79b31": 1797439767946,
+    "ce7990fb046fccaf": 1797439767946,
+    "7d0de70afd9685b2": 1797439767946,
+    "027b96c38ba9648f": 1797439767946,
+    "6b1f0c759500e8b2": 1797439767946,
+    "fa5b7698193f2515": 1797439767946,
+    "f84538f3023bbeff": 1797436201560,
+    "8144afbbba0374f5": 1797436201560,
+    "54ef4cd6196876f0": 1797436201560,
+    "98185beea27600c7": 1797436201560,
+    "bda5f9670e2056d1": 1797436201560,
+    "2ead23694cdc165f": 1797439767946,
+    "209a2591c016891c": 1797439767946,
+    "73b88258c92742d1": 1797439767946,
+    "43f0d964cb38cc85": 1797439767946,
+    "b80c897111fe1185": 1797439767946,
+    "fa2b620bd9b60ad6": 1797439767946,
+    "ce6dcde9a1b7e294": 1797439767946,
+    "75ec76a8bb936695": 1797439767946,
+    "62c7895e7a74b615": 1797439767946,
+    "5244220fb60f7280": 1797439767946,
+    "e56c2ccf31cf90b9": 1797439767946,
+    "aaa8ae4826b41032": 1797439767946,
+    "f2d0a61fb22bd499": 1797439767946,
+    "d26fa9b7a96bafb1": 1797439767946,
+    "f2325f95f1ab8891": 1797439767946,
+    "baf5b9663d1a6e40": 1797439767946,
+    "3ba9105514c22763": 1797439767946,
+    "7fd605d664f6ae9b": 1797439767946,
+    "bf804f4d60b443e6": 1797439767946,
+    "4ea35b1dd3108951": 1797439767946,
+    "7dd0016830139b45": 1797439767946,
+    "ad7452426a49b1ce": 1797439767946,
+    "8fe61a0f0e8b7df3": 1797439767946
   },
   "candidatas": [
+    {
+      "id": "2ead23694cdc165f",
+      "titulo": "Criminosos desistem de assalto após atirar em caminhoneiro em Cariacica",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/es/policia/criminosos-desistem-de-assalto-apos-atirar-em-caminheiro-em-cariacica-1226",
+      "dataFonte": "2026-12-16T15:21:17.000Z",
+      "resumoFonte": "Jovem de 24 anos foi abordado por dois homens em um carro branco, atingido nas costas e liberado pelos suspeitos para procurar atendimento médico.",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797433117510_link_baleado_assalto_16_12_2026.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "209a2591c016891c",
+      "titulo": "Em demonstração de força, Motta reúne 15 partidos pela reeleição sem o PL",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/em-demonstracao-de-forca-motta-reune-15-partidos-pela-reeleicao-sem-o-pl/",
+      "dataFonte": "2026-12-16T15:00:12.000Z",
+      "resumoFonte": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), reuniu, na manhã desta quarta-feira, 16, lideranças de 15 partidos para anunciar o apoio à sua reeleição ao comando da Casa. Em uma demonstração de força política, o parlamentar reuniu representantes da esquerda e do centrão, sem a participação do PL, partido do ex-presidente Jair…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/03/Hugo-Motta-12.jpeg.webp",
+      "descobertaEm": "2026-12-16T15:18:30.424Z"
+    },
+    {
+      "id": "73b88258c92742d1",
+      "titulo": "Metrópoles lança prêmio de literatura em 2027 e amplia investimento na cultura brasiliense",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/vida-e-estilo/metropoles-lanca-premio-de-literatura-em-2027-e-amplia-investimento-na-cultura-brasiliense",
+      "dataFonte": "2026-12-16T16:17:00.000Z",
+      "resumoFonte": "Iniciativa busca valorizar produção literária local e abrir espaço para escritores do DF; informações sobre inscrições serão divulgadas",
+      "imagem": "https://i.metroimg.com/tIJ3Pz77xVUhTknkSvSyaZL56siA5ZEssPaM08f1MYE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/Dia_Nacional_da_Literatura_Brasileira.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "43f0d964cb38cc85",
+      "titulo": "Show de Shakira no ES fica sob incerteza após saída de produtoras - TribunaOnline - Espirito Santo",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/entretenimento/agendacultural/show-de-shakira-no-es-fica-sob-incerteza-apos-saida-de-produtoras/",
+      "dataFonte": "2026-12-16T16:11:12.000Z",
+      "resumoFonte": "Em nota, as empresas informaram que as autoridades competentes já foram formalmente comunicadas sobre a decisão",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/shakira-og.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "b80c897111fe1185",
+      "titulo": "Dívida, juro? Ataques cibernéticos são o maior temor do mercado em 2027, diz Deutsche",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche/",
+      "dataFonte": "2026-12-16T16:16:14.000Z",
+      "resumoFonte": "Ilustração mostra palavras “ataque cibernético e IA” 22 de outubro de 2026 REUTERS/Dado Ruvic \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-07-085949.png?fit=937%2C621&quality=70&strip=all\" />Segundo 55% dos entrevistados na pesquisa do banco sobre os mercados globais para o próximo ano, as…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-07-085949.png",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
+      "reportagem": {
+        "titulo": "Dívida, juro? Ataques cibernéticos são o maior temor do mercado em 2027, diz Deutsche",
+        "slug": "divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche",
+        "categoria": "Tecnologia",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche.jpg",
+        "resumo": "Segundo 55% dos entrevistados na pesquisa do banco sobre os mercados globais para o próximo ano, as ameaças à segurança digital representam um risco para 202",
+        "conteudo": "<p>(Bloomberg) – De acordo com uma pesquisa do Deutsche Bank AG, os ciberataques são o maior temor dos investidores para 2027, superando aumentos inesperados nas taxas de juros dos bancos centrais, a turbulência política na França e o aumento exorbitante da dívida pública.</p><h2>Os números do levantamento</h2><p>Segundo 55% dos entrevistados na pesquisa do banco sobre os mercados globais para o próximo ano, as ameaças à segurança digital representam um risco para 2027, um aumento em relação aos apenas 7% registrados em 2026. A pesquisa entrevistou mais de 400 pessoas.</p><p>“Surpreendentemente, o maior risco para a estabilidade do mercado no próximo ano foi considerado um grande ataque cibernético ou uma descoberta que comprometa a segurança digital, seguido de perto pela queda acentuada das avaliações de empresas de tecnologia”, disse Jim Reid, do Deutsche Bank.</p><p>A inteligência artificial está fornecendo aos hackers novas e poderosas ferramentas, e uma série de ataques atingiu empresas que vão desde uma plataforma de investimentos do Reino Unido a supermercados franceses nos últimos meses.</p><h2>Impactos e informações adicionais</h2><p>A preocupação também aumenta em relação à resiliência das proteções criptográficas que sustentam o setor bancário.</p><p>Banco reduz exposição a empresas ligadas ao consumo doméstico e inclui Itaú, TIM, PetroRio, 3Tentos, Vibra e SmartFit</p><p>Para os investidores em títulos do governo que avaliam como se posicionar diante de tal ameaça, um grande ataque cibernético representa um dilema.</p><p>Embora uma violação sistêmica possa inicialmente impulsionar uma corrida à dívida soberana, à medida que os investidores buscam segurança, a perspectiva de resgates estatais dispendiosos poderia, em última análise, reverter esses ganhos, exacerbando as preocupações com as finanças públicas já sobrecarregadas.</p><p>A pesquisa do Deutsche Bank ecoa as preocupações levantadas nas últimas semanas por executivos e investidores de empresas como Lazard Asset Management Limited, Franklin Templeton Inc. e Credit Agricole Assurances SA.</p><p>“Todo mundo está falando sobre inflação, sobre o aumento das taxas de juros, os riscos de financiar o boom da IA”, disse Florence Barjou, diretora de investimentos da Crédit Agricole Assurances.</p><p>“Mas, na verdade, do ponto de vista empresarial, o maior risco que todos enfrentamos é o cibercrime. Todos estão correndo para proteger seus negócios e aqueles que não estão se apressando podem sofrer enormes prejuízos.”</p><p>FECHAMENTO DO CRÉDITO NA UE: Dívida relacionada à IA continua sendo o principal risco de crédito, aponta pesquisa.</p><p>Em resposta, os bancos estão aumentando seus gastos. Um alto executivo de um dos maiores bancos da Europa planeja investir quase € 1 bilhão (US$ 1,1 bilhão) para contra-atacar, aproximadamente o dobro do valor anterior.</p><p>A guerra no Oriente Médio e a preocupação com o aumento das taxas de juros persistirão até 2027, mas Jenny Johnson, diretora executiva da Franklin Templeton, afirma que a segurança cibernética é o que mais a preocupa.</p><p>“O risco cibernético é realmente preocupante”, disse ela em uma conferência da Bloomberg.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "(Bloomberg) – De acordo com uma pesquisa do Deutsche Bank AG, os ciberataques são o maior temor dos investidores para 2027, superando aumentos inesperados nas taxas de juros dos bancos centrais, a turbulência política na França e o aumento exorbitante da dívida pública."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Segundo 55% dos entrevistados na pesquisa do banco sobre os mercados globais para o próximo ano, as ameaças à segurança digital representam um risco para 2027, um aumento em relação aos apenas 7% registrados em 2026. A pesquisa entrevistou mais de 400 pessoas."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Surpreendentemente, o maior risco para a estabilidade do mercado no próximo ano foi considerado um grande ataque cibernético ou uma descoberta que comprometa a segurança digital, seguido de perto pela queda acentuada das avaliações de empresas de tecnologia”, disse Jim Reid, do Deutsche Bank."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A inteligência artificial está fornecendo aos hackers novas e poderosas ferramentas, e uma série de ataques atingiu empresas que vão desde uma plataforma de investimentos do Reino Unido a supermercados franceses nos últimos meses. A preocupação também aumenta em relação à resiliência das proteções criptográficas que sustentam o setor bancário."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Banco reduz exposição a empresas ligadas ao consumo doméstico e inclui Itaú, TIM, PetroRio, 3Tentos, Vibra e SmartFit"
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-07-085949.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "fa2b620bd9b60ad6",
+      "titulo": "PSG x Mamelodi Sundowns hoje: onde assistir ao vivo e escalações",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/psg-x-mamelodi-sundowns-hoje-escalacoes-16-12-2026/",
+      "dataFonte": "2026-12-16T15:32:03.000Z",
+      "resumoFonte": "PSG x Mamelodi Sundowns começa às 13h (de Brasília) nesta quarta-feira (16), no Ahmed bin Ali Stadium, pela final da Copa Intercontinental da Fifa de 2026.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/psg-x-mamelodi-sundowns-1657014.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
+      "reportagem": {
+        "titulo": "PSG x Mamelodi Sundowns hoje: onde assistir ao vivo e escalações",
+        "slug": "psg-x-mamelodi-sundowns-hoje-onde-assistir-ao-vivo-e-escalacoes",
+        "categoria": "Esporte",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/psg-x-mamelodi-sundowns-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "resumo": "PSG x Mamelodi Sundowns começa às 13h (de Brasília) nesta quarta-feira (16), no Ahmed bin Ali Stadium, pela final da Copa Intercontinental da Fifa de 2026.",
+        "conteudo": "<p>PSG x Mamelodi Sundowns começa às 13h (de Brasília) nesta quarta-feira (16), no Ahmed bin Ali Stadium, pela final da Copa Intercontinental da Fifa de 2026.</p><h2>As informações principais do assunto</h2><p>Dá para assistir a PSG x Mamelodi Sundowns ao vivo por Globo (TV aberta), SporTV (TV fechada), GE TV (YouTube) e CazéTV (YouTube).</p><p>PSG (4-3-3): M. Safonov; A. Hakimi, Marquinhos, W. Pacho, Nuno Mendes; W. Zaïre-Emery, Vitinha, João Neves, Senny Mayulu; O. Dembélé, Ferran Torres. Técnico: Luis Enrique.</p><p>São quatro mudanças em relação ao último jogo, vitória por 2 a 0 sobre o Paris FC. Entram Nuno Mendes, João Neves, Senny Mayulu e Dembélé. Saem Hernandez, Fernandez, Ndjantou e Godts. A formação é a mesma, 4-3-3.</p><h2>Contexto e informações complementares</h2><p>Mamelodi Sundowns (3-1-4-2): R. Williams; Malibongwe Khoza, M. Mvala, K. Ndamane, D. Lunga, T. Morena; B. Aubaas, T. Matuludi, M. Allende, T. Mokoena; P. Tau. Técnico: Miguel Cardoso.</p><p>São duas mudanças em relação ao último jogo, empate em 0 a 0 com o Palmeiras. Entram Lunga e Morena. Saem Modiba e Van Wyk. A formação passa de 5-4-1 para 3-1-4-2.</p><p>Em jogo único, a final define o campeão da Copa Intercontinental.</p><p>O PSG vem de um jogo em que venceu o Paris FC por 2 a 0, pela Ligue 1.</p><p>O adversário, o Mamelodi Sundowns, vem de um empate em 0 a 0 com o Palmeiras.</p><p>Veja também o guia completo de PSG x Mamelodi Sundowns</p><p>Agenda de jogos, tabelas e as últimas notícias dos campeonatos: está tudo na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Hoffenheim x Bayern de Munique hoje: onde assistir ao vivo e escalações</p><p>Cucurella revela o que disse a Messi em discussão na final da Copa do Mundo</p><p>Lateral espanhol relembrou episódio durante a decisão do Mundial de 2026</p><p>América do Sul poderá ter até oito seleções na Copa do Mundo de 2030; entenda</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/psg-x-mamelodi-sundowns-hoje-escalacoes-16-12-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "PSG x Mamelodi Sundowns começa às 13h (de Brasília) nesta quarta-feira (16), no Ahmed bin Ali Stadium, pela final da Copa Intercontinental da Fifa de 2026."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Dá para assistir a PSG x Mamelodi Sundowns ao vivo por Globo (TV aberta), SporTV (TV fechada), GE TV (YouTube) e CazéTV (YouTube)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "PSG (4-3-3): M. Safonov; A. Hakimi, Marquinhos, W. Pacho, Nuno Mendes; W. Zaïre-Emery, Vitinha, João Neves, Senny Mayulu; O. Dembélé, Ferran Torres. Técnico: Luis Enrique."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "São quatro mudanças em relação ao último jogo, vitória por 2 a 0 sobre o Paris FC. Entram Nuno Mendes, João Neves, Senny Mayulu e Dembélé. Saem Hernandez, Fernandez, Ndjantou e Godts. A formação é a mesma, 4-3-3."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Mamelodi Sundowns (3-1-4-2): R. Williams; Malibongwe Khoza, M. Mvala, K. Ndamane, D. Lunga, T. Morena; B. Aubaas, T. Matuludi, M. Allende, T. Mokoena; P. Tau. Técnico: Miguel Cardoso."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/psg-x-mamelodi-sundowns-1657014.png?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/psg-x-mamelodi-sundowns-hoje-onde-assistir-ao-vivo-e-escalacoes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "ce6dcde9a1b7e294",
+      "titulo": "Ao vivo: STF julga ação que questiona critérios para a esterilização voluntária",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/ao-vivo-stf-julga-acao-que-questiona-criterios-para-a-esterilizacao-voluntaria/",
+      "dataFonte": "2026-12-16T16:00:12.000Z",
+      "resumoFonte": "Ação questiona exigências de idade mínima de 25 anos e autorização do cônjuge para realização do procedimento",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/medico-oncologia--1200x675.png",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
     {
       "id": "46af7bd2b5fce366",
       "titulo": "Pazolini anuncia novo secretário de Desenvolvimento do ES",
@@ -61,78 +246,6 @@
       "resumoFonte": "Atual secretário adjunto de Desenvolvimento Econômico de Minas Gerais, Frederico Amaral e Silva tem mais de 18 anos de experiência na administração pública",
       "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797432960486_frederico_amaral_secretaria_desenvolvimento_pazolini.jpg",
       "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "545f57397d5162b2",
-      "titulo": "Pai é preso suspeito de estuprar filha de 9 anos em Linhares",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/es/policia/pai-e-preso-suspeito-de-estuprar-filha-de-9-anos-em-linhares-1226",
-      "dataFonte": "2026-12-16T14:55:14.000Z",
-      "resumoFonte": "Menina relatou à equipe escolar que era submetida a atos libidinosos pelo pai durante os finais de semana na casa dele",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1778501558352_dsc_1483.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "a0b55633d9e5c5ec",
-      "titulo": "Com Trabuco e Aguinaldo Ribeiro, Lula faz as pazes com o mercado",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/matheus-leitao/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado",
-      "dataFonte": "2026-12-16T15:19:01.000Z",
-      "resumoFonte": "Banqueiro na Fazenda e empresário no MDIC sinalizam pragmatismo no quarto mandato; setor produtivo cobra solução para gargalos como o INPI",
-      "imagem": "https://i.metroimg.com/Q7T4SrM4YN3A1xBCUrp7bvjui78y27ZODftD4pLI5Ak/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/luiz-carlos-trabuco-ministro-fazenda.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
-      "reportagem": {
-        "titulo": "Com Trabuco e Aguinaldo Ribeiro, Lula faz as pazes com o mercado",
-        "slug": "com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado.jpg",
-        "resumo": "Banqueiro na Fazenda e empresário no MDIC sinalizam pragmatismo no quarto mandato; setor produtivo cobra solução para gargalos como o INPI",
-        "conteudo": "<p>O terceiro mandato de Lula foi marcado por atritos com o mercado. Os investidores criticaram o aumento dos gastos e a perda de credibilidade do arcabouço fiscal. Para eles, isso pressionou os juros e levou o dólar a passar de R$ 6,10 depois do pacote fiscal de 2024.</p><h2>Dados e contexto do setor</h2><p>No quarto mandato, Lula começou corrigindo esse rumo. Ao escolher o banqueiro Luiz Carlos Trabuco, presidente do conselho do Bradesco, para a Fazenda, deu ao mercado o sinal que ele esperava, e a bolsa subiu cerca de 6% num único pregão.</p><p>A Febraban ressaltou o “reconhecido talento para promover diálogo e conciliação” do novo ministro, e o presidente do Senado prometeu interlocução permanente.</p><p>Com trânsito no setor financeiro, no Congresso e entre empresários, Trabuco chega como peça central da governabilidade.</p><h2>Impactos e informações adicionais</h2><p>O mesmo vale para o MDIC. O empresário Aguinaldo Ribeiro (PP-PB), escolhido para a pasta, é sócio de empresas de incorporação imobiliária, carcinicultura e holdings de investimento, uma delas com sede na Faria Lima.</p><p>Ao longo de anos de relatorias, construiu um diálogo constante com o setor produtivo. Por mais de quatro anos, de 2019 à promulgação em 2023, relatou a reforma tributária.</p><p>No texto, criou um regime específico para os planos de saúde, e as entidades do setor elogiaram publicamente sua condução.</p><p>Também foi ele quem desenhou o Imposto Seletivo, cujas alíquotas entram em debate no próximo ano.</p><p>Na área de telecomunicações e tecnologia, relata há um ano e oito meses o marco legal da inteligência artificial, cujo relatório final deve repartir a regulamentação posterior entre o MDIC, a ANPD e agências reguladoras como a Anatel.</p><p>Com lealdade e capacidade de construir acordos, Aguinaldo Ribeiro se tornou um nome de confiança tanto do presidente do PP, Ciro Nogueira, quanto do presidente Lula, o que faz dele um articulador poderoso.</p><p>Ele terá muito a resolver. Uma auditoria do TCU mostrou que a espera por uma decisão sobre registro de marca no INPI, autarquia ligada ao MDIC, subiu de 7 para 19 meses em cinco anos.</p><p>A Bumerangue Tecnologia Tributária, hoje Petra, sentiu isso na prática. Sua administradora, Lara Christie de Lima Almeida, pediu o registro de três marcas em maio de 2025, e a primeira resposta só veio 15 meses depois, com uma exigência de documentos.</p><p>Com um banqueiro respeitado na Fazenda e um empresário e negociador experiente no MDIC, Lula sinaliza um último mandato pragmático. Agora, falta transformar bons nomes em resultados.</p><p>Composição ministerial: Luiz Carlos Trabuco foi escolhido para o Ministério da Fazenda e o empresário Aguinaldo Ribeiro para o MDIC; Reação do mercado: a nomeação de Trabuco foi bem recebida pelo setor financeiro, refletindo em alta de cerca de 6% na bolsa em um único pregão; Desafio no INPI: auditoria do TCU apontou que o tempo de espera para registros no INPI subiu de 7 para 19 meses em cinco anos.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/colunas/matheus-leitao/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O terceiro mandato de Lula foi marcado por atritos com o mercado. Os investidores criticaram o aumento dos gastos e a perda de credibilidade do arcabouço fiscal. Para eles, isso pressionou os juros e levou o dólar a passar de R$ 6,10 depois do pacote fiscal de 2024."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "No quarto mandato, Lula começou corrigindo esse rumo. Ao escolher o banqueiro Luiz Carlos Trabuco, presidente do conselho do Bradesco, para a Fazenda, deu ao mercado o sinal que ele esperava, e a bolsa subiu cerca de 6% num único pregão."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O mesmo vale para o MDIC. O empresário Aguinaldo Ribeiro (PP-PB), escolhido para a pasta, é sócio de empresas de incorporação imobiliária, carcinicultura e holdings de investimento, uma delas com sede na Faria Lima. Ao longo de anos de relatorias, construiu um diálogo constante com o setor produtivo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Também foi ele quem desenhou o Imposto Seletivo, cujas alíquotas entram em debate no próximo ano. Na área de telecomunicações e tecnologia, relata há um ano e oito meses o marco legal da inteligência artificial, cujo relatório final deve repartir a regulamentação posterior entre o MDIC, a ANPD e agências reguladoras como a Anatel."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ele terá muito a resolver. Uma auditoria do TCU mostrou que a espera por uma decisão sobre registro de marca no INPI, autarquia ligada ao MDIC, subiu de 7 para 19 meses em cinco anos. A Bumerangue Tecnologia Tributária, hoje Petra, sentiu isso na prática."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/Q7T4SrM4YN3A1xBCUrp7bvjui78y27ZODftD4pLI5Ak/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/luiz-carlos-trabuco-ministro-fazenda.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     },
     {
       "id": "5c6fd3d3b606efb1",
@@ -195,86 +308,182 @@
       }
     },
     {
-      "id": "ae8d85b7ab7522e4",
-      "titulo": "Saúde é prioridade dos brasileiros para o quarto mandato de Lula, aponta Ipsos-Ipec",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/lula-4-prioridade-braileiros-ipsos-ipec.ghtml",
-      "dataFonte": "2026-12-16T15:06:52.000Z",
-      "resumoFonte": "65% querem saúde como prioridade do 'Lula 4', diz pesquisa Ipsos-Ipec Pesquisa Ipsos-Ipec divulgada nesta quarta-feira (16) mostra que a saúde é a prioridade dos brasileiros para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O tema foi citado por 65% dos entrevistados, que podiam indicar até duas áreas. 📱Baixe o app do g1 para ver…",
-      "imagem": "https://s2-g1.glbimg.com/Ntey_KU32gHvAznuMWLVjs8IS6U=/3280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/h/YY2DJHR1uTF2GTnDl2Zw/2026-12-14t172205z-1588759743-rc2t7payx9w4-rtrmadp-3-g20-summit.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "bf1db88c3d69bb88",
-      "titulo": "STJD suspende Vitor Roque por expulsão na final da Copa do Brasil",
-      "categoria": "Esporte",
+      "id": "75ec76a8bb936695",
+      "titulo": "Governo vai insistir na regulamentação do trabalho por apps, diz ministro",
+      "categoria": "Política Nacional",
       "radar": null,
       "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/stjd-suspende-vitor-roque-por-expulsao-na-final-da-copa-do-brasil",
-      "dataFonte": "2026-12-16T15:18:33.000Z",
-      "resumoFonte": "Vitor Roque foi expulso por falta agressiva sobre Krovinovic, no segundo tempo da final da Copa do Brasil, entre Palmeiras x Grêmio",
-      "imagem": "https://i.metroimg.com/Y9lfvYOLNvVO2194Y4sGBa2IZ1rVqjdo82TBvQI3g0w/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/vitor-roque.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
+      "urlFonte": "https://www.metropoles.com/brasil/governo-vai-insistir-na-regulamentacao-do-trabalho-por-apps-diz-ministro",
+      "dataFonte": "2026-12-16T16:12:46.000Z",
+      "resumoFonte": "Projeto de regulamentação das plataformas foi apresentado em 2024, mas ficou travado por falta de consenso no Congresso",
+      "imagem": "https://i.metroimg.com/Ll7c-xT6IibRAxXP0wR362d74nWnrL64sxuBJxnbLV4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/05/comissao-especial-sobre-o-fim-da-escala-6x1-da-camara-dos-deputados-ouve-o-ministro-do-trabalho-e-emprego-luiz-marinho-metropoles-9-scaled.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
     },
     {
-      "id": "010b957e1acf04cf",
-      "titulo": "Policial penal pede ajuda a líder de facção preso após ser ameaçada pelo ex",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/mirelle-pinheiro/policial-penal-pede-ajuda-a-lider-de-faccao-preso-apos-ser-ameacada-pelo-ex",
-      "dataFonte": "2026-12-16T15:16:56.000Z",
-      "resumoFonte": "Operação Eclipse, do Ministério Público do Rio Grande do Sul, investiga se a servidora tem envolvimento com o grupo criminoso",
-      "imagem": "https://i.metroimg.com/hHE2A7xqlTRaOS5-N9I5fPKG87Tij4R7bQr2sePCjDU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/eclipse151226a-3x2-1.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "72c5872839203fcc",
-      "titulo": "Bloco de 15 partidos fecha apoio à reeleição de Hugo Motta",
+      "id": "62c7895e7a74b615",
+      "titulo": "Ao vivo: Senado retoma votação sobre quarentena em agências reguladoras",
       "categoria": "Política Nacional",
       "radar": null,
       "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/bloco-de-15-partidos-fecha-apoio-a-reeleicao-de-hugo-motta/",
-      "dataFonte": "2026-12-16T14:06:43.000Z",
-      "resumoFonte": "Grupo reúne 366 deputados; PL deve ter candidatura própria e terá de negociar separadamente comissões",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/lideres-eleicao-motta-16dez-1200x675.png",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/ao-vivo-senado-retoma-votacao-sobre-quarentena-em-agencias-reguladoras/",
+      "dataFonte": "2026-12-16T16:00:14.000Z",
+      "resumoFonte": "Projeto reduz prazo para dirigentes partidários e participantes de campanhas assumirem cargos em autarquias",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/plenario-senado-25-nov2026-1200x675.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
     },
     {
-      "id": "ae7b3be659b79b31",
-      "titulo": "Seis são detidos durante operação contra o PCV em Vitória e no Norte do ES",
-      "categoria": "Segurança Pública",
+      "id": "5244220fb60f7280",
+      "titulo": "Projeto que limita supersalários deve ficar para 2027",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/agora/seis-sao-detidos-durante-operacao-contra-o-pcv-em-vitoria-e-no-norte-do-es-1226",
-      "dataFonte": "2026-12-16T14:26:09.000Z",
-      "resumoFonte": "Ação cumpriu mandados de prisão e de busca e apreensão em três municípios; materiais para embalo de entorpecentes e dinheiro foram recolhidos",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797428654541_template_radar_a_gazeta_2026_12_16t104358.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/projeto-que-limita-supersalarios-deve-ficar-para-2027/",
+      "dataFonte": "2026-12-16T15:47:53.000Z",
+      "resumoFonte": "Governo e Congresso não veem tempo hábil para tramitação ainda neste ano",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/raf05312-1.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
+      "reportagem": {
+        "titulo": "Projeto que limita supersalários deve ficar para 2027",
+        "slug": "projeto-que-limita-supersalarios-deve-ficar-para-2027",
+        "categoria": "Política Nacional",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/projeto-que-limita-supersalarios-deve-ficar-para-2027.jpg",
+        "resumo": "Governo e Congresso não veem tempo hábil para tramitação ainda neste ano",
+        "conteudo": "<p>A tramitação do PL (Projeto de Lei) que limita supersalários no funcionalismo público ficará para 2027. O governo do presidente Luiz Inácio Lula da Silva (PT) e a cúpula do Congresso Nacional entendem que não há mais tempo hábil para a discussão neste ano.</p><h2>O contexto do cenário político</h2><p>Lula havia afirmado que o projeto chegaria ao Congresso na última segunda-feira (14), mas o envio do texto atrasou.</p><p>Uma das razões para o atraso é a viagem de Lula aos Estados Unidos para participar do G20. Auxiliares esperavam o retorno do presidente para que o texto e estratégia de articulação tivessem um aval definitivo.</p><h2>Informações e repercussões do episódio</h2><p>Outro motivo é a percepção entre articuladores que o envio da matéria requer mais preparação, com diálogo junto ao Congresso e especialmente ao Judiciário.</p><p>Na terça-feira (15), os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), falaram publicamente sobre o tempo reduzido para tramitação da matéria neste ano.</p><p>Com a sinalização, o governo passou a não descartar deixar o envio do projeto de lei ao Legislativo para 2027. O pacote fiscal do governo estabeleceu um prazo de 60 dias para o Congresso disciplinar os supersalários.</p><p>O governo planeja avançar sobre os supersalários sob os argumentos de que o Judiciário precisa contribuir com o ajuste das contas e do início de um processo de &quot;moralização&quot;. Lula promete uma reforma do Poder Judiciário para o seu quarto mandato.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/projeto-que-limita-supersalarios-deve-ficar-para-2027/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A tramitação do PL (Projeto de Lei) que limita supersalários no funcionalismo público ficará para 2027. O governo do presidente Luiz Inácio Lula da Silva (PT) e a cúpula do Congresso Nacional entendem que não há mais tempo hábil para a discussão neste ano."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Lula havia afirmado que o projeto chegaria ao Congresso na última segunda-feira (14), mas o envio do texto atrasou."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Uma das razões para o atraso é a viagem de Lula aos Estados Unidos para participar do G20. Auxiliares esperavam o retorno do presidente para que o texto e estratégia de articulação tivessem um aval definitivo."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Outro motivo é a percepção entre articuladores que o envio da matéria requer mais preparação, com diálogo junto ao Congresso e especialmente ao Judiciário."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na terça-feira (15), os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), falaram publicamente sobre o tempo reduzido para tramitação da matéria neste ano."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/raf05312-1.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/projeto-que-limita-supersalarios-deve-ficar-para-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "0e51a71a5c9c95e7",
-      "titulo": "Reino Unido vai obrigar todas as famílias a pagar 150 libras por ano para manter BBC",
+      "id": "e56c2ccf31cf90b9",
+      "titulo": "Republicanos deve indicar Marcos Jorge para Portos e Aeroportos",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/infra/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos/",
+      "dataFonte": "2026-12-16T15:28:18.000Z",
+      "resumoFonte": "Deputado estadual por Roraima já comandou o MDIC na gestão Temer; Planalto resiste à indicação de Pomini para o cargo",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Marcos-Jorge.jpg?w=840&h=590&crop=1",
+      "descobertaEm": "2026-12-16T16:20:38.566Z",
+      "reportagem": {
+        "titulo": "Republicanos deve indicar Marcos Jorge para Portos e Aeroportos",
+        "slug": "republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos",
+        "categoria": "Política Nacional",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos.jpg",
+        "resumo": "Deputado estadual por Roraima já comandou o MDIC na gestão Temer; Planalto resiste à indicação de Pomini para o cargo",
+        "conteudo": "<p>O Republicanos deve indicar o deputado estadual Marcos Jorge , de Roraima, para o comando do Ministério de Portos e Aeroportos .</p><h2>O contexto do cenário político</h2><p>O nome dele é agora o preferido do presidente do partido, Marcos Pereira , em meio ao impasse envolvendo a escolha do presidente Luiz Inácio Lula da Silva (PT) para chefiar a pasta em seu quarto mandato.</p><p>A sigla indicou inicialmente o atual presidente da APS (Autoridade Portuária de Santos) , Anderson Pomini , para o cargo. No entanto, o Palácio do Planalto tem resistência ao nome de Pomini.</p><p>Lula teria decidido, então, convidar o próprio Marcos Pereira para Portos e Aeroportos. O dirigente do Republicanos, porém, não pretende aceitar .</p><h2>Informações e repercussões do episódio</h2><p>Segundo relatos feitos à CNN , Pereira só estaria disposto a integrar o governo Lula 4 se fosse chamado para o MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) .</p><p>Ele também faz questão que a Apex (Agência Brasileira de Promoção de Exportações e Investimentos) e a ABDI (Agência Brasileira de Desenvolvimento Industrial) fiquem sob a estrutura da pasta.</p><p>Pereira já foi ministro do Desenvolvimento no governo Michel Temer (MDB) . Marcos Jorge, secretário-executivo do MDIC à época, acabou assumindo o comando do ministério entre abril e dezembro de 2018.</p><p>Se a oferta de Lula continuar sendo Portos e Aeroportos, a intenção do Republicanos é indicá-lo no lugar de Pomini.</p><p>Atualmente exercendo o mandato de deputado estadual em Roraima, Marcos Jorge foi eleito federal em outubro, com a maior votação do estado.</p><p>O deputado estadual Marcos Jorge (Republicanos-RR)</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/infra/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Republicanos deve indicar o deputado estadual Marcos Jorge , de Roraima, para o comando do Ministério de Portos e Aeroportos ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O nome dele é agora o preferido do presidente do partido, Marcos Pereira , em meio ao impasse envolvendo a escolha do presidente Luiz Inácio Lula da Silva (PT) para chefiar a pasta em seu quarto mandato."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A sigla indicou inicialmente o atual presidente da APS (Autoridade Portuária de Santos) , Anderson Pomini , para o cargo. No entanto, o Palácio do Planalto tem resistência ao nome de Pomini."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Lula teria decidido, então, convidar o próprio Marcos Pereira para Portos e Aeroportos. O dirigente do Republicanos, porém, não pretende aceitar ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Segundo relatos feitos à CNN , Pereira só estaria disposto a integrar o governo Lula 4 se fosse chamado para o MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) ."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Marcos-Jorge.jpg?w=840&h=590&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "aaa8ae4826b41032",
+      "titulo": "O apelo levado ao governo federal sobre o imposto de exportação do petróleo bruto",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/economia/o-apelo-levado-ao-governo-federal-sobre-o-imposto-de-exportacao-do-petroleo-bruto/",
+      "dataFonte": "2026-12-16T16:01:11.000Z",
+      "resumoFonte": "Instituto Brasileiro de Ambiente Regulatório e Liberdade sugeriu modulação na alíquota de 12%",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/raf03630.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "f2d0a61fb22bd499",
+      "titulo": "Produção manufatureira dos EUA cai em novembro",
       "categoria": "Economia",
       "radar": null,
       "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-para-manter-bbc/",
-      "dataFonte": "2026-12-16T15:16:33.000Z",
-      "resumoFonte": "Logotipo da BBC em frente à sua Broadcasting House em Londres, Reino Unido – 16/12/2025 (Foto: REUTERS/Isabel Infantes) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/BBC.jpg?fit=1280%2C906&quality=70&strip=all\" />Ideia de novo imposto universal parte do desejo de proteger o antigo símbolo do 'soft power' inglês, mas…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/BBC.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
+      "urlFonte": "https://www.infomoney.com.br/economia/producao-manufatureira-dos-eua-cai-em-novembro/",
+      "dataFonte": "2026-12-16T16:00:00.000Z",
+      "resumoFonte": "Trabalhadores da empresa de manufatura industrial Gottert em Garin, nos arredores de Buenos Aires, Argentina 01/11/2018 REUTERS/Marcos Brindicci \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/03/2025-03-27T233850Z_1_LYNXNPEL2Q19H_RTROPTP_4_MACRO-ARGENTINA-ATIVIDADE.jpg?fit=1280%2C795&quality=70&strip=all\" />Economistas…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/03/2025-03-27T233850Z_1_LYNXNPEL2Q19H_RTROPTP_4_MACRO-ARGENTINA-ATIVIDADE.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
       "reportagem": {
-        "titulo": "Reino Unido vai obrigar todas as famílias a pagar 150 libras por ano para manter BBC",
-        "slug": "reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-para-manter-bbc",
+        "titulo": "Produção manufatureira dos EUA cai em novembro",
+        "slug": "producao-manufatureira-dos-eua-cai-em-novembro",
         "categoria": "Economia",
         "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-para-manter-bbc.jpg",
-        "resumo": "Ideia de novo imposto universal parte do desejo de proteger o antigo símbolo do 'soft power' inglês, mas surge num momento de queda de relevância e de aumento de detratores",
-        "conteudo": "<p>Miami/Londres (Reuters) – O primeiro-ministro britânico, Andy ⁠Burnham, afirmou que tomará a “decisão difícil” de substituir a taxa de licença da BBC, paga pelos ⁠telespectadores, por uma taxa obrigatória por família — uma medida que, segundo ele, é necessária para proteger uma instituição nacional de vital ‌importância.</p><h2>Dados e contexto do setor</h2><p>A decisão, que surge após uma queda acentuada na receita proveniente da taxa de licença da emissora, à medida que os telespectadores migram para serviços de streaming e redes sociais, gerou uma onda de críticas por parte de políticos da oposição e da população.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>O novo imposto — ‌a medida mais polêmica do governo desde que Burnham assumiu o cargo em julho, prometendo dar às famílias um “alívio econômico” — pode ser mais difícil de evitar do que a taxa de licença, cujo descumprimento acarreta multas caras e difíceis de aplicar.</p><h2>Impactos e informações adicionais</h2><p>Para seus defensores, a BBC é respeitada em todo o mundo, um instrumento do soft power britânico e um ponto focal para a unidade nacional que apoia a indústria criativa em geral e serve como um baluarte contra a desinformação.</p><p>Mas o número de seus detratores está crescendo. Aqueles à direita do espectro político acusam a emissora de ter ⁠um ‌viés metropolitano e de esquerda, o que a teria levado a interpretar erroneamente o sentimento nacional em relação à imigração e ao voto da ⁠Reino Unido em 2016 a favor da saída da União Europeia.</p><p>Aqueles à esquerda a criticam por dar espaço excessivo ao partido anti-imigração Reform UK, de Nigel Farage.</p><p>A emissora também enfrenta o desafio de se manter relevante para o público mais jovem.</p><p>Mais da metade dos jovens de 16 a 24 anos não assiste à televisão tradicional em uma semana normal, segundo o órgão regulador da mídia Ofcom, à medida que o consumo de conteúdo migra para plataformas como o YouTube e o TikTok.</p><p>A BBC, no entanto, também atende ​ao público online e por meio do rádio e afirma que trabalha para atrair toda a população e manter uma postura neutra.</p><p>A taxa de 150 libras (mais de R$ 1,1 mil) por família a partir de 2028 substituirá a atual taxa de licença anual de 180 ​libras (R$ 1,3 mil) exigida de quem assiste a qualquer transmissão ao vivo em qualquer canal ou usa a plataforma de streaming BBC iPlayer, informou a BBC.</p><p>Burnham disse a repórteres em Miami, após uma cúpula do G20, que aqueles que já pagam pela BBC verão a primeira redução da história.</p><p>“Portanto, é uma decisão difícil, mas acredito que seja a decisão certa”, disse ele.</p><p>Mais de 70% das pessoas se opuseram a uma taxa universal por família, de acordo com uma pesquisa da YouGov para o jornal The Times publicada na semana passada, enquanto 66% também se opuseram ‌à cobrança de taxas de quem assiste apenas a serviços de streaming, mesmo que o valor ​fosse reduzido.</p><p>A líder conservadora Kemi Badenoch chamou a taxa de “imposto de TV sobre todas as famílias”, afirmando que ela violaria diretamente a promessa do manifesto do Partido Trabalhista para 2024 de não aumentar os impostos sobre os trabalhadores.</p><p>Burnham disse que está disposto a ser criticado por causa da decisão, a fim de proteger “um dos nossos nomes mais ⁠conhecidos”.</p><p>A secretária da Cultura, Lisa Nandy, deve apresentar a política ​no Parlamento ainda nesta quarta-feira, alimentando ​um debate nacional sobre o tamanho, o propósito e o lugar da BBC na Reino Unido moderna.</p>",
+        "imagem": "https://img.noticiaes.com.br/lapis/producao-manufatureira-dos-eua-cai-em-novembro.jpg",
+        "resumo": "Economistas consultados pela Reuters previam alta de 0,2%, após aumento de 0,3% em outubro",
+        "conteudo": "<p>WASHINGTON, 16 Dez (Reuters) – A ⁠produção manufatureira dos Estados Unidos caiu ⁠inesperadamente em novembro, pressionada por quedas acentuadas ‌em bens duráveis, incluindo veículos motorizados.</p><h2>Dados e contexto do setor</h2><p>A produção manufatureira caiu 0,2% no mês passado, após um aumento ‌revisado para cima de 0,4% em outubro, informou o Federal Reserve nesta quarta-feira.</p><p>Economistas consultados pela Reuters previam alta de 0,2%, após aumento de 0,3% em outubro, conforme divulgado anteriormente. A produção ⁠cresceu ‌2,0% em novembro em relação ao mesmo mês ⁠do ano anterior.</p><p>O setor manufatureiro, que representa cerca de 9,7% da economia, tem sido impulsionado por investimentos relacionados à IA.</p><h2>Impactos e informações adicionais</h2><p>No entanto, parte desse ímpeto pode enfraquecer em meio à ​crescente incerteza sobre o financiamento da IA e a construção de data centers.</p><p>Pesquisas independentes ​também sugeriram que o impulso proveniente das empresas que estão reabastecendo seus estoques para atender à forte demanda está diminuindo.</p><p>Economistas preveem que a taxa de juros mais alta pesará ‌sobre os setores manufatureiros fora do ​setor de IA.</p><p>A produção manufatureira de bens duráveis caiu 0,6% em novembro, revertendo totalmente o ganho do mês anterior. A ⁠produção de ​veículos motorizados e ​peças diminuiu 1,6%, após avanço de 4,7% em outubro.</p><p>A produção ⁠de computadores e produtos ​eletrônicos caiu 1,1%, enquanto a de equipamentos elétricos, eletrodomésticos e componentes recuou 1,5%.</p><p>Mas a produção de chips ​e componentes eletrônicos relacionados aumentou 0,8%. A produção de computadores e equipamentos periféricos subiu ​0,5%, enquanto a ⁠de equipamentos de comunicação avançou 0,9%. A produção manufatureira de bens ⁠não duráveis cresceu 0,2%.</p><p>A produção industrial total caiu 0,1% após uma queda de 0,4% em outubro. A produção industrial aumentou 1,8% em novembro em relação ao mesmo mês do ano anterior.</p>",
         "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mundo/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-para-manter-bbc/",
+        "fonteUrl": "https://www.infomoney.com.br/economia/producao-manufatureira-dos-eua-cai-em-novembro/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil Economia",
@@ -289,41 +498,329 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Miami/Londres (Reuters) – O primeiro-ministro britânico, Andy ⁠Burnham, afirmou que tomará a “decisão difícil” de substituir a taxa de licença da BBC, paga pelos ⁠telespectadores, por uma taxa obrigatória por família — uma medida que, segundo ele, é necessária para proteger uma instituição nacional de vital ‌importância."
+            "resposta": "WASHINGTON, 16 Dez (Reuters) – A ⁠produção manufatureira dos Estados Unidos caiu ⁠inesperadamente em novembro, pressionada por quedas acentuadas ‌em bens duráveis, incluindo veículos motorizados."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A decisão, que surge após uma queda acentuada na receita proveniente da taxa de licença da emissora, à medida que os telespectadores migram para serviços de streaming e redes sociais, gerou uma onda de críticas por parte de políticos da oposição e da população."
+            "resposta": "A produção manufatureira caiu 0,2% no mês passado, após um aumento ‌revisado para cima de 0,4% em outubro, informou o Federal Reserve nesta quarta-feira. Economistas consultados pela Reuters previam alta de 0,2%, após aumento de 0,3% em outubro, conforme divulgado anteriormente. A produção ⁠cresceu ‌2,0% em novembro em relação ao mesmo mês ⁠do ano anterior."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
+            "resposta": "No entanto, parte desse ímpeto pode enfraquecer em meio à ​crescente incerteza sobre o financiamento da IA e a construção de data centers. Pesquisas independentes ​também sugeriram que o impulso proveniente das empresas que estão reabastecendo seus estoques para atender à forte demanda está diminuindo."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O novo imposto — ‌a medida mais polêmica do governo desde que Burnham assumiu o cargo em julho, prometendo dar às famílias um “alívio econômico” — pode ser mais difícil de evitar do que a taxa de licença, cujo descumprimento acarreta multas caras e difíceis de aplicar."
+            "resposta": "A produção manufatureira de bens duráveis caiu 0,6% em novembro, revertendo totalmente o ganho do mês anterior. A ⁠produção de ​veículos motorizados e ​peças diminuiu 1,6%, após avanço de 4,7% em outubro. A produção ⁠de computadores e produtos ​eletrônicos caiu 1,1%, enquanto a de equipamentos elétricos, eletrodomésticos e componentes recuou 1,5%."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para seus defensores, a BBC é respeitada em todo o mundo, um instrumento do soft power britânico e um ponto focal para a unidade nacional que apoia a indústria criativa em geral e serve como um baluarte contra a desinformação."
+            "resposta": "Mas a produção de chips ​e componentes eletrônicos relacionados aumentou 0,8%. A produção de computadores e equipamentos periféricos subiu ​0,5%, enquanto a ⁠de equipamentos de comunicação avançou 0,9%. A produção manufatureira de bens ⁠não duráveis cresceu 0,2%."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/BBC.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-para-manter-bbc.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/03/2025-03-27T233850Z_1_LYNXNPEL2Q19H_RTROPTP_4_MACRO-ARGENTINA-ATIVIDADE.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/producao-manufatureira-dos-eua-cai-em-novembro.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "62ada374b987890c",
-      "titulo": "Produção industrial dos EUA cai 0,1% em novembro, ante expectativa de avanço",
+      "id": "d26fa9b7a96bafb1",
+      "titulo": "Cepal vê economia da A. Latina crescendo 2,4% em 2027; estimativa do Brasil é de 1,9%",
       "categoria": "Economia",
       "radar": null,
       "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/economia/producao-industrial-dos-eua-cai-01-em-novembro-ante-expectativa-de-avanco/",
-      "dataFonte": "2026-12-16T15:14:51.000Z",
-      "resumoFonte": "Fábrica da Ford em Louisville, EUA 30/09/2016 REUTERS/Bryan Woolston \" data-image-caption=\" Fábrica da Ford em Louisville, EUA (Foto: Bryan Woolston/Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/03/2024-03-01T151147Z_1_LYNXNPEK201KL_RTROPTP_4_MACRO-EUA-ISM.jpg?fit=1280%2C852&quality=70&strip=all\" />O resultado…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/03/2024-03-01T151147Z_1_LYNXNPEK201KL_RTROPTP_4_MACRO-EUA-ISM.jpg",
+      "urlFonte": "https://www.infomoney.com.br/economia/cepal-ve-economia-da-a-latina-crescendo-24-em-2027-estimativa-do-brasil-e-de-19/",
+      "dataFonte": "2026-12-16T15:59:34.000Z",
+      "resumoFonte": "Bandeiras de países da América Latina (Foto: Shutterstock) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2019/10/shutterstock_198331664-e1797436680139.jpg?fit=1280%2C896&quality=70&strip=all\" />Projeção é de recuperação do comércio mundial e a normalização gradual dos preços internacionais da energia, que devem favorecer…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2019/10/shutterstock_198331664-e1797436680139.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
+      "reportagem": {
+        "titulo": "Cepal vê economia da A. Latina crescendo 2,4% em 2027; estimativa do Brasil é de 1,9%",
+        "slug": "cepal-ve-economia-da-a-latina-crescendo-2-4-em-2027-estimativa-do-brasil-e-de-1-9",
+        "categoria": "Economia",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/cepal-ve-economia-da-a-latina-crescendo-2-4-em-2027-estimativa-do-brasil-e-de-1-9.jpg",
+        "resumo": "Projeção é de recuperação do comércio mundial e a normalização gradual dos preços internacionais da energia, que devem favorecer atividade econômica e aliviar as pressões sobre a inflação",
+        "conteudo": "<p>Santiago (Reuters) – A ⁠economia da América Latina e do Caribe deve crescer ⁠2,4% em 2027, após desacelerar para 1,9% neste ano, impulsionada por uma recuperação ‌do comércio mundial e menores pressões inflacionárias, embora a região deva prolongar sua trajetória de baixo crescimento, mostrou nesta quarta-feira (16) um relatório da Cepal.</p><h2>Dados e contexto do setor</h2><p>A Comissão Econômica ‌para a América Latina e Caribe destacou que, caso as estimativas se confirmem, a região completará cinco anos consecutivos com uma expansão média próxima a 2,3%, refletindo as dificuldades para alcançar um crescimento sustentado.</p><p>Para o próximo ano, “a recuperação prevista do comércio mundial e a normalização gradual dos preços internacionais da energia favorecerão a atividade econômica e contribuirão ⁠para ‌aliviar as pressões sobre a inflação, tanto em nível mundial quanto regional”, afirmou ⁠o órgão da Organização das Nações Unidas.</p><p>O órgão alertou que as tensões geopolíticas, o aperto financeiro e os efeitos do fenômeno climático El Niño sobre a produção e os preços dos alimentos e da energia podem enfraquecer as perspectivas.</p><h2>Impactos e informações adicionais</h2><p>O desempenho de 2026 foi marcado pela desaceleração da economia mundial, pelos choques ​de oferta que encareceram os produtos energéticos e pelo endurecimento das condições financeiras internacionais, o que levou a Cepal a reduzir a estimativa para o PIB ​regional para 1,9%, ante 2,2% previstos em agosto.</p><p>Por sub-regiões, a América do Sul crescerá 2,2% em 2027, ante 1,9% estimado para este ano, enquanto a América Central e o México acelerarão sua expansão para 2,4%, de 1,8% de 2026.</p><p>O órgão também destacou que o elevado endividamento e os pagamentos de juros continuarão restringindo ‌a capacidade de resposta fiscal, enquanto a persistência da inflação ​limitará a margem para reduzir as taxas de juros.</p><p>“O desafio para as autoridades da América Latina e do Caribe é preservar a estabilidade macroeconômica e aumentar a capacidade de crescimento das economias da ⁠região”, afirmou.</p><p>A Cepal também ​projetou um desempenho desigual ​entre as principais economias da região.</p><p>O Brasil deve crescer 1,9% em 2027, ligeiramente abaixo dos 2,0% estimados para ⁠2026, enquanto a economia do México acelerará ​sua expansão para 2,3% no próximo ano, de 1,9% previsto para este ano.</p><p>A Argentina registrará recuperação com um crescimento de 2,6% em 2027, após expandir 1,2% neste ano. Na Colômbia, por ​outro lado, o crescimento deve se moderar para 2,0%, ante 2,1% deste ano, e o Peru acelerará a expansão para 3,3%, contra 3,0% ​de 2026.</p><p>O Chile, por ⁠sua vez, voltará a registrar crescimento em 2027, de 2,2%, após contração estimada de 0,5% em 2026, de acordo ⁠com as previsões do órgão. A Venezuela deve manter a expansão de 6,5%.</p><p>Para a Cepal, a melhora prevista para 2027 oferece uma oportunidade para avançar na “ampliação do espaço das políticas macroeconômicas, na proteção do investimento público prioritário e na articulação das políticas produtivas, trabalhistas e financeiras para estimular o investimento, elevar a produtividade e promover a formalização da ​produção”.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/economia/cepal-ve-economia-da-a-latina-crescendo-24-em-2027-estimativa-do-brasil-e-de-19/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Santiago (Reuters) – A ⁠economia da América Latina e do Caribe deve crescer ⁠2,4% em 2027, após desacelerar para 1,9% neste ano, impulsionada por uma recuperação ‌do comércio mundial e menores pressões inflacionárias, embora a região deva prolongar sua trajetória de baixo crescimento, mostrou nesta quarta-feira (16) um relatório da Cepal."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A Comissão Econômica ‌para a América Latina e Caribe destacou que, caso as estimativas se confirmem, a região completará cinco anos consecutivos com uma expansão média próxima a 2,3%, refletindo as dificuldades para alcançar um crescimento sustentado."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Para o próximo ano, “a recuperação prevista do comércio mundial e a normalização gradual dos preços internacionais da energia favorecerão a atividade econômica e contribuirão ⁠para ‌aliviar as pressões sobre a inflação, tanto em nível mundial quanto regional”, afirmou ⁠o órgão da Organização das Nações Unidas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O órgão alertou que as tensões geopolíticas, o aperto financeiro e os efeitos do fenômeno climático El Niño sobre a produção e os preços dos alimentos e da energia podem enfraquecer as perspectivas."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O desempenho de 2026 foi marcado pela desaceleração da economia mundial, pelos choques ​de oferta que encareceram os produtos energéticos e pelo endurecimento das condições financeiras internacionais, o que levou a Cepal a reduzir a estimativa para o PIB ​regional para 1,9%, ante 2,2% previstos em agosto."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2019/10/shutterstock_198331664-e1797436680139.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/cepal-ve-economia-da-a-latina-crescendo-2-4-em-2027-estimativa-do-brasil-e-de-1-9.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f2325f95f1ab8891",
+      "titulo": "Índice de confiança das construtoras nos EUA cai a 24 em dezembro",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/economia/indice-de-confianca-das-construtoras-nos-eua-cai-a-24-em-dezembro/",
+      "dataFonte": "2026-12-16T15:55:49.000Z",
+      "resumoFonte": "Construção de moradias em San Diego, EUA 18/06/2024. REUTERS/Mike Blake/File Photo \" data-image-caption=\" Construção de moradias em San Diego, nos EUA 18/06/2024 (Foto: Mike Blake/Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-01T143948Z_1_LYNXMPEK600UR_RTROPTP_4_USA-ECONOMY.jpg?fit=1280%2C853&quality=70…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-01T143948Z_1_LYNXMPEK600UR_RTROPTP_4_USA-ECONOMY.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "baf5b9663d1a6e40",
+      "titulo": "Marinho explica a diferença entre jornada e escala de trabalho",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/marinho-explica-a-diferenca-entre-jornada-e-escala-de-trabalho/",
+      "dataFonte": "2026-12-16T15:43:35.000Z",
+      "resumoFonte": "Ministro afirmou que a jornada precisa caber na escala e que basta adequar as horas de trabalho em 5 dias ao ser questionado o que acontece com jornalistas que trabalham 7h por dia, ou seja, já dentro do limite permitido",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/ministro-luiz-marinho-1200x675.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "3ba9105514c22763",
+      "titulo": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/economia/mercado-de-games-no-brasil-cresce-com-estreia-de-gta-vi-e-desempenho-da-black-friday/",
+      "dataFonte": "2026-12-16T15:30:04.000Z",
+      "resumoFonte": "Pesquisa da JoomPulse registra R$ 129 milhões no Mercado Livre na semana de desconto, R$ 51,6 milhões estimados em kit do PS5 e salto de 88% em gamepads",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/10/gta6-launch-trailer.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "7fd605d664f6ae9b",
+      "titulo": "Brasileiro Adolpho Veloso está na lista de pré-indicados ao Oscar 2027",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/pop/cinema/brasileiro-adolpho-veloso-esta-na-lista-de-pre-indicados-ao-oscar-2027/",
+      "dataFonte": "2026-12-16T15:10:40.000Z",
+      "resumoFonte": "Diretor de fotografia concorre pelo filme \"Rainha ao Mar\"; lista de pré-indicações foi revelada nesta terça-feira (15) pela academia",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/BRASILEIRO-OSCAR.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-16T16:18:37.815Z",
+      "reportagem": {
+        "titulo": "Brasileiro Adolpho Veloso está na lista de pré-indicados ao Oscar 2027",
+        "slug": "brasileiro-adolpho-veloso-esta-na-lista-de-pre-indicados-ao-oscar-2027",
+        "categoria": "Cultura",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/brasileiro-adolpho-veloso-esta-na-lista-de-pre-indicados-ao-oscar-2027.jpg",
+        "resumo": "Diretor de fotografia concorre pelo filme \"Rainha ao Mar\"; lista de pré-indicações foi revelada nesta terça-feira (15) pela academia",
+        "conteudo": "<p>Apesar do filme &quot;Feito Pipa&quot; ter ficado de fora do Oscar 2027, o brasileiro Adolpho Veloso vai representar o país na maior premiação do cinema mundial na categoria Melhor Fotografia pelo filme &quot;Rainha ao Mar&quot;.</p><h2>As informações principais do assunto</h2><p>Com roteiro original e direção de Lance Hammer, o longa tem o diretor de fotografia brasileiro a frente da fotografia obra, e tem estreia marcada no Brasil para 18 de março de 2027 segundo site da distribuidora Pandora Filmes.</p><p>O longa conta a história de uma mulher e seu padrasto que enfrentam escolhas cada vez mais difíceis enquanto cuidam de sua mãe com demência.</p><p>No elenco estão nomes como a vencedora do Oscar Juliette Binoche (The Taste of Things), o indicado ao Oscar Tom Courtenay (45 anos), Anna Calder-Marshall (Wuthering Heights) e Florence Hunt (Bridgerton).</p><h2>Contexto e informações complementares</h2><p>O drama ganhou o Prêmio do Júri do Urso de Prata na Berlinale de 2026, e aparece na lista de pré-indicados ao Oscar de 2027 em Melhor Fotografia, divulgada na última terça-feira.</p><p>A lista final de indicados deve sair em 21 de janeiro. A pré-indicação não garante a presença entre os poucos finalistas. A premiação acontece em 14 de março.</p><p>Adolpho já foi indicado ao Oscar em 2026 na mesma categoria pelo filme &quot;Sonhos de Trem&quot;, prêmio vencido pela obra &quot;Pecadores&quot; no ano passado.</p><p>Oscar revelou o diretor de fotografia brasileiro, Adolpho Veloso, como um dos pré-indicados na categoria melhor Fotografia, por Rainhas ao Mar</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/pop/cinema/brasileiro-adolpho-veloso-esta-na-lista-de-pre-indicados-ao-oscar-2027/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Apesar do filme \"Feito Pipa\" ter ficado de fora do Oscar 2027, o brasileiro Adolpho Veloso vai representar o país na maior premiação do cinema mundial na categoria Melhor Fotografia pelo filme \"Rainha ao Mar\"."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Com roteiro original e direção de Lance Hammer, o longa tem o diretor de fotografia brasileiro a frente da fotografia obra, e tem estreia marcada no Brasil para 18 de março de 2027 segundo site da distribuidora Pandora Filmes."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O longa conta a história de uma mulher e seu padrasto que enfrentam escolhas cada vez mais difíceis enquanto cuidam de sua mãe com demência. No elenco estão nomes como a vencedora do Oscar Juliette Binoche (The Taste of Things), o indicado ao Oscar Tom Courtenay (45 anos), Anna Calder-Marshall (Wuthering Heights) e Florence Hunt (Bridgerton)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O drama ganhou o Prêmio do Júri do Urso de Prata na Berlinale de 2026, e aparece na lista de pré-indicados ao Oscar de 2027 em Melhor Fotografia, divulgada na última terça-feira."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A lista final de indicados deve sair em 21 de janeiro. A pré-indicação não garante a presença entre os poucos finalistas. A premiação acontece em 14 de março."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/BRASILEIRO-OSCAR.png?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/brasileiro-adolpho-veloso-esta-na-lista-de-pre-indicados-ao-oscar-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "bf804f4d60b443e6",
+      "titulo": "Leia 5 manifestações de organizações sobre o PL da IA",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-integras/leia-5-manifestacoes-de-organizacoes-sobre-o-pl-da-ia/",
+      "dataFonte": "2026-12-16T15:55:04.000Z",
+      "resumoFonte": "Documentos da indústria, da saúde e de outros setores tratam do prazo de votação, da classificação de riscos e dos direitos autorais",
+      "imagem": "https://static.poder360.com.br/uploads/2026/02/imagem-gerada-IA-mundo-globalizado-inteligencia-artificial.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "4ea35b1dd3108951",
+      "titulo": "Entidades pedem 15 dias para Câmara votar projeto de IA",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/entidades-pedem-15-dias-para-camara-votar-projeto-de-ia/",
+      "dataFonte": "2026-12-16T15:50:06.000Z",
+      "resumoFonte": "Carta de mais de 60 organizações pede acesso ao parecer e nova audiência pública; urgência está na pauta do plenário",
+      "imagem": "https://static.poder360.com.br/uploads/2026/07/inteligencia-artificial-ia-unsplash-1200x675.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "7dd0016830139b45",
+      "titulo": "Trump diz que EUA adotarão limites à IA se China fizer o mesmo",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-internacional/trump-diz-que-eua-adotarao-limites-a-ia-se-china-fizer-o-mesmo/",
+      "dataFonte": "2026-12-16T15:34:12.000Z",
+      "resumoFonte": "Presidente rejeitou regras globais para IA e defendeu que cada país estabeleça seus próprios limites para a tecnologia",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/Trump-g20-discurso-1200x675.jpg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "ad7452426a49b1ce",
+      "titulo": "Condenados na trama golpista começam a pedir redução de pena após STF validar Lei da Dosimetria",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "O Globo - Capa",
+      "urlFonte": "https://oglobo.globo.com/politica/noticia/2026/12/16/condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosimetria.ghtml",
+      "dataFonte": "2026-12-16T15:35:29.428Z",
+      "resumoFonte": "A legislação pode reduzir as penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de janeiro de 2023",
+      "imagem": "https://s2-oglobo.glbimg.com/I1xQkDH9wmUNfevj9jCnE9Z-rRo=/868x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/d/P/4W6xgkQhSAAMnR01qozA/torres.png",
+      "descobertaEm": "2026-12-16T16:20:38.566Z",
+      "reportagem": {
+        "titulo": "Condenados na trama golpista começam a pedir redução de pena após STF validar Lei da Dosimetria",
+        "slug": "condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosim",
+        "categoria": "Justiça",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosim.jpg",
+        "resumo": "A legislação pode reduzir as penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de janeiro de 2023",
+        "conteudo": "<p>Os advogados de condenados por participação na trama golpista, que visava impedir a posse do presidente Luiz Inácio Lula da Silva, já começaram entrar com pedidos de redução de pena agora que o Supremo Tribunal Federal (STF) declarou a legalidade da Lei da Dosimetria.</p><h2>O contexto da decisão judicial</h2><p>A legislação pode reduzir as penas dos condenados pela tentativa de golpe de Estado e pelos atos de 8 de janeiro de 2023.</p><p>Entenda: STF finaliza julgamento e declara legalidade da Lei da Dosimetria Bolsonaro pode ser solto? Saiba quanto a pena pode cair com Lei da Dosimetria</p><p>Defensor do ex-ministro da Justiça e Segurança Pública Anderson Torres, Eumar Novacki já entrou com um pedido de redução de pena nesta quarta-feira, de 24 anos de prisão para 13 anos. O advogado pede, ainda, a progressão do regime fechado para o semiaberto.</p><h2>Detalhes e consequências do caso</h2><p>O advogado Demóstenes Torres, que representa o ex-comandante da Marinha Almir Garnier, afirma que vai aguardar a publicação do resultado do julgamento para pedir a redução de pena.</p><p>O militar foi condenado pela Primeira Turma do STF a 24 anos de prisão no ano passado.</p><p>O ex-comandante da Aeronáutica Carlos de Almeida Baptista Junior afirmou em depoimento à Polícia Federal que Garnier disse ao ex-presidente Jair Bolsonaro que colocaria as suas tropas à disposição para que ele se mantivesse no poder.</p><p>O advogado Andrew Fernandes, que representa o ex-ministro da Defesa Paulo Sérgio Nogueira, também afirmou que já vai entrar com um pedido de redução de pena do general. Ele foi condenado a 19 anos de prisão pelo Supremo.</p><p>A mesma medida será adotada pela defesa do coronel do Exército Bernardo Corrêa Netto, que foi condenado a 17 anos de prisão.</p><p>O advogado Ruyter de Miranda Barcelos, que representa o militar, afirmou que calcula uma redução de quatro anos, tornando a pena de 13 anos de reclusão.</p><p>— Dependerá da interpretação do ministro Alexandre de Moraes — disse.</p><p>Procurada, a defesa do ex-presidente Jair Bolsonaro ainda não se manifestou. No caso dele, a redução de pena pode ser de 27 anos e três meses de prisão para 22 anos e um mês, segundo estimativas apresentadas durante a tramitação da proposta no Congresso.</p><p>A Lei da Dosimetria foi promulgada pelo presidente do Senado, Davi Alcolumbre (União-AP), em maio deste ano, após deputados e senadores derrubarem o veto integral do presidente Lula à proposta.</p><p>No dia seguinte, Moraes suspendeu a aplicação das novas regras até que o plenário do Supremo se manifestasse sobre a constitucionalidade da legislação.</p><p>A nova lei altera regras de cálculo de penas e flexibiliza critérios para progressão de regime.</p><p>Entre os principais pontos, o texto impede a soma de condenações por crimes de mesma natureza, como golpe de Estado e abolição violenta do Estado Democrático de Direito.</p><p>Nessas situações, passa a ser aplicada a pena do crime mais grave, acrescida de uma fração. A lei também amplia a possibilidade de progressão ao semiaberto após o cumprimento de 16% da pena.</p><p>A lei também prevê a redução de um terço a dois terços das penas de crimes praticados em contexto de multidão, desde que o condenado não tenha exercido papel de liderança ou financiado os atos.</p><p>Essa medida tem potencial para beneficiar principalmente os participantes dos ataques de 8 de janeiro, mas pode não alcançar Bolsonaro, apontado pelo Supremo como líder da organização criminosa responsável pela tentativa de golpe.</p><p>Sem volta: Flávio descarta retorno ao Brasil em conversa com Valdemar e contraria aliados Aliança política: Motta reúne 15 partidos em bloco pela reeleição na Câmara e promete vice para o PSD no lugar do PL</p><p>As alterações podem atingir cerca de 455 condenados por crimes relacionados à tentativa de golpe e aos ataques às sedes dos Três Poderes.</p><p>Na última terça-feira, o Supremo finalizou o julgamento que declarou a legalidade da Lei da Dosimetria. Divergiram em parte do voto do relator, Alexandre de Moraes, os ministros Edson Fachin e Luiz Fux.</p><p>Fachin defendeu a derrubada do trecho da norma que facilita a progressão de regime dos condenados por crimes contra a democracia.</p><p>A Lei da Dosimetria permite que condenados por crimes contra a democracia progridam após o cumprimento de um sexto da pena, observadas as demais exigências legais.</p>",
+        "fonteNome": "O Globo - Capa",
+        "fonteUrl": "https://oglobo.globo.com/politica/noticia/2026/12/16/condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosimetria.ghtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Os advogados de condenados por participação na trama golpista, que visava impedir a posse do presidente Luiz Inácio Lula da Silva, já começaram entrar com pedidos de redução de pena agora que o Supremo Tribunal Federal (STF) declarou a legalidade da Lei da Dosimetria."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Entenda: STF finaliza julgamento e declara legalidade da Lei da Dosimetria Bolsonaro pode ser solto? Saiba quanto a pena pode cair com Lei da Dosimetria"
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Defensor do ex-ministro da Justiça e Segurança Pública Anderson Torres, Eumar Novacki já entrou com um pedido de redução de pena nesta quarta-feira, de 24 anos de prisão para 13 anos. O advogado pede, ainda, a progressão do regime fechado para o semiaberto."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O advogado Demóstenes Torres, que representa o ex-comandante da Marinha Almir Garnier, afirma que vai aguardar a publicação do resultado do julgamento para pedir a redução de pena. O militar foi condenado pela Primeira Turma do STF a 24 anos de prisão no ano passado."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O advogado Andrew Fernandes, que representa o ex-ministro da Defesa Paulo Sérgio Nogueira, também afirmou que já vai entrar com um pedido de redução de pena do general. Ele foi condenado a 19 anos de prisão pelo Supremo. A mesma medida será adotada pela defesa do coronel do Exército Bernardo Corrêa Netto, que foi condenado a 17 anos de prisão."
+          }
+        ],
+        "imagemOriginal": "https://s2-oglobo.glbimg.com/I1xQkDH9wmUNfevj9jCnE9Z-rRo=/868x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/d/P/4W6xgkQhSAAMnR01qozA/torres.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosim.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "8fe61a0f0e8b7df3",
+      "titulo": "Deltan Dallagnol chama suspensão de diplomação por Flávio Dino de 'fraude eleitoral' e diz que vai recorrer",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/pr/parana/noticia/2026/12/16/deltan-dallagnol-chama-suspensao-de-diplomacao-de-fraude-eleitoral.ghtml",
+      "dataFonte": "2026-12-16T15:27:02.000Z",
+      "resumoFonte": "Flavio Dino suspende diplomação da chapa de Deltan Dallagnol Deltan Dallagnol (Novo), eleito para uma das vagas do Paraná no Senado, afirmou que vai recorrer da decisão do ministro Flávio Dino, do Supremo Tribunal Federal (STF), que suspendeu sua diplomação, prevista para esta quinta-feira (17). Nas redes sociais, ele classificou a medida como uma…",
+      "imagem": "https://s2-g1.glbimg.com/CancmAV8wn3iocSghna7pMg7Ryo=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/j/J7M7DATQKcoXBZwLsosA/deltan-dallagnol.jpeg",
+      "descobertaEm": "2026-12-16T16:18:37.815Z"
+    },
+    {
+      "id": "d4afea9becced06e",
+      "titulo": "Defesa de Anderson Torres pede redução de pena de 24 para 13 anos após decisão do STF sobre Lei da Dosimetria",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-de-anderson-torres-pede-reducao-de-pena-de-24-para-13-anos-apos-decisao-do-stf-sobre-lei-da-dosimetria.ghtml",
+      "dataFonte": "2026-12-16T14:15:49.000Z",
+      "resumoFonte": "A defesa do ex-ministro da Justiça Anderson Torres pediu nesta quarta-feira (16) ao Supremo Tribunal Federal (STF) o recálculo da pena de 24 anos de prisão imposta pela participação na trama golpista. Os advogados querem que a condenação seja reduzida para 13 anos, 1 mês e 10 dias. O pedido foi apresentado após o STF concluir, nesta terça (15), o…",
+      "imagem": "https://s2-g1.glbimg.com/Fmz2PDJhPWbv_cB3jfdXrKsZM9c=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/61/84/15338461",
+      "descobertaEm": "2026-12-16T14:18:36.234Z"
+    },
+    {
+      "id": "545f57397d5162b2",
+      "titulo": "Pai é preso suspeito de estuprar filha de 9 anos em Linhares",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/es/policia/pai-e-preso-suspeito-de-estuprar-filha-de-9-anos-em-linhares-1226",
+      "dataFonte": "2026-12-16T14:55:14.000Z",
+      "resumoFonte": "Menina relatou à equipe escolar que era submetida a atos libidinosos pelo pai durante os finais de semana na casa dele",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1778501558352_dsc_1483.jpg",
+      "descobertaEm": "2026-12-16T15:18:30.424Z"
+    },
+    {
+      "id": "ae7b3be659b79b31",
+      "titulo": "Seis são detidos durante operação contra o PCV em Vitória e no Norte do ES",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/agora/seis-sao-detidos-durante-operacao-contra-o-pcv-em-vitoria-e-no-norte-do-es-1226",
+      "dataFonte": "2026-12-16T14:26:09.000Z",
+      "resumoFonte": "Ação cumpriu mandados de prisão e de busca e apreensão em três municípios; materiais para embalo de entorpecentes e dinheiro foram recolhidos",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797428654541_template_radar_a_gazeta_2026_12_16t104358.jpg",
       "descobertaEm": "2026-12-16T15:18:30.424Z"
     },
     {
@@ -382,66 +879,6 @@
         ],
         "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2024/05/2024-05-02T163313Z_1_LYNXMPEK410RL_RTROPTP_4_USA-FOXCONN-ELECTRIC.jpg",
         "imagemX": "https://img.noticiaes.com.br/lapis/atividade-empresarial-nos-eua-desacelera-com-contracao-nas-fabricas-mostra-pmi.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "8a9200db80c0044b",
-      "titulo": "Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-16122026/",
-      "dataFonte": "2026-12-16T15:13:09.000Z",
-      "resumoFonte": "Notas de real e dólar em imagem de ilustração – 18/12/2024 (Foto: REUTERS/Amanda Perobelli) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/10/2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg?fit=1280%2C854&quality=70&strip=all\" />IPCA+ 2050 chega a subir 6 pontos-base na abertura, mas volta a pagar IPCA +…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/10/2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
-      "reportagem": {
-        "titulo": "Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar",
-        "slug": "tesouro-ipca-abre-em-alta-mas-alivia-acompanhando-recuo-do-dolar",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/tesouro-ipca-abre-em-alta-mas-alivia-acompanhando-recuo-do-dolar.jpg",
-        "resumo": "IPCA+ 2050 chega a subir 6 pontos-base na abertura, mas volta a pagar IPCA + 7,17% ao ano, perto do fechamento de terça-feira, enquanto o governo sanciona a lei que eleva a CSLL dos bancos e a CMO vota o Orçamento de 2027",
-        "conteudo": "<p>As taxas dos títulos Tesouro IPCA+ abriram em alta nesta quarta-feira (16), mas aliviaram ao longo da manhã e voltaram para perto dos níveis do fechamento de terça-feira (15).</p><h2>Dados e contexto do setor</h2><p>O IPCA+ 2050 começou o dia pagando IPCA + 7,22% ao ano, 6 pontos-base acima da véspera, e na atualização de 12h estava em 7,17%, ante 7,16% na terça.</p><p>Na abertura, os juros futuros e o dólar operavam em alta, mas a moeda americana, que chegou perto de R$ 5,80, passou a cair ante o real ao longo da manhã.</p><p>Em Brasília, a Comissão Mista de Orçamento (CMO) vota nesta quarta o relatório final do Orçamento de 2027.</p><h2>Impactos e informações adicionais</h2><p>Entre os demais títulos atrelados à inflação negociados no Tesouro Direto , o IPCA+ 2032 abriu a 7,56% e voltou a 7,51%, mesmo nível de terça-feira, enquanto o IPCA+ 2040 chegou a 7,19% e retornou a 7,15%.</p><p>Entre os papéis com juros semestrais, o IPCA+ 2060 pagava 7,19%, estável em relação à véspera, depois de abrir a 7,23%.</p><p>O IPCA+ 2037 passou de 7,39% na abertura para 7,35%, e o IPCA+ 2045, de 7,20% para 7,17%, ambos abaixo dos fechamentos de terça.</p><p>Os prefixados fizeram o mesmo movimento, com leve alta na abertura e leve queda no fim da manhã.</p><p>O Tesouro Prefixado 2032 pagava 14,13% ao ano às 11h59, ante 14,17% na abertura e 14,14% na véspera, e o Prefixado com Juros Semestrais 2037 estava em 14,28%, ante 14,32% e 14,29%, respectivamente.</p><p>O Prefixado 2029 marcava 13,69%. O Tesouro Selic 2031 pagava Selic + 0,1085%.</p><p>Com esses níveis, o Prefixado 2029, o Prefixado 2032, o IPCA+ 2032 e o IPCA+ 2040 pagam menos do que antes do primeiro turno das eleições, em 2 de outubro, enquanto o Prefixado com Juros Semestrais 2037 e o IPCA+ 2050 seguem acima daqueles níveis.</p><p>As oscilações das taxas afetam a marcação a mercado de quem precisa vender os títulos antes do vencimento.</p><p>Nos primeiros negócios, os juros futuros subiam entre 2 e 5,5 pontos-base, com as maiores altas nos vencimentos intermediários, e os investidores buscavam segurança no dólar no exterior.</p><p>Na terça-feira, as taxas haviam fechado sem direção única, com leve alta nos vencimentos curtos e estabilidade ou leve queda nos mais longos, após a ata do Copom destacar a desaceleração da atividade econômica, ainda que sem abrir espaço para cortes da Selic no curto prazo.</p><p>A perspectiva de juros mais altos no exterior em 2027 segue no radar. A ferramenta FedWatch, do CME Group, aponta 80% de probabilidade de nova alta de 0,25 ponto percentual pelo Federal Reserve em janeiro, e o Banco Central Europeu (BCE), o Banco da Inglaterra e o Banco do Japão devem elevar suas taxas nesta semana.</p><p>Também nesta quarta-feira, o presidente em exercício, Geraldo Alckmin, sancionou a lei que eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e cria a Cide-Digital, com alíquota de 5%, ambas em vigor a partir de 2027.</p><p>A lei integra o pacote de ajuste fiscal do governo, e sua tramitação no Congresso foi concluída na semana passada.</p><p>Os investidores também acompanham a tramitação do Orçamento de 2027, que deve ser votado pelo Congresso na quinta-feira (17) já com as medidas do pacote, além de propostas em discussão no Congresso com potencial de reduzir a arrecadação e da formação da equipe do Ministério da Fazenda.</p><p>Nos Estados Unidos, o mercado acompanha os dados de vendas no varejo e de produção industrial de novembro, divulgados nesta quarta-feira. No Brasil, o Banco Central publica na quinta-feira o Relatório de Política Monetária.</p><p>Confira as taxas do Tesouro Direto às 11h59 desta quarta-feira (16):</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-16122026/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "As taxas dos títulos Tesouro IPCA+ abriram em alta nesta quarta-feira (16), mas aliviaram ao longo da manhã e voltaram para perto dos níveis do fechamento de terça-feira (15). O IPCA+ 2050 começou o dia pagando IPCA + 7,22% ao ano, 6 pontos-base acima da véspera, e na atualização de 12h estava em 7,17%, ante 7,16% na terça."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Entre os demais títulos atrelados à inflação negociados no Tesouro Direto , o IPCA+ 2032 abriu a 7,56% e voltou a 7,51%, mesmo nível de terça-feira, enquanto o IPCA+ 2040 chegou a 7,19% e retornou a 7,15%. Entre os papéis com juros semestrais, o IPCA+ 2060 pagava 7,19%, estável em relação à véspera, depois de abrir a 7,23%."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os prefixados fizeram o mesmo movimento, com leve alta na abertura e leve queda no fim da manhã. O Tesouro Prefixado 2032 pagava 14,13% ao ano às 11h59, ante 14,17% na abertura e 14,14% na véspera, e o Prefixado com Juros Semestrais 2037 estava em 14,28%, ante 14,32% e 14,29%, respectivamente. O Prefixado 2029 marcava 13,69%."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Com esses níveis, o Prefixado 2029, o Prefixado 2032, o IPCA+ 2032 e o IPCA+ 2040 pagam menos do que antes do primeiro turno das eleições, em 2 de outubro, enquanto o Prefixado com Juros Semestrais 2037 e o IPCA+ 2050 seguem acima daqueles níveis. As oscilações das taxas afetam a marcação a mercado de quem precisa vender os títulos antes do vencimento."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Nos primeiros negócios, os juros futuros subiam entre 2 e 5,5 pontos-base, com as maiores altas nos vencimentos intermediários, e os investidores buscavam segurança no dólar no exterior."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/10/2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/tesouro-ipca-abre-em-alta-mas-alivia-acompanhando-recuo-do-dolar.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -637,599 +1074,23 @@
       "resumoFonte": "Ministro do Trabalho falou também sobre o fim da 6 X 1 e disse que a escala era “cruel\", especialmente com mulheres e jovens",
       "imagem": "https://static.poder360.com.br/uploads/2026/12/luiz-marinho-1200x675.jpg",
       "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "f84538f3023bbeff",
-      "titulo": "Ativos ligados a criptomoedas da família Trump perdem quase US$ 4 bilhões em 2026",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/ativos-ligados-a-criptomoedas-da-familia-trump-perdem-quase-us-4-bilhoes-em-2026/",
-      "dataFonte": "2026-12-16T14:46:37.000Z",
-      "resumoFonte": "O token da World Liberty Financial concentrou cerca de 70% das perdas, e as ações da American Bitcoin caíram mais de 80%",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/AFP__20261124__D8HR7VM__v1__HighRes__DonaldTrumpTakesPartInTurkeyPardoningCeremonyAh.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
-      "reportagem": {
-        "titulo": "Ativos ligados a criptomoedas da família Trump perdem quase US$ 4 bilhões em 2026",
-        "slug": "ativos-ligados-a-criptomoedas-da-familia-trump-perdem-quase-us-4-bilhoes-em-2026",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/ativos-ligados-a-criptomoedas-da-familia-trump-perdem-quase-us-4-bilhoes-em-2026.jpg",
-        "resumo": "O token da World Liberty Financial concentrou cerca de 70% das perdas, e as ações da American Bitcoin caíram mais de 80%",
-        "conteudo": "<p>Três investimentos da família do presidente dos Estados Unidos, Donald Trump, ligados ao mercado de criptomoedas perderam quase 4 bilhões de dólares em valor desde o início de 2026.</p><h2>Os números do levantamento</h2><p>Segundo levantamento divulgado pela CNBC nesta quarta-feira, 16, o valor combinado dessas posições caiu 88% , de cerca de 4,5 bilhões de dólares para 540 milhões em 8 de dezembro. No mesmo período, o bitcoin recuou 46%.</p><p>A conta inclui o token WLFI, da World Liberty Financial, e participações na Trump Media, dona da rede social Truth Social, e na American Bitcoin, que atua na mineração de bitcoin.</p><p>A CNBC estimou a variação do valor de mercado com base em declarações financeiras, documentos societários e registros de transações, partindo da premissa de que a família manteve as posições.</p><h2>Impactos e informações adicionais</h2><p>A criptomoeda $TRUMP ficou fora do cálculo porque a parcela detida pela família é menos clara.</p><p>O WLFI começou o ano cotado a cerca de 14 centavos de dólar e valia menos de 1 centavo em 8 de dezembro.</p><p>Com a queda, o valor estimado dos tokens em poder da família passou de quase 3 bilhões de dólares para 145 milhões, segundo a CNBC. O recuo se acentuou no fim de novembro, quando o ativo perdeu mais de 60% em três dias.</p><p>A primeira queda ocorreu poucas horas depois de a World Liberty movimentar criptoativos para amortizar um empréstimo, segundo a Reuters.</p><p>A participação de Eric Trump na American Bitcoin valia cerca de 23 milhões de dólares em 8 de dezembro.</p><p>No pico das ações, após a estreia da mineradora na bolsa em setembro de 2025, a mesma posição havia sido avaliada em quase 1 bilhão de dólares, segundo a CNBC.</p><p>As ações da empresa recuaram mais de 80% em 2026 até a data do levantamento.</p><p>A participação da família na Trump Media perdeu mais de 1,1 bilhão de dólares em valor de mercado no ano, segundo a CNBC.</p><p>Em 30 de novembro, a companhia tomou 450 milhões de dólares emprestados da Coinbase e da Blockchain.com, com bitcoins em garantia.</p><p>A empresa usou os recursos e parte do caixa para recomprar títulos de dívida conversíveis em ações que tinham taxa de juros de 0%.</p><p>A troca acrescentou um custo financeiro à operação. O empréstimo da Blockchain.com tem juros de 8,15% ao ano.</p><p>O da Coinbase cobra 1,5 ponto percentual acima do teto da faixa de juros definida pelo Federal Reserve, o banco central americano. A CNBC estimou a despesa anual com os dois empréstimos em cerca de 30 milhões de dólares.</p><p>A desvalorização deste ano se soma a um histórico de receitas expressivas no setor.</p><p>Na declaração financeira referente a 2025, Trump informou mais de 1,4 bilhão de dólares em rendimentos ligados a negócios com criptoativos, dos quais 635 milhões vieram de um contrato de licenciamento associado à moeda $TRUMP . à CNBC, o porta-voz da Casa Branca, Davis Ingle, rejeitou as alegações de conflito de interesses e afirmou que a carteira de ações e títulos do presidente é administrada de forma independente.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/ativos-ligados-a-criptomoedas-da-familia-trump-perdem-quase-us-4-bilhoes-em-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Três investimentos da família do presidente dos Estados Unidos, Donald Trump, ligados ao mercado de criptomoedas perderam quase 4 bilhões de dólares em valor desde o início de 2026."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A conta inclui o token WLFI, da World Liberty Financial, e participações na Trump Media, dona da rede social Truth Social, e na American Bitcoin, que atua na mineração de bitcoin."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O WLFI começou o ano cotado a cerca de 14 centavos de dólar e valia menos de 1 centavo em 8 de dezembro. Com a queda, o valor estimado dos tokens em poder da família passou de quase 3 bilhões de dólares para 145 milhões, segundo a CNBC. O recuo se acentuou no fim de novembro, quando o ativo perdeu mais de 60% em três dias."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A participação de Eric Trump na American Bitcoin valia cerca de 23 milhões de dólares em 8 de dezembro. No pico das ações, após a estreia da mineradora na bolsa em setembro de 2025, a mesma posição havia sido avaliada em quase 1 bilhão de dólares, segundo a CNBC. As ações da empresa recuaram mais de 80% em 2026 até a data do levantamento."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A participação da família na Trump Media perdeu mais de 1,1 bilhão de dólares em valor de mercado no ano, segundo a CNBC. Em 30 de novembro, a companhia tomou 450 milhões de dólares emprestados da Coinbase e da Blockchain.com, com bitcoins em garantia."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/AFP__20261124__D8HR7VM__v1__HighRes__DonaldTrumpTakesPartInTurkeyPardoningCeremonyAh.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/ativos-ligados-a-criptomoedas-da-familia-trump-perdem-quase-us-4-bilhoes-em-2026.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "8144afbbba0374f5",
-      "titulo": "Quase metade dos acordos coletivos ainda contraria regras do fim da 6×1, diz ministro",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/quase-metade-dos-acordos-coletivos-ainda-contraria-regras-do-fim-da-6x1-diz-ministro/",
-      "dataFonte": "2026-12-16T14:36:53.000Z",
-      "resumoFonte": "Levantamento do Ministério do Trabalho identificou 17.365 instrumentos coletivos incompatíveis com as novas regras",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2023/10/img_6380_0.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
-      "reportagem": {
-        "titulo": "Quase metade dos acordos coletivos ainda contraria regras do fim da 6×1, diz ministro",
-        "slug": "quase-metade-dos-acordos-coletivos-ainda-contraria-regras-do-fim-da-6-1-diz-ministro",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/quase-metade-dos-acordos-coletivos-ainda-contraria-regras-do-fim-da-6-1-diz-ministro.jpg",
-        "resumo": "Levantamento do Ministério do Trabalho identificou 17.365 instrumentos coletivos incompatíveis com as novas regras",
-        "conteudo": "<p>As novas regras para a jornada de trabalho ainda exigem mudanças em milhares de negociações trabalhistas pelo país.</p><h2>Dados e contexto do setor</h2><p>De acordo com um balanço atualizado nesta quarta-feira, 16, pelo Ministério do Trabalho e Emprego (MTE), 17.365 dos 37.405 acordos e convenções coletivas atualmente válidos contêm disposições incompatíveis com o encerramento da escala 6&amp;times;1.</p><p>A parcela corresponde a 46,4% dos instrumentos analisados. Os outros 20.040, ou 53,6%, foram considerados ajustados à nova legislação.</p><p>O levantamento abrange diferentes tipos de divergência em relação às regras recém-implementadas.</p><h2>Impactos e informações adicionais</h2><p>Entraram na lista de inadequações, por exemplo, instrumentos que mantêm expediente habitual acima de 42 horas por semana ou preveem apenas um dia de repouso semanal.</p><p>Também foram considerados os acordos que estabelecem pisos salariais tomando como referência jornadas de 44 horas semanais ou 220 horas mensais, determinam que as horas extras só sejam pagas após esse limite ou estabelecem expressamente as 44 horas semanais como teto da jornada.</p><p>A indústria reúne o maior contingente de acordos e convenções nessa situação, com 4.950 registros. O transporte e a logística aparecem na segunda posição, com 3.485, seguidos pelas atividades de hotelaria, alimentação e turismo, que somam 2.561.</p><p>O ministro Luiz Marinho , no entanto, chamou atenção para uma possível defasagem no retrato apresentado pelo governo. Segundo ele, há acordos já negociados que ainda não aparecem na plataforma oficial do ministério.</p><p>Em alguns casos, afirmou, o intervalo entre a realização do entendimento e sua assinatura pode chegar a três meses, o que pode fazer com que acordos já estejam sendo aplicados antes de sua formalização no sistema.</p><p>“Tem um conjunto de acordos já realizado e que não está registrado. O número real é maior. Muitas vezes, [a categoria] fazia o acordo e a assinatura demorava três meses. é possível que já esteja valendo, mas a formalização não esteja no sistema”, disse Marinho.</p><p>A entrada em vigor do novo regime estabelece uma jornada máxima de 42 horas semanais, ante as 44 horas anteriormente permitidas.</p><p>Na prática, a escala 5&amp;times;2 passa a organizar o trabalho em cinco dias e dois de descanso remunerado por semana, preferencialmente com uma das folgas aos domingos.</p><p>Não poderá haver diminuição dos salários em razão da redução do expediente. O limite semanal será reduzido novamente em 16 de dezembro de 2027, quando passará a ser de 40 horas.</p><p>As negociações entre empresas e sindicatos terão um prazo de 90 dias, contado a partir desta quarta-feira, para rever as condições previstas nos acordos coletivos e ajustar eventuais contrapartidas.</p><p>Uma decisão liminar do Supremo Tribunal Federal (STF) estabeleceu ainda uma regra para os casos em que não exista negociação coletiva até 15 de dezembro de 2026: as 42 horas semanais poderão ser cumpridas em cinco dias, com jornadas diárias de até 8 horas e 24 minutos, sem adicional referente aos 24 minutos que ultrapassam a oitava hora.</p><p>A distribuição dos descansos também poderá ser objeto de negociação, desde que sejam asseguradas as duas folgas remuneradas por semana.</p><p>Marinho defendeu que empregadores e representantes dos trabalhadores busquem soluções negociadas para a adaptação.</p><p>O ministro também advertiu que empresas que dispensarem funcionários e tentarem recontratá-los como microempreendedores individuais estarão cometendo fraude trabalhista e serão punidas.</p><p>Segundo ele, a fiscalização do ministério estará atenta a esse tipo de prática.</p><p>Para esclarecer as mudanças, o governo disponibilizou uma seção específica em seu portal.</p><p>A página reúne orientações sobre a implementação do novo regime, explica as particularidades de diferentes atividades econômicas e apresenta informações sobre a situação dos instrumentos coletivos e dos setores que já fizeram a adequação.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/quase-metade-dos-acordos-coletivos-ainda-contraria-regras-do-fim-da-6x1-diz-ministro/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "As novas regras para a jornada de trabalho ainda exigem mudanças em milhares de negociações trabalhistas pelo país."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O levantamento abrange diferentes tipos de divergência em relação às regras recém-implementadas. Entraram na lista de inadequações, por exemplo, instrumentos que mantêm expediente habitual acima de 42 horas por semana ou preveem apenas um dia de repouso semanal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A indústria reúne o maior contingente de acordos e convenções nessa situação, com 4.950 registros. O transporte e a logística aparecem na segunda posição, com 3.485, seguidos pelas atividades de hotelaria, alimentação e turismo, que somam 2.561."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O ministro Luiz Marinho , no entanto, chamou atenção para uma possível defasagem no retrato apresentado pelo governo. Segundo ele, há acordos já negociados que ainda não aparecem na plataforma oficial do ministério."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Tem um conjunto de acordos já realizado e que não está registrado. O número real é maior. Muitas vezes, [a categoria] fazia o acordo e a assinatura demorava três meses. é possível que já esteja valendo, mas a formalização não esteja no sistema”, disse Marinho."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2023/10/img_6380_0.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/quase-metade-dos-acordos-coletivos-ainda-contraria-regras-do-fim-da-6-1-diz-ministro.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "54ef4cd6196876f0",
-      "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
-      "dataFonte": "2026-12-16T14:27:05.000Z",
-      "resumoFonte": "Em entrevista ao Live CNN, Fernando de Holanda Barbosa Filho, pesquisador do FGV Ibre, aponta ainda impacto no PIB e possibilidade de substituição do trabalho humano por automação",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/497_F1A549E6EB33ABBC-58.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T15:20:33.070Z",
-      "reportagem": {
-        "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
-        "slug": "reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista.jpg",
-        "resumo": "Em entrevista ao Live CNN, Fernando de Holanda Barbosa Filho, pesquisador do FGV Ibre, aponta ainda impacto no PIB e possibilidade de substituição do trabalho humano por automação",
-        "conteudo": "<p>A implementação da escala 5x2, que passou a vigorar nesta quarta-feira (16) com a redução da jornada semanal de 44 para 42 horas, representa um dos maiores desafios recentes para empresas brasileiras .</p><h2>Dados e contexto do setor</h2><p>Em entrevista ao Live CNN , o economista Fernando de Holanda Barbosa Filho apontou que a medida deve gerar impactos negativos na economia do país . O primeiro deles é uma redução de até 3% no PIB (Produto Interno Bruto) caso as empresas não se ajustem à nova realidade.</p><p>Com o aumento do custo do trabalho e do valor da hora trabalhada, o resultado deve ser, segundo o especialista, aumento do desemprego e da rotatividade no mercado de trabalho .</p><p>&quot;O que as empresas em geral fazem? Elas aumentam a rotatividade. Elas trocam aquele trabalhador mais caro por um trabalhador novo mais barato &quot;, explicou Barbosa Filho.</p><h2>Impactos e informações adicionais</h2><p>O economista citou o exemplo da França, onde a redução da jornada de 39 para 35 horas poderia ter elevado a taxa de desemprego em 4% . O impacto, no entanto, foi mitigado pela simultânea redução dos encargos trabalhistas, o que não ocorreu no Brasil .</p><p>Fernando de Holanda Barbosa Filho também criticou o prazo de apenas dois meses para adaptação das empresas e afirmou que muitas categorias ainda não conseguiram se adequar às regras que começaram nesta quarta (16).</p><p>Segundo ele, a decisão ter sido tomada durante o período eleitoral, entre o primeiro e o segundo turno, dificultou ainda mais a negociação de novos acordos trabalhistas .</p><p>A dificuldade de adaptação é maior para as pequenas e médias empresas , que possuem menos funcionários e menos flexibilidade para reorganizar suas escalas .</p><p>Ele lembrou que, na França, o período de adaptação para pequenas e médias empresas chegou a dois anos, em contraste com os dois meses concedidos no Brasil.</p><p>O economista pontua que, para se ajustar, empresas podem repassar os novos custos para os preços dos produtos , gerando um choque inflacionário, e avançar na substituição de mão de obra humana por automação .</p><p>Escala 5x2: Economista explica impactos da redução da jornada de trabalho | LIVE CNN</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A implementação da escala 5x2, que passou a vigorar nesta quarta-feira (16) com a redução da jornada semanal de 44 para 42 horas, representa um dos maiores desafios recentes para empresas brasileiras ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em entrevista ao Live CNN , o economista Fernando de Holanda Barbosa Filho apontou que a medida deve gerar impactos negativos na economia do país . O primeiro deles é uma redução de até 3% no PIB (Produto Interno Bruto) caso as empresas não se ajustem à nova realidade."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Com o aumento do custo do trabalho e do valor da hora trabalhada, o resultado deve ser, segundo o especialista, aumento do desemprego e da rotatividade no mercado de trabalho ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "\"O que as empresas em geral fazem? Elas aumentam a rotatividade. Elas trocam aquele trabalhador mais caro por um trabalhador novo mais barato \", explicou Barbosa Filho."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O economista citou o exemplo da França, onde a redução da jornada de 39 para 35 horas poderia ter elevado a taxa de desemprego em 4% . O impacto, no entanto, foi mitigado pela simultânea redução dos encargos trabalhistas, o que não ocorreu no Brasil ."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/497_F1A549E6EB33ABBC-58.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "98185beea27600c7",
-      "titulo": "Senador eleito do PL leva foto de Bolsonaro ao palco da diplomação",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-do-pl-leva-foto-de-bolsonaro-ao-palco-da-diplomacao.shtml",
-      "dataFonte": "2026-12-16T15:15:00.000Z",
-      "resumoFonte": "O senador eleito Bruno Scheid ( PL -RO) levou uma foto do ex-presidente Jair Bolsonaro (PL) ao palco da diplomação nesta terça-feira (15), no TRE-RO (Tribunal Regional Eleitoral de Rondônia). Leia mais (12/16/2026 - 12h15)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/16/17974335716b22a8e38f7f9_1797433571_3x2_lg.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "bda5f9670e2056d1",
-      "titulo": "Luiz Marinho critica CNC e CNI por ações no STF sobre 6 X 1",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/luiz-marinho-critica-cnc-e-cni-por-acoes-no-stf-sobre-6-x-1/",
-      "dataFonte": "2026-12-16T15:13:29.000Z",
-      "resumoFonte": "Confederações haviam pedido ao Supremo mudanças no cronograma de redução da jornada de trabalho",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/luiz-marinho-2-1200x675.jpg",
-      "descobertaEm": "2026-12-16T15:18:30.424Z"
-    },
-    {
-      "id": "0337dfdc4f4f3e1b",
-      "titulo": "Relator negocia ajustes para evitar que PL das big techs retorne à Câmara",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/relator-negocia-ajustes-para-evitar-que-pl-das-big-techs-retorne-a-camara/",
-      "dataFonte": "2026-12-16T14:00:48.000Z",
-      "resumoFonte": "Senador Veneziano Vital do Rêgo se reuniu com representantes do Cade e do governo nesta terça-feira (15); projeto está na pauta do plenário do Senado desta quarta-feira (16)",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/veneziano_vital_rego_01.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T15:18:30.424Z",
-      "reportagem": {
-        "titulo": "Relator negocia ajustes para evitar que PL das big techs retorne à Câmara",
-        "slug": "relator-negocia-ajustes-para-evitar-que-pl-das-big-techs-retorne-a-camara",
-        "categoria": "Justiça",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/relator-negocia-ajustes-para-evitar-que-pl-das-big-techs-retorne-a-camara.jpg",
-        "resumo": "Senador Veneziano Vital do Rêgo se reuniu com representantes do Cade e do governo nesta terça-feira (15); projeto está na pauta do plenário do Senado desta quarta-feira (16)",
-        "conteudo": "<p>O senador Veneziano Vital do Rêgo (MDB-PB) negocia ajustes no projeto que regulamenta as chamadas big techs para evitar que a proposta retorne à Câmara dos Deputados. O parlamentar é relator da proposta, que está na pauta do plenário do Senado desta quarta-feira (16).</p><h2>O contexto da decisão judicial</h2><p>A expectativa do Palácio do Planalto é de tanto o requerimento de urgência quanto o mérito do projeto sejam votados nesta quarta. A urgência permite que a proposta seja analisada diretamente pelo plenário sem passar pelas comissões, como ocorreu na Câmara.</p><p>Veneziano se reuniu na tarde de terça-feira (15) com representantes do Cade (Conselho Administrativo de Defesa Econômica), da Secom (Secretaria de Comunicação Social) e dos ministérios da Fazenda e da Justiça para discutir o texto aprovado pelos deputados.</p><p>O objetivo do Executivo é que eventuais alterações promovidas pelo relator não modifiquem o mérito da proposta. Dessa forma, o projeto poderá seguir diretamente à sanção presidencial, se for aprovado pelos senadores.</p><h2>Detalhes e consequências do caso</h2><p>Assim, o governo busca evitar uma nova votação na Câmara diante da proximidade do recesso parlamentar e da disputa por espaço na pauta do Congresso nesta reta final.</p><p>O projeto já recebeu quatro emendas no Senado. Paralelamente, Veneziano negocia com um grupo de senadore a possibilidade de promover apenas ajustes pontuais na redação do texto sem alterar o mérito da proposta.</p><p>Uma das emendas foi apresentada pelo senador Esperidião Amin (PP-SC) e busca limitar os poderes do Cade. O parlamentar propõe que o órgão possa impor às plataformas digitais apenas as obrigações expressamente previstas em lei.</p><p>As outras três emendas são de autoria do senador Astronauta Marcos Pontes (PL-SP). Entre as sugestões estão mudanças nos critérios de enquadramento das empresas na nova regulação e nas regras de interoperabilidade.</p><p>O parlamentar também propõe restrições à aplicação da nova legislação sobre empresas que tenham firmado acordos com o Cade e mudanças relacionadas à possibilidade de contestação judicial das decisões do órgão.</p><p>A sessão no plenário do Senado deve começar a partir das 14h desta quarta. Na Câmara, a votação do projeto foi adiada algumas vezes por falta de acordo antes de o texto ser aprovado com placar de 311 votos a favor e 160 contra , além de duas abstenções.</p><p>O projeto amplia os poderes do Cade e prevê a criação de uma superintendência específica para mercados digitais . O texto estabelece critérios de faturamento e requisitos qualitativos para a classificação de empresas de tecnologia como agentes de relevância sistêmica .</p><p>Uma vez enquadradas nessa categoria, as empresas poderão ser submetidas a obrigações específicas impostas pelo Cade para prevenir práticas anticoncorrenciais nos mercados digitais.</p><p>Em paralelo, também nesta semana, o governo federal sancionou, sem vetos, o projeto de lei do ajuste fiscal que cria uma tributação para as big techs , com a criação da Cide-Digital (Contribuição de Intervenção no Domínio Econômico sobre a Economia Digital), com alíquota de até 5% sobre receitas de grandes plataformas.</p><p>Senador Veneziano Vital do Rêgo, relator da regulamentação das big techs no Senado</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/relator-negocia-ajustes-para-evitar-que-pl-das-big-techs-retorne-a-camara/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O senador Veneziano Vital do Rêgo (MDB-PB) negocia ajustes no projeto que regulamenta as chamadas big techs para evitar que a proposta retorne à Câmara dos Deputados. O parlamentar é relator da proposta, que está na pauta do plenário do Senado desta quarta-feira (16)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A expectativa do Palácio do Planalto é de tanto o requerimento de urgência quanto o mérito do projeto sejam votados nesta quarta. A urgência permite que a proposta seja analisada diretamente pelo plenário sem passar pelas comissões, como ocorreu na Câmara."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Veneziano se reuniu na tarde de terça-feira (15) com representantes do Cade (Conselho Administrativo de Defesa Econômica), da Secom (Secretaria de Comunicação Social) e dos ministérios da Fazenda e da Justiça para discutir o texto aprovado pelos deputados."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O objetivo do Executivo é que eventuais alterações promovidas pelo relator não modifiquem o mérito da proposta. Dessa forma, o projeto poderá seguir diretamente à sanção presidencial, se for aprovado pelos senadores."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Assim, o governo busca evitar uma nova votação na Câmara diante da proximidade do recesso parlamentar e da disputa por espaço na pauta do Congresso nesta reta final."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/veneziano_vital_rego_01.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/relator-negocia-ajustes-para-evitar-que-pl-das-big-techs-retorne-a-camara.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "25bdde994ba10792",
-      "titulo": "Erika Hilton, Marina e Janja foram alvo de mais de 40% da violência política de gênero nas eleições",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-eleicoes.shtml",
-      "dataFonte": "2026-12-16T13:52:00.000Z",
-      "resumoFonte": "Erika Hilton ( PSOL -SP), deputada federal reeleita neste ano, Marina Silva (Rede), que concorreu ao Senado por São Paulo, e a primeira-dama Rosângela da Silva, a Janja , foram alvo de 44% da violência política de gênero que circulou nas redes sociais nas eleições de 2026, segundo um estudo do Instituto Democracia em Xeque, organização voltada à…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/14/17972941096b20881d0dc9a_1797294109_3x2_xl.jpg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z",
-      "reportagem": {
-        "titulo": "Erika Hilton, Marina e Janja foram alvo de mais de 40% da violência política de gênero nas eleições",
-        "slug": "erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-e",
-        "categoria": "Política Nacional",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-e.jpg",
-        "resumo": "Estudo considerou publicações nas plataformas digitais entre 15 de agosto e 5 de outubro",
-        "conteudo": "<p>Erika Hilton ( PSOL -SP), deputada federal reeleita neste ano, Marina Silva (Rede), que concorreu ao Senado por São Paulo, e a primeira-dama Rosângela da Silva, a Janja , foram alvo de 44% da violência política de gênero que circulou nas redes sociais nas eleições de 2026, segundo um estudo do Instituto Democracia em Xeque, organização voltada à investigação do ambiente informacional brasileiro.</p><h2>Os números do levantamento</h2><p>Os pesquisadores identificaram, entre 15 de agosto e 5 de outubro, dia seguinte ao primeiro turno do pleito , 247 manifestações de violência política de gênero no X (ex-Twitter), Instagram, YouTube e TikTok, a maioria ligada a transfobia (22%), ridicularização e infantilização (17%) e desqualificação moral (17%).</p><p>Os ataques atingiram mulheres de diferentes espectros políticos.</p><p>A violência política de gênero é definida, na legislação brasileira, como &quot;toda ação, conduta ou omissão que tenha a finalidade de impedir, obstaculizar ou restringir os direitos políticos da mulher &quot;.</p><h2>Informações e repercussões do episódio</h2><p>O estudo também considerou três dimensões da violência ao classificar as mensagens: se a presença ou atuação política da mulher motivou as agressões; se o gênero foi instrumentalizado para deslegitimar o alvo e se o ataque pôde reforçar a percepção de que ocupar espaços de poder implica exposição à violência.</p><p>O levantamento considerou mais de 60 mil publicações, filtradas até chegar às 247 manifestações validadas pela equipe. Os registros vieram de diferentes frentes, como denúncias registradas manualmente e publicações em contas com conteúdo sintético em escala.</p><p>A identificação e a classificação do material foram feitas de maneira automatizada, a partir de modelos de linguagem, e com análise humana.</p><p>Os ataques apareceram desde a primeira semana do monitoramento, com 105 registros na segunda quinzena de agosto, e se concentraram no final da campanha, com 67 registros nos cinco primeiros dias de outubro (27% do total).</p><p>O último dia de análise, 5 de outubro, concentrou 27 das manifestações, com o maior volume diário.</p><p>Além da transfobia/negação de identidade, ridicularização/infantilização e desqualificação moral, o estudo identificou ataques que animalizaram e desumanizaram as mulheres (12%), assim como episódios de sexualização e nudez sintética (9%).</p><p>Houve também menções a aparência, corpo e idade (6%), ameaça ou violência representada (1%) e outros ataques a mulheres (16%).</p><p>&quot;A política de gênero se estrutura de forma muito pouco clara, a fim de confundir com ataques de campanha.</p><p>Claro que nem toda crítica a uma mulher na política é violência política de gênero, e nem todo ataque à mulher é generificado, mas há enquadramentos muito evidentes que são acionados quando se trata de ataques a mulheres na política&quot;, afirma Caroline Pecoraro, coordenadora do Instituto Democracia em Xeque e professora do Departamento de Comunicação da PUC-Rio.</p><p>Além de Hilton (que concentrou 21% dos ataques), Marina (12%) e Janja (11%), outras 27 mulheres foram identificadas nominalmente como vítimas, dentre as deputadas federais Sâmia Bomfim (PSOL-SP), com 9%, Jandira Feghali (PC do B-RJ), com 7%, e Julia Zanatta (PL-SC), com 6%.</p><p>A maioria dos ataques a Erika Hilton está atrelada à transfobia (71%). No caso de Marina Silva, preponderam a animalização/desumanização e a ridicularização/infantilização (74%).</p><p>Janja foi alvo de desqualificação moral (63%) e Julia Zanatta teve distribuição menos concentrada em um único tipo de violência, com destaque para registros de sexualização e nudez sintética (29%) e ridicularização e infantilização (29%).</p><p>Os ataques atingiram todos os espectros políticos, com casos concentrados no PSOL (41%) e Rede (15%), puxados respectivamente por Erika Hilton e Marina Silva, e no PL (15%), com Julia Zanatta .</p><p>&quot;A presença do PL como terceiro partido com maior volume de registros chama a atenção para a maneira como repertórios de violência de gênero podem ser apropriados por ou direcionados a atores situados em diferentes posições do espectro político.</p><p>A misoginia não constitui necessariamente uma orientação político-ideológica explicitamente assumida por aqueles que a mobilizam, podendo operar de maneira circunstancial como recurso de desqualificação de adversárias&quot;, aponta o estudo.</p><p>Já a primeira-dama Janja é exemplo, segundo os pesquisadores, de que a violência atinge também quem não disputa cargos, mas é alvo em razão do cônjuge, neste caso, o presidente Lula (PT). Grupos genéricos de mulheres também são alvo, como jornalistas e feministas.</p><p>&quot;Longe de constituir um conjunto de agressões individuais a mulheres, essa violência atua como um mecanismo de controle social, que opera na manutenção dessas desigualdades e na reprodução de uma ordem política estruturada a partir da centralidade masculina na vida pública&quot;, dizem os pesquisadores.</p><p>Erika Hilton ( PSOL -SP), deputada federal reeleita neste ano, Marina Silva (Rede), que concorreu ao Senado por São Paulo, e a primeira-dama Rosângela da Silva, a Janja , foram alvo de 44% da violência política de gênero que circulou nas redes sociais nas eleições de 2026, segundo um estudo do Instituto Democracia em Xeque, organização voltada à investigação do ambiente informacional brasileiro.</p><p>Os pesquisadores identificaram, entre 15 de agosto e 5 de outubro, dia seguinte ao primeiro turno do pleito , 247 manifestações de violência política de gênero no X (ex-Twitter), Instagram, YouTube e TikTok, a maioria ligada a transfobia (22%), ridicularização e infantilização (17%) e desqualificação moral (17%).</p><p>Os ataques atingiram mulheres de diferentes espectros políticos.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-eleicoes.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Erika Hilton ( PSOL -SP), deputada federal reeleita neste ano, Marina Silva (Rede), que concorreu ao Senado por São Paulo, e a primeira-dama Rosângela da Silva, a Janja , foram alvo de 44% da violência política de gênero que circulou nas redes sociais nas eleições de 2026, segundo um estudo do Instituto Democracia em Xeque, organização voltada à investigação do ambiente informacional brasileiro."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Os pesquisadores identificaram, entre 15 de agosto e 5 de outubro, dia seguinte ao primeiro turno do pleito , 247 manifestações de violência política de gênero no X (ex-Twitter), Instagram, YouTube e TikTok, a maioria ligada a transfobia (22%), ridicularização e infantilização (17%) e desqualificação moral (17%)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A violência política de gênero é definida, na legislação brasileira, como \"toda ação, conduta ou omissão que tenha a finalidade de impedir, obstaculizar ou restringir os direitos políticos da mulher \"."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O levantamento considerou mais de 60 mil publicações, filtradas até chegar às 247 manifestações validadas pela equipe. Os registros vieram de diferentes frentes, como denúncias registradas manualmente e publicações em contas com conteúdo sintético em escala."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A identificação e a classificação do material foram feitas de maneira automatizada, a partir de modelos de linguagem, e com análise humana."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/14/17972941096b20881d0dc9a_1797294109_3x2_xl.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-e.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "1ae5f5a4e9ce6cd1",
-      "titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs/",
-      "dataFonte": "2026-12-16T13:47:35.000Z",
-      "resumoFonte": "Aprovada pelo Congresso no último dia 11, alíquota de 5% será aplicada sobre receitas obtidas através de atividades como publicidade, intermediação de bens e serviços e exploração econômica de dados",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/redes-sociais-e1776283015822.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T14:18:36.234Z",
-      "reportagem": {
-        "titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
-        "slug": "planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs",
-        "categoria": "Política Nacional",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs.jpg",
-        "resumo": "Aprovada pelo Congresso no último dia 11, alíquota de 5% será aplicada sobre receitas obtidas através de atividades como publicidade, intermediação de bens e serviços e exploração econômica de dados",
-        "conteudo": "<p>O governo federal sancionou o projeto de lei que institui a Cide-Digital, tributação que incidirá sobre big techs .</p><h2>O contexto do cenário político</h2><p>A medida faz parte da segunda rodada do ajuste fiscal do governo, com ações voltadas à ampliação da arrecadação da União. A sanção foi publicada na edição desta quarta-feira (16) do DOU (Diário Oficial da União).</p><p>O ato foi assinado pelo vice-presidente Geraldo Alckmin (PSB), que assumiu a Presidência em razão da participação de Luiz Inácio Lula da Silva (PT) na cúpula de líderes do G20, nos Estados Unidos.</p><p>A nova taxa mira empresas consideradas &quot;agentes econômicos de grande porte&quot;. Segundo a normativa , a definição se aplica às plataformas cuja receita bruta global supere 750 milhões de euros e a receita obtida com usuários brasileiros ultrapasse R$ 100 milhões anuais .</p><h2>Informações e repercussões do episódio</h2><p>Como mostrou a CNN , o novo tributo deverá afetar cerca de 15 a 20 empresas .</p><p>Com o intuito de incentivar a criação de empregos formais, a legislação inclui a possibilidade da redução da alíquota da Cide-Digital no caso de empresas com &quot; utilização intensiva de mão de obra com vínculo empregatício no Brasil &quot;.</p><p>Para essas empresas, a alíquota será de 1,25% — e não de 5%.</p><p>Os recursos arrecadados serão utilizados também para financiar políticas com &quot; objetivo prevenir e reduzir os danos e riscos decorrentes da exploração da atenção digital, intermediação digital de conteúdos, bens ou serviços e da exploração de dados &quot;.</p><p>Neste enquadramento, o governo federal cita programas de proteção de crianças e adolescentes, combate a fraudes no ambiente digital, promoção da saúde mental e sustentabilidade econômica do jornalismo.</p><p>A lei sancionada também prevê o aumento da tributação dos bancos , a cobrança de Imposto de Renda sobre investimentos atualmente isentos e mudanças na arrecadação das contribuições destinadas ao Sistema S.</p><p>A legislação estabelece ainda as alíquotas e as regras de cobrança do Imposto Seletivo para 2027 , no âmbito da reforma tributária sobre o consumo. Veja as novas mudanças previstas:</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo federal sancionou o projeto de lei que institui a Cide-Digital, tributação que incidirá sobre big techs . A medida faz parte da segunda rodada do ajuste fiscal do governo, com ações voltadas à ampliação da arrecadação da União. A sanção foi publicada na edição desta quarta-feira (16) do DOU (Diário Oficial da União)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O ato foi assinado pelo vice-presidente Geraldo Alckmin (PSB), que assumiu a Presidência em razão da participação de Luiz Inácio Lula da Silva (PT) na cúpula de líderes do G20, nos Estados Unidos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A nova taxa mira empresas consideradas \"agentes econômicos de grande porte\". Segundo a normativa , a definição se aplica às plataformas cuja receita bruta global supere 750 milhões de euros e a receita obtida com usuários brasileiros ultrapasse R$ 100 milhões anuais ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Como mostrou a CNN , o novo tributo deverá afetar cerca de 15 a 20 empresas ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com o intuito de incentivar a criação de empregos formais, a legislação inclui a possibilidade da redução da alíquota da Cide-Digital no caso de empresas com \" utilização intensiva de mão de obra com vínculo empregatício no Brasil \". Para essas empresas, a alíquota será de 1,25% — e não de 5%."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/redes-sociais-e1776283015822.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5094cf04accfe71f",
-      "titulo": "Partidos se unem pela reeleição de Motta para Presidência da Câmara e isolam PL",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/partidos-se-unem-pela-reeleicao-de-motta-para-presidencia-da-camara-e-isolam-pl.ghtml",
-      "dataFonte": "2026-12-16T13:34:05.000Z",
-      "resumoFonte": "Um grupo de quinze partidos anunciaram nesta quarta-feira (16) apoio à reeleição de Hugo Motta (Republicanos-PB) como presidente da Câmara dos Deputados. O grupo reúne as principais siglas das vinte que irão compor a Casa a partir de fevereiro de 2027 e isola o PL. Os partidos que apoiam Motta são: PT; PSD; Republicanos; Solidariedade; Avante;…",
-      "imagem": "https://s2-g1.glbimg.com/dnhd_mbdIA45yoN3875w4AJYD3g=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/C/ioYAUhQ2KM543xZqMEmw/55686257835-ffbc12b765-k.jpg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
-    },
-    {
-      "id": "4656ab0c587e5497",
-      "titulo": "Auxílio-alimentação em dinheiro após falha em cartões no ES",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Tribuna Online - Capa",
-      "urlFonte": "https://tribunaonline.com.br/cotidiano/regional/auxilio-alimentacao-cartoes-es/",
-      "dataFonte": "2026-12-16T13:33:13.000Z",
-      "resumoFonte": "Auxílio-alimentação em dinheiro substitui cartões após falha em estabelecimentos de Santa Leopoldina, que levou ao rompimento de contrato com a empresa.",
-      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/Layna-78-og.jpg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z",
-      "reportagem": {
-        "titulo": "Auxílio-alimentação em dinheiro após falha em cartões no ES",
-        "slug": "auxilio-alimentacao-em-dinheiro-apos-falha-em-cartoes-no-es",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/auxilio-alimentacao-em-dinheiro-apos-falha-em-cartoes-no-es.jpg",
-        "resumo": "Auxílio-alimentação em dinheiro substitui cartões após falha em estabelecimentos de Santa Leopoldina, que levou ao rompimento de contrato com a empresa.",
-        "conteudo": "<p>A Prefeitura de Santa Leopoldina decidiu romper os contratos com a empresa responsável pelo fornecimento dos cartões de auxílio-alimentação dos servidores públicos municipais após problemas que impediram a utilização do benefício nos estabelecimentos comerciais da cidade.</p><h2>Dados e contexto do setor</h2><p>A decisão de rescisão unilateral dos contratos com a BPF Gestão de Benefícios foi publicada nesta quarta-feira (16) no Diário Oficial dos Municípios do Espírito Santo .</p><p>Para garantir que os servidores tenham acesso ao benefício neste fim de ano, a administração municipal determinou que o auxílio-alimentação referente ao mês de dezembro seja pago diretamente em dinheiro .</p><p>O valor mensal do benefício é de R$ 500 , tanto para os profissionais do magistério quanto para os demais servidores públicos municipais, conforme legislação sancionada em março deste ano.</p><h2>Impactos e informações adicionais</h2><p>Segundo a prefeitura, a empresa informou que não teria condições de dar continuidade à prestação dos serviços. A administração municipal também relatou que os estabelecimentos comerciais da cidade deixaram de aceitar os cartões.</p><p>Os dois contratos firmados com a empresa, destinados ao atendimento dos servidores municipais, incluindo os da Saúde , tinham valor estimado de aproximadamente R$ 10 milhões .</p><p>Além do rompimento dos contratos, a prefeitura determinou a adoção de medidas para recuperar os valores dos créditos que ainda estavam nos cartões dos servidores.</p><p>Também foi determinada a abertura de processo administrativo para apurar responsabilidades e a eventual aplicação de penalidades à empresa.</p><p>Para restabelecer o fornecimento dos cartões, a administração municipal prevê a convocação de outras empresas que participaram do processo licitatório. A possibilidade de uma contratação emergencial também está prevista.</p><p>O número de servidores afetados e o montante dos recursos que ainda precisam ser recuperados não foram informados nesta apuração.</p>",
-        "fonteNome": "Tribuna Online - Capa",
-        "fonteUrl": "https://tribunaonline.com.br/cotidiano/regional/auxilio-alimentacao-cartoes-es/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Prefeitura de Santa Leopoldina decidiu romper os contratos com a empresa responsável pelo fornecimento dos cartões de auxílio-alimentação dos servidores públicos municipais após problemas que impediram a utilização do benefício nos estabelecimentos comerciais da cidade."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A decisão de rescisão unilateral dos contratos com a BPF Gestão de Benefícios foi publicada nesta quarta-feira (16) no Diário Oficial dos Municípios do Espírito Santo ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para garantir que os servidores tenham acesso ao benefício neste fim de ano, a administração municipal determinou que o auxílio-alimentação referente ao mês de dezembro seja pago diretamente em dinheiro ."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O valor mensal do benefício é de R$ 500 , tanto para os profissionais do magistério quanto para os demais servidores públicos municipais, conforme legislação sancionada em março deste ano."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo a prefeitura, a empresa informou que não teria condições de dar continuidade à prestação dos serviços. A administração municipal também relatou que os estabelecimentos comerciais da cidade deixaram de aceitar os cartões."
-          }
-        ],
-        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/Layna-78-og.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/auxilio-alimentacao-em-dinheiro-apos-falha-em-cartoes-no-es.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "c701d7275a64ed4a",
-      "titulo": "Leilões de ferrovia e aeroporto recebem uma proposta cada",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-infra/leiloes-de-ferrovia-e-aeroporto-recebem-uma-proposta-cada/",
-      "dataFonte": "2026-12-16T14:08:57.000Z",
-      "resumoFonte": "Governo oferta Corredor Minas-Rio e Aeroporto de Brasília ao mercado nesta 5ª feira (17.dez)",
-      "imagem": "https://static.poder360.com.br/uploads/2026/09/aero-brasilia-1200x675.png",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
-    },
-    {
-      "id": "35100574d6d3d35c",
-      "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
-      "dataFonte": "2026-12-16T14:06:11.000Z",
-      "resumoFonte": "O ministro do Trabalho, Luiz Marinho, afirmou nesta quarta-feira (!6) que seria \"mesquinharia\" as empresas reduzirem os valores dos vales alimentação ou refeição por conta do fim da escala 6 por 1 - que vale a partir de hoje. Questionado se isso não seria justificável pelo fato de haverem menos dias uteis de trabalho em um mês, Marinho avaliou que…",
-      "imagem": "https://s2-g1.glbimg.com/Iy2QflVm1gpEb7D3lXQnXYLs3qg=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/yoJqeUQae4kwmAa6tkzA/fotojet-32-.jpg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
-    },
-    {
-      "id": "9888f8b9e7f95668",
-      "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
-      "dataFonte": "2026-12-16T13:33:33.000Z",
-      "resumoFonte": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras O Ministério do Trabalho e Emprego (MTE) lançou nesta quarta-feira (16) a plataforma Fim da 6x1, que reúne informações e orientações sobre a implementação da nova jornada de trabalho no país, com cinco dias de trabalho e dois de descanso remunerado por semana, no modelo…",
-      "imagem": "https://s2-g1.glbimg.com/BDQr6EpwPsciJHxrUiokyFt6fkM=/1892x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/M/9on4B8SoOnygH6fK6UpA/captura-de-tela-2026-12-16-104343.png",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
-    },
-    {
-      "id": "f8ddb6a21b05d778",
-      "titulo": "Elenco de ‘Os Crentes’ fala a VEJA sobre fé e bastidores de especial da Netflix: ‘Para a família’",
-      "categoria": "Fé e Sociedade",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/cultura/elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-familia/",
-      "dataFonte": "2026-12-16T14:01:12.000Z",
-      "resumoFonte": "Gabriela Saadi e Gil Coelho interpretam casal protagonista do primeiro projeto de comédia cristão da plataforma",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/CRT_071626-SC01_MSL0022_R.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T14:18:36.234Z",
-      "reportagem": {
-        "titulo": "Elenco de ‘Os Crentes’ fala a VEJA sobre fé e bastidores de especial da Netflix: ‘Para a família’",
-        "slug": "elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-famil",
-        "categoria": "Fé e Sociedade",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-famil.jpg",
-        "resumo": "Gabriela Saadi e Gil Coelho interpretam casal protagonista do primeiro projeto de comédia cristão da plataforma",
-        "conteudo": "<p>Chegou ao catálogo da Netflix , nesta quarta-feira, 16, o primeiro especial de comédia cristã brasileiro, Os Crentes .</p><h2>As informações principais do assunto</h2><p>Estrelada por Gabriela Saadi e Gil Coelho, a produção foi roteirizada por uma equipe evangélica, liderada por Vivian de Oliveira, e conta com Felipe Simas, Malu Valle e Marco Luque no elenco, além da participação especial do roqueiro Supla e do cantor gospel Jottapê.</p><p>Em entrevista a VEJA , os atores que dão vida ao jovem casal protagonista Rebeca (papel de Saadi) e Beto (Coelho) falaram sobre os bastidores do projeto e a relação pessoal que possuem com a religião e a fé.</p><p>Na trama, a dupla faz planos distintos para celebrar a mudança para um novo apartamento, o que desencadeia uma série de confusões.</p><h2>Contexto e informações complementares</h2><p>“Acredito que os crentes estão abrindo um caminho para o humor sem censura e para a família toda sentar junta no sofá”, defende Gabriela.</p><p>O que os interessou a participar do projeto? Gabriela: Estive no desenvolvimento de Os Crentes desde a primeira sala de roteiro.</p><p>Foi uma experiência muito emocionante, porque tínhamos expectativas altas e acreditamos logo de início que o Brasil iria rir de um jeito diferente. O evangélico, o cristão e a família brasileira merecem isso.</p><p>Mesmo que você não seja crente, com certeza tem uma tia, avó ou mesmo uma amiga que já orou por você. Quando a personagem da Rebeca chegou na minha vida, me senti escolhida por Deus.</p><p>Acredito que os crentes estão abrindo um caminho para o humor sem censura e para a família toda sentar junta no sofá.</p><p>Gil: Sou um homem de muita fé. Na minha vida já aconteceram diversas coisas que me fizeram pensar: ‘Deus está comigo’.</p><p>Muitas vezes interpretamos personagens pelos quais não nos apaixonamos tanto, então quando surge algo que eu realmente amo, como o humor, sinto um propósito de vida e carreira.</p><p>Me apaixonei pela possibilidade de misturar isso com a fé de uma maneira leve, humana e divertida. Esse projeto faz muito sentido com o que eu acredito.</p><p>Já tinham contato com o universo religioso antes do especial? Gabriela: Sim. Quem idealizou a primeira sala de roteiro teve esse ‘download do céu’ e convidou pessoas que eram de confiança e cristãs de fato, para que a gente pudesse manter uma voz autêntica da cultura cristã &amp;ndash; coisa que só conseguimos de crente para crente.</p><p>Nós conseguimos criar uma sala onde todos os roteiristas eram cristãos evangélicos.</p><p>Gil: Eu também sou da religião, tenho uma vida com Cristo e em Deus. Conheço e vivencio esse universo. Muitas situações que estão na série são engraçadas e remetem um pouco à experiência do que eu já vi.</p><p>Isso é interessante porque traz mais propriedade e naturalidade para a produção.</p><p>A religião evangélica possui muitas vertentes. Como esperam que a produção repercuta entre um público bastante diverso?</p><p>Gabriela: Nós brincamos que existe um ‘dialeto crentês’, que muitas vezes quem não é cristão não entende. Mas na série é diferente.</p><p>Escrevemos de uma maneira que todos vão conseguir compreender o contexto. é um humor que dá para se identificar mesmo sem ser cristão. São situações e perrengues do dia a dia, os personagens são humanos.</p><p>Gil: Os termos da igreja dão o tom e a autenticidade, mas o conflito geral da série é algo universal.</p><p>Quem é evangélico vai se reconhecer, porque tem os detalhes do cotidiano, e quem não é vai se divertir, porque são confusões gerais de casais e amigos. é uma produção para a família brasileira.</p><p>Como foi a experiência de gravar ao vivo com uma plateia que interagia com os atores? Gabriela: O retorno da audiência me deu muita paz. Gravamos em três dias com plateia.</p><p>Muitas pessoas da equipe e não crentes riram muito e se emocionaram. Dá uma alegria saber que a gente chegou na audiência. Tenho certeza de que o mundo vai se abrir para os crentes também.</p><p>Gil: Isso é muito legal! Ao mesmo tempo em que estamos fazendo teatro, também estamos fazendo TV. Ter a resposta do público é muito bom, porque vemos ali a reação imediata.</p><p>Eu já tive a oportunidade de trabalhar em outro produto com plateia ao vivo e sempre dá um friozinho na barriga.</p><p>Nós tivemos uma preparação de cerca de três semanas e acabamos virando muito amigos, então antes de gravar a série de fato, já éramos o nosso próprio público.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/cultura/elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-familia/",
-        "fontesAdicionais": [
-          {
-            "nome": "Igreja Cristã Maranata",
-            "url": "https://www.igrejacristamaranata.org.br/"
-          },
-          {
-            "nome": "Convenção Batista do ES",
-            "url": "https://www.batistas.es/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Chegou ao catálogo da Netflix , nesta quarta-feira, 16, o primeiro especial de comédia cristã brasileiro, Os Crentes ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em entrevista a VEJA , os atores que dão vida ao jovem casal protagonista Rebeca (papel de Saadi) e Beto (Coelho) falaram sobre os bastidores do projeto e a relação pessoal que possuem com a religião e a fé. Na trama, a dupla faz planos distintos para celebrar a mudança para um novo apartamento, o que desencadeia uma série de confusões."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O que os interessou a participar do projeto? Gabriela: Estive no desenvolvimento de Os Crentes desde a primeira sala de roteiro. Foi uma experiência muito emocionante, porque tínhamos expectativas altas e acreditamos logo de início que o Brasil iria rir de um jeito diferente. O evangélico, o cristão e a família brasileira merecem isso."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Gil: Sou um homem de muita fé. Na minha vida já aconteceram diversas coisas que me fizeram pensar: ‘Deus está comigo’. Muitas vezes interpretamos personagens pelos quais não nos apaixonamos tanto, então quando surge algo que eu realmente amo, como o humor, sinto um propósito de vida e carreira."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Já tinham contato com o universo religioso antes do especial? Gabriela: Sim. Quem idealizou a primeira sala de roteiro teve esse ‘download do céu’ e convidou pessoas que eram de confiança e cristãs de fato, para que a gente pudesse manter uma voz autêntica da cultura cristã &ndash; coisa que só conseguimos de crente para crente."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/CRT_071626-SC01_MSL0022_R.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-famil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "6dda35969f00f74b",
-      "titulo": "Ao vivo: Câmara analisa aumentar faturamento do MEI para R$ 140 mil ao ano",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/ao-vivo-camara-analisa-aumentar-faturamento-do-mei-para-r-140-mil-ao-ano/",
-      "dataFonte": "2026-12-16T14:00:08.000Z",
-      "resumoFonte": "Plenário também analisa proposta que equipara misoginia ao racismo e projeto que cria o Marco Legal da Inteligência Artificial",
-      "imagem": "https://static.poder360.com.br/uploads/2026/10/plenario-da-Camara-1200x675.jpg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
-    },
-    {
-      "id": "45ecd1b2d252584a",
-      "titulo": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-      "dataFonte": "2026-12-16T13:18:55.000Z",
-      "resumoFonte": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos por plataformas digitais. A lei foi sancionada na terça-feira (15) pelo vice-presidente Geraldo Alckmin, no…",
-      "imagem": "https://s2-g1.glbimg.com/Jhi3DjFgUKsFlkZM9t4uolGK6t4=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
-      "descobertaEm": "2026-12-16T14:18:36.234Z"
     }
   ],
-  "reapuradoEm": "2026-12-16T15:50:01.560Z",
+  "reapuradoEm": "2026-12-16T16:49:33.835Z",
   "diagnosticoReapuracao": {
-    "produzidas": 16,
+    "produzidas": 13,
     "jaProntas": 0,
-    "incompletas": 17,
+    "incompletas": 20,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 16,
+    "geradas": 13,
     "reaproveitadas": 0,
-    "puladas": 17,
+    "puladas": 20,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 16,
+    "r2": 13,
     "locais": 0
   },
-  "lapisEm": "2026-12-16T15:51:22.524Z"
+  "lapisEm": "2026-12-16T16:50:44.710Z"
 }
