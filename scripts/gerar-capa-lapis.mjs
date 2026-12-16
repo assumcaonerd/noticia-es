@@ -46,7 +46,10 @@ function fotoFonte(pauta, reportagem) {
     pauta?.imagem,
     reportagem?.imagem
   ];
-  return candidatos.map(x => String(x || '').trim()).find(fotoValida) || '';
+  const fonte = candidatos.map(x => String(x || '').trim()).find(fotoValida) || '';
+  // Wikimedia rejeita miniaturas diretas de 800px; 960px é um tamanho padronizado.
+  // Mantém a mesma imagem e as verificações de download e de conteúdo.
+  return fonte.replace(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/[^/]+\/[^/]+\/[^/]+\/)800px-/i, (_, prefixo) => prefixo + '960px-');
 }
 
 async function baixarFoto(url, destino) {
