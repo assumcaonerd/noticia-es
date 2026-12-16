@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T06:19:21.701Z",
+  "atualizadoEm": "2026-12-16T06:38:21.846Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 64,
+  "novasPautas": 60,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -254,17 +254,13 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -376,23 +372,23 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-16T06:22:54.351Z",
-    "novas": 2,
+    "atualizadoEm": "2026-12-16T06:43:00.902Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Folha Vitória",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES",
-        "ok": true,
-        "encontrados": 2
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Polícia Civil ES",
@@ -401,8 +397,8 @@
       },
       {
         "fonte": "YouTube PM Ambiental ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Bombeiros ES",
@@ -437,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-16T06:22:59.197Z",
+    "atualizadoEm": "2026-12-16T06:43:10.968Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,13 +449,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-16T06:23:00.452Z",
+    "atualizadoEm": "2026-12-16T06:43:12.012Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-16T06:23:11.016Z",
+    "atualizadoEm": "2026-12-16T06:43:22.571Z",
     "novas": 0,
     "fontes": [
       {
