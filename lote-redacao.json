@@ -1,63 +1,138 @@
 {
-  "geradoEm": "2026-12-16T21:49:17.130Z",
+  "geradoEm": "2026-12-16T21:56:52.941Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 5,
     "semImagem": 0,
-    "duplicadasBasicas": 0,
+    "duplicadasBasicas": 9,
     "duplicadasSemanticas": 2,
     "foraCategorias": 29
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "4a9ca346781b2b13": 1797457757130,
-    "ddaf92248018e1ae": 1797457757130,
-    "a667d35fc78520b3": 1797454149079,
-    "e871c9203abcef2b": 1797454149079,
-    "0f49a09d51952641": 1797454149079,
-    "572735d8a373f3c9": 1797457757130,
-    "7d7085b50ba770f5": 1797457757130,
-    "dccbf6db5007b022": 1797454149079,
-    "a40ee1451a88b9e1": 1797454149079,
-    "6c1de83e86a46164": 1797454149079,
-    "1a8a613999498d51": 1797454149079,
-    "d0f19a16b603e564": 1797454149079,
-    "03871903c1cff048": 1797454149079,
-    "be9bb9c399d2510c": 1797454149079,
-    "488ace5ae0ffe589": 1797454149079,
-    "2c4d71353792f49a": 1797457757130,
-    "30851aef46ee5ac9": 1797457757130,
-    "7214436657c5ef4f": 1797457757130,
-    "fcf1e09c508b0775": 1797457757130,
-    "5f4d089369bf5c14": 1797457757130,
-    "f686a625fd6ba13b": 1797457757130,
-    "0c8cdb3570c05995": 1797457757130,
-    "a0a0450f8ac3f83b": 1797457757130,
-    "af523c12318334dc": 1797457757130,
-    "e788d1a3be8ffbcd": 1797457757130,
-    "d9774b03d78b6f78": 1797457757130,
-    "3ecd9a06f9015b81": 1797457757130,
-    "035b3a5e18df95a0": 1797457757130,
-    "5410e0b8e6ff0a76": 1797457757130,
-    "5c0cea2b9f4c28e3": 1797457757130,
-    "840698c16e09a629": 1797457757130,
-    "f3c5d0ced7f8e779": 1797457757130,
-    "d4da2a5eda3740a8": 1797457757130,
-    "e46cb0223671aa78": 1797457757130,
-    "098e60c490e15398": 1797457757130,
-    "576c0f98a7a3f0d8": 1797457757130,
-    "7767b3776813f340": 1797457757130,
-    "145c12702510ea0c": 1797457757130,
-    "921f770e7bf910ad": 1797457757130,
-    "289a0e0c033b47fc": 1797457757130,
-    "66f750ba1ba19b45": 1797457757130,
-    "ffe83177e8e091eb": 1797457757130,
-    "f7e070940ea42f98": 1797457757130,
-    "5a89cb3dd3c9a733": 1797457757130
+    "ddaf92248018e1ae": 1797458212941,
+    "a667d35fc78520b3": 1797458212941,
+    "e871c9203abcef2b": 1797458212941,
+    "0f49a09d51952641": 1797458212941,
+    "572735d8a373f3c9": 1797458212941,
+    "7d7085b50ba770f5": 1797458212941,
+    "dccbf6db5007b022": 1797458212941,
+    "a40ee1451a88b9e1": 1797458212941,
+    "6c1de83e86a46164": 1797458212941,
+    "1a8a613999498d51": 1797458212941,
+    "d0f19a16b603e564": 1797458212941,
+    "03871903c1cff048": 1797458212941,
+    "be9bb9c399d2510c": 1797458212941,
+    "488ace5ae0ffe589": 1797458212941,
+    "2c4d71353792f49a": 1797458212941,
+    "30851aef46ee5ac9": 1797458212941,
+    "7214436657c5ef4f": 1797458212941,
+    "5f4d089369bf5c14": 1797458212941,
+    "f686a625fd6ba13b": 1797458212941,
+    "0c8cdb3570c05995": 1797458212941,
+    "af523c12318334dc": 1797458212941,
+    "e788d1a3be8ffbcd": 1797458212941,
+    "d9774b03d78b6f78": 1797458212941,
+    "5c0cea2b9f4c28e3": 1797458212941,
+    "840698c16e09a629": 1797458212941,
+    "f3c5d0ced7f8e779": 1797458212941,
+    "d4da2a5eda3740a8": 1797458212941,
+    "e46cb0223671aa78": 1797458212941,
+    "098e60c490e15398": 1797458212941,
+    "7767b3776813f340": 1797458212941,
+    "921f770e7bf910ad": 1797458212941,
+    "289a0e0c033b47fc": 1797458212941,
+    "66f750ba1ba19b45": 1797458212941,
+    "ffe83177e8e091eb": 1797457763177,
+    "f7e070940ea42f98": 1797457763177
   },
   "candidatas": [
+    {
+      "id": "a667d35fc78520b3",
+      "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Agência Brasil - Economia",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "dataFonte": "2026-12-16T20:16:00.000Z",
+      "resumoFonte": "O vasto acervo da Fundação Biblioteca Nacional (FBN) será usado na criação de uma inteligência artificial (IA) brasileira. O protocolo de intenções que marca o início do projeto foi firmado nesta semana, em Brasília, entre a FBN, a Agência Brasileira de Inteligência (ABIN) e o Laboratório Nacional de Computação Científica (LNCC). A proposta…",
+      "imagem": "https://imagens.ebc.com.br/tarA72f1qMx3-SRCbNMVxkOV-1M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_82t3959_1.jpg?itok=hjWSPrGI",
+      "descobertaEm": "2026-12-16T20:20:37.231Z"
+    },
+    {
+      "id": "e871c9203abcef2b",
+      "titulo": "Jardim explica saída do Flamengo e revela pressão após passagem de Jesus",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/jardim-explica-saida-do-flamengo-e-revela-pressao-apos-passagem-de-jesus",
+      "dataFonte": "2026-12-16T20:19:00.000Z",
+      "resumoFonte": "O treinador português se desligou do Rubro-negro após a conquista do decacampeonato do Campeonato Brasileiro",
+      "imagem": "https://i.metroimg.com/Ct6AN1BsziYuTm4XWcDnNhUU4C4IOVIajTcDIqpSrkU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/gettyimages-2305243072.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "Jardim explica saída do Flamengo e revela pressão após passagem de Jesus",
+        "slug": "jardim-explica-saida-do-flamengo-e-revela-pressao-apos-passagem-de-jesus",
+        "categoria": "Esporte",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/jardim-explica-saida-do-flamengo-e-revela-pressao-apos-passagem-de-jesus.jpg",
+        "resumo": "O treinador português se desligou do Rubro-negro após a conquista do decacampeonato do Campeonato Brasileiro",
+        "conteudo": "<p>Leonardo Jardim, campeão do Brasileirão em 2026 com o Flamengo , falou em entrevista sobre a sua saída do Rubro-Negro. Nesta quarta-feira (16/12), o comandante português afirmou que a exigência na equipe cresceu bastante após o ciclo de Jorge Jesus .</p><h2>As informações principais do assunto</h2><p>“ A exigência do Flamengo é muito grande e, com certeza, depois do ciclo de Jorge Jesus houve muita dificuldade dos treinadores serem acarinhados. Depois do ciclo Filipe (Luís), ia ser difícil.</p><p>Já tinha sido quando o treinador do São Paulo, o Dorival Júnior, tinha ganho. Os treinadores que vieram a seguir também tiveram alguma dificuldade “, revelou Jardim ao jornal Record, de Portugal.</p><p>Jorge Jesus foi o treinador que tirou o Flamengo da fila em competições internacionais e também do Brasileirão. Em 2019, o Rubro-Negro conquistou a competição nacional e a Copa Libertadores da América.</p><h2>Contexto e informações complementares</h2><p>No ano seguinte, antes de sua saída, o português levantou as taças da Supercopa do Brasil, Recopa Sul-Americana e Campeonato Carioca.</p><p>Ao longo da entrevista ao jornal português, Leonardo Jardim revelou que foi a primeira vez que entrou em um time que já estava em alta, destacando outros trabalhos.</p><p>“Na minha carreira eu nunca tinha entrado em uma equipe que tivesse muito sucesso anterior, foi a primeira vez que tive esse tipo de experiência. Normalmente, desde o Sporting, o Sporting estava em sétimo lugar.</p><p>O Olympiacos teve um campeonato bom, mas conosco nunca perdeu na liga grega e fizemos um campeonato que superou as expectativas”, iniciou.</p><p>Declaração de Leonardo Jardim: o treinador afirmou que a exigência no Flamengo cresceu após o ciclo de Jorge Jesus; Trajetória no clube: Leonardo Jardim assumiu a equipe em março de 2026, sucedendo Filipe Luís, e comandou o time em 49 jogos; Desempenho técnico: o português acumulou 30 vitórias, 15 empates e 4 derrotas durante o período em que esteve no cargo.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/jardim-explica-saida-do-flamengo-e-revela-pressao-apos-passagem-de-jesus",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Leonardo Jardim, campeão do Brasileirão em 2026 com o Flamengo , falou em entrevista sobre a sua saída do Rubro-Negro. Nesta quarta-feira (16/12), o comandante português afirmou que a exigência na equipe cresceu bastante após o ciclo de Jorge Jesus ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“ A exigência do Flamengo é muito grande e, com certeza, depois do ciclo de Jorge Jesus houve muita dificuldade dos treinadores serem acarinhados. Depois do ciclo Filipe (Luís), ia ser difícil. Já tinha sido quando o treinador do São Paulo, o Dorival Júnior, tinha ganho."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Jorge Jesus foi o treinador que tirou o Flamengo da fila em competições internacionais e também do Brasileirão. Em 2019, o Rubro-Negro conquistou a competição nacional e a Copa Libertadores da América. No ano seguinte, antes de sua saída, o português levantou as taças da Supercopa do Brasil, Recopa Sul-Americana e Campeonato Carioca."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Ao longo da entrevista ao jornal português, Leonardo Jardim revelou que foi a primeira vez que entrou em um time que já estava em alta, destacando outros trabalhos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Na minha carreira eu nunca tinha entrado em uma equipe que tivesse muito sucesso anterior, foi a primeira vez que tive esse tipo de experiência. Normalmente, desde o Sporting, o Sporting estava em sétimo lugar. O Olympiacos teve um campeonato bom, mas conosco nunca perdeu na liga grega e fizemos um campeonato que superou as expectativas”, iniciou."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/Ct6AN1BsziYuTm4XWcDnNhUU4C4IOVIajTcDIqpSrkU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/gettyimages-2305243072.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/jardim-explica-saida-do-flamengo-e-revela-pressao-apos-passagem-de-jesus.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "0f49a09d51952641",
+      "titulo": "Sob pressão de Lula e do PT, votação da maioridade penal fica para 2027",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/reducao-da-maioridade-penal-votacao-2027/",
+      "dataFonte": "2026-12-16T19:37:56.000Z",
+      "resumoFonte": "Sob pressão do presidente Luiz Inácio Lula da Silva e do PT, a Câmara dos Deputados adiou para 2027 a votação da Proposta de Emenda à Constituição (PEC) que reduz a maioridade penal de 18 para 16 anos. A informação foi confirmada a Oeste nesta quarta-feira, 16, pelo relator da proposta, deputado Mendonça Filho (PL-PE). Segundo o parlamentar, o…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z"
+    },
     {
       "id": "2c4d71353792f49a",
       "titulo": "Motta diz que Câmara não deve votar fim da reeleição neste ano",
@@ -191,26 +266,26 @@
       "descobertaEm": "2026-12-16T21:21:13.842Z"
     },
     {
-      "id": "fcf1e09c508b0775",
-      "titulo": "Bitcoin cai quase 50% em três meses; por que os US$ 40 mil preocupam?",
+      "id": "dccbf6db5007b022",
+      "titulo": "Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar",
       "categoria": "Tecnologia",
       "radar": null,
       "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/",
-      "dataFonte": "2026-12-16T21:11:03.000Z",
-      "resumoFonte": "Ilustração em 3D representa o Bitcoin rompendo sucessivas regiões de suporte, simbolizando a forte tendência de baixa e o risco de novas desvalorizações da criptomoeda. \" data-image-caption=\" Bitcoin acumula queda de 65,36% desde a máxima histórica e enfrenta suporte decisivo. Imagem gerada por inteligência artificial (Bruno Nadai) \"…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Bitcoin-BTCUSD-em-queda-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
+      "urlFonte": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+      "dataFonte": "2026-12-16T20:13:20.000Z",
+      "resumoFonte": "Dólar (Foto: Frederick Warren / Unsplash) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg?fit=1104%2C615&quality=70&strip=all\" />Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027 The post Dólar hoje fecha estável, a…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
       "reportagem": {
-        "titulo": "Bitcoin cai quase 50% em três meses; por que os US$ 40 mil preocupam?",
-        "slug": "bitcoin-cai-quase-50-em-tres-meses-por-que-os-us-40-mil-preocupam",
+        "titulo": "Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar",
+        "slug": "dolar-hoje-fecha-estavel-a-r-5-77-mesmo-com-alta-no-exterior-e-com-fiscal-no-radar",
         "categoria": "Tecnologia",
         "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/bitcoin-cai-quase-50-em-tres-meses-por-que-os-us-40-mil-preocupam.jpg",
-        "resumo": "Bitcoin cai quase 50% em três meses e ameaça suporte próximo dos US$ 40 mil. Veja a análise técnica e os possíveis cenários de queda e recuperação.",
-        "conteudo": "<p>O Bitcoin (BTC) segue pressionado e volta a se aproximar de uma região decisiva para sua trajetória. Nesta quarta-feira (16), por volta das 18h, a criptomoeda era negociada a US$ 43.765,41 , com queda de 3,63% nas últimas 24 horas e de 12,38% nos últimos sete dias.</p><h2>Dados e contexto do setor</h2><p>Entre os fatores que ajudam a explicar a pressão vendedora estão a valorização do dólar diante da perspectiva de novas altas dos juros nos Estados Unidos , a deterioração da liquidez no mercado de criptoativos e os temores sobre os impactos da inteligência artificial e da computação quântica na segurança das criptomoedas.</p><p>Considerando a cotação de referência de US$ 43.725 utilizada na análise técnica, o Bitcoin acumula uma desvalorização de 49,95% desde o último topo relevante , registrado em setembro deste ano.</p><p>Em relação à máxima histórica de US$ 126.230, registrada em 6 de outubro de 2025, a queda chega a 65,36%.</p><h2>Impactos e informações adicionais</h2><p>Nesse cenário, a região dos US$ 40 mil ganha importância. A perda de um suporte próximo a esse patamar poderá acionar um novo pivô de baixa e intensificar o movimento descendente.</p><p>Caso a pressão vendedora persista, a análise técnica aponta para a possibilidade de retorno a patamares significativamente inferiores.</p><p>A movimentação das criptomoedas acontece em meio à continuidade da valorização do dólar, que bateu o nível mais alto desde fevereiro de 2025</p><p>A análise do gráfico diário do Bitcoin mostra que a criptomoeda permanece em uma forte tendência de baixa, negociando abaixo das médias móveis de 21 e 200 períodos , ambas inclinadas para baixo.</p><p>Essa configuração técnica reforça o domínio vendedor e evidencia a dificuldade de recuperação dos preços.</p><p>Desde o último topo relevante, registrado em 21 de setembro de 2026, nos US$ 87.354 , o Bitcoin rompeu importantes regiões de suporte. Em determinados momentos, esses rompimentos foram acompanhados por expressivos aumentos no volume de negociação.</p><p>Após a perda do antigo suporte dos US$ 48.760 , o ativo ensaiou uma recuperação ao se aproximar da faixa de suporte dos US$ 40.230 . O movimento caracterizou um pullback em direção às regiões de troca de polaridade e às proximidades da média móvel de 21 períodos.</p><p>Entretanto, a força vendedora voltou a predominar, impedindo a continuidade da correção altista.</p><p>Com a retomada do movimento de baixa, as atenções se voltam para o fundo anterior, localizado na região dos US$ 40.230 , onde houve interesse comprador.</p><p>Esse patamar está apenas 7,99% abaixo da cotação de referência e poderá ser decisivo para os próximos movimentos da criptomoeda.</p><p>Índice se aproxima de suportes decisivos após forte reversão dos ganhos de 2026, em meio às incertezas fiscais, aos juros elevados e à saída de capital estrangeiro</p><p>Para que o Bitcoin avance para novos patamares de baixa, será necessário romper o fundo anterior, localizado na região de suporte dos US$ 40.230 . A perda desse patamar poderá acionar um novo pivô de baixa no gráfico diário, com objetivo inicial nos US$ 38.510 .</p><p>Caso a pressão vendedora permaneça dominante e esse segundo suporte também seja perdido, os próximos objetivos gráficos estarão nos US$ 34.320 e, posteriormente, nos US$ 30.500 .</p><p>Esse último patamar merece especial atenção, pois representa um potencial de desvalorização de 30,25% em relação à cotação de referência.</p><p>A eventual perda dos US$ 30.500 poderá abrir espaço para uma nova etapa do movimento descendente, direcionando o Bitcoin aos US$ 25.365 e US$ 21.900 . Esse último objetivo representaria uma desvalorização adicional de 49,91% frente à cotação de referência de US$ 43.725.</p><p>Em um cenário ainda mais pessimista, caso essas regiões não consigam conter a pressão vendedora, os próximos suportes estão localizados nos US$ 19.570 e US$ 17.700 .</p><p>Uma eventual chegada ao objetivo mais distante representaria uma queda de 59,52% em relação à cotação de referência.</p><p>Contudo, para que esses movimentos se concretizem, será necessária a perda sucessiva das regiões de suporte, acompanhada pela manutenção do domínio vendedor e pelo aumento do volume nas negociações de venda.</p>",
+        "imagem": "https://img.noticiaes.com.br/lapis/dolar-hoje-fecha-estavel-a-r-5-77-mesmo-com-alta-no-exterior-e-com-fiscal-no-radar.jpg",
+        "resumo": "Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027",
+        "conteudo": "<p>O dólar oscilou em margens estreitas durante a maior parte da sessão e fechou a quarta-feira perto da estabilidade ante o real, em um dia sem gatilhos fortes no noticiário e de avanço da moeda norte-americana no exterior.</p><h2>Dados e contexto do setor</h2><p>Para Reginaldo Galhardo, gerente de câmbio da corretora Treviso, a trajetória recente do câmbio reflete a aversão ao risco externo e as preocupações com o cenário fiscal brasileiro.</p><p>Segundo ele, o pacote de medidas do governo não tem convencido os investidores e mantém as incertezas sobre a estabilidade econômica.</p><p>Galhardo avalia que o dólar continua encontrando resistência para se afastar de R$ 5,80 e que eventuais quedas tendem a ser limitadas.</p><h2>Impactos e informações adicionais</h2><p>Confira os principais destaques do noticiário corporativo desta quarta-feira</p><p>Ata do Copom reduziu as chances de alívio monetário no começo de 2027</p><p>O dólar à vista fechou com variação positiva de 0,07%, aos R$ 5,7773. No ano, a divisa passou a acumular elevação de 5,25%.</p><p>Às 17h03, o dólar futuro para janeiro DOLF27 — atualmente o mais líquido no mercado brasileiro — cedia 0,22%, a R$ 5,7840.</p><p>Na terça-feira o dólar à vista encerrou a sessão com variação negativa de 0,01%, cotado a R$5,7730.</p><p>Operadores buscavam a segurança do dólar e dos títulos nesta quarta-feira em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027.</p><p>As expectativas do chamado rali de Natal perderam força ao longo do mês, em meio à persistência das dúvidas crescentes sobre os gastos em infraestrutura de IA, financiados por dívida, e sobre a capacidade desses investimentos de gerar lucros com rapidez suficiente, o que continua pesando sobre o sentimento do mercado.</p><p>Os mercados aguardam ainda as decisões dos bancos centrais da zona do euro, Reino Unido e Japão, que devem elevar os juros nesta semana, em movimentos que se seguiriam ao aumento da taxa de juros pelo Federal Reserve na semana passada.</p><p>Os investidores também acompanham as discussões sobre a escala 5×2, de propostas no Congresso com potencial de reduzir a arrecadação e da formação da equipe do Ministério da Fazenda.</p>",
         "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -225,52 +300,184 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O Bitcoin (BTC) segue pressionado e volta a se aproximar de uma região decisiva para sua trajetória. Nesta quarta-feira (16), por volta das 18h, a criptomoeda era negociada a US$ 43.765,41 , com queda de 3,63% nas últimas 24 horas e de 12,38% nos últimos sete dias."
+            "resposta": "O dólar oscilou em margens estreitas durante a maior parte da sessão e fechou a quarta-feira perto da estabilidade ante o real, em um dia sem gatilhos fortes no noticiário e de avanço da moeda norte-americana no exterior."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Entre os fatores que ajudam a explicar a pressão vendedora estão a valorização do dólar diante da perspectiva de novas altas dos juros nos Estados Unidos , a deterioração da liquidez no mercado de criptoativos e os temores sobre os impactos da inteligência artificial e da computação quântica na segurança das criptomoedas."
+            "resposta": "Para Reginaldo Galhardo, gerente de câmbio da corretora Treviso, a trajetória recente do câmbio reflete a aversão ao risco externo e as preocupações com o cenário fiscal brasileiro. Segundo ele, o pacote de medidas do governo não tem convencido os investidores e mantém as incertezas sobre a estabilidade econômica."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Considerando a cotação de referência de US$ 43.725 utilizada na análise técnica, o Bitcoin acumula uma desvalorização de 49,95% desde o último topo relevante , registrado em setembro deste ano. Em relação à máxima histórica de US$ 126.230, registrada em 6 de outubro de 2025, a queda chega a 65,36%."
+            "resposta": "Galhardo avalia que o dólar continua encontrando resistência para se afastar de R$ 5,80 e que eventuais quedas tendem a ser limitadas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Nesse cenário, a região dos US$ 40 mil ganha importância. A perda de um suporte próximo a esse patamar poderá acionar um novo pivô de baixa e intensificar o movimento descendente. Caso a pressão vendedora persista, a análise técnica aponta para a possibilidade de retorno a patamares significativamente inferiores."
+            "resposta": "Confira os principais destaques do noticiário corporativo desta quarta-feira"
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A movimentação das criptomoedas acontece em meio à continuidade da valorização do dólar, que bateu o nível mais alto desde fevereiro de 2025"
+            "resposta": "Ata do Copom reduziu as chances de alívio monetário no começo de 2027"
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Bitcoin-BTCUSD-em-queda-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/bitcoin-cai-quase-50-em-tres-meses-por-que-os-us-40-mil-preocupam.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/dolar-hoje-fecha-estavel-a-r-5-77-mesmo-com-alta-no-exterior-e-com-fiscal-no-radar.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "5f4d089369bf5c14",
-      "titulo": "Gabriel Jesus tem início mais eficiente no Barcelona que ídolos brasileiros",
+      "id": "a40ee1451a88b9e1",
+      "titulo": "Redmi Note 17 Pro Max: Um mês com o aparelho mostra que bateria e performance superam alta expectativa",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/tecnologia/redmi-note-17-pro-max-um-mes-com-o-aparelho-mostra-que-bateria-e-performance-superam-alta-expectativa/",
+      "dataFonte": "2026-12-16T20:00:21.000Z",
+      "resumoFonte": "Lançado no fim de 2026, aparelho intermediário da Xiaomi vai além do termo e demonstra grande qualidade de hardware, desempenho e eficiência por valor justo",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Colagem-Publicitaria-Redmi-em-Tons-Lavanda.png?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "Redmi Note 17 Pro Max: Um mês com o aparelho mostra que bateria e performance superam alta expectativa",
+        "slug": "redmi-note-17-pro-max-um-mes-com-o-aparelho-mostra-que-bateria-e-performance-superam-alta-",
+        "categoria": "Tecnologia",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/redmi-note-17-pro-max-um-mes-com-o-aparelho-mostra-que-bateria-e-performance-superam-alta-.jpg",
+        "resumo": "Lançado no fim de 2026, aparelho intermediário da Xiaomi vai além do termo e demonstra grande qualidade de hardware, desempenho e eficiência por valor justo",
+        "conteudo": "<p>Lançado oficialmente no Brasil em setembro de 2026, o Redmi Note 17 Pro Max 5G (com processador Snapdragon 6 Gen 5), é um dos novos telefones intermediários da Xiaomi disponíveis em solo brasileiro.</p><h2>Dados e contexto do setor</h2><p>O aparelho chega com grandes promessas sobre sua bateria, desempenho e todas as funções turbinadas pelo processador, em parceria com a Qualcomm Brasil &amp;mdash; responsável pelos processadores Snapdragon.</p><p>VEJA testou por cerca de um mês um exemplar do novo modelo . Confira abaixo as impressões:</p><p>O aparelho conta com sistema operacional HyperOS 3, baseado no Android 16 e outros sistemas da própria Xiaomi.</p><h2>Impactos e informações adicionais</h2><p>O Note 17 Pro Max tem uma tela de 6.83 polegadas (cerca de 17 centímetros), com tela AMOLED com 1,5K de resolução e uma taxa de 120 Hz. A conexão de fábrica é o 5G, e o celular conta ainda com uma câmera de 50MP.</p><p>Sua bateria, junto do processador Snapdragon 5 Gen 5, é um de seus trunfos. Com 9210 mAh, ela consegue garantir dias a fio navegando entre redes sociais sem precisar conectar o carregador à tomada .</p><p>Se necessário, o processo de chegar a 100% não demora: com 100W, o processo se torna ultrarrápido.</p><p>O processador do aparelho é um chip Snapdragon 6 Gen 5. De acordo com a Qualcomm, seu desempenho é até 20% melhor que outros na abertura de aplicativos, fato que se confirma com o uso mesmo após um mês.</p><p>Em todos os casos, o aparelho teve um desempenho excepcional durante a abertura, encerramento, mudança de telas e principalmente a multitarefa : em alguns casos, celulares podem não aguentar mais de um aplicativo aberto, ou várias coisas em segundo plano (como downloads e músicas tocando).</p><p>Mesmo com Spotify em segundo plano e jogos rodando, até cinco aplicativos diferentes (nos testes que fizemos) funcionavam com perfeição .</p><p>Em outros casos, mais aplicativos também chegaram a funcionar, mas o limite de cinco ao mesmo tempo foi definidor.</p><p>A CPU do celular é octa-core e tem quatro núcleos de desempenho de até 2,6 GHz e quatro de eficiência de até 2,0 GHz.</p><p>A tela do aparelho também merece destaque. A alta taxa de atualização traz uma fluidez de destaque para o uso durante todo o dia, além do fato das cores serem de alta qualidade .</p><p>Com brilho máximo de 3.500 nits, Dolby Vision e HDR10+, não só a tela consegue ser extremamente brilhante mesmo durante dias claros (como o sol do meio-dia), como também tem alto poder de adaptação durante a noite.</p><p>No mundo das câmeras de celular, o debate pode ser inigualável. Dentre todas as diversas opções, as marcas mais reconhecidas pelo mundo costumam criar modelos premium com câmeras especiais para quem tem grande interesse em fotografia, ou então marcas acabam conhecidas pela qualidade geral em todos os seus aparelhos (como costuma ser o caso da Apple).</p><p>A Xiaomi faz parte desse grupo. Em geral, suas câmeras já são elogiadas, e o caso do Redmi Note 17 Pro Max corrobora essa ideia .</p><p>Durante o dia, a câmera de 50MP consegue captar com facilidade altos detalhes do mundo ao redor com rapidez . é importante destacar que, de acordo com a própria Xiaomi, há um fino melhoramento de fotografias com ajuda da Inteligência Artificial.</p><p>A câmera do novo modelo não é excepcional ou absurdamente incrível, mas carrega ótima qualidade e tem um poder de fotografia alto.</p><p>No lado dos vídeos, há estabilização básica de imagem, e gravação em 4K HDR e até 30 fps ( frames per second ).</p><p>Diversos modos estão disponíveis para o usuário, em especial o modo Profissional, que permite grande modificação de variáveis como ISO, exposição e abertura.</p><p>O aparelho conta tanto com zoom óptico (o que garante alta qualidade) quanto com zoom digital, fato que consegue aproximar as imagens em até 100 vezes.</p><p>O modo Ultra HD é um destaque especial do modelo: com a câmera de alta qualidade, as fotografias conseguem alcançar níveis de detalhes difíceis de encontrar em outros aparelhos intermediários e até avançados .</p><p>De todas as características que poderiam ser elogiados do Redmi Note 17 Pro Max (e para um aparelho considerado intermediário, são várias), sua capacidade de bateria é definitivamente uma das mais excepcionais .</p><p>Assim como descrito pela companhia, o celular consegue aguentar dias a fio com altas porcentagens e com eficiência difícil de encontrar no mercado.</p><p>Poucos são os aparelhos que sustentam dias seguidos sem precisar de uma carga. VEJA ficou com o telefone por 36 dias. Durante todo esse período, foi necessário carregar o telefone somente oito ou nove vezes .</p><p>O desempenho se destaca em qualquer tipo de ação que o usuário faça. Seja com uso frequente de redes sociais, com uso leve e restrito ou com multitarefa, implementação de IA e horas corridas de vídeos e jogos, há grande destaque para a eficiência energética do aparelho .</p><p>A bateria é feito de silício-carbono com 9210 mAh e seu carregador de 100W garante que, mesmo que ela acabe, o carregamento seja excepcionalmente rápido.</p><p>Durante os testes feitos, foi possível identificar que, em momentos de standby (sem qualquer tipo de uso, no máximo ligar a tela para se certificar de que ele estava ligado), o aparelho sustentou a bateria por mais de cinco/seis dias antes de precisar ser carregado novamente .</p><p>Durante o uso mesclado, característico do usuário médio (ou seja, redes sociais, ligações, vídeos e ocasionalmente jogos), ele também se saiu bem: quatro dias foram necessários para que ele precisasse ser carregado .</p><p>Com uso frequente de vídeos, redes sociais que podem sobrecarregar telefones (como o TikTok) e horas a fio em jogos, a situação continua ótima: pelo menos dois a três dias foram necessários , mesmo com uso diário de jogos pesados (foram utilizados Genshin Impact, Asphalt Legends, PUBG Mobile e League of Legends: Wild Rift ) por pelo menos duas a três horas.</p><p>Standby (sem interação): até cinco/seis dias antes de precisar de uma carga</p><p>Com uso médio (redes sociais, ligações, vídeos): até quatro dias antes de precisar de uma carga</p><p>Com uso pesado (jogos por horas, vídeos frequentes): até dois/três dias antes de precisar de uma carga</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/tecnologia/redmi-note-17-pro-max-um-mes-com-o-aparelho-mostra-que-bateria-e-performance-superam-alta-expectativa/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Lançado oficialmente no Brasil em setembro de 2026, o Redmi Note 17 Pro Max 5G (com processador Snapdragon 6 Gen 5), é um dos novos telefones intermediários da Xiaomi disponíveis em solo brasileiro."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O aparelho conta com sistema operacional HyperOS 3, baseado no Android 16 e outros sistemas da própria Xiaomi. O Note 17 Pro Max tem uma tela de 6.83 polegadas (cerca de 17 centímetros), com tela AMOLED com 1,5K de resolução e uma taxa de 120 Hz. A conexão de fábrica é o 5G, e o celular conta ainda com uma câmera de 50MP."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O processador do aparelho é um chip Snapdragon 6 Gen 5. De acordo com a Qualcomm, seu desempenho é até 20% melhor que outros na abertura de aplicativos, fato que se confirma com o uso mesmo após um mês."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Mesmo com Spotify em segundo plano e jogos rodando, até cinco aplicativos diferentes (nos testes que fizemos) funcionavam com perfeição . Em outros casos, mais aplicativos também chegaram a funcionar, mas o limite de cinco ao mesmo tempo foi definidor."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A tela do aparelho também merece destaque. A alta taxa de atualização traz uma fluidez de destaque para o uso durante todo o dia, além do fato das cores serem de alta qualidade ."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/Colagem-Publicitaria-Redmi-em-Tons-Lavanda.png?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/redmi-note-17-pro-max-um-mes-com-o-aparelho-mostra-que-bateria-e-performance-superam-alta-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "6c1de83e86a46164",
+      "titulo": "Saiba como votou cada deputado na urgência do marco legal da IA",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-urgencia-do-marco-legal-da-ia/",
+      "dataFonte": "2026-12-16T19:58:40.000Z",
+      "resumoFonte": "Proposta agora segue direto para plenário; projeto está entre as prioridades do governo Lula antes do recesso",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/como-votou-marco-legal-16-dez-2026-1-1200x675.png",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "Saiba como votou cada deputado na urgência do marco legal da IA",
+        "slug": "saiba-como-votou-cada-deputado-na-urgencia-do-marco-legal-da-ia",
+        "categoria": "Tecnologia",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/saiba-como-votou-cada-deputado-na-urgencia-do-marco-legal-da-ia.jpg",
+        "resumo": "Proposta agora segue direto para plenário; projeto está entre as prioridades do governo Lula antes do recesso.",
+        "conteudo": "<p>Proposta agora segue direto para plenário; projeto está entre as prioridades do governo Lula antes do recesso</p><h2>Dados e contexto do setor</h2><p>A Câmara aprovou, nesta 4ª feira (16.dez.2026), o requerimento de urgência do projeto de lei 2338 de 2023 , conhecido como marco legal da inteligência artificial. Foram 298 votos favoráveis, 154 contrários e duas abstenções.</p><p>O texto ainda não tem o parecer finalizado. O relator Aguinaldo Ribeiro (PP-PB) apresentou as características gerais aos líderes, mas ainda discute com o governo detalhes técnicos.</p><p>Com o requerimento aprovado, o projeto deixa de passar pela tramitação nas comissões da Casa Baixa e vai direto para votação no plenário.</p><h2>Impactos e informações adicionais</h2><p>Essa é uma das prioridades do governo do presidente Luiz Inácio Lula da Silva (PT), que devem ser votadas antes do recesso parlamentar, previsto para começar em 23 de fevereiro.</p><p>A expectativa é que o relatório seja apresentado logo para viabilizar a votação na 5ª feira (17.dez) –último dia do esforço concentrado da Câmara.</p><p>Leia como votou cada deputado na urgência do marco legal da IA (ou clique aqui para abrir em uma outra janela):</p><p>Aguinaldo Ribeiro discutiu o parecer com a ministra da Gestão e da Inovação em Serviços Públicos, Esther Dweck . O governo é favorável ao texto, que pretende preservar a espinha dorsal da proposta aprovada pelo Senado.</p><p>A principal mudança será em quem regula a inteligência artificial. Aguinaldo defende a criação do Cecia (Centro de Competência em Inteligência Artificial), estrutura com independência e autonomia, inspirada no modelo de funcionamento do CMN (Conselho Monetário Nacional).</p><p>A intenção é descentralizar o poder de regulamentação e fiscalização da tecnologia, que, no texto aprovado pelo Senado, ficaria concentrado na ANPD (Autoridade Nacional de Proteção de Dados).</p><p>Ainda há indefinições técnicas no relatório, como quais ministérios integrarão o Cecia e como será definida a representação da sociedade civil no conselho consultivo.</p><p>Apesar da aprovação da urgência, Aguinaldo ainda não apresentou a íntegra do relatório aos líderes. Parte deles defende que a votação fique para 2027.</p><p>A maioria, contudo, é favorável à análise da proposta no mesmo dia da apresentação do relatório, mesmo que seja necessário estender a sessão.</p><p>O avanço da proposta depende, portanto, da entrega do relatório e da construção de consenso entre os líderes.</p><p>A proposta enfrenta resistência de empresas de tecnologia. Como mostrou o Poder360, o setor de IA argumenta que o excesso de exigências regulatórias pode elevar custos, inibir investimentos e prejudicar a inovação no Brasil.</p><p>A Câmara aprovou, nesta 4ª feira (16.dez.2026), o requerimento de urgência do</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-urgencia-do-marco-legal-da-ia/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Proposta agora segue direto para plenário; projeto está entre as prioridades do governo Lula antes do recesso"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A Câmara aprovou, nesta 4ª feira (16.dez.2026), o requerimento de urgência do projeto de lei 2338 de 2023 , conhecido como marco legal da inteligência artificial. Foram 298 votos favoráveis, 154 contrários e duas abstenções."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O texto ainda não tem o parecer finalizado. O relator Aguinaldo Ribeiro (PP-PB) apresentou as características gerais aos líderes, mas ainda discute com o governo detalhes técnicos. Com o requerimento aprovado, o projeto deixa de passar pela tramitação nas comissões da Casa Baixa e vai direto para votação no plenário."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Essa é uma das prioridades do governo do presidente Luiz Inácio Lula da Silva (PT), que devem ser votadas antes do recesso parlamentar, previsto para começar em 23 de fevereiro."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A expectativa é que o relatório seja apresentado logo para viabilizar a votação na 5ª feira (17.dez) –último dia do esforço concentrado da Câmara."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/como-votou-marco-legal-16-dez-2026-1-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/saiba-como-votou-cada-deputado-na-urgencia-do-marco-legal-da-ia.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "1a8a613999498d51",
+      "titulo": "Ângelo comemora assistências em sexta vitória consecutiva do Al-Nassr",
       "categoria": "Esporte",
       "radar": null,
       "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
-      "dataFonte": "2026-12-16T21:21:32.000Z",
-      "resumoFonte": "O atacante do clube catalão marcou dois gols nessa terça-feira (15/12), na vitória sobre o Real Zaragoza pela Copa do Rei da Espanha",
-      "imagem": "https://i.metroimg.com/OYlW9NBNbO3nv_h7ENlMEdypeESldVq1rIKWAUGpeNg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2309466547.jpg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
+      "urlFonte": "https://www.metropoles.com/esportes/angelo-comemora-assistencias-em-sexta-vitoria-consecutiva-do-al-nassr",
+      "dataFonte": "2026-12-16T20:08:44.000Z",
+      "resumoFonte": "O meia brasileiro deu duas assistências na vitória por 4 x 2 sobre o Al-Fayha, pela 16ª rodada do Campeonato Saudita",
+      "imagem": "https://i.metroimg.com/KX4i203KGZiDI5ksj1wNHvHtFmNywVpARGm8F69PDS0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/al-nassr-angelo-cristiano-ronaldo-1.jpeg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z"
+    },
+    {
+      "id": "d0f19a16b603e564",
+      "titulo": "Fifa reformula Prêmio da Paz após polêmica envolvendo Donald Trump antes da Copa de 2026",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/fifa-reformula-premio-da-paz-apos-polemica-envolvendo-donald-trump-antes-da-copa-de-2026/",
+      "dataFonte": "2026-12-16T20:06:15.000Z",
+      "resumoFonte": "Entidade máxima do futebol informou que vai 'elaborar uma proposta com critérios claros de elegibilidade que recompensem o impacto no futebol'",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/10/trump-e-infantino.jpg?w=1000&h=600&crop=1",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
       "reportagem": {
-        "titulo": "Gabriel Jesus tem início mais eficiente no Barcelona que ídolos brasileiros",
-        "slug": "gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
+        "titulo": "Fifa reformula Prêmio da Paz após polêmica envolvendo Donald Trump antes da Copa de 2026",
+        "slug": "fifa-reformula-premio-da-paz-apos-polemica-envolvendo-donald-trump-antes-da-copa-de-2026",
         "categoria": "Esporte",
         "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros.jpg",
-        "resumo": "O atacante do clube catalão marcou dois gols nessa terça-feira (15/12), na vitória sobre o Real Zaragoza pela Copa do Rei da Espanha",
-        "conteudo": "<p>Em levantamento que avalia o início de jogadores brasileiros no Barcelona , Gabriel Jesus está na liderança e à frente de outros atletas, como Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho. O atacante tem uma participação em gol a cada 51 minutos e 27 segundos.</p><h2>As informações principais do assunto</h2><p>Gabriel Jesus tem nove gols e duas assistências em 564 minutos em campo. O jogador chegou ao Barcelona no início da temporada 2026/27.</p><p>A coleta de dados considera os 600 primeiros minutos de cada jogador brasileiro dentro de campo, não considerando os acréscimos de cada partida. Completando as três primeiras colocações estão Ronaldo e Neymar.</p><h2>Contexto e informações complementares</h2><p>Ronaldo tem o mesmo número de gols e assistências que Gabriel Jesus, mas precisou de mais tempo par alcançar a marca: 55 minutos. Já Neymar alcançou dois gols e distribuiu cinco assistências, precisando de 82 minutos para participar de um tento no Barcelona.</p><p>Gabriel Jesus comemora gol do Barcelona na Copa do Rei</p><p>Desempenho no Barcelona: Gabriel Jesus lidera levantamento sobre o início de jogadores brasileiros no clube, com uma participação em gol a cada 51 minutos e 27 segundos; Dados estatísticos: o atacante acumula nove gols e duas assistências em 564 minutos desde a temporada 2026/27; Comparativo histórico: a lista posiciona Gabriel Jesus à frente de Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho no recorte dos primeiros minutos em campo.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
+        "imagem": "https://img.noticiaes.com.br/lapis/fifa-reformula-premio-da-paz-apos-polemica-envolvendo-donald-trump-antes-da-copa-de-2026.jpg",
+        "resumo": "Entidade máxima do futebol informou que vai 'elaborar uma proposta com critérios claros de elegibilidade que recompensem o impacto no futebol'",
+        "conteudo": "<p>A Fifa confirmou, nesta quarta-feira (16), que reformulará seu Prêmio da Paz, que gerou controvérsia no ano passado ao ser concedido ao presidente dos Estados Unidos, Donald Trump, em meio aos preparativos para a Copa do Mundo de 2026.</p><h2>As informações principais do assunto</h2><p>Em uma reunião do Conselho da Fifa no Catar, foi informado aos presentes que a Comissão de Responsabilidade Social no Futebol havia formulado uma recomendação para “renovar e relançar” o prêmio.</p><p>Em comunicado, a entidade máxima do futebol informou que vai “elaborar uma proposta com critérios claros de elegibilidade que recompensem o impacto no futebol” e ressaltou que essa reformulação poderia levar à criação de vários prêmios diferentes.</p><p>O atual Prêmio Fifa da Paz surgiu em novembro de 2025 para reconhecer os méritos daqueles que protagonizaram “ações extraordinárias pela paz e que, graças a isso, uniram as pessoas ao redor do mundo”.</p><h2>Contexto e informações complementares</h2><p>O presidente da Fifa, Gianni Infantino, entregou a Trump um troféu e uma medalha , na qualidade de primeiro vencedor do prêmio, durante a cerimônia do sorteio da Copa do Mundo de 2026, realizado em dezembro do ano passado, em Washington.</p><p>O processo de concessão desse prêmio a Trump, que ocorreu algumas semanas após o descontentamento do presidente americano por não ter recebido o Prêmio Nobel da Paz, gerou críticas e acusações de favorecimento.</p><p>Este ano, o Prêmio Fifa da Paz não foi concedido , e Infantino está concentrado no processo de reeleição como presidente da entidade, objetivo que ele busca no pleito marcado para março de 2027, em Rabat, no Marrocos.</p><p>Seus adversários serão o francês Philippe Diallo e o japonês Kozo Tashima.</p><p>Entidade máxima do futebol informou que vai &#39;elaborar uma proposta com critérios claros de elegibilidade que recompensem o impacto no futebol&#39;</p><p>Decatleta Mayron Lucas dos Santos Gomes morre aos 22 anos após sofrer AVC</p><p>Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes</p><p>A abertura desta janela ocorre após a definição dos grupos e a divulgação do calendário de partidas</p><p>No topo do Mundo: PSG vence Mamelodi e conquista o bicampeonato do Intercontinental</p><p>PSG vence o Mamelodi Sundowns e é campeão da Copa Intercontinental</p><p>PSG x Mamelodi Sundowns hoje: onde assistir ao vivo e escalações</p><p>Cucurella revela o que disse a Messi em discussão na final da Copa do Mundo</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/fifa-reformula-premio-da-paz-apos-polemica-envolvendo-donald-trump-antes-da-copa-de-2026/",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -285,42 +492,114 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Em levantamento que avalia o início de jogadores brasileiros no Barcelona , Gabriel Jesus está na liderança e à frente de outros atletas, como Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho. O atacante tem uma participação em gol a cada 51 minutos e 27 segundos."
+            "resposta": "A Fifa confirmou, nesta quarta-feira (16), que reformulará seu Prêmio da Paz, que gerou controvérsia no ano passado ao ser concedido ao presidente dos Estados Unidos, Donald Trump, em meio aos preparativos para a Copa do Mundo de 2026."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Gabriel Jesus tem nove gols e duas assistências em 564 minutos em campo. O jogador chegou ao Barcelona no início da temporada 2026/27."
+            "resposta": "Em uma reunião do Conselho da Fifa no Catar, foi informado aos presentes que a Comissão de Responsabilidade Social no Futebol havia formulado uma recomendação para “renovar e relançar” o prêmio."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A coleta de dados considera os 600 primeiros minutos de cada jogador brasileiro dentro de campo, não considerando os acréscimos de cada partida. Completando as três primeiras colocações estão Ronaldo e Neymar."
+            "resposta": "Em comunicado, a entidade máxima do futebol informou que vai “elaborar uma proposta com critérios claros de elegibilidade que recompensem o impacto no futebol” e ressaltou que essa reformulação poderia levar à criação de vários prêmios diferentes."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Ronaldo tem o mesmo número de gols e assistências que Gabriel Jesus, mas precisou de mais tempo par alcançar a marca: 55 minutos. Já Neymar alcançou dois gols e distribuiu cinco assistências, precisando de 82 minutos para participar de um tento no Barcelona."
+            "resposta": "O atual Prêmio Fifa da Paz surgiu em novembro de 2025 para reconhecer os méritos daqueles que protagonizaram “ações extraordinárias pela paz e que, graças a isso, uniram as pessoas ao redor do mundo”."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Gabriel Jesus comemora gol do Barcelona na Copa do Rei"
+            "resposta": "O presidente da Fifa, Gianni Infantino, entregou a Trump um troféu e uma medalha , na qualidade de primeiro vencedor do prêmio, durante a cerimônia do sorteio da Copa do Mundo de 2026, realizado em dezembro do ano passado, em Washington."
           }
         ],
-        "imagemOriginal": "https://i.metroimg.com/OYlW9NBNbO3nv_h7ENlMEdypeESldVq1rIKWAUGpeNg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2309466547.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/10/trump-e-infantino.jpg?w=1000&h=600&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fifa-reformula-premio-da-paz-apos-polemica-envolvendo-donald-trump-antes-da-copa-de-2026.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "f686a625fd6ba13b",
-      "titulo": "TSE multa Nikolas e Flávio por vídeo sobre Lula e Lulinha",
+      "id": "03871903c1cff048",
+      "titulo": "Por que o Brasil não vence um Mundial há mais de uma década",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/esporte/por-que-o-brasil-nao-vence-um-mundial-ha-mais-de-uma-decada/",
+      "dataFonte": "2026-12-16T19:22:46.000Z",
+      "resumoFonte": "Dono de dez taças mundiais, o futebol brasileiro vê o PSG dominar a nova Copa Intercontinental enquanto acumula eliminações e vices",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/08/GettyImages-2251875868.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "Por que o Brasil não vence um Mundial há mais de uma década",
+        "slug": "por-que-o-brasil-nao-vence-um-mundial-ha-mais-de-uma-decada",
+        "categoria": "Esporte",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/por-que-o-brasil-nao-vence-um-mundial-ha-mais-de-uma-decada.jpg",
+        "resumo": "Dono de dez taças mundiais, o futebol brasileiro vê o PSG dominar a nova Copa Intercontinental enquanto acumula eliminações e vices",
+        "conteudo": "<p>A história da Copa Intercontinental de Clubes divide-se em duas fases que refletem as mudanças do futebol mundial. Entre 1960 e 2004, o formato clássico opunha apenas os campeões da Europa e da América do Sul.</p><h2>As informações principais do assunto</h2><p>Em 2024, a Fifa recriou o torneio em modelo global, colocando o campeão europeu diretamente na final enquanto os demais continentes disputam fases prévias.</p><p>Na era original, cinco clubes empatam com três títulos cada: Real Madrid, Milan, Boca Juniors, Pe&amp;ntilde;arol e Nacional.</p><p>No formato atual, o Paris Saint-Germain lidera com o bicampeonato consecutivo (2025 e 2026), à frente do Real Madrid (2024) &amp;mdash; clube que, somando todos os formatos mundiais, reina isolado com nove taças.</p><h2>Contexto e informações complementares</h2><p>Nas mais de quatro décadas do modelo clássico, os clubes latino-americanos terminaram à frente dos europeus no placar histórico, com 22 títulos contra 21.</p><p>A hegemonia platina sustentou esse desempenho: Pe&amp;ntilde;arol e Nacional somaram seis troféus para o Uruguai, enquanto a Argentina brilhou com Boca Juniors, Independiente, Racing, Estudiantes, River Plate e Vélez Sarsfield, além do paraguaio Olimpia em 1979.</p><p>Na nova fase da competição, porém, o desnível econômico e o trajeto mais longo pesaram contra o continente, que ainda não venceu &amp;mdash; tendo como melhores campanhas os vices de Pachuca (2024) e Flamengo (2025).</p><p>O Brasil conquistou seis títulos na Intercontinental clássica, marcados por equipes lendárias.</p><p>O Santos de Pelé (1962 e 1963) e o São Paulo de Telê Santana (1992 e 1993) alcançaram bicampeonatos consecutivos, enquanto o Flamengo de Zico (1981) e o Grêmio de Renato Gaúcho (1983) também levaram o país ao topo.</p><p>Considerando todos os mundiais reconhecidos pela Fifa, os brasileiros somam dez taças &amp;mdash; incluindo Corinthians e Internacional.</p><p>Contudo, o país vive seu maior jejum desde 2012: no formato atual, Botafogo (2024) e Palmeiras (2026) caíram antes da final, e o Flamengo parou no PSG nos pênaltis.</p><p>Real Madrid: 9 (1960, 1998, 2002, 2014, 2016, 2017, 2018, 2022 e 2024) Milan: 4 (1969, 1989, 1990 e 2007) Bayern de Munique: 4 (1976, 2001, 2013 e 2020)</p><p>Barcelona: 3 (2009, 2011 e 2015) Boca Juniors: 3 (1977, 2000 e 2003) Inter de Milão: 3 (1964, 1965 e 2010) Pe&amp;ntilde;arol: 3 (1961, 1966 e 1982) São Paulo: 3 (1992, 1993 e 2005)</p><p>PSG: 2 (2025 e 2026) Ajax: 2 (1972 e 1995) Corinthians: 2 (2000 e 2012) Juventus: 2 (1985 e 1996), Manchester United: 2 (1999 e 2008)</p><p>Porto: 2 (1987 e 2004) Santos: 2 (1962 e 1963) Chelsea: 2 (2021 e 2025 [Copa do Mundo de Clubes]) Manchester City: 1 (2023) Atlético de Madrid: 1 (1974)</p><p>Borussia Dortmund: 1 (1997) Estrela Vermelha: 1 (1991) Estudiantes: 1 (1968) Feyenoord: 1 (1970) Flamengo: 1 (1981) Grêmio: 1 (1983) Internacional: 1 (2006) Liverpool: 1 (2019) Olimpia: 1 (1979) Racing: 1 (1967) River Plate: 1 (1986) Vélez Sarsfield: 1 (1994)</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/esporte/por-que-o-brasil-nao-vence-um-mundial-ha-mais-de-uma-decada/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A história da Copa Intercontinental de Clubes divide-se em duas fases que refletem as mudanças do futebol mundial. Entre 1960 e 2004, o formato clássico opunha apenas os campeões da Europa e da América do Sul."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Na era original, cinco clubes empatam com três títulos cada: Real Madrid, Milan, Boca Juniors, Pe&ntilde;arol e Nacional. No formato atual, o Paris Saint-Germain lidera com o bicampeonato consecutivo (2025 e 2026), à frente do Real Madrid (2024) &mdash; clube que, somando todos os formatos mundiais, reina isolado com nove taças."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Nas mais de quatro décadas do modelo clássico, os clubes latino-americanos terminaram à frente dos europeus no placar histórico, com 22 títulos contra 21."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na nova fase da competição, porém, o desnível econômico e o trajeto mais longo pesaram contra o continente, que ainda não venceu &mdash; tendo como melhores campanhas os vices de Pachuca (2024) e Flamengo (2025)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O Brasil conquistou seis títulos na Intercontinental clássica, marcados por equipes lendárias. O Santos de Pelé (1962 e 1963) e o São Paulo de Telê Santana (1992 e 1993) alcançaram bicampeonatos consecutivos, enquanto o Flamengo de Zico (1981) e o Grêmio de Renato Gaúcho (1983) também levaram o país ao topo."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/08/GettyImages-2251875868.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/por-que-o-brasil-nao-vence-um-mundial-ha-mais-de-uma-decada.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "be9bb9c399d2510c",
+      "titulo": "Senado avança com projeto de Lula que amplia intervenção estatal nas big techs",
       "categoria": "Justiça",
       "radar": null,
       "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/tse-multa-nikolas-e-flavio-por-video-sobre-lula-e-lulinha/",
-      "dataFonte": "2026-12-16T20:56:16.000Z",
-      "resumoFonte": "O ministro Marco Aurélio Bellizze, do Tribunal Superior Eleitoral (TSE) , condenou o deputado federal Nikolas Ferreira (PL-MG) e o senador Flávio Bolsonaro (PL-RJ) ao pagamento de multa individual de R$ 25 mil por um vídeo veiculado durante a campanha eleitoral de 2026 contra o presidente Lula da Silva. A decisão, publicada nesta quarta-feira, 16,…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/TSE_Lula_Nikolas_Flavio.jpeg.webp",
-      "descobertaEm": "2026-12-16T21:21:13.842Z"
+      "urlFonte": "https://revistaoeste.com/politica/senado-aprova-urgencia-de-projeto-que-regulamenta-ibig-techs-i/",
+      "dataFonte": "2026-12-16T19:26:28.000Z",
+      "resumoFonte": "O Senado aprovou nesta quarta-feira, 16, o requerimento de urgência do projeto que amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para fiscalizar as big techs . Com a aprovação do requerimento, os parlamentares podem votar o mérito da proposta, também conhecida como PL dos Mercados Digitais, ainda nesta sessão. + Entenda o…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z"
+    },
+    {
+      "id": "488ace5ae0ffe589",
+      "titulo": "Marinho critica Dino, teme ingerência em eleição e pede que Fachin não tire férias",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "O Antagonista - Capa",
+      "urlFonte": "https://oantagonista.com.br/brasil/marinho-critica-dino-teme-ingerencia-em-eleicao-e-pede-que-fachin-nao-tire-ferias/",
+      "dataFonte": "2026-12-16T19:34:02.000Z",
+      "resumoFonte": "Líder da oposição no Senado manifesta preocupação com eventuais intervenções do STF na disputa pelo comando da Casa em fevereiro",
+      "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55673900369_29867ef020_4k-scaled.jpg",
+      "descobertaEm": "2026-12-16T20:23:21.652Z"
     },
     {
       "id": "0c8cdb3570c05995",
@@ -378,66 +657,6 @@
         ],
         "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/03/senado.jpeg",
         "imagemX": "https://img.noticiaes.com.br/lapis/comissao-aprova-pl-que-proibe-taxa-rosa-ao-cobrar-mais-caro-em-produtos-femininos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "a0a0450f8ac3f83b",
-      "titulo": "Deputados aprovam reajustes para funcionários da Câmara e da DPU",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu/",
-      "dataFonte": "2026-12-16T21:01:36.000Z",
-      "resumoFonte": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/dpu-768x432-1-1200x675.jpg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
-      "reportagem": {
-        "titulo": "Deputados aprovam reajustes para funcionários da Câmara e da DPU",
-        "slug": "deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu",
-        "categoria": "Política Nacional",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu.jpg",
-        "resumo": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 mi em 3 anos.",
-        "conteudo": "<p>Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos</p><h2>O contexto do cenário político</h2><p>A Câmara dos Deputados aprovou 2 projetos de lei, nesta 4ª feira (16.dez.2026), que reajustam os salários dos funcionários da Casa Baixa e da Defensoria Pública da União. Ambas as propostas tiveram votação simbólica e seguem para análise do Senado Federal.</p><p>As mudanças ocorrem diante das ações do governo do presidente Luiz Inácio Lula da Silva (PT) para conter as despesas públicas e às vésperas da votação do Orçamento de 2027.</p><p>O projeto de lei 6.339 de 2026 estabelece um reajuste salarial acumulado de 21,55% até 2030 para os funcionários da Câmara. O aumento será concedido em 4 parcelas cumulativas de 5%. Eis a íntegra do texto (PDF – 131 kB).</p><h2>Informações e repercussões do episódio</h2><p>O projeto, relatado pelo deputado Rafael Prudente (MDB-DF), também reestrutura os cargos de natureza especial da Câmara. A partir de fevereiro de 2027, os postos serão distribuídos em 20 níveis, com vencimentos de R$ 1.753,05 a R$ 17.845,18.</p><p>Os ocupantes desses cargos terão direito a uma gratificação mensal equivalente ao valor do vencimento. Com isso, a remuneração variará de R$ 3.506,10 a R$ 35.690,36. Os valores também serão reajustados em 5% ao ano de 2028 a 2030.</p><p>As despesas serão custeadas pelo próprio Orçamento da Câmara. A redação final do projeto não detalha o impacto financeiro dos reajustes.</p><p>O PL 6.275 de 2026 reajusta os salários e as gratificações de desempenho dos funcionários concursados da Defensoria Pública da União.</p><p>A proposta também aumenta a remuneração dos ocupantes de cargos em comissão e funções de confiança e cria 91 cargos comissionados. Eis a íntegra do texto (PDF – 106 kB).</p><p>Segundo estimativas apresentadas no parecer do relator, deputado Defensor Stélio Dener (União Brasil-RR), os reajustes salariais terão um impacto orçamentário de R$ 26,6 milhões em 3 anos.</p><p>A criação dos 91 cargos comissionados representará uma despesa adicional de R$ 5,9 milhões em 2027 e de R$ 11,8 milhões por ano, quando integralmente preenchidos.</p><p>Somadas, as medidas poderão custar R$ 56,2 milhões de 2027 a 2029. Leia a estimativa de impacto por ano:</p><p>A Defensoria argumenta que o reajuste busca reduzir a defasagem salarial de seus funcionários em relação aos que desempenham funções semelhantes no Judiciário e no Ministério Público da União.</p><p>Segundo o relator, apesar de a legislação estabelecer 811 cargos para a carreira de apoio da DPU, a instituição tem atualmente não mais de 400 funcionários dessa carreira em todo o país.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Câmara dos Deputados aprovou 2 projetos de lei, nesta 4ª feira (16.dez.2026), que reajustam os salários dos funcionários da Casa Baixa e da Defensoria Pública da União. Ambas as propostas tiveram votação simbólica e seguem para análise do Senado Federal."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "As mudanças ocorrem diante das ações do governo do presidente Luiz Inácio Lula da Silva (PT) para conter as despesas públicas e às vésperas da votação do Orçamento de 2027."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O projeto de lei 6.339 de 2026 estabelece um reajuste salarial acumulado de 21,55% até 2030 para os funcionários da Câmara. O aumento será concedido em 4 parcelas cumulativas de 5%. Eis a íntegra do texto (PDF – 131 kB)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O projeto, relatado pelo deputado Rafael Prudente (MDB-DF), também reestrutura os cargos de natureza especial da Câmara. A partir de fevereiro de 2027, os postos serão distribuídos em 20 níveis, com vencimentos de R$ 1.753,05 a R$ 17.845,18."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/dpu-768x432-1-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -563,6 +782,66 @@
       }
     },
     {
+      "id": "ddaf92248018e1ae",
+      "titulo": "Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml",
+      "dataFonte": "2026-12-16T19:45:00.000Z",
+      "resumoFonte": "O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional \"deveriam ser urgentemente corrigidas\". Leia mais (12/16/2026 - 16h45)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2025/11/21/176372463569204d5ba3118_1763724635_3x2_rt.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "Painel: Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
+        "slug": "painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta",
+        "categoria": "Política Nacional",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.jpg",
+        "resumo": "Diretor pede mudanças em regras para janelas de exibição e cotas de investimento na produção nacional",
+        "conteudo": "<p>O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional &quot;deveriam ser urgentemente corrigidas&quot;.</p><h2>Os números do levantamento</h2><p>Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%).</p><p>&quot;A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming&quot;, afirma o diretor.</p><p>Salles classifica como &quot;manobra não aceitável&quot; a possibilidade aberta pelo projeto de que cada capítulo de uma série ou novela ser considerada como obra distinta. Tal manobra &quot;atenta contra a pluralidade da produção independente brasileira&quot;, afirmou.</p><h2>Informações e repercussões do episódio</h2><p>Com a carta, Salles se junta a outros nomes do cinema que já criticaram publicamente a proposta, que aguarda sanção do presidente Lula.</p><p>Cineastas como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert e Laís Bodanzky e a atriz Sonia Braga — todos premiados internacionalmente — já se manifestaram .</p><p>&quot;O streaming chega ao Brasil em 2011, e se amplia consideravelmente a partir de 2016.</p><p>A regulação das plataformas de streaming deveria ter sido instituída no nascedouro. Regular é não só um direito, mas também um dever de cada país, de cada cultura. Se isso não aconteceu, não foi por omissão dos trabalhadores do audiovisual, mas dos sucessivos governos.</p><p>A precarização do audiovisual brasileiro é hoje um fato. O mercado de streaming brasileiro é um dos maiores do mundo – e um dos poucos que opera sem regulação.</p><p>A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming. Mas não.</p><p>Na França a janela de exclusividade para a exibição de um filme nos cinemas varia entre 9 e 17 meses. Quanto mais uma plataforma investe em filmes independentes franceses, menor a janela.</p><p>Na legislação aprovada pelo Senado brasileiro, a janela simplesmente inexiste. Quem irá ao cinema ver um filme sabendo que, em breve, poderá assisti-lo em casa?</p><p>Enquanto em diversos territórios as plataformas de streaming são obrigadas por lei a investir de 20 a 25% do seu faturamento em produções locais, esse número cai para 3% no Brasil, segundo a proposta aprovada no Senado. E não chegará, na prática, a 2%.</p><p>Pior: pelo texto aprovado, as plataformas poderão contabilizar cada capítulo de uma série ou de uma novela como uma obra brasileira distinta. Essa manobra não é aceitável e atenta contra a pluralidade da produção independente brasileira.</p><p>Distorções como essas deveriam ser urgentemente corrigidas.</p><p>O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional &quot;deveriam ser urgentemente corrigidas&quot;.</p><p>Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%).</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional \"deveriam ser urgentemente corrigidas\"."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming\", afirma o diretor."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Salles classifica como \"manobra não aceitável\" a possibilidade aberta pelo projeto de que cada capítulo de uma série ou novela ser considerada como obra distinta. Tal manobra \"atenta contra a pluralidade da produção independente brasileira\", afirmou."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Com a carta, Salles se junta a outros nomes do cinema que já criticaram publicamente a proposta, que aguarda sanção do presidente Lula. Cineastas como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert e Laís Bodanzky e a atriz Sonia Braga — todos premiados internacionalmente — já se manifestaram ."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2025/11/21/176372463569204d5ba3118_1763724635_3x2_rt.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "d9774b03d78b6f78",
       "titulo": "Bitcoin cai 1,07% no dia e é negociado a US$ 43.766,12 nesta quarta-feira (16/12)",
       "categoria": "Economia",
@@ -573,186 +852,6 @@
       "resumoFonte": "O bitcoin cai 1,07% no dia e é negociado a US$ 43.766,12.",
       "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/o-bitcoin-dourado-nas-maos-do-correio.jpg?w=1000&h=630&crop=1",
       "descobertaEm": "2026-12-16T21:21:13.842Z"
-    },
-    {
-      "id": "3ecd9a06f9015b81",
-      "titulo": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
-      "dataFonte": "2026-12-16T21:00:10.000Z",
-      "resumoFonte": "Estabelecimentos em Brasília e São Paulo reduzem horários de atendimento, deixam de abrir aos sábados e reorganizam turnos. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/IMG_9760-1200x675.jpg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
-      "reportagem": {
-        "titulo": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
-        "slug": "escala-5-x-2-faz-comercio-cortar-horario-de-funcionamento",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/escala-5-x-2-faz-comercio-cortar-horario-de-funcionamento.jpg",
-        "resumo": "Estabelecimentos em Brasília e São Paulo reduzem horários de atendimento, deixam de abrir aos sábados e reorganizam turnos.",
-        "conteudo": "<p>Estabelecimentos em Brasília e São Paulo reduzem horários de atendimento, deixam de abrir aos sábados e reorganizam turnos de funcionários para se adequar à nova jornada de trabalho</p><h2>Dados e contexto do setor</h2><p>A entrada em vigor da escala 5 X 2 nesta 4ª feira (16.dez.2026) já provoca mudanças nos horários de funcionamento de estabelecimentos comerciais no país.</p><p>Lojas, padarias e restaurantes têm reduzido o expediente, deixado de abrir em determinados dias da semana e reorganizado os turnos dos funcionários para se adequar às novas regras trabalhistas.</p><p>O Poder360 registrou estabelecimentos em Brasília e em São Paulo que anunciaram mudanças no atendimento ao público. As alterações se dão em um dos períodos de maior movimento do comércio, às vésperas do Natal.</p><h2>Impactos e informações adicionais</h2><p>Com o fim da escala 6 X 1, a jornada máxima de trabalho passa de 44 para 42 horas semanais e escala 5 X 2: ou seja, 5 dias de trabalho e 2 de descanso (sem redução salarial). Em dezembro de 2027, a carga horária será reduzida para 40 horas.</p><p>Na capital federal, a rede Cecin Sarkis, tradicional loja de materiais elétricos e de construção, anunciou que, a partir desta 4ª feira (16.dez), suas lojas funcionarão de 2ª a 6ª feira, das 8h às 18h.</p><p>Só uma unidade maior, no bairro conhecido como SIA (Setor de Indústria e Abastecimento), continuará aberta aos sábados, das 8h às 17h.</p><p>Em comunicado afixado na fachada de uma das lojas, quadra 109 do bairro Asa Sul, registrado pelo Poder360 , a empresa atribuiu a mudança à adoção da escala 5 X 2.</p><p>Na capital paulista, comerciantes ouvidos pelo Poder360 relatam dificuldades para reorganizar as equipes sem comprometer o atendimento aos clientes. Há também estabelecimentos em que a adaptação foi avaliada positivamente.</p><p>Alexandre Razuk, gerente da loja Adora Doces, na alameda Campinas, nos Jardins, disse que pretende manter os dias de funcionamento do estabelecimento, mas afirmou enfrentar dificuldades para contratar profissionais qualificados.</p><p>“A princípio eu não vou fechar. A gente não consegue contratar mão de obra extra qualificada para atender meus clientes, então a gente vai ter um serviço menos eficiente em alguns dias. O cliente vai ter que ter compreensão disso” , declarou.</p><p>Na loja de doces, a reorganização dos horários foi negociada com as funcionárias. Com a adoção da escala 5 X 2, as funcionárias passaram a trabalhar menos dias por semana, mas por mais tempo a cada dia.</p><p>A distribuição das 42 horas semanais em 5 dias resulta em uma jornada diária de 8 horas e 24 minutos.</p><p>Na prática, para acomodar esse período maior de trabalho diário, a Adora Doces optou, segundo a empresa, por ampliar em uma hora o atendimento aos sábados, quando passou a fechar às 19h, assim como já fazia de 2ª a 6ª feira.</p><p>Aos domingos, o estabelecimento funciona das 10h às 17h.</p><p>“Todas são muito antigas, a gente tá conversando, tentando chegar num comum acordo para atender a lei, atender a demanda da loja e não deixar elas desamparadas.</p><p>Então nós reescalonamos os horários, mudamos um pouquinho o horário de funcionamento e estamos nos adaptando” , afirmou Razuk.</p><p>A padaria Padang, também na alameda Campinas, adotou a estratégia oposta: reduziu o horário de atendimento. O estabelecimento, que funcionava das 7h às 19h, passou a abrir às 7h30 e a fechar às 18h de 2ª feira a sábado. Aos domingos e feriados, o expediente termina às 17h.</p><p>O funcionário José Wilson disse que, antes da mudança, tinha direito a uma folga na semana, com somente um domingo de descanso no mês, totalizando 5 folgas mensais. Com a nova escala, terá 2 folgas por semana, ou 8 por mês.</p><p>“A gente abria às 7h e fechava às 19h. Agora diminuíram as horas, o pessoal da tarde vai fechar às 18h” , declarou.</p><p>Na Espaço Til, loja de móveis e decoração que fica na alameda Lorena, também nos Jardins, a adaptação envolveu a unificação dos turnos dos funcionários. A gerente Tânia Navaga avaliou positivamente a mudança.</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Estabelecimentos em Brasília e São Paulo reduzem horários de atendimento, deixam de abrir aos sábados e reorganizam turnos de funcionários para se adequar à nova jornada de trabalho"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A entrada em vigor da escala 5 X 2 nesta 4ª feira (16.dez.2026) já provoca mudanças nos horários de funcionamento de estabelecimentos comerciais no país. Lojas, padarias e restaurantes têm reduzido o expediente, deixado de abrir em determinados dias da semana e reorganizado os turnos dos funcionários para se adequar às novas regras trabalhistas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Poder360 registrou estabelecimentos em Brasília e em São Paulo que anunciaram mudanças no atendimento ao público. As alterações se dão em um dos períodos de maior movimento do comércio, às vésperas do Natal."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Com o fim da escala 6 X 1, a jornada máxima de trabalho passa de 44 para 42 horas semanais e escala 5 X 2: ou seja, 5 dias de trabalho e 2 de descanso (sem redução salarial). Em dezembro de 2027, a carga horária será reduzida para 40 horas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Na capital federal, a rede Cecin Sarkis, tradicional loja de materiais elétricos e de construção, anunciou que, a partir desta 4ª feira (16.dez), suas lojas funcionarão de 2ª a 6ª feira, das 8h às 18h. Só uma unidade maior, no bairro conhecido como SIA (Setor de Indústria e Abastecimento), continuará aberta aos sábados, das 8h às 17h."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/IMG_9760-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/escala-5-x-2-faz-comercio-cortar-horario-de-funcionamento.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "035b3a5e18df95a0",
-      "titulo": "Por que a bolsa brasileira está entre as menos atraentes da América Latina para investir, de acordo com o Santander",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/por-que-a-bolsa-brasileira-esta-entre-as-menos-atraentes-da-america-latina-para-investir-de-acordo-com-o-santander/",
-      "dataFonte": "2026-12-16T20:58:48.000Z",
-      "resumoFonte": "Os mercados acionários do Chile, México, Peru e da preferida Argentina estão entre as maiores apostas dos analistas do banco para 2027",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/03/GettyImages-2201575010.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
-      "reportagem": {
-        "titulo": "Por que a bolsa brasileira está entre as menos atraentes da América Latina para investir, de acordo com o Santander",
-        "slug": "por-que-a-bolsa-brasileira-esta-entre-as-menos-atraentes-da-america-latina-para-investir-d",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/por-que-a-bolsa-brasileira-esta-entre-as-menos-atraentes-da-america-latina-para-investir-d.jpg",
-        "resumo": "Os mercados acionários do Chile, México, Peru e da preferida Argentina estão entre as maiores apostas dos analistas do banco para 2027",
-        "conteudo": "<p>Apesar de ter uma razoável possibilidade de alta no ano que vem, a bolsa de valores brasileira, ainda assim, não está entre as opções preferidas dos analistas do banco Santander para investir no ano que vem, quando considerado o conjunto das principais bolsas da América Latina.</p><h2>Os números do levantamento</h2><p>A recomendação atual do banco para os papéis do Ibovespa , o índice de referência do mercado brasileiro, é neutra, o que significa que a indicação não é nem de venda e nem de compra e reflete uma perspectiva de muita volatilidade ainda pela frente.</p><p>Só a BVC, a bolsa de valores da Colômbia, ficou pior nas recomendações de onde investir do Santander, com a classificação “underweight”, quer dizer, de pouca exposição a ela dentro de uma cesta de investimentos em renda variável.</p><p>Todas as demais &amp;ndash; Chile, México, Peru e a preferida dos analistas, a da Argentina &amp;ndash; foram classificadas como “overweight”, o que significa indicação de compra e aumento delas dentro do portfolio.</p><h2>Impactos e informações adicionais</h2><p>O Santander acredita que, conforme a Selic, os juros básicos do Brasil, ainda caiam um pouco mais no ano que vem, o Ibovespa deve até se beneficiar e ter uma alta de ordem de 15% em 2027 &amp;ndash; a estimativa mais recente do banco, divulgada em um relatório a clientes nesta semana, é de que o Ibovespa, que hoje é negociado na faixa dos 164.000 pontos, possa subir até os 190.000 pontos no ano que vem. é uma alta potencial maior, inclusive, do que a de outras.</p><p>O problema é que ela deve continuar acontecendo com muitos altos e baixos e exige uma boa dose de cautela.</p><p>“Vemos espaço para uma recuperação de curto prazo das ações brasileiras, com potencial de valorização de 10% a 12% nos próximos três meses, à medida que os juros de longo prazo recuem dos atuais 14,5% para aproximadamente 13%”, disse o banco em um relatório a clientes nesta semana.</p><p>“No entanto, além dessa oportunidade tática, mantemos uma visão cautelosa para o médio prazo, já que desequilíbrios macroeconômicos persistentes, desaceleração da atividade econômica e potencial limitado de valorização restringem as perspectivas de investimento.”</p><p>A projeção para as demais bolsas analisadas, em 2027, é de alta de alta de 11%, 10% e 13% para o México, o Chile e o Peru, respectivamente, e um salto de 103% para o Merval, o índice acionário de referência da bolsa da Argentina, que tem espaço para surfar uma nova onda de crescimento depois de um rebote em 2026 e galgada pela política econômica reformistas dos últimos anos.</p><p>Para a Colômbia, a expectativa do Santander é de uma queda de 8%. Todas as estimativas consideram as variações dos preços das ações em moeda local.</p><p>“Nós acreditamos que a América Latina pode se beneficiar de uma importância estratégica que vem ganhando em um uma economia global econômica mais fragmentada, com uma reconfiguração das cadeias globais, maior busca por segurança energética, uma demanda crescente por minerais críticos e por produtos agrícola”, diz o relatório do Santander.</p><p>“As nossas alocações para 2027 refletem essa dinâmica, com uma preferência pelos mercados onde a recuperação dos investimentos e a melhora dos fundamentos econômicos possam se traduzir em resultados corporativos mais robustos, além de oportunidades seletivas em mercados cujas avaliações ofereçam uma relação risco-retorno atrativa.”</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/por-que-a-bolsa-brasileira-esta-entre-as-menos-atraentes-da-america-latina-para-investir-de-acordo-com-o-santander/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Apesar de ter uma razoável possibilidade de alta no ano que vem, a bolsa de valores brasileira, ainda assim, não está entre as opções preferidas dos analistas do banco Santander para investir no ano que vem, quando considerado o conjunto das principais bolsas da América Latina."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Só a BVC, a bolsa de valores da Colômbia, ficou pior nas recomendações de onde investir do Santander, com a classificação “underweight”, quer dizer, de pouca exposição a ela dentro de uma cesta de investimentos em renda variável."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Santander acredita que, conforme a Selic, os juros básicos do Brasil, ainda caiam um pouco mais no ano que vem, o Ibovespa deve até se beneficiar e ter uma alta de ordem de 15% em 2027 &ndash; a estimativa mais recente do banco, divulgada em um relatório a clientes nesta semana, é de que o Ibovespa, que hoje é negociado na faixa dos 164.000 pontos, possa subir até os 190.000 pontos no ano que vem."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Vemos espaço para uma recuperação de curto prazo das ações brasileiras, com potencial de valorização de 10% a 12% nos próximos três meses, à medida que os juros de longo prazo recuem dos atuais 14,5% para aproximadamente 13%”, disse o banco em um relatório a clientes nesta semana."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A projeção para as demais bolsas analisadas, em 2027, é de alta de alta de 11%, 10% e 13% para o México, o Chile e o Peru, respectivamente, e um salto de 103% para o Merval, o índice acionário de referência da bolsa da Argentina, que tem espaço para surfar uma nova onda de crescimento depois de um rebote em 2026 e galgada pela política econômica reformistas dos últimos anos."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2025/03/GettyImages-2201575010.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/por-que-a-bolsa-brasileira-esta-entre-as-menos-atraentes-da-america-latina-para-investir-d.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5410e0b8e6ff0a76",
-      "titulo": "Por que emplacamentos de motos superaram os de carros no Brasil em 2026, segundo especialista",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/por-que-emplacamentos-de-motos-superaram-os-de-carros-no-brasil-em-2026-segundo-especialista/",
-      "dataFonte": "2026-12-16T20:51:52.000Z",
-      "resumoFonte": "Em 5º lugar no ranking de emplacamentos, Avelloz explica cenário atual e aposta em novos modelos para ampliar participação no setor",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/AZ170-2-MOTOS.jpg.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T21:21:13.842Z",
-      "reportagem": {
-        "titulo": "Por que emplacamentos de motos superaram os de carros no Brasil em 2026, segundo especialista",
-        "slug": "por-que-emplacamentos-de-motos-superaram-os-de-carros-no-brasil-em-2026-segundo-especialis",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/por-que-emplacamentos-de-motos-superaram-os-de-carros-no-brasil-em-2026-segundo-especialis.jpg",
-        "resumo": "Em 5º lugar no ranking de emplacamentos, Avelloz explica cenário atual e aposta em novos modelos para ampliar participação no setor",
-        "conteudo": "<p>O mercado brasileiro de motocicletas superou o de automóveis de passeio em número de emplacamentos nos 11 primeiros meses de 2026. De janeiro a novembro, foram registradas 2.178.608 motos no país, alta de 8,7% em relação ao mesmo período do ano passado.</p><h2>Dados e contexto do setor</h2><p>O volume ficou 24.730 unidades acima dos 2.153.878 automóveis de passeio emplacados, de acordo com dados da Federação Nacional da Distribuição de Veículos Automotores (Fenabrave).</p><p>Apesar da liderança em volume, o avanço percentual das motos foi inferior ao dos carros, que cresceram 20,6% na comparação anual.</p><p>Para Caio Siqueira, diretor de Operações da Avelloz, dois fatores ajudam a explicar a demanda pelas duas rodas.</p><h2>Impactos e informações adicionais</h2><p>O primeiro é o custo de aquisição dos veículos: com os automóveis zero-quilômetro cada vez mais caros, a motocicleta se tornou uma alternativa mais acessível para parte da população.</p><p>O segundo está relacionado à busca por novas fontes de renda, especialmente em atividades profissionais como entregas e transporte de passageiros.</p><p>“A motocicleta deixou de ser apenas um meio de transporte e passou a ser uma fonte de renda”, afirma, em entrevista a Veja Negócios .</p><p>O uso profissional ganhou força a partir da pandemia e também contribuiu para ampliar a procura por modelos de baixa cilindrada.</p><p>Porém, a demanda não se restringe aos modelos de entrada: parte dos consumidores que começa com uma moto para trabalhar passa a buscar veículos mais potentes e confortáveis, impulsionando também o segmento de média cilindrada.</p><p>As preferências por modelos variam conforme a região. O executivo explica que, entre as motocicletas de baixa cilindrada, as categorias Street representam de 40% a 42% do mercado, enquanto Cub e Scooter e Trail respondem por aproximadamente 25% cada.</p><p>No Norte, Nordeste e Centro-Oeste, os modelos de entrada têm maior relevância e a procura por motos Trail e City é mais equilibrada.</p><p>No Sul e no Sudeste, a procura tende a se concentrar em veículos mais versáteis, adequados aos deslocamentos cotidianos.</p><p>Acompanhando a expansão do setor, a Avelloz chegou à quinta posição no ranking nacional de fabricantes por emplacamentos acumulados até novembro, com 34.933 unidades registradas, o equivalente a 1,6% do mercado.</p><p>A empresa ampliou sua linha de produtos nos últimos anos e lançou, em setembro, a AZ170 Bravo, motocicleta do segmento Street com preço público sugerido de 16,9 mil reais.</p><p>Para o ano que vem, a estratégia é ampliar a oferta e disputar novos segmentos. “Em 2027 teremos mais quatro novos modelos para entrar nessa briga”, diz Siqueira.</p><p>Outra frente de crescimento envolve a entrada em categorias de maior cilindrada.</p><p>Em novembro, a Avelloz passou a controlar 70% da operação brasileira da italiana Moto Morini, fabricante voltada aos segmentos de média e alta cilindrada.</p><p>A associação amplia a atuação do grupo para além das motocicletas de entrada e abre espaço para atender consumidores interessados em modelos de maior porte.</p><p>A ampliação também envolve a estrutura industrial. A empresa prepara uma operação no Polo Industrial de Manaus, onde a montagem deve começar no primeiro trimestre de 2027.</p><p>A etapa inicial será realizada em parceria com a DBS, que firmou um contrato para fabricar 40 mil motocicletas da Avelloz ao longo de três anos, começando pela AZ170 Bravo.</p><p>Em paralelo, a marca planeja desenvolver sua própria linha de montagem na região, em um processo gradual de nacionalização da produção.</p><p>Presente em todos os estados do país, a Avelloz conta com aproximadamente 470 pontos de venda, incluindo 170 franquias, além de concessionárias e distribuidores parceiros.</p><p>A sede da companhia, no Recife, concentra a distribuição de peças para a rede, com um catálogo de aproximadamente 20 mil itens.</p><p>O reforço da estrutura de atendimento e pós-venda integra o plano de expansão da marca, que busca ampliar sua participação no mercado brasileiro.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/por-que-emplacamentos-de-motos-superaram-os-de-carros-no-brasil-em-2026-segundo-especialista/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O mercado brasileiro de motocicletas superou o de automóveis de passeio em número de emplacamentos nos 11 primeiros meses de 2026. De janeiro a novembro, foram registradas 2.178.608 motos no país, alta de 8,7% em relação ao mesmo período do ano passado."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O volume ficou 24.730 unidades acima dos 2.153.878 automóveis de passeio emplacados, de acordo com dados da Federação Nacional da Distribuição de Veículos Automotores (Fenabrave). Apesar da liderança em volume, o avanço percentual das motos foi inferior ao dos carros, que cresceram 20,6% na comparação anual."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para Caio Siqueira, diretor de Operações da Avelloz, dois fatores ajudam a explicar a demanda pelas duas rodas. O primeiro é o custo de aquisição dos veículos: com os automóveis zero-quilômetro cada vez mais caros, a motocicleta se tornou uma alternativa mais acessível para parte da população."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O segundo está relacionado à busca por novas fontes de renda, especialmente em atividades profissionais como entregas e transporte de passageiros. “A motocicleta deixou de ser apenas um meio de transporte e passou a ser uma fonte de renda”, afirma, em entrevista a Veja Negócios ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O uso profissional ganhou força a partir da pandemia e também contribuiu para ampliar a procura por modelos de baixa cilindrada. Porém, a demanda não se restringe aos modelos de entrada: parte dos consumidores que começa com uma moto para trabalhar passa a buscar veículos mais potentes e confortáveis, impulsionando também o segmento de média cilindrada."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/AZ170-2-MOTOS.jpg.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/por-que-emplacamentos-de-motos-superaram-os-de-carros-no-brasil-em-2026-segundo-especialis.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     },
     {
       "id": "5c0cea2b9f4c28e3",
@@ -1055,6 +1154,78 @@
       }
     },
     {
+      "id": "572735d8a373f3c9",
+      "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Agência Brasil - Economia",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+      "dataFonte": "2026-12-16T20:05:00.000Z",
+      "resumoFonte": "Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas…",
+      "imagem": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
+      "descobertaEm": "2026-12-16T20:20:37.231Z",
+      "reportagem": {
+        "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
+        "slug": "viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+        "categoria": "Economia",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos.jpg",
+        "resumo": "Governo de São Paulo fez intervenção em duas linhas de trens da concessionária.",
+        "conteudo": "<p>Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas linhas, apresente suas alegações finais sobre quatro processos administrativos sancionadores que tramitam há alguns anos.</p><h2>Dados e contexto do setor</h2><p>As quatro notificações foram publicadas na edição desta quarta-feira (16) do Diário Oficial do Estado. A concessionária deverá se manifestar antes que a Artesp aplique ou não penalidades sobre a empresa.</p><p>Também hoje, o governo de São Paulo publicou, no Diário Oficial, o decreto que formaliza a intervenção nas duas linhas de trem . Segundo o decreto, a intervenção ocorrerá pelo prazo de 180 dias, sem possibilidade de prorrogação.</p><p>O decreto determina que o interventor será Michael Sotelo Cerqueira, atual presidente da Companhia Paulista de Trens Metropolitanos (CPTM). Ele ficará responsável pelos “atos de gestão e de administração da concessionária”.</p><h2>Impactos e informações adicionais</h2><p>A Linha 8-Diamante liga as estações Júlio Prestes (na capital paulista) a Amador Bueno (na cidade de Itapevi). Já a Linha 9-Esmeralda liga a estação Osasco (na cidade de mesmo nome) a Varginha (no extremo sul da capital paulista).</p><p>Procurada pela Agência Brasil , a Via Mobilidade informou estar ciente das notificações que foram publicadas hoje no Diário Oficial e disse que “apresentará suas manifestações dentro do prazo legal de sete dias”.</p><p>“A concessionária reitera seu compromisso com a transparência, a conformidade regulatória e a qualidade dos serviços prestados aos clientes, permanecendo à disposição das autoridades para os esclarecimentos necessários”, escreveu ela, em nota.</p><p>Política Senado aprova política nacional de economia circular qua, 16/12/2026 - 18:33</p><p>Direitos Humanos Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias qua, 16/12/2026 - 18:17</p><p>Esportes Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia qua, 16/12/2026 - 18:01</p><p>Economia Acervo da Biblioteca Nacional será usado para criar IA brasileira qua, 16/12/2026 - 17:16</p><p>Economia ViaMobilidade tem sete dias para se pronunciar sobre processos qua, 16/12/2026 - 17:05</p><p>Saúde São Paulo confirma segunda morte por mpox em 2026 qua, 16/12/2026 - 16:22</p>",
+        "fonteNome": "Agência Brasil - Economia",
+        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+        "fontesAdicionais": [
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          },
+          {
+            "nome": "Ministério da Fazenda",
+            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas linhas, apresente suas alegações finais sobre quatro processos administrativos sancionadores que tramitam há alguns anos."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "As quatro notificações foram publicadas na edição desta quarta-feira (16) do Diário Oficial do Estado. A concessionária deverá se manifestar antes que a Artesp aplique ou não penalidades sobre a empresa."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Também hoje, o governo de São Paulo publicou, no Diário Oficial, o decreto que formaliza a intervenção nas duas linhas de trem . Segundo o decreto, a intervenção ocorrerá pelo prazo de 180 dias, sem possibilidade de prorrogação."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O decreto determina que o interventor será Michael Sotelo Cerqueira, atual presidente da Companhia Paulista de Trens Metropolitanos (CPTM). Ele ficará responsável pelos “atos de gestão e de administração da concessionária”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A Linha 8-Diamante liga as estações Júlio Prestes (na capital paulista) a Amador Bueno (na cidade de Itapevi). Já a Linha 9-Esmeralda liga a estação Osasco (na cidade de mesmo nome) a Varginha (no extremo sul da capital paulista)."
+          }
+        ],
+        "imagemOriginal": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
+        "imagemX": "https://img.noticiaes.com.br/lapis/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7d7085b50ba770f5",
+      "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
+      "dataFonte": "2026-12-16T19:57:07.000Z",
+      "resumoFonte": "Bandeira da Argentina na Casa Rosada (Foto: Divulgação/Casa Rosada) \" data-image-caption=\" Bandeira da Argentina na Casa Rosada (Foto: Divulgação/Casa Rosada) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/07/argentina.jpg?fit=1280%2C853&quality=70&strip=all\" />Segundo o Indec, dos 17 segmentos analisados, apenas 6…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/07/argentina.jpg",
+      "descobertaEm": "2026-12-16T20:20:37.231Z"
+    },
+    {
       "id": "098e60c490e15398",
       "titulo": "Djavan será um dos headliners do Planeta Brasil em 2027",
       "categoria": "Cultura",
@@ -1067,26 +1238,26 @@
       "descobertaEm": "2026-12-16T21:21:13.842Z"
     },
     {
-      "id": "576c0f98a7a3f0d8",
-      "titulo": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' da Marvel entrega aos fãs o que eles querem, diz crítica da BBC",
-      "categoria": "Cultura",
+      "id": "5f4d089369bf5c14",
+      "titulo": "Gabriel Jesus tem início mais eficiente no Barcelona que ídolos brasileiros",
+      "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "BBC Brasil",
-      "urlFonte": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
-      "dataFonte": "2026-12-16T20:57:45.000Z",
-      "resumoFonte": "Novo filme dos Vingadores traz de volta quase todos os personagens da Marvel que já apareceram nas telas, mas não arrisca.",
-      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/ec8b/live/1109ccd0-f979-11f1-be5f-ddde268a644a.jpg",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
+      "dataFonte": "2026-12-16T21:21:32.000Z",
+      "resumoFonte": "O atacante do clube catalão marcou dois gols nessa terça-feira (15/12), na vitória sobre o Real Zaragoza pela Copa do Rei da Espanha",
+      "imagem": "https://i.metroimg.com/OYlW9NBNbO3nv_h7ENlMEdypeESldVq1rIKWAUGpeNg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2309466547.jpg",
       "descobertaEm": "2026-12-16T21:21:13.842Z",
       "reportagem": {
-        "titulo": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' da Marvel entrega aos fãs o que eles querem, diz crítica da BBC",
-        "slug": "vingadores-doutor-destino-superproducao-preguicosa-da-marvel-entrega-aos-fas-o-que-eles-qu",
-        "categoria": "Cultura",
+        "titulo": "Gabriel Jesus tem início mais eficiente no Barcelona que ídolos brasileiros",
+        "slug": "gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
+        "categoria": "Esporte",
         "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-superproducao-preguicosa-da-marvel-entrega-aos-fas-o-que-eles-qu.jpg",
-        "resumo": "Novo filme dos Vingadores traz de volta quase todos os personagens da Marvel que já apareceram nas telas, mas não arrisca.",
-        "conteudo": "<p>Quem espera ver Robert Downey Jr. como o recém-apresentado vilão de Vingadores: Doutor Destino talvez precise rever o significado da palavra &quot;ver&quot;.</p><h2>As informações principais do assunto</h2><p>Durante quase todo o filme , o ator fica escondido atrás da máscara reluzente de seu personagem. Victor von Doom parece um aspirante a Darth Vader, com sua capa e capuz, e tem um sotaque que faria o Conde Drácula sentir orgulho.</p><p>Depois de uma longa campanha de divulgação, Doutor Destino finalmente revela por que o personagem se tornou um vilão e qual plano maligno colocou em prática — dando aos Vingadores um motivo para se reunir novamente, e ao filme uma razão para existir.</p><p>Este é o primeiro encontro do grupo de super-heróis desde Vingadores: Ultimato , de 2019, que permanece como o filme de maior bilheteria de todos os tempos.</p><h2>Contexto e informações complementares</h2><p>Aquele longa foi uma espécie de reunião de turma: os Vingadores e alguns convidados do Universo Cinematográfico Marvel voltaram no tempo para reverter uma catástrofe que transformou metade da população em pó.</p><p>Doutor Destino segue a mesma fórmula de que quanto mais personagens, melhor, reunindo aparentemente todos os heróis conhecidos da Marvel.</p><p>Há alguns Capitães América, o Quarteto Fantástico completo, um Thor, vários X-Men, um dos muitos Homens-Aranha (talvez não aquele que você espera) — e inúmeros outros heróis.</p><p>A origem de Doutor Destino é explicada logo no início, em uma cena expositiva pouco natural protagonizada pelo Quarteto Fantástico.</p><p>Sue Storm, a Mulher Invisível (Vanessa Kirby), relembra ao marido, Reed Richards, o Senhor Fantástico (Pedro Pascal), que ele e Victor von Doom foram amigos e colegas de estudos na juventude.</p><p>A conversa serve para apresentar ao espectador um passado que Reed obviamente já conhece: depois que sua família foi assassinada, Victor se voltou para as trevas e a feitiçaria e acabou se tornando ditador de seu país.</p><p>A referência ao governo autoritário pode até parecer uma tentativa de crítico social, mas não chega a ser isso. Doutor Destino só dialoga com o momento atual de maneira superficial, como acontece quando a cultura pop reflete o mundo ao seu redor.</p><p>O filme entrega exatamente o que tornou a franquia dos Vingadores tão bem-sucedida: escapismo puro, cenas de ação coloridas, heróis grandiosos, um toque de emoção e algumas tiradas espirituosas.</p><p>Diante de toda a expectativa criada, seria possível esperar algo mais espetacular ou ambicioso. Em vez disso, a obra aposta num caminho seguro e oferece aos fãs exatamente o que eles querem.</p><p>Com tantos personagens, a história parece montada às pressas, mas o ritmo não cai depois de uma introdução um tanto arrastada.</p><p>Nela, visitamos, um a um, o sombrio e empoeirado Universo dos X-Men — identificado na tela justamente como &quot;Universo dos X-Men&quot; —, o colorido universo do Quarteto Fantástico, ambientado nos anos 1960, e o universo contemporâneo dos Vingadores.</p><p>Quando os super-heróis se unem para impedir a colisão de planetas, os grupos se misturam.</p><p>A assassina russa Yelena Belova (Florence Pugh), por exemplo, se junta a Shang-Chi (Simu Liu), com seus anéis mágicos, e os dois visitam os X-Men, entre eles o poderoso Magneto (Ian McKellen) e Gambit (Channing Tatum).</p><p>Steve Rogers (Chris Evans), o Capitão América original, é resgatado de uma linha do tempo alternativa.</p>",
-        "fonteNome": "BBC Brasil",
-        "fonteUrl": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
+        "imagem": "https://img.noticiaes.com.br/lapis/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros.jpg",
+        "resumo": "O atacante do clube catalão marcou dois gols nessa terça-feira (15/12), na vitória sobre o Real Zaragoza pela Copa do Rei da Espanha",
+        "conteudo": "<p>Em levantamento que avalia o início de jogadores brasileiros no Barcelona , Gabriel Jesus está na liderança e à frente de outros atletas, como Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho. O atacante tem uma participação em gol a cada 51 minutos e 27 segundos.</p><h2>As informações principais do assunto</h2><p>Gabriel Jesus tem nove gols e duas assistências em 564 minutos em campo. O jogador chegou ao Barcelona no início da temporada 2026/27.</p><p>A coleta de dados considera os 600 primeiros minutos de cada jogador brasileiro dentro de campo, não considerando os acréscimos de cada partida. Completando as três primeiras colocações estão Ronaldo e Neymar.</p><h2>Contexto e informações complementares</h2><p>Ronaldo tem o mesmo número de gols e assistências que Gabriel Jesus, mas precisou de mais tempo par alcançar a marca: 55 minutos. Já Neymar alcançou dois gols e distribuiu cinco assistências, precisando de 82 minutos para participar de um tento no Barcelona.</p><p>Gabriel Jesus comemora gol do Barcelona na Copa do Rei</p><p>Desempenho no Barcelona: Gabriel Jesus lidera levantamento sobre o início de jogadores brasileiros no clube, com uma participação em gol a cada 51 minutos e 27 segundos; Dados estatísticos: o atacante acumula nove gols e duas assistências em 564 minutos desde a temporada 2026/27; Comparativo histórico: a lista posiciona Gabriel Jesus à frente de Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho no recorte dos primeiros minutos em campo.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -1101,30 +1272,42 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Quem espera ver Robert Downey Jr. como o recém-apresentado vilão de Vingadores: Doutor Destino talvez precise rever o significado da palavra \"ver\"."
+            "resposta": "Em levantamento que avalia o início de jogadores brasileiros no Barcelona , Gabriel Jesus está na liderança e à frente de outros atletas, como Ronaldo, Neymar, Romário, Rivaldo e Ronaldinho Gaúcho. O atacante tem uma participação em gol a cada 51 minutos e 27 segundos."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Durante quase todo o filme , o ator fica escondido atrás da máscara reluzente de seu personagem. Victor von Doom parece um aspirante a Darth Vader, com sua capa e capuz, e tem um sotaque que faria o Conde Drácula sentir orgulho."
+            "resposta": "Gabriel Jesus tem nove gols e duas assistências em 564 minutos em campo. O jogador chegou ao Barcelona no início da temporada 2026/27."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Depois de uma longa campanha de divulgação, Doutor Destino finalmente revela por que o personagem se tornou um vilão e qual plano maligno colocou em prática — dando aos Vingadores um motivo para se reunir novamente, e ao filme uma razão para existir."
+            "resposta": "A coleta de dados considera os 600 primeiros minutos de cada jogador brasileiro dentro de campo, não considerando os acréscimos de cada partida. Completando as três primeiras colocações estão Ronaldo e Neymar."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Este é o primeiro encontro do grupo de super-heróis desde Vingadores: Ultimato , de 2019, que permanece como o filme de maior bilheteria de todos os tempos."
+            "resposta": "Ronaldo tem o mesmo número de gols e assistências que Gabriel Jesus, mas precisou de mais tempo par alcançar a marca: 55 minutos. Já Neymar alcançou dois gols e distribuiu cinco assistências, precisando de 82 minutos para participar de um tento no Barcelona."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Aquele longa foi uma espécie de reunião de turma: os Vingadores e alguns convidados do Universo Cinematográfico Marvel voltaram no tempo para reverter uma catástrofe que transformou metade da população em pó."
+            "resposta": "Gabriel Jesus comemora gol do Barcelona na Copa do Rei"
           }
         ],
-        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/ec8b/live/1109ccd0-f979-11f1-be5f-ddde268a644a.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/vingadores-doutor-destino-superproducao-preguicosa-da-marvel-entrega-aos-fas-o-que-eles-qu.jpg",
+        "imagemOriginal": "https://i.metroimg.com/OYlW9NBNbO3nv_h7ENlMEdypeESldVq1rIKWAUGpeNg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2309466547.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/gabriel-jesus-tem-inicio-mais-eficiente-no-barcelona-que-idolos-brasileiros.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "f686a625fd6ba13b",
+      "titulo": "TSE multa Nikolas e Flávio por vídeo sobre Lula e Lulinha",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/tse-multa-nikolas-e-flavio-por-video-sobre-lula-e-lulinha/",
+      "dataFonte": "2026-12-16T20:56:16.000Z",
+      "resumoFonte": "O ministro Marco Aurélio Bellizze, do Tribunal Superior Eleitoral (TSE) , condenou o deputado federal Nikolas Ferreira (PL-MG) e o senador Flávio Bolsonaro (PL-RJ) ao pagamento de multa individual de R$ 25 mil por um vídeo veiculado durante a campanha eleitoral de 2026 contra o presidente Lula da Silva. A decisão, publicada nesta quarta-feira, 16,…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/TSE_Lula_Nikolas_Flavio.jpeg.webp",
+      "descobertaEm": "2026-12-16T21:21:13.842Z"
     },
     {
       "id": "7767b3776813f340",
@@ -1136,29 +1319,17 @@
       "dataFonte": "2026-12-16T21:13:39.000Z",
       "resumoFonte": "O Senado aprovou em votação simbólica nesta quarta-feira, 16, o texto-base do projeto que amplia os poderes estatais, por meio do Conselho Administrativo de Defesa Econômica (Cade), para fiscalizar a concorrência entre as big techs . Na votação simbólica, Alcolumbre registrou manifestações contrárias ao projeto dos seguintes senadores: Rogério…",
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z"
-    },
-    {
-      "id": "145c12702510ea0c",
-      "titulo": "Exclusivo: OEA cobra explicações do Brasil sobre atuação de Moraes no caso Tagliaferro",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/no-ponto/oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-eduardo-tagliaferro/",
-      "dataFonte": "2026-12-16T21:03:07.000Z",
-      "resumoFonte": "A Organização dos Estados Americanos (OEA) notificou o governo brasileiro, nesta quarta-feira, 16, para prestar esclarecimentos sobre a atuação do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), no caso do perito Eduardo Tagliaferro. Tagliaferro, que foi assessor de Moraes no Tribunal Superior Eleitoral em 2022, é o responsável…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/08/172351116566bab17d20dae_1723511165_3x2_xl.jpg.webp",
       "descobertaEm": "2026-12-16T21:21:13.842Z",
       "reportagem": {
-        "titulo": "Exclusivo: OEA cobra explicações do Brasil sobre atuação de Moraes no caso Tagliaferro",
-        "slug": "exclusivo-oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-tagliaferro",
+        "titulo": "Senado aprova texto-base de projeto que amplia poder estatal sobre big techs",
+        "slug": "senado-aprova-texto-base-de-projeto-que-amplia-poder-estatal-sobre-big-techs",
         "categoria": "Justiça",
         "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/exclusivo-oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-tagliaferro.jpg",
-        "resumo": "Comissão Interamericana de Direitos Humanos deu três meses ao governo brasileiro sobre Eduardo Tagliaferro. Clique para saber mais",
-        "conteudo": "<p>• Denúncia foi feita em abril deste ano; • Documento foi encaminhado ao Itamaraty; e • Queixa de advogados à OEA reúne quase 1,5 mil páginas.</p><h2>O contexto da decisão judicial</h2><p>A Organização dos Estados Americanos (OEA) notificou o governo brasileiro, nesta quarta-feira, 16, para prestar esclarecimentos sobre a atuação do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), no caso do perito Eduardo Tagliaferro.</p><p>Tagliaferro, que foi assessor de Moraes no Tribunal Superior Eleitoral em 2022, é o responsável pela Vaza Toga, escândalo que revelou favorecimento a Lula na eleição.</p><p>A medida ocorre quase oito meses depois de os advogados Paulo Faria e Filipe Oliveira denunciarem o juiz do STF ao organismo internacional por violações de direitos humanos e perseguição política, conforme revelou Oeste.</p><h2>Detalhes e consequências do caso</h2><p>Isso porque ambos foram afastados por Moraes da defesa em um processo no STF, que nomeou a Defensoria.</p><p>Em documento encaminhado ao ministro das Relações Exteriores, Mauro Vieira, obtido por Oeste em primeira mão, a OEA deu três meses para o governo Lula responder às acusações. Esse período pode ser prorrogado por mais um mês.</p><p>A Missão Permanente do Brasil junto à OEA também recebeu uma cópia da comunicação.</p><p>Apresentada em 21 de abril deste ano, a denúncia reúne, com seus anexos, quase 1,5 mil páginas de documentos, entre os quais decisões judiciais, manifestações da Defensoria Pública da União e representações à Ordem dos Advogados do Brasil (OAB).</p><p>Faria e Oliveira relatam que passaram a sofrer constrangimentos no exercício da profissão em novembro de 2025, quando atuavam na defesa de Tagliaferro.</p><p>Entre as medidas contestadas pelos advogados está a tentativa de atribuir à defesa a responsabilidade pela comunicação oficial da ação penal ao ex-assessor do TSE, que se encontra na Itália. Segundo os profissionais, essa atribuição cabe ao Estado brasileiro.</p><p>Em 14 de abril deste ano, Moraes afastou os dois advogados do processo, sob a justificativa de abandono da causa. Os profissionais negam a acusação e afirmam que continuavam a apresentar recursos e manifestações nos autos.</p><p>A decisão do ministro foi questionada pela própria DPU, designada para assumir a defesa de Tagliaferro. O órgão contestou a substituição dos advogados escolhidos pelo ex-assessor.</p><p>Uma reportagem de Oeste sobre a manifestação da Defensoria integra o conjunto de documentos encaminhados à OEA.</p><p>Além das acusações contra Moraes, Faria e Oliveira denunciam uma suposta omissão da OAB.</p><p>Os advogados afirmam ter recorrido à entidade em pelo menos cinco ocasiões, sem obter medidas efetivas de proteção às suas prerrogativas profissionais.</p><p>Os dois também relatam episódios de ameaças e vigilância. Faria afirma ter deixado o Brasil em novembro de 2025 por temer pela própria segurança.</p><p>Com a notificação ao governo brasileiro, a denúncia ingressou formalmente na etapa de admissibilidade. A comissão vai examinar se estão presentes os requisitos necessários para analisar as acusações.</p><p>O procedimento poderá resultar na apuração da responsabilidade internacional do Estado brasileiro por violações à Convenção Americana sobre Direitos Humanos.</p>",
+        "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+        "resumo": "Proposta do governo Lula cria uma superintendência no Cade para impor regras às plataformas; parlamentares analisam agora as emendas de plenário",
+        "conteudo": "<p>O Senado aprovou em votação simbólica nesta quarta-feira, 16, o texto-base do projeto que amplia os poderes do Cade para fiscalizar a concorrência entre big techs, após a aprovação na Câmara no início do mês.</p><h2>O contexto da decisão judicial</h2><p>O relator, Veneziano Vital do Rêgo, defendeu a versão dos deputados e rejeitou emendas.</p><p>O projeto cria uma superintendência no Cade para investigar práticas comerciais e estabelece critérios de faturamento para a fiscalização.</p><p>O Senado aprovou em votação simbólica nesta quarta-feira, 16, o texto-base do projeto que amplia os poderes estatais, por meio do Conselho Administrativo de Defesa Econômica (Cade), para fiscalizar a concorrência entre as big techs .</p><h2>Detalhes e consequências do caso</h2><p>Na votação simbólica, Alcolumbre registrou manifestações contrárias ao projeto dos seguintes senadores:</p><p>Logo depois do anúncio da aprovação da proposta por votação simbólica, senadores pediram a verificação do resultado, e o presidente da Casa, Davi Alcolumbre (União-AP), abriu o painel para a votação nominal. Foram 39 favoráveis e 34 contrários.</p><p>De autoria do governo Lula , projeto também conhecido como PL dos Mercados Digitais, foi aprovado pela Câmara no começo de dezembro. No Senado, o relator, Veneziano Vital do Rêgo (MDB-PB), defendeu a versão dos deputados e recomendou a rejeição das emendas de plenário.</p><p>A proposta permite ao órgão proibir, por exemplo, que uma plataforma de vendas favoreça os próprios produtos ou impeça um lojista de oferecer mercadorias diretamente aos clientes.</p><p>A pedido do líder do PL, Carlos Portinho (RJ), os senadores votam em separado duas emendas de Esperidião Amin (PP-SC). As demais foram submetidas ao plenário junto com o texto-base, nos termos do parecer do relator.</p><p>Alcolumbre anunciou que os dois destaques seriam analisados depois da votação nominal.</p><p>A emenda 4 limita as obrigações que o Cade vai impor às plataformas àquelas expressamente previstas na lei.</p><p>A emenda 7 estabelece quarentena de seis meses para que ex-presidentes e ex-conselheiros do órgão possam trabalhar para empresas já enquadradas nas novas regras ou em processo de enquadramento.</p><p>O projeto cria uma superintendência no Cade para investigar práticas comerciais nos mercados digitais. A equipe poderá requisitar documentos e propor medidas.</p><p>A decisão vai caber ao tribunal do órgão, que terá de justificar por que uma empresa deve entrar no regime especial e identificar quais de seus serviços têm poder para restringir a concorrência.</p><p>O enquadramento é a primeira etapa. Para proibir uma prática comercial ou exigir, por exemplo, que a plataforma permita instalar aplicativos de terceiros, o Cade terá de abrir outro processo.</p><p>“Qualquer obrigação especial dependerá de um outro processo, com direito à ampla defesa e decisão do tribunal, não da superintendência”, afirmou Veneziano no plenário durante a leitura do parecer da proposta.</p><p>Uma das divergências era se a lei deveria trazer uma lista fechada das obrigações que o Cade vai poder impor. O senador Esperidião Amin (PP-SC) defendeu essa limitação.</p><p>Veneziano argumentou que uma empresa poderia contornar a regra ao mudar a maneira de dificultar a entrada de concorrentes: “Uma lista fechada também pode obrigar o Cade a recorrer a uma medida mais onerosa quando outra, ajustada ao caso, bastaria”.</p><p>O texto-base prevê dois limites alternativos de faturamento bruto anual: mais de R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil.</p><p>O Cade também vai ter de demonstrar que o grupo reúne seis características de poder de mercado. Entre elas estão o controle de dados relevantes e a dependência de outras empresas para alcançar consumidores.</p><p>O senador Astronauta Marcos Pontes (PL-SP) propôs exigir que a empresa ultrapassasse os dois valores ao mesmo tempo.</p><p>Veneziano defendeu a manutenção do critério aprovado pela Câmara: “Isso poderia excluir grupos com forte presença no Brasil, inclusive quando parte das receitas é registrada no exterior”.</p>",
         "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/no-ponto/oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-eduardo-tagliaferro/",
+        "fonteUrl": "https://revistaoeste.com/politica/senado-amplia-poder-estatal-sobre-big-techs/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -1173,29 +1344,25 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "• Denúncia foi feita em abril deste ano; • Documento foi encaminhado ao Itamaraty; e • Queixa de advogados à OEA reúne quase 1,5 mil páginas."
+            "resposta": "O Senado aprovou em votação simbólica nesta quarta-feira, 16, o texto-base do projeto que amplia os poderes do Cade para fiscalizar a concorrência entre big techs, após a aprovação na Câmara no início do mês. O relator, Veneziano Vital do Rêgo, defendeu a versão dos deputados e rejeitou emendas."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Organização dos Estados Americanos (OEA) notificou o governo brasileiro, nesta quarta-feira, 16, para prestar esclarecimentos sobre a atuação do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), no caso do perito Eduardo Tagliaferro."
+            "resposta": "O Senado aprovou em votação simbólica nesta quarta-feira, 16, o texto-base do projeto que amplia os poderes estatais, por meio do Conselho Administrativo de Defesa Econômica (Cade), para fiscalizar a concorrência entre as big techs ."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A medida ocorre quase oito meses depois de os advogados Paulo Faria e Filipe Oliveira denunciarem o juiz do STF ao organismo internacional por violações de direitos humanos e perseguição política, conforme revelou Oeste. Isso porque ambos foram afastados por Moraes da defesa em um processo no STF, que nomeou a Defensoria."
+            "resposta": "Na votação simbólica, Alcolumbre registrou manifestações contrárias ao projeto dos seguintes senadores:"
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Em documento encaminhado ao ministro das Relações Exteriores, Mauro Vieira, obtido por Oeste em primeira mão, a OEA deu três meses para o governo Lula responder às acusações. Esse período pode ser prorrogado por mais um mês."
+            "resposta": "Logo depois do anúncio da aprovação da proposta por votação simbólica, senadores pediram a verificação do resultado, e o presidente da Casa, Davi Alcolumbre (União-AP), abriu o painel para a votação nominal. Foram 39 favoráveis e 34 contrários."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A Missão Permanente do Brasil junto à OEA também recebeu uma cópia da comunicação."
+            "resposta": "De autoria do governo Lula , projeto também conhecido como PL dos Mercados Digitais, foi aprovado pela Câmara no começo de dezembro. No Senado, o relator, Veneziano Vital do Rêgo (MDB-PB), defendeu a versão dos deputados e recomendou a rejeição das emendas de plenário."
           }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2024/08/172351116566bab17d20dae_1723511165_3x2_xl.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/exclusivo-oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-tagliaferro.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
+        ]
       }
     },
     {
@@ -1329,299 +1496,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "ffe83177e8e091eb",
-      "titulo": "Sem acordo em votação, ONU corre risco de terminar ano sem secretário-geral",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/mundo/sem-acordo-em-votacao-onu-corre-risco-de-terminar-ano-sem-secretario-geral",
-      "dataFonte": "2026-12-16T21:10:55.000Z",
-      "resumoFonte": "Conselho de Segurança da ONU se reúne há meses sem conseguir eleger o sucessor de António Guterres, que deixa o cargo neste ano",
-      "imagem": "https://i.metroimg.com/0qExomt2nN1scb1qQhmS4EaqGo3YtxosTq1JtjId_Jg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/assembleia-onu.jpeg",
-      "descobertaEm": "2026-12-16T21:21:13.842Z"
-    },
-    {
-      "id": "f7e070940ea42f98",
-      "titulo": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-do-stf-entenda.ghtml",
-      "dataFonte": "2026-12-16T20:48:04.000Z",
-      "resumoFonte": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral A guerra de decisões individuais sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo) pode levar o presidente do Supremo Tribunal Federal (STF), Edson Fachin, a ter que arbitrar a nova disputa entre as alas do tribunal. Os dois grupos apontam…",
-      "imagem": "https://s2-g1.glbimg.com/RhNf8-K52s-qgRxP6X4xjkQfVmw=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/9/qqADZyR9AV9mrkPmYiAg/fux-dino.png",
-      "descobertaEm": "2026-12-16T21:21:13.842Z"
-    },
-    {
-      "id": "5a89cb3dd3c9a733",
-      "titulo": "Governo ainda resiste a ampliar o Simples, mas relator diz ter votos",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos/",
-      "dataFonte": "2026-12-16T20:18:21.000Z",
-      "resumoFonte": "Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização",
-      "imagem": "https://static.poder360.com.br/uploads/2026/07/jorge-goetten.jpg",
-      "descobertaEm": "2026-12-16T20:20:37.231Z",
-      "reportagem": {
-        "titulo": "Governo ainda resiste a ampliar o Simples, mas relator diz ter votos",
-        "slug": "governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos",
-        "categoria": "Justiça",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos.jpg",
-        "resumo": "Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização.",
-        "conteudo": "<p>Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização</p><h2>O contexto da decisão judicial</h2><p>A bancada do governo do presidente Luiz Inácio Lula da Silva (PT) na Câmara dos Deputados resiste à votação do PLP (Projeto de Lei Complementar) 108 de 2021 , que atualiza as faixas de faturamento do Simples Nacional.</p><p>Apesar do impasse, o presidente da Câmara, Hugo Motta (Republicanos-PB), deve pautar o projeto nesta 4ª feira (16.dez.2026) ou na 5ª feira (17.dez).</p><p>O relator, deputado Jorge Goetten (Republicanos-SC), ainda não apresentou oficialmente seu parecer, mas pretende elevar de R$ 4,8 milhões para R$ 7 milhões o teto de faturamento anual das empresas que podem aderir ao regime simplificado de tributação.</p><h2>Detalhes e consequências do caso</h2><p>A proposta também reajusta as faixas de faturamento que determinam quanto as empresas pagam de impostos. A atualização seria feita de forma gradual, de 2027 a 2029, com correção automática a partir de 2030.</p><p>O impasse está no impacto da medida sobre as contas públicas. Enquanto o governo estima uma perda de arrecadação de R$ 50 bilhões e exige uma fonte de compensação, o relator calcula uma renúncia de R$ 20 bilhões e diz ter votos suficientes para aprovar o projeto mesmo sem o apoio do Executivo.</p><p>O líder do governo na Câmara, deputado Paulo Pimenta (PT-RS), argumenta que a proposta será inconstitucional caso estabeleça uma renúncia de receitas sem indicar uma fonte permanente e comprovada de compensação fiscal.</p><p>O deputado cita as novas regras estabelecidas pela PEC (Proposta de Emenda à Constituição) 26 de 2026 , que reúne as medidas de contenção de despesas do pacote fiscal do governo e foi promulgada na 6ª feira (11.dez).</p><p>Pimenta afirma que o governo só dará acordo para a votação se o relator demonstrar como serão compensados os R$ 50 bilhões estimados pela equipe econômica. Caso contrário, o Executivo poderá recorrer ao veto presidencial ou questionar a medida na Justiça.</p><p>Goetten afirma que o cálculo do governo considera uma correção integral da inflação acumulada de 2016 a 2026.</p><p>A proposta em negociação, no entanto, estabelece uma recomposição de cerca de 40% da inflação, com exceção do limite de faturamento dos MEIs (Microempreendedores Individuais), que terá reajuste integral.</p><p>A pedido da equipe econômica, o relator também reduziu de R$ 8,4 milhões para R$ 7 milhões o novo teto do Simples. Segundo ele, a última faixa de faturamento reúne de 20.000 a 25.000 empresas em todo o país.</p><p>O deputado também pretende manter os atuais sublimites de cobrança do ICMS (Imposto sobre Circulação de Mercadorias e Serviços) e do ISS (Imposto sobre Serviços) para preservar as receitas de Estados e municípios.</p><p>O relator diz que a falta de atualização da tabela nos últimos 10 anos fez com que empresas passassem a pagar mais impostos por causa da inflação, mesmo sem ampliar suas atividades ou aumentar seus ganhos reais.</p><p>Para compensar a perda de arrecadação, Goetten propõe combater a inadimplência e a pejotização irregular –quando trabalhadores são contratados como pessoas jurídicas, mas mantêm características de uma relação formal de emprego.</p><p>Segundo dados apresentados pelo deputado, dos 17 milhões de MEIs ativos no país, cerca de 4 milhões migraram do regime da CLT (Consolidação das Leis do Trabalho) para essa modalidade.</p><p>Goetten estima que as distorções nessas contratações provocam uma perda de R$ 77 bilhões por ano na arrecadação da Previdência Social.</p><p>O deputado defende que a regulamentação dessas relações de trabalho e a cobrança de contribuições previdenciárias seriam suficientes para compensar a ampliação do Simples.</p><p>O governo, contudo, exige que essa compensação seja formalmente demonstrada.</p><p>Motta tem interesse em aprovar a proposta antes do recesso parlamentar como uma entrega da Câmara ao setor produtivo.</p><p>Segundo Goetten, o projeto precisa ser aprovado ainda em 2026 para que as novas faixas comecem a valer em 2027. Caso contrário, as mudanças só produziriam efeitos em 2028.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A bancada do governo do presidente Luiz Inácio Lula da Silva (PT) na Câmara dos Deputados resiste à votação do PLP (Projeto de Lei Complementar) 108 de 2021 , que atualiza as faixas de faturamento do Simples Nacional."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O relator, deputado Jorge Goetten (Republicanos-SC), ainda não apresentou oficialmente seu parecer, mas pretende elevar de R$ 4,8 milhões para R$ 7 milhões o teto de faturamento anual das empresas que podem aderir ao regime simplificado de tributação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A proposta também reajusta as faixas de faturamento que determinam quanto as empresas pagam de impostos. A atualização seria feita de forma gradual, de 2027 a 2029, com correção automática a partir de 2030."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O impasse está no impacto da medida sobre as contas públicas. Enquanto o governo estima uma perda de arrecadação de R$ 50 bilhões e exige uma fonte de compensação, o relator calcula uma renúncia de R$ 20 bilhões e diz ter votos suficientes para aprovar o projeto mesmo sem o apoio do Executivo."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/07/jorge-goetten.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "ddaf92248018e1ae",
-      "titulo": "Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml",
-      "dataFonte": "2026-12-16T19:45:00.000Z",
-      "resumoFonte": "O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional \"deveriam ser urgentemente corrigidas\". Leia mais (12/16/2026 - 16h45)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2025/11/21/176372463569204d5ba3118_1763724635_3x2_rt.jpg",
-      "descobertaEm": "2026-12-16T20:20:37.231Z",
-      "reportagem": {
-        "titulo": "Painel: Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
-        "slug": "painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta",
-        "categoria": "Política Nacional",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.jpg",
-        "resumo": "Diretor pede mudanças em regras para janelas de exibição e cotas de investimento na produção nacional",
-        "conteudo": "<p>O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional &quot;deveriam ser urgentemente corrigidas&quot;.</p><h2>Os números do levantamento</h2><p>Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%).</p><p>&quot;A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming&quot;, afirma o diretor.</p><p>Salles classifica como &quot;manobra não aceitável&quot; a possibilidade aberta pelo projeto de que cada capítulo de uma série ou novela ser considerada como obra distinta. Tal manobra &quot;atenta contra a pluralidade da produção independente brasileira&quot;, afirmou.</p><h2>Informações e repercussões do episódio</h2><p>Com a carta, Salles se junta a outros nomes do cinema que já criticaram publicamente a proposta, que aguarda sanção do presidente Lula.</p><p>Cineastas como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert e Laís Bodanzky e a atriz Sonia Braga — todos premiados internacionalmente — já se manifestaram .</p><p>&quot;O streaming chega ao Brasil em 2011, e se amplia consideravelmente a partir de 2016.</p><p>A regulação das plataformas de streaming deveria ter sido instituída no nascedouro. Regular é não só um direito, mas também um dever de cada país, de cada cultura. Se isso não aconteceu, não foi por omissão dos trabalhadores do audiovisual, mas dos sucessivos governos.</p><p>A precarização do audiovisual brasileiro é hoje um fato. O mercado de streaming brasileiro é um dos maiores do mundo – e um dos poucos que opera sem regulação.</p><p>A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming. Mas não.</p><p>Na França a janela de exclusividade para a exibição de um filme nos cinemas varia entre 9 e 17 meses. Quanto mais uma plataforma investe em filmes independentes franceses, menor a janela.</p><p>Na legislação aprovada pelo Senado brasileiro, a janela simplesmente inexiste. Quem irá ao cinema ver um filme sabendo que, em breve, poderá assisti-lo em casa?</p><p>Enquanto em diversos territórios as plataformas de streaming são obrigadas por lei a investir de 20 a 25% do seu faturamento em produções locais, esse número cai para 3% no Brasil, segundo a proposta aprovada no Senado. E não chegará, na prática, a 2%.</p><p>Pior: pelo texto aprovado, as plataformas poderão contabilizar cada capítulo de uma série ou de uma novela como uma obra brasileira distinta. Essa manobra não é aceitável e atenta contra a pluralidade da produção independente brasileira.</p><p>Distorções como essas deveriam ser urgentemente corrigidas.</p><p>O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional &quot;deveriam ser urgentemente corrigidas&quot;.</p><p>Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%).</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O cineasta Walter Salles divulgou uma carta crítica ao projeto de regulamentação do streaming aprovado no Senado na semana passada e diz que distorções no texto que prejudicam o cinema nacional \"deveriam ser urgentemente corrigidas\"."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Diretor de Ainda Estou Aqui , vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende uma regulação do serviço que preveja janelas de exclusividade de filmes para o cinema, como ocorre na França — mecanismo que ficou fora do projeto brasileiro —, e afirma que o percentual do faturamento que as plataformas terão de investir em produções nacionais (3%) é inferior ao praticado em outros países com legislação similar (20% a 25%)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"A lei que acaba de ser votada no Senado poderia estabelecer regras justas para o setor, a exemplo das que vigoram na maior parte da Europa e foram aceitas em outros mercados pelas plataformas de streaming\", afirma o diretor."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Salles classifica como \"manobra não aceitável\" a possibilidade aberta pelo projeto de que cada capítulo de uma série ou novela ser considerada como obra distinta. Tal manobra \"atenta contra a pluralidade da produção independente brasileira\", afirmou."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Com a carta, Salles se junta a outros nomes do cinema que já criticaram publicamente a proposta, que aguarda sanção do presidente Lula. Cineastas como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert e Laís Bodanzky e a atriz Sonia Braga — todos premiados internacionalmente — já se manifestaram ."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2025/11/21/176372463569204d5ba3118_1763724635_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/painel-walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "4a9ca346781b2b13",
-      "titulo": "Câmara rejeita urgência para facilitar aumento do Fundo Partidário",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario/",
-      "dataFonte": "2026-12-16T19:17:58.000Z",
-      "resumoFonte": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/Camara-aprova-PL-do-ajuste-fiscal-9-dez-2026-1200x675.jpg",
-      "descobertaEm": "2026-12-16T19:18:31.524Z",
-      "reportagem": {
-        "titulo": "Câmara rejeita urgência para facilitar aumento do Fundo Partidário",
-        "slug": "camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario",
-        "categoria": "Política Nacional",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario.jpg",
-        "resumo": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor nega ampliação de repasses.",
-        "conteudo": "<p>Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses</p><h2>O contexto do cenário político</h2><p>A Câmara dos Deputados rejeitou, nesta 4ª feira (16.dez.2026), a urgência do projeto de lei 6.063 de 2026 , que transfere a previsão orçamentária do Fundo Partidário da Justiça Eleitoral para o Poder Executivo.</p><p>A mudança facilita um eventual aumento dos recursos destinados aos partidos políticos a partir de 2027. A votação foi simbólica. Eis a íntegra do projeto (PDF – 84 kB).</p><p>No plenário, o presidente da Câmara, Hugo Motta (Republicanos-PB), declarou haver um consenso para rejeitar a urgência ao projeto de lei.</p><h2>Informações e repercussões do episódio</h2><p>O autor do projeto, o líder do Republicanos na Câmara, Augusto Coutinho (PE), negou que a proposta tenha como objetivo ampliar os recursos destinados às siglas.</p><p>Segundo o deputado, a iniciativa atende a um pedido do Tribunal Superior Eleitoral, do qual disse ser só o portador.</p><p>O Ploa (Projeto de Lei Orçamentária Anual) de 2027 estabelece R$ 1,54 bilhão para o Fundo Partidário. Os recursos são repassados mensalmente às siglas para custear despesas como salários de funcionários e propaganda.</p><p>O fundo abastece os cofres dos partidos todos os anos, independentemente da realização de eleições, mas também pode financiar campanhas eleitorais.</p><p>Atualmente, os repasses disputam espaço no Orçamento com as despesas de funcionamento da Justiça Eleitoral, que tem um limite próprio de gastos.</p><p>Com a transferência para o Executivo, o Congresso tem mais margem para remanejar recursos de outras áreas, como os ministérios, para ampliar o fundo.</p><p>Na justificativa do projeto, apresentado em 2 de dezembro, Coutinho afirmou que os recursos do Fundo Partidário podem crescer acima do limite de gastos da Justiça Eleitoral.</p><p>Por isso, defende a transferência do fundo para o Executivo, de modo a preservar os recursos destinados ao funcionamento dos tribunais eleitorais.</p><p>A proposta não altera os critérios de cálculo e distribuição do fundo. A Justiça Eleitoral continuaria responsável pelos repasses aos partidos, como já ocorre com o Fundo Eleitoral, cujos recursos estão previstos no Orçamento do Executivo.</p><p>O Fundo Partidário já foi poupado dos cortes previstos na proposta de emenda à Constituição do ajuste fiscal, promulgada na 6ª feira (11.dez).</p><p>O governo havia proposto uma redução de 30% nos recursos dos fundos Partidário e Eleitoral quando acionado o gatilho de contenção de despesas públicas.</p><p>Durante as negociações no Congresso, o relator da PEC no Senado, Camilo Santana (PT-CE), retirou o Fundo Partidário da regra. O corte foi mantido só para o Fundo Eleitoral.</p><p>O limite de despesas da Justiça Eleitoral já foi utilizado pelo governo como argumento para barrar a ampliação do Fundo Partidário.</p><p>Em dezembro de 2025, o presidente Luiz Inácio Lula da Silva (PT) vetou um dispositivo da LDO (Lei de Diretrizes Orçamentárias) de 2026 que previa o reajuste dos recursos destinados às siglas.</p><p>Na ocasião, o governo justificou que a medida comprometeria os recursos disponíveis para as demais despesas da Justiça Eleitoral. A transferência do fundo para o Orçamento do Executivo elimina esse obstáculo à ampliação dos repasses.</p><p>A Câmara dos Deputados rejeitou, nesta 4ª feira (16.dez.2026), a urgência do projeto de lei</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-congresso/camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Câmara dos Deputados rejeitou, nesta 4ª feira (16.dez.2026), a urgência do projeto de lei 6.063 de 2026 , que transfere a previsão orçamentária do Fundo Partidário da Justiça Eleitoral para o Poder Executivo. A mudança facilita um eventual aumento dos recursos destinados aos partidos políticos a partir de 2027. A votação foi simbólica."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "No plenário, o presidente da Câmara, Hugo Motta (Republicanos-PB), declarou haver um consenso para rejeitar a urgência ao projeto de lei. O autor do projeto, o líder do Republicanos na Câmara, Augusto Coutinho (PE), negou que a proposta tenha como objetivo ampliar os recursos destinados às siglas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O Ploa (Projeto de Lei Orçamentária Anual) de 2027 estabelece R$ 1,54 bilhão para o Fundo Partidário. Os recursos são repassados mensalmente às siglas para custear despesas como salários de funcionários e propaganda."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Atualmente, os repasses disputam espaço no Orçamento com as despesas de funcionamento da Justiça Eleitoral, que tem um limite próprio de gastos. Com a transferência para o Executivo, o Congresso tem mais margem para remanejar recursos de outras áreas, como os ministérios, para ampliar o fundo."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/Camara-aprova-PL-do-ajuste-fiscal-9-dez-2026-1200x675.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "572735d8a373f3c9",
-      "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-      "dataFonte": "2026-12-16T20:05:00.000Z",
-      "resumoFonte": "Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas…",
-      "imagem": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
-      "descobertaEm": "2026-12-16T20:20:37.231Z",
-      "reportagem": {
-        "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
-        "slug": "viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-        "categoria": "Economia",
-        "data": "2026-12-16",
-        "imagem": "https://img.noticiaes.com.br/lapis/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos.jpg",
-        "resumo": "Governo de São Paulo fez intervenção em duas linhas de trens da concessionária.",
-        "conteudo": "<p>Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas linhas, apresente suas alegações finais sobre quatro processos administrativos sancionadores que tramitam há alguns anos.</p><h2>Dados e contexto do setor</h2><p>As quatro notificações foram publicadas na edição desta quarta-feira (16) do Diário Oficial do Estado. A concessionária deverá se manifestar antes que a Artesp aplique ou não penalidades sobre a empresa.</p><p>Também hoje, o governo de São Paulo publicou, no Diário Oficial, o decreto que formaliza a intervenção nas duas linhas de trem . Segundo o decreto, a intervenção ocorrerá pelo prazo de 180 dias, sem possibilidade de prorrogação.</p><p>O decreto determina que o interventor será Michael Sotelo Cerqueira, atual presidente da Companhia Paulista de Trens Metropolitanos (CPTM). Ele ficará responsável pelos “atos de gestão e de administração da concessionária”.</p><h2>Impactos e informações adicionais</h2><p>A Linha 8-Diamante liga as estações Júlio Prestes (na capital paulista) a Amador Bueno (na cidade de Itapevi). Já a Linha 9-Esmeralda liga a estação Osasco (na cidade de mesmo nome) a Varginha (no extremo sul da capital paulista).</p><p>Procurada pela Agência Brasil , a Via Mobilidade informou estar ciente das notificações que foram publicadas hoje no Diário Oficial e disse que “apresentará suas manifestações dentro do prazo legal de sete dias”.</p><p>“A concessionária reitera seu compromisso com a transparência, a conformidade regulatória e a qualidade dos serviços prestados aos clientes, permanecendo à disposição das autoridades para os esclarecimentos necessários”, escreveu ela, em nota.</p><p>Política Senado aprova política nacional de economia circular qua, 16/12/2026 - 18:33</p><p>Direitos Humanos Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias qua, 16/12/2026 - 18:17</p><p>Esportes Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia qua, 16/12/2026 - 18:01</p><p>Economia Acervo da Biblioteca Nacional será usado para criar IA brasileira qua, 16/12/2026 - 17:16</p><p>Economia ViaMobilidade tem sete dias para se pronunciar sobre processos qua, 16/12/2026 - 17:05</p><p>Saúde São Paulo confirma segunda morte por mpox em 2026 qua, 16/12/2026 - 16:22</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-        "fontesAdicionais": [
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          },
-          {
-            "nome": "Ministério da Fazenda",
-            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Um dia depois de o governador de São Paulo, Tarcísio de Freitas, ter anunciado uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, a Agência Reguladora de Serviços Públicos Delegados de Transporte do estado de São Paulo (Artesp) deu um prazo de sete dias para que Via Mobilidade, concessionária responsável pelas linhas, apresente suas alegações finais sobre quatro processos administrativos sancionadores que tramitam há alguns anos."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "As quatro notificações foram publicadas na edição desta quarta-feira (16) do Diário Oficial do Estado. A concessionária deverá se manifestar antes que a Artesp aplique ou não penalidades sobre a empresa."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Também hoje, o governo de São Paulo publicou, no Diário Oficial, o decreto que formaliza a intervenção nas duas linhas de trem . Segundo o decreto, a intervenção ocorrerá pelo prazo de 180 dias, sem possibilidade de prorrogação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O decreto determina que o interventor será Michael Sotelo Cerqueira, atual presidente da Companhia Paulista de Trens Metropolitanos (CPTM). Ele ficará responsável pelos “atos de gestão e de administração da concessionária”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A Linha 8-Diamante liga as estações Júlio Prestes (na capital paulista) a Amador Bueno (na cidade de Itapevi). Já a Linha 9-Esmeralda liga a estação Osasco (na cidade de mesmo nome) a Varginha (no extremo sul da capital paulista)."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
-        "imagemX": "https://img.noticiaes.com.br/lapis/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "7d7085b50ba770f5",
-      "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
-      "dataFonte": "2026-12-16T19:57:07.000Z",
-      "resumoFonte": "Bandeira da Argentina na Casa Rosada (Foto: Divulgação/Casa Rosada) \" data-image-caption=\" Bandeira da Argentina na Casa Rosada (Foto: Divulgação/Casa Rosada) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/07/argentina.jpg?fit=1280%2C853&quality=70&strip=all\" />Segundo o Indec, dos 17 segmentos analisados, apenas 6…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/07/argentina.jpg",
-      "descobertaEm": "2026-12-16T20:20:37.231Z"
     }
   ],
-  "reapuradoEm": "2026-12-16T21:49:23.177Z",
+  "reapuradoEm": "2026-12-16T21:56:58.362Z",
   "diagnosticoReapuracao": {
-    "produzidas": 24,
+    "produzidas": 22,
     "jaProntas": 0,
-    "incompletas": 9,
+    "incompletas": 11,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 24,
+    "geradas": 21,
     "reaproveitadas": 0,
-    "puladas": 9,
+    "puladas": 11,
     "semFoto": 0,
-    "falhas": 0,
-    "r2": 24,
+    "falhas": 1,
+    "r2": 21,
     "locais": 0
   },
-  "lapisEm": "2026-12-16T21:51:27.249Z"
+  "lapisEm": "2026-12-16T21:58:37.944Z"
 }
