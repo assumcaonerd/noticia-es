@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T18:19:33.320Z",
+  "atualizadoEm": "2026-12-16T19:18:31.524Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 47,
+  "novasPautas": 79,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -210,9 +210,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -265,7 +267,7 @@
     {
       "fonte": "Agência Brasil - Política",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 1,
       "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
       "fallback": false
     },
@@ -286,7 +288,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 7,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -372,8 +374,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-16T18:22:57.249Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-16T19:20:53.784Z",
+    "novas": 2,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -433,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-16T18:23:01.767Z",
+    "atualizadoEm": "2026-12-16T19:20:55.172Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,14 +451,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-16T18:23:05.768Z",
+    "atualizadoEm": "2026-12-16T19:20:56.550Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-16T18:23:16.326Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-16T19:21:07.108Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
