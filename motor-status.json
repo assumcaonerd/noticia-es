@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T03:18:31.091Z",
+  "atualizadoEm": "2026-12-16T04:18:25.633Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 67,
+  "novasPautas": 52,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -140,11 +140,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,11 +196,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 5,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -323,7 +319,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 18,
+      "encontrados": 17,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -376,23 +372,23 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-16T03:21:12.896Z",
-    "novas": 3,
+    "atualizadoEm": "2026-12-16T04:20:32.797Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Folha Vitória",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES",
-        "ok": true,
-        "encontrados": 2
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Polícia Civil ES",
@@ -401,8 +397,8 @@
       },
       {
         "fonte": "YouTube PM Ambiental ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Bombeiros ES",
@@ -411,8 +407,8 @@
       },
       {
         "fonte": "YouTube ALES (legado)",
-        "ok": true,
-        "encontrados": 2
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "X Governo ES",
@@ -437,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-16T03:21:14.593Z",
+    "atualizadoEm": "2026-12-16T04:20:44.227Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,13 +449,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-16T03:21:15.620Z",
+    "atualizadoEm": "2026-12-16T04:20:44.973Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-16T03:21:26.187Z",
+    "atualizadoEm": "2026-12-16T04:20:55.526Z",
     "novas": 0,
     "fontes": [
       {
