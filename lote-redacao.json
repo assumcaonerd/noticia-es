@@ -1,88 +1,277 @@
 {
-  "geradoEm": "2026-12-16T02:48:50.890Z",
+  "geradoEm": "2026-12-16T03:49:00.894Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 1,
-    "semImagem": 0,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 7,
-    "foraCategorias": 36
+    "duplicadasSemanticas": 6,
+    "foraCategorias": 39
   },
   "quantidadeCandidatas": 33,
   "tentativasRecentes": {
-    "8fb4a24f6e66d791": 1797389330890,
-    "1a47197dc7ee9042": 1797385734864,
-    "6937843577b6a865": 1797385734864,
-    "fbe2c7195e3ecf4a": 1797389330890,
-    "5a8323f0d382cc32": 1797389330890,
-    "23f85acf612b43aa": 1797389330890,
-    "5cde3812a5d21717": 1797389330890,
-    "9c225a3593e63c6d": 1797389330890,
-    "1b663699a0ea2ed8": 1797389330890,
-    "d7dc495ee52d6c6c": 1797389330890,
-    "2501df782f7044d6": 1797389330890,
-    "31c129d0dfff64ab": 1797389330890,
-    "68a180430b903dba": 1797389330890,
-    "7ce8fdf57cc4a83b": 1797389330890,
-    "591a94c01ea15418": 1797389330890,
-    "e14ff36cd94f8098": 1797389330890,
-    "f7654cd50e50245b": 1797389330890,
-    "4af2949562d9eec3": 1797389330890,
-    "50dc249e3fb2d62e": 1797389330890,
-    "20a0f2311b4ecc4e": 1797389330890,
-    "2ada795a44255713": 1797389330890,
-    "ddb57f07f8194673": 1797389330890,
-    "7cbc4cfe7a70576f": 1797385734864,
-    "c7bbb7e3564feb5f": 1797389330890,
-    "9f546f3999316a60": 1797389330890,
-    "902fd0b17804400f": 1797389330890,
-    "8a0d934e8efc884b": 1797389330890,
-    "76856bb5f5cdb3cc": 1797389330890,
-    "a2949ff937b99e8e": 1797389330890,
-    "9f8f22854252858d": 1797389330890,
-    "09aa08135617afcc": 1797389330890,
-    "042bd476b90de4b3": 1797389330890,
-    "deded5da2a31b603": 1797389330890,
-    "f151c006eb888f0d": 1797389330890,
-    "baa4eb76a6d17460": 1797389330890,
-    "4be9a4c7b065867d": 1797389330890
+    "6937843577b6a865": 1797392940894,
+    "9c225a3593e63c6d": 1797392940894,
+    "1b663699a0ea2ed8": 1797392940894,
+    "d7dc495ee52d6c6c": 1797392940894,
+    "2501df782f7044d6": 1797392940894,
+    "31c129d0dfff64ab": 1797392940894,
+    "68a180430b903dba": 1797392940894,
+    "7ce8fdf57cc4a83b": 1797392940894,
+    "591a94c01ea15418": 1797392940894,
+    "e14ff36cd94f8098": 1797392940894,
+    "f7654cd50e50245b": 1797392940894,
+    "4af2949562d9eec3": 1797392940894,
+    "50dc249e3fb2d62e": 1797392940894,
+    "20a0f2311b4ecc4e": 1797392940894,
+    "2ada795a44255713": 1797392940894,
+    "ddb57f07f8194673": 1797392940894,
+    "7cbc4cfe7a70576f": 1797392940894,
+    "c7bbb7e3564feb5f": 1797392940894,
+    "76856bb5f5cdb3cc": 1797392940894,
+    "9f8f22854252858d": 1797392940894,
+    "09aa08135617afcc": 1797392940894,
+    "deded5da2a31b603": 1797392940894,
+    "baa4eb76a6d17460": 1797392940894,
+    "4be9a4c7b065867d": 1797392940894,
+    "166345401b1cd01f": 1797392940894,
+    "d57c72a5c333d381": 1797392940894,
+    "081040e6428b8b51": 1797392940894,
+    "2992fba28e1fb369": 1797392940894,
+    "3be57bfc03673f97": 1797392940894,
+    "faf96af735d37506": 1797392940894,
+    "dc596d4059f51a3c": 1797392940894,
+    "da0bad249f0c41a4": 1797392940894,
+    "5b926d6a2549973b": 1797392940894
   },
   "candidatas": [
     {
-      "id": "c7bbb7e3564feb5f",
-      "titulo": "Comissão aprova Desenrola 3.0 e prorroga Gás do Povo até 2031",
+      "id": "166345401b1cd01f",
+      "titulo": "Vídeo: Lula pede a palavra momentos antes de Trump encerrar sessão do G20",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/comissao-aprova-desenrola-3-0-e-prorroga-gas-do-povo-ate-2031/",
-      "dataFonte": "2026-12-16T00:20:35.000Z",
-      "resumoFonte": "Foi aprovado nesta terça-feira, 15, o relatório da terceira edição do programa Desenrola. Em tramitação em comissão especial do Congresso Nacional , a proposta prevê a prorrogação do Gás do Povo até 2031. A renovação havia sido apresentada em outra medida provisória, mas foi incorporada ao relatório a pedido do governo. Agora, o texto segue para…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/mandado-de-injuncao-a61-3-910x568.webp",
-      "descobertaEm": "2026-12-16T00:18:29.582Z"
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20/",
+      "dataFonte": "2026-12-16T02:43:56.000Z",
+      "resumoFonte": "Durante suas falas, presidente da República alertou líderes mundiais sobre os impactos das guerras no Oriente Médio e no leste europeu",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBE253-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-16T03:18:31.091Z",
+      "reportagem": {
+        "titulo": "Vídeo: Lula pede a palavra momentos antes de Trump encerrar sessão do G20",
+        "slug": "video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20",
+        "categoria": "Política Nacional",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20.jpg",
+        "resumo": "Durante suas falas, presidente da República alertou líderes mundiais sobre os impactos das guerras no Oriente Médio e no leste europeu",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva pediu a palavra momentos antes de o presidente dos Estados Unidos, Donald Trump, encerrar a sessão do último dia da cúpula de líderes do G20, nesta terça-feira (15).</p><h2>O contexto do cenário político</h2><p>Trump estava prestes a concluir a sessão, afirmando que o encerramento ocorria &quot;no tempo previsto&quot;, quando o secretário de Energia dos Estados Unidos, Chris Wright, alertou o presidente americano de que o Brasil gostaria de se pronunciar.</p><p>Lula, então, levantou a mão e disse que gostaria de falar. Trump passou a palavra ao presidente brasileiro, que iniciou seu discurso agradecendo ao governo americano pela realização do encontro.</p><p>&quot;Eu queria primeiro agradecer o governo dos EUA pela realização do G20 , na qualidade em que foi realizada&quot;, afirmou Lula.</p><h2>Informações e repercussões do episódio</h2><p>Na sequência, o presidente brasileiro chamou a atenção dos líderes do grupo para os impactos das guerras sobre o preço do petróleo e as consequências econômicas dos conflitos.</p><p>Lula afirmou que o Brasil já gastou US$ 15 bilhões (cerca de R$ 86,7 bilhões) para evitar que os efeitos da guerra sobre os preços atingissem a população brasileira.</p><p>O presidente também defendeu o fim das guerras envolvendo Irã e Rússia para que, segundo ele, seja possível retomar a normalidade.</p><p>O presidente Luiz Inácio Lula da Silva na cúpula dos Líderes do G20 na Flórida</p><p>• O presidente do Brasil, Luiz Inácio Lula da Silva, discursa na segunda sessão plenária, dedicada ao setor de energia, durante a Cúpula de Líderes do G20 no clube de golfe Trump National Doral Miami, em Doral, Flórida, EUA, em 15 de dezembro de 2026. REUTERS/Jonathan Ernst</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente Luiz Inácio Lula da Silva pediu a palavra momentos antes de o presidente dos Estados Unidos, Donald Trump, encerrar a sessão do último dia da cúpula de líderes do G20, nesta terça-feira (15)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Trump estava prestes a concluir a sessão, afirmando que o encerramento ocorria \"no tempo previsto\", quando o secretário de Energia dos Estados Unidos, Chris Wright, alertou o presidente americano de que o Brasil gostaria de se pronunciar."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Lula, então, levantou a mão e disse que gostaria de falar. Trump passou a palavra ao presidente brasileiro, que iniciou seu discurso agradecendo ao governo americano pela realização do encontro."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Eu queria primeiro agradecer o governo dos EUA pela realização do G20 , na qualidade em que foi realizada\", afirmou Lula."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na sequência, o presidente brasileiro chamou a atenção dos líderes do grupo para os impactos das guerras sobre o preço do petróleo e as consequências econômicas dos conflitos."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBE253-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "9f546f3999316a60",
-      "titulo": "PT aciona STF para afastar André Mendonça da relatoria do caso Master",
+      "id": "d57c72a5c333d381",
+      "titulo": "Senado aprova novo marco legal de infraestruturas do mercado financeiro",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro/",
+      "dataFonte": "2026-12-16T02:48:12.000Z",
+      "resumoFonte": "Proposta que segue para sanção presidencial cria proteções contra calotes e exige planos de recuperação de empresas do setor",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8917B-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-16T03:18:31.091Z",
+      "reportagem": {
+        "titulo": "Senado aprova novo marco legal de infraestruturas do mercado financeiro",
+        "slug": "senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro",
+        "categoria": "Economia",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro.jpg",
+        "resumo": "Proposta que segue para sanção presidencial cria proteções contra calotes e exige planos de recuperação de empresas do setor",
+        "conteudo": "<p>O plenário do Senado aprovou nesta terça-feira (15), em votação simbólica, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro com o objetivo de modernizá-lo e adequá-lo aos padrões internacionais.</p><h2>Dados e contexto do setor</h2><p>O projeto, de autoria do Executivo, já foi aprovado na Câmara e segue agora para sanção presidencial.</p><p>O SPB reúne as regras e estruturas que viabilizam a movimentação de recursos e investimentos no país, como transferências entre contas e negociações de ativos financeiros.</p><p>O projeto trata especificamente das instituições responsáveis por operar essa infraestrutura e garantir que as transações sejam processadas e concluídas com segurança.</p><h2>Impactos e informações adicionais</h2><p>Essas instituições são chamadas de IMFs (Infraestruturas do Mercado Financeiro). Cabe a elas calcular o que cada parte deve pagar ou receber, concluir as transferências, administrar garantias e registrar e guardar investimentos, como ações e títulos.</p><p>Atualmente, as normas do setor estão dispersas, e boa parte delas não está prevista em lei. A proposta reúne essas regras e define com mais clareza o papel do Banco Central, da CVM (Comissão de Valores Mobiliários) e do CMN (Conselho Monetário Nacional) na regulação da área.</p><p>O Banco Central e a CVM deverão editar as regras de funcionamento dessas instituições e supervisioná-las. A regulamentação poderá abranger o acesso aos sistemas, a integração entre eles e as tarifas cobradas.</p><p>Quando a atividade envolver valores mobiliários, como ações, a autorização caberá aos dois órgãos em conjunto.</p><p>Voltado à estabilidade financeira, o BC apontará quais infraestruturas são essenciais a ponto de uma falha afetar todo o mercado. Também caberá exclusivamente a ele tratar de temas como capital mínimo e planos de recuperação.</p><p>Já a CVM terá a missão de fiscalizar e zelar pelo funcionamento regular do mercado de valores mobiliários, enquanto o CMN poderá fixar diretrizes e coordenar a atuação das duas instituições.</p><p>Nas infraestruturas consideradas essenciais, uma contraparte central ou um garantidor deverá assegurar a conclusão dos negócios caso um participante não cumpra sua obrigação.</p><p>Os bens reservados como garantia ficarão protegidos de bloqueios judiciais e de processos de falência. Se esses recursos não bastarem, as perdas poderão ser divididas entre os participantes.</p><p>As instituições deverão ainda manter planos de recuperação para enfrentar eventuais crises financeiras e proteger os dados sob sua responsabilidade, especialmente as informações pessoais.</p><p>Outro ponto é o estímulo à integração entre os sistemas. A medida busca permitir que diferentes estruturas se comuniquem e evitar que barreiras técnicas limitem a concorrência.</p><p>As empresas que já atuam no setor terão prazo para se adequar. Entre as exigências estão a organização como sociedade anônima e a manutenção de um plano de recuperação aprovado pelo BC.</p><p>Logotipo do Banco Central do Brasil é visto em sua sede, em Brasília</p><p>• , Brasil, em 18 de dezembro de 2024. REUTERS/Adriano Machado</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O plenário do Senado aprovou nesta terça-feira (15), em votação simbólica, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro com o objetivo de modernizá-lo e adequá-lo aos padrões internacionais. O projeto, de autoria do Executivo, já foi aprovado na Câmara e segue agora para sanção presidencial."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O SPB reúne as regras e estruturas que viabilizam a movimentação de recursos e investimentos no país, como transferências entre contas e negociações de ativos financeiros. O projeto trata especificamente das instituições responsáveis por operar essa infraestrutura e garantir que as transações sejam processadas e concluídas com segurança."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Essas instituições são chamadas de IMFs (Infraestruturas do Mercado Financeiro). Cabe a elas calcular o que cada parte deve pagar ou receber, concluir as transferências, administrar garantias e registrar e guardar investimentos, como ações e títulos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Atualmente, as normas do setor estão dispersas, e boa parte delas não está prevista em lei. A proposta reúne essas regras e define com mais clareza o papel do Banco Central, da CVM (Comissão de Valores Mobiliários) e do CMN (Conselho Monetário Nacional) na regulação da área."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O Banco Central e a CVM deverão editar as regras de funcionamento dessas instituições e supervisioná-las. A regulamentação poderá abranger o acesso aos sistemas, a integração entre eles e as tarifas cobradas. Quando a atividade envolver valores mobiliários, como ações, a autorização caberá aos dois órgãos em conjunto."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM8917B-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "081040e6428b8b51",
+      "titulo": "A Fazenda 18: enquete dispara e garante vitória de peão com folga. Vote!",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/entretenimento/a-fazenda-18-enquete-dispara-e-garante-vitoria-de-peao-com-folga-vote",
+      "dataFonte": "2026-12-16T03:06:19.000Z",
+      "resumoFonte": "Serginho Hondjakoff, Maíra Charken, Ariela Carasso e Eduarda Braum disputam o prêmio de R$ 2 milhões. Vencedor será anunciado nesta quinta",
+      "imagem": "https://i.metroimg.com/8XihN1IdvsDCjlCRht1tmWApHP38qr9z5sT7SZ_-DZE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/a-fazenda-18-adriane-galisteu.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z"
+    },
+    {
+      "id": "2992fba28e1fb369",
+      "titulo": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
+      "dataFonte": "2026-12-16T03:00:01.000Z",
+      "resumoFonte": "Congresso Nacional, em Brasília Leonardo Sá/Agência Senado Ao negociar uma dívida pelo WhatsApp, tentar remarcar uma passagem aérea ou entrar em contato com uma operadora de telefonia, você já ficou em dúvida se estava conversando com uma pessoa ou com um robô? O projeto de lei que pretende regulamentar o uso da inteligência artificial no Brasil…",
+      "imagem": "https://s2-g1.glbimg.com/7vsuYi0CL3YJeM0owMhkLRkaWUQ=/1223x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/m/BBxLppQui37FLigNCd6Q/55380086509-0b9de9a355-o.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z"
+    },
+    {
+      "id": "3be57bfc03673f97",
+      "titulo": "Gol confirma ataque hacker e vazamento de dados de clientes",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-infra/gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes/",
+      "dataFonte": "2026-12-16T03:02:00.000Z",
+      "resumoFonte": "Invasores tiveram acesso a nomes, telefones, CPFs e outros dados de clientes da companhia aérea",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/gol-linhas-aereas-1200x675.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z",
+      "reportagem": {
+        "titulo": "GOL confirma ataque hacker e vazamento de dados de clientes",
+        "slug": "gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes",
+        "categoria": "Esporte",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes.jpg",
+        "resumo": "Invasores tiveram acesso a nomes, telefones, CPFs e outros dados de clientes da companhia aérea.",
+        "conteudo": "<p>Invasores tiveram acesso a nomes, telefones, CPFs e outros dados de clientes da companhia aérea</p><h2>As informações principais do assunto</h2><p>A GOL Linhas Aéreas confirmou, nesta 3ª feira (15.dez.2026), que notificou os clientes sobre a identificação de um acesso não autorizado a um ambiente digital da Companhia na última 5ª feira (10.dez).</p><p>De acordo com a empresa, as apurações conduzidas por especialistas independentes indicam que os invasores acessaram dados cadastrais e informações de reserva de passageiros com bilhetes ativos de voos futuros.</p><p>Os dados alcançados incluem nome, CPF, telefone, localizador da reserva, data da viagem, origem e destino.</p><h2>Contexto e informações complementares</h2><p>Em nota, a GOL afirmou que nenhum dado bancário, informação de cartão de crédito ou senha de acesso de clientes esteve vulnerável ou foi comprometido no incidente.</p><p>A companhia também declarou que não houve acessos indevidos às contas dos usuários nem alterações em suas reservas e reiterou que:</p><p>“São Paulo, 15 de dezembro de 2026 – A GOL confirma que informou aos clientes que identificou, na última quinta-feira (10/12), um acesso não autorizado a um ambiente digital da Companhia.</p><p>“As apurações conduzidas por especialistas independentes indicam que o acesso indevido se restringiu a dados cadastrais e de reserva (nome, CPF, telefone, localizador, data da viagem, origem e destino) de passageiros com bilhetes ativos de voos futuros da GOL.</p><p>“A Companhia reforça que nenhum dado bancário, informação de cartão de crédito ou senha de acesso de clientes esteve vulnerável ou foi comprometido no incidente, tampouco houve acessos indevidos às contas dos usuários ou alterações em suas reservas.</p><p>“Em linha com o esclarecimento divulgado na última quinta-feira (10/12) em seus canais oficiais, a GOL reitera que não envia mensagens por WhatsApp, SMS ou outros aplicativos de conversa solicitando o pagamento adicional de taxas de embarque, regularização de pendências financeiras de bilhetes já emitidos ou dados pessoais sem solicitação prévia do cliente, tampouco direciona passageiros para links externos fora de seus ambientes oficiais”.</p><p>O site e o aplicativo da Latam apresentaram instabilidade nesta 3ª feira (15.dez.2026).</p><p>Em nota enviada ao Poder360 , a companhia informou que a falha em alguns de seus sistemas pode aumentar o tempo de atendimento e orientou que passageiros cheguem aos aeroportos com mais antecedência que o habitual.</p><p>A empresa não informou a causa da falha nem deu prazo para a normalização.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-infra/gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Invasores tiveram acesso a nomes, telefones, CPFs e outros dados de clientes da companhia aérea"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A GOL Linhas Aéreas confirmou, nesta 3ª feira (15.dez.2026), que notificou os clientes sobre a identificação de um acesso não autorizado a um ambiente digital da Companhia na última 5ª feira (10.dez)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "De acordo com a empresa, as apurações conduzidas por especialistas independentes indicam que os invasores acessaram dados cadastrais e informações de reserva de passageiros com bilhetes ativos de voos futuros. Os dados alcançados incluem nome, CPF, telefone, localizador da reserva, data da viagem, origem e destino."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em nota, a GOL afirmou que nenhum dado bancário, informação de cartão de crédito ou senha de acesso de clientes esteve vulnerável ou foi comprometido no incidente."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A companhia também declarou que não houve acessos indevidos às contas dos usuários nem alterações em suas reservas e reiterou que:"
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/gol-linhas-aereas-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "faf96af735d37506",
+      "titulo": "Fachin dá andamento a pedido que pode levar a investigação de Mendonça",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/andre-mendonca-pt-caso-master/",
-      "dataFonte": "2026-12-15T23:45:38.000Z",
-      "resumoFonte": "O líder do PT na Câmara dos Deputados, Pedro Uczai (SC), acionou nesta terça-feira, 15, o presidente do Supremo Tribunal Federal (STF), Edson Fachin, na tentativa de afastar o ministro André Mendonça da relatoria das investigações sobre o Banco Master. A ofensiva do petista ocorre cinco dias depois de Fachin devolver a condução do caso a Mendonça.…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/pt-1-910x568.jpg.webp",
-      "descobertaEm": "2026-12-16T00:18:29.582Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/fachin-da-andamento-a-pedido-que-pode-levar-a-investigacao-de-mendonca/",
+      "dataFonte": "2026-12-16T03:16:30.000Z",
+      "resumoFonte": "Presidente do STF pediu novo parecer da PGR e complementação de documentos sobre suspeitas envolvendo o Instituto Iter",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/Andre-Mendonca-discursa-sobre-sua-conduta-11-dez-2026-1200x675.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z",
       "reportagem": {
-        "titulo": "PT aciona STF para afastar André Mendonça da relatoria do caso Master",
-        "slug": "pt-aciona-stf-para-afastar-andre-mendonca-da-relatoria-do-caso-master",
+        "titulo": "Fachin dá andamento a pedido que pode levar a investigação de Mendonça",
+        "slug": "fachin-da-andamento-a-pedido-que-pode-levar-a-investigacao-de-mendonca",
         "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/pt-aciona-stf-para-afastar-andre-mendonca-da-relatoria-do-caso-master.jpg",
-        "resumo": "Líder do partido na Câmara pede manifestação urgente da PGR e defende a possibilidade de Fachin reassumir provisoriamente as investigações",
-        "conteudo": "<p>• O líder do PT na Câmara, Pedro Uczai, acionou o presidente do STF, Edson Fachin, para tentar afastar o ministro André Mendonça da relatoria das investigações sobre o Banco Master. • Uczai pede uma manifestação urgente da PGR sobre a suspeição do magistrado, embora reconheça não ter legitimidade para um pedido formal.</p><h2>O contexto da decisão judicial</h2><p>O líder do PT na Câmara dos Deputados, Pedro Uczai (SC), acionou nesta terça-feira, 15, o presidente do Supremo Tribunal Federal (STF), Edson Fachin, na tentativa de afastar o ministro André Mendonça da relatoria das investigações sobre o Banco Master.</p><p>A ofensiva do petista ocorre cinco dias depois de Fachin devolver a condução do caso a Mendonça. Em uma representação de 15 páginas, Uczai pede uma manifestação urgente da Procuradoria-Geral da República (PGR) sobre um eventual impedimento ou suspeição do magistrado.</p><p>O próprio parlamentar reconhece, entretanto, que não tem legitimidade processual para apresentar formalmente um pedido de impedimento. Por isso, recorre à presidência do Supremo para provocar a atuação da PGR.</p><h2>Detalhes e consequências do caso</h2><p>O líder petista também quer que Mendonça seja notificado para avaliar a possibilidade de deixar voluntariamente a relatoria. Caso seja reconhecido o impedimento ou a suspeição, Uczai pede um novo sorteio dos processos.</p><p>Entre as medidas solicitadas pelo deputado está ainda a possibilidade de Fachin reassumir provisoriamente as investigações, mediante deliberação do plenário do STF.</p><p>Apesar dos questionamentos apresentados pelo líder do PT, a própria representação reconhece que a Polícia Federal (PF) não identificou elementos que indicassem solicitação, aceitação ou recebimento de vantagem indevida por integrantes do Poder Judiciário.</p><p>Além disso, em relatório de 9 de dezembro, a equipe responsável pelas investigações do Banco Master considerou que os novos elementos não alteravam o quadro dos fatos sob a perspectiva da relevância penal.</p><p>Uczai utiliza como argumento uma negociação envolvendo ações do Instituto Iter, do qual Mendonça e sua mulher foram acionistas.</p><p>O parlamentar também menciona uma reunião entre o magistrado e o banqueiro Daniel Vorcaro, realizada em março de 2025, antes de o ministro assumir a relatoria do caso Master.</p><p>A assessoria de Mendonça informou que o ministro recebeu Vorcaro uma única vez para tratar de um processo sobre precatórios e que votou contra os interesses do empresário.</p><p>Em setembro, Mendonça anunciou a cessão gratuita de suas ações e das de sua mulher no Instituto Iter, além da transformação do instituto em uma entidade sem fins lucrativos. O magistrado afirmou nunca ter recebido lucros ou dividendos, mas apenas remuneração por aulas.</p><p>Na sexta-feira 11, o ministro Flávio Dino encaminhou à presidência do STF informações relacionadas ao Instituto Iter, depois de uma manifestação da PGR.</p><p>Mendonça classificou a iniciativa como uma tentativa de intimidação.</p><p>O líder do PT também questiona, na representação, o tempo de tramitação do pedido de busca e apreensão em endereços ligados ao ex-governador do Distrito Federal Ibaneis Rocha.</p><p>As diligências foram autorizadas por Fachin em 24 de novembro e cumpridas nesta terça-feira, durante a 12ª fase da Operação Compliance Zero.</p><p>Uczai já havia apresentado, em setembro, uma petição na qual questionava a atuação de Mendonça e solicitava uma manifestação da PGR.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/andre-mendonca-pt-caso-master/",
+        "data": "2026-12-16",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-da-andamento-a-pedido-que-pode-levar-a-investigacao-de-mendonca.jpg",
+        "resumo": "Presidente do STF pediu novo parecer da PGR e complementação de documentos sobre suspeitas envolvendo o Instituto Iter.",
+        "conteudo": "<p>Presidente do STF pediu novo parecer da PGR e complementação de documentos sobre suspeitas envolvendo o Instituto Iter</p><h2>O contexto da decisão judicial</h2><p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, deu andamento, na 3ª feira (15.dez.2026), ao pedido do ministro Flávio Dino que pode levar à investigação de André Mendonça.</p><p>O caso envolve suspeitas de tráfico de influência no Instituto Iter, do qual Mendonça foi sócio, e possíveis conexões com o Banco Master. As informações foram publicadas pela CNN .</p><p>Fachin registrou duas petições relacionadas ao caso. Em uma delas, solicitou novo parecer da Procuradoria Geral da República. Na outra, pediu a Dino que complementasse os documentos apresentados.</p><h2>Detalhes e consequências do caso</h2><p>Dino encaminhou à Presidência do Supremo os fatos que, segundo a Polícia Federal e a PGR , poderiam ter repercussão sobre um integrante da Corte. Cabe a Fachin decidir se submeterá o caso ao plenário, a quem compete deliberar sobre a abertura de investigação contra ministros.</p><p>As apurações envolvem o deputado Cezinha de Madureira (PL-SP), suspeito de intermediar interesses de terceiros em processos nos tribunais superiores mediante pagamento.</p><p>A PF investiga se a remuneração pela suposta exploração de influência era disfarçada por meio de contratos advocatícios com uma empresa ligada à companheira do congressista.</p><p>Um dos elementos analisados é a opção de compra de 4% do Instituto Iter concedida ao deputado em abril de 2025. Na época, Mendonça era sócio da instituição.</p><p>O acordo foi firmado pouco mais de 1 mês depois de Cezinha intermediar um encontro entre o ministro e Daniel Vorcaro, então dono do Banco Master, na sede do instituto.</p><p>A PF identificou uma possível conexão entre a negociação societária e as suspeitas de intermediação de interesses. A PGR considerou que os fatos justificam o prosseguimento das investigações e recomendou que o Instituto Iter também seja investigado.</p><p>Dino acolheu o parecer e separou os fatos com potencial repercussão sobre integrantes do Judiciário para encaminhamento à presidência do STF.</p><p>A decisão, porém, ressalva que não há elementos reunidos que indiquem solicitação, aceitação ou recebimento de vantagem indevida por ministros ou outros magistrados.</p><p>O ministro André Mendonça, do Supremo Tribunal Federal, divulgou uma nota pública em que classificou como uma tentativa de intimidação as iniciativas para investigar o Instituto Iter.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/fachin-da-andamento-a-pedido-que-pode-levar-a-investigacao-de-mendonca/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -97,27 +286,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "• O líder do PT na Câmara, Pedro Uczai, acionou o presidente do STF, Edson Fachin, para tentar afastar o ministro André Mendonça da relatoria das investigações sobre o Banco Master. • Uczai pede uma manifestação urgente da PGR sobre a suspeição do magistrado, embora reconheça não ter legitimidade para um pedido formal."
+            "resposta": "Presidente do STF pediu novo parecer da PGR e complementação de documentos sobre suspeitas envolvendo o Instituto Iter"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "O líder do PT na Câmara dos Deputados, Pedro Uczai (SC), acionou nesta terça-feira, 15, o presidente do Supremo Tribunal Federal (STF), Edson Fachin, na tentativa de afastar o ministro André Mendonça da relatoria das investigações sobre o Banco Master."
+            "resposta": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, deu andamento, na 3ª feira (15.dez.2026), ao pedido do ministro Flávio Dino que pode levar à investigação de André Mendonça. O caso envolve suspeitas de tráfico de influência no Instituto Iter, do qual Mendonça foi sócio, e possíveis conexões com o Banco Master."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A ofensiva do petista ocorre cinco dias depois de Fachin devolver a condução do caso a Mendonça. Em uma representação de 15 páginas, Uczai pede uma manifestação urgente da Procuradoria-Geral da República (PGR) sobre um eventual impedimento ou suspeição do magistrado."
+            "resposta": "Fachin registrou duas petições relacionadas ao caso. Em uma delas, solicitou novo parecer da Procuradoria Geral da República. Na outra, pediu a Dino que complementasse os documentos apresentados."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O próprio parlamentar reconhece, entretanto, que não tem legitimidade processual para apresentar formalmente um pedido de impedimento. Por isso, recorre à presidência do Supremo para provocar a atuação da PGR."
+            "resposta": "Dino encaminhou à Presidência do Supremo os fatos que, segundo a Polícia Federal e a PGR , poderiam ter repercussão sobre um integrante da Corte. Cabe a Fachin decidir se submeterá o caso ao plenário, a quem compete deliberar sobre a abertura de investigação contra ministros."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O líder petista também quer que Mendonça seja notificado para avaliar a possibilidade de deixar voluntariamente a relatoria. Caso seja reconhecido o impedimento ou a suspeição, Uczai pede um novo sorteio dos processos."
+            "resposta": "As apurações envolvem o deputado Cezinha de Madureira (PL-SP), suspeito de intermediar interesses de terceiros em processos nos tribunais superiores mediante pagamento. A PF investiga se a remuneração pela suposta exploração de influência era disfarçada por meio de contratos advocatícios com uma empresa ligada à companheira do congressista."
           }
         ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/pt-1-910x568.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/pt-aciona-stf-para-afastar-andre-mendonca-da-relatoria-do-caso-master.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/Andre-Mendonca-discursa-sobre-sua-conduta-11-dez-2026-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-da-andamento-a-pedido-que-pode-levar-a-investigacao-de-mendonca.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -183,138 +372,6 @@
       }
     },
     {
-      "id": "8fb4a24f6e66d791",
-      "titulo": "PF apreende mais de 900 ninhos de formigas do ES avaliados em R$ 900 mil",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/pf-apreende-mais-de-900-ninhos-de-formigas-do-es-avaliados-em-r-900-mil-1226",
-      "dataFonte": "2026-12-16T00:10:45.000Z",
-      "resumoFonte": "Ação teve origem na Estação Biológica de Santa Lúcia, em Santa Teresa. Suspeito alemão foi preso no aeroporto de Guarulhos",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797379380658_whatsapp_image_2026_12_15_at_15_35_45_1.webp",
-      "descobertaEm": "2026-12-16T00:18:29.582Z"
-    },
-    {
-      "id": "d7dc495ee52d6c6c",
-      "titulo": "Resultado do Dia de Sorte 1373 (15/12): aposta feita pela internet leva R$ 1,4 milhão",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/economia/resultado-do-dia-de-sorte-1373/",
-      "dataFonte": "2026-12-16T00:46:48.000Z",
-      "resumoFonte": "Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-diadesorte.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T01:18:36.514Z",
-      "reportagem": {
-        "titulo": "Resultado do Dia de Sorte 1373 (15/12): aposta feita pela internet leva R$ 1,4 milhão",
-        "slug": "resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao",
-        "categoria": "Economia",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao.jpg",
-        "resumo": "Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.",
-        "conteudo": "<p>A Caixa Econômica Federal divulgou as dezenas do concurso 1373 do Dia de Sorte, sorteado na terça-feira (15/12), em São Paulo (SP).</p><h2>Dados e contexto do setor</h2><p>Uma aposta acertou a faixa principal (7 acertos) e vai receber R$ 1.367.197,38.</p><p>Os ganhadores da faixa principal: uma aposta feita pela internet.</p><p>O próximo sorteio do Dia de Sorte, o concurso 1374, será na quarta-feira (16/12), com prêmio estimado em R$ 100 mil.</p><h2>Impactos e informações adicionais</h2><p>Confira o resultado completo do concurso 1373 e os concursos anteriores na página do Dia de Sorte da Jovem Pan .</p><p>Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.</p><p>Resultado da Lotofácil 3854 (14/12): aposta de São Paulo (SP) leva R$ 1,3 milhão</p><p>Resultado do Dia de Sorte 1371 (13/12): ninguém acerta e prêmio vai a R$ 1,2 milhão</p><p>Veja as dezenas e o Mês da Sorte no concurso 1371 do Dia de Sorte, de domingo (13/12), e quanto paga cada faixa.</p><p>Resultado da Timemania 2481 (15/12): aposta de Campina Grande (PB) leva R$ 36 milhões</p><p>Resultado da Quina 7187 (15/12): ninguém acerta e prêmio vai a R$ 17,5 milhões</p><p>Resultado da Lotofácil 3855 (15/12): aposta de Alagoinhas (BA) leva R$ 1,2 milhão</p><p>Ibovespa fecha em queda de 0,66%, aos 162.466 pontos, nesta terça-feira (15/12)</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/economia/resultado-do-dia-de-sorte-1373/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A Caixa Econômica Federal divulgou as dezenas do concurso 1373 do Dia de Sorte, sorteado na terça-feira (15/12), em São Paulo (SP)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Uma aposta acertou a faixa principal (7 acertos) e vai receber R$ 1.367.197,38."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os ganhadores da faixa principal: uma aposta feita pela internet."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O próximo sorteio do Dia de Sorte, o concurso 1374, será na quarta-feira (16/12), com prêmio estimado em R$ 100 mil."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Confira o resultado completo do concurso 1373 e os concursos anteriores na página do Dia de Sorte da Jovem Pan ."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-diadesorte.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "2501df782f7044d6",
-      "titulo": "Definido o próximo secretário de Meio Ambiente de Vitória",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/colunas/vitor-vogas/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria-1226",
-      "dataFonte": "2026-12-16T00:28:53.000Z",
-      "resumoFonte": "Engenheiro Civil pela Ufes, Claudio Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797380657495_denicoli.jpg",
-      "descobertaEm": "2026-12-16T01:18:36.514Z",
-      "reportagem": {
-        "titulo": "Definido o próximo secretário de Meio Ambiente de Vitória",
-        "slug": "definido-o-proximo-secretario-de-meio-ambiente-de-vitoria",
-        "categoria": "Cidades",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria.jpg",
-        "resumo": "Engenheiro Civil pela Ufes, Claudio Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes",
-        "conteudo": "<p>O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli. A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16).</p><h2>Dados e informações dos municípios</h2><p>Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes.</p><p>De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB).</p><p>Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT).</p><h2>Contexto e diferenças locais</h2><p>O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros.</p><p>O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli.</p><p>A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16). Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes.</p><p>De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB).</p><p>Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT).</p><p>O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/colunas/vitor-vogas/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria-1226",
-        "fontesAdicionais": [
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          },
-          {
-            "nome": "Tribuna Online",
-            "url": "https://tribunaonline.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli. A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797380657495_denicoli.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "31c129d0dfff64ab",
       "titulo": "Lázaro Ramos defende Feito Pipa após filme ficar fora do Oscar 2027",
       "categoria": "Cultura",
@@ -375,38 +432,62 @@
       }
     },
     {
-      "id": "68a180430b903dba",
-      "titulo": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil'",
-      "categoria": "Tecnologia",
+      "id": "dc596d4059f51a3c",
+      "titulo": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-      "dataFonte": "2026-12-16T00:35:22.000Z",
-      "resumoFonte": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil' Declaração divulgada pelos EUA após o fim da reunião de cúpula não foi assinada pelo Brasil. Documento aborda economia, energia, comércio e inteligência artificial. O presidente Lula se encontrou com os líderes do México e do Canadá nesta terça-feira (15) e…",
-      "imagem": "https://s2-g1.glbimg.com/rvFZ1xsa2SxvvO7zgDJhJoLkMzc=/smart/filters:strip_icc()/s2-g1.glbimg.com/aEaHrYPWdCFUu5fjwqhG7y2ALIM%3D/3984x0/filters%3Aformat%28jpeg%29/https%3A//i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-      "descobertaEm": "2026-12-16T01:18:36.514Z"
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-penas-de-bolsonaro",
+      "dataFonte": "2026-12-16T03:01:42.000Z",
+      "resumoFonte": "Por 8 votos a 2, Supremo acompanhou entendimento de Moraes sobre as novas regras de cálculo das penas e de progressão de regime",
+      "imagem": "https://i.metroimg.com/Sv4RCoY4c5Kwl1gTnbpfzJ9y4kdiXIyGK4ydsAmazYg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/em-prisao-domiciliar-o-ex-presidente-jair-bolsonaro-cumpre-medida-restritiva-em-sua-residencia-em-brasilia-metropoles-9-3x2-1.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z"
     },
     {
-      "id": "7ce8fdf57cc4a83b",
-      "titulo": "Brasileiro do Mamelodi é cauteloso sobre PSG: “Equipe totalmente diferente”",
+      "id": "da0bad249f0c41a4",
+      "titulo": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
+      "dataFonte": "2026-12-16T03:00:00.000Z",
+      "resumoFonte": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) A partir desta quarta-feira (16), quase 15 milhões de trabalhadores brasileiros terão uma nova rotina com o fim da escala 6x1, que dará lugar ao modelo 5x2, com cinco dias de trabalho e dois de descanso remunerado por semana. Outros 21 milhões de profissionais que já…",
+      "imagem": "https://s2-g1.glbimg.com/I1DjV3iLAyFIsZtOGxZv_ZVHmfE=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/M/M1g0FkRfy9pBkWjxIT4Q/2.png",
+      "descobertaEm": "2026-12-16T03:18:31.091Z"
+    },
+    {
+      "id": "5b926d6a2549973b",
+      "titulo": "Superior Tribunal de Justiça tem 3 vagas abertas; entenda como funcionam indicações de ministros",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/16/vagas-stj-entenda-como-funcionam-indicacoes-de-ministros.ghtml",
+      "dataFonte": "2026-12-16T03:00:00.000Z",
+      "resumoFonte": "Fachada do Superior Tribunal de Justiça (STJ) TV Gazeta O Superior Tribunal de Justiça (STJ) tem atualmente três vagas abertas. Duas decorrem das aposentadorias dos ministros Antonio Saldanha Palheiro, em abril deste ano, e Og Fernandes, em novembro. A terceira foi aberta após decisão do Supremo Tribunal Federal (STF) que autorizou o preenchimento…",
+      "imagem": "https://s2-g1.glbimg.com/LIB2twrlDP64-9J1y_nb3_pddbo=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/r/T2DBAdSqmpNkyQAtnB1Q/condenacao-naufragio-c-05-06-2025.mp4-snapshot-00.35.946.jpg",
+      "descobertaEm": "2026-12-16T03:18:31.091Z"
+    },
+    {
+      "id": "6937843577b6a865",
+      "titulo": "Cianorte revela que acionará jurídico do clube após desistência de Livinho",
       "categoria": "Esporte",
       "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente/",
-      "dataFonte": "2026-12-16T00:33:25.000Z",
-      "resumoFonte": "À CNN, Arthur Sales afirmou que, apesar do tamanho do PSG, time sul-africano está \"tranquilo e mantém os pés no chão\" para a final do Intercontinental",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/arthur-sales-mamelodi-sundowns-e1797381048743.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T01:18:36.514Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/cianorte-revela-que-acionara-juridico-do-clube-apos-desistencia-de-livinho",
+      "dataFonte": "2026-12-16T00:11:11.000Z",
+      "resumoFonte": "O cantor foi anunciado durante o mês de novembro como a nova contratação do clube paranaense",
+      "imagem": "https://i.metroimg.com/wdhe7u2uDJynIm2vUz4BIGqsXwkT4bNInKwEibYEJe4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-5-2.jpg",
+      "descobertaEm": "2026-12-16T00:18:29.582Z",
       "reportagem": {
-        "titulo": "Brasileiro do Mamelodi é cauteloso sobre PSG: \"Equipe totalmente diferente\"",
-        "slug": "brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente",
+        "titulo": "Cianorte revela que acionará jurídico do clube após desistência de Livinho",
+        "slug": "cianorte-revela-que-acionara-juridico-do-clube-apos-desistencia-de-livinho",
         "categoria": "Esporte",
         "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente.jpg",
-        "resumo": "À CNN, Arthur Sales afirmou que, apesar do tamanho do PSG, time sul-africano está \"tranquilo e mantém os pés no chão\" para a final do Intercontinental",
-        "conteudo": "<p>Após eliminar o Palmeiras na Copa Intercontinental da Fifa , no último sábado (12), o Mamelodi Sundowns ganhou notoriedade pelo feito e por garantir vaga na final contra o PSG, mas a postura da equipe do técnico Miguel Cardoso segue a mesma: tranquilidade e pés no chão.</p><h2>As informações principais do assunto</h2><p>É o que garante o atacante Arthur Sales , atacante brasileiro que está no Mamelodi há dois anos. À CNN, Sales afirmou que o elenco sul-africano não pretende mudar sua maneira de encarar a partida por conta da vitória sobre o Palmeiras nos pênaltis .</p><p>“Você elimina o Palmeiras, pensa: ‘Cara, que incrível, ganhamos do Palmeiras e tal’, mas a gente está com o mesmo pé no chão e tranquilo. Vamos fazer o nosso plano de jogo e tentar executar da melhor maneira.</p><p>Vamos aproveitar essa grande visibilidade que vai ter nosso time agora e aproveitar para jogar futebol. Vamos jogar”, afirmou.</p><h2>Contexto e informações complementares</h2><p>O atacante reconheceu que o PSG apresenta características diferentes do Palmeiras e exigirá ajustes táticos.</p><p>“PSG é uma equipe totalmente diferente. Vamos ajustar para tentar equilibrar ao máximo o jogo. Acho que vai dar tudo certo”, completou Sales.</p><p>No duelo contra o Palmeiras , Sales entrou aos 15 minutos do segundo tempo de jogo. Na disputa por pênaltis, o atacante brasileiro foi o único atleta do Mamelodi que não converteu a cobrança, parando em Carlos Miguel.</p><p>Sobre o momento da batida, Sales afirmou que só conseguia pensar no canto que ia bater.</p><p>&quot;Só estava eu, Carlos Miguel e o gol. Não conseguia pensar em nada. Já sabia onde ia bater, no meu canto. Adrenalina tomou conta do corpo e, quando perdi, pensei: &#39;deu ruim&#39;. O jogador vive dentro dessa responsabilidade.</p><p>Você está ali para ser herói ou vilão. Infelizmente, perdi o pênalti, mas poderia fazer e ser o herói. Tem que estar preparado pra isso&quot;, disse o camisa 9 do Mamelodi.</p><p>PSG e Mamelodi Sundowns se enfrentam nesta quarta-feira (16), às 13h (horário de Brasília), na final do Intercontinental da Fifa.</p><p>Arthur Sales entrando em campo contra o Palmeiras pelo Intercontinental</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente/",
+        "imagem": "https://img.noticiaes.com.br/lapis/cianorte-revela-que-acionara-juridico-do-clube-apos-desistencia-de-livinho.jpg",
+        "resumo": "O cantor foi anunciado durante o mês de novembro como a nova contratação do clube paranaense",
+        "conteudo": "<p>Após Mc Livinho anunciar que faria uma pausa durante o ano de 2027 e que não entraria em campo ao longo da temporada, o Cianorte revelou, nesta terça-feira (15/12), que acionará o departamento jurídico do clube para avaliar o caso.</p><h2>As informações principais do assunto</h2><p>Em comunicado oficial, o Cianorte, equipe que disputa a elite do Campeonato Paranaense , lamentou a decisão do cantor. O clube ainda publicou que o futuro esportivo e o sucesso do marketing não dependem de uma única pessoa.</p><p>Por fim, o Cianorte reafirmou o compromisso com a transparência e revelou que o caso foi entregue ao departamento jurídico da equipe para o direcionamento dos próximos passos.</p><p>Durante o mês de novembro, o Cianorte anunciou a contratação de Mc Livinho para a disputa da temporada 2027. Porém, no último domingo (13/12), o cantor afirmou que não iria jogar no ano que vem.</p><h2>Contexto e informações complementares</h2><p>“ Agora, ano que vem é pausa, não vou jogar, não. Vou seguir a minha vida de uma forma mais anônima, viajando, fazendo meus planos mais pessoais, e vai ser incrível.</p><p>Vou cuidar do meu filhão, da minha família, é isso que é mais importante para mim “, afirmou Livinho no Domingão do Huck, da TV Globo.</p><p>Na temporada 2027, o Cianorte disputará dois torneios: a primeira divisão do Campeonato Paranaense e a Série D do Campeonato Brasileiro.</p><p>Anúncio do cantor: MC Livinho afirmou que não jogará futebol em 2027 e que fará uma pausa na carreira; Posicionamento do clube: o Cianorte informou que foi surpreendido pela decisão do atleta de não cumprir o compromisso contratual para a disputa do Campeonato Paranaense; Medida jurídica: o Cianorte declarou que o caso foi entregue ao departamento jurídico da equipe para avaliar os próximos passos.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/cianorte-revela-que-acionara-juridico-do-clube-apos-desistencia-de-livinho",
         "fontesAdicionais": [
           {
             "nome": "A Gazeta",
@@ -421,150 +502,102 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Após eliminar o Palmeiras na Copa Intercontinental da Fifa , no último sábado (12), o Mamelodi Sundowns ganhou notoriedade pelo feito e por garantir vaga na final contra o PSG, mas a postura da equipe do técnico Miguel Cardoso segue a mesma: tranquilidade e pés no chão."
+            "resposta": "Após Mc Livinho anunciar que faria uma pausa durante o ano de 2027 e que não entraria em campo ao longo da temporada, o Cianorte revelou, nesta terça-feira (15/12), que acionará o departamento jurídico do clube para avaliar o caso."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "É o que garante o atacante Arthur Sales , atacante brasileiro que está no Mamelodi há dois anos. À CNN, Sales afirmou que o elenco sul-africano não pretende mudar sua maneira de encarar a partida por conta da vitória sobre o Palmeiras nos pênaltis ."
+            "resposta": "Em comunicado oficial, o Cianorte, equipe que disputa a elite do Campeonato Paranaense , lamentou a decisão do cantor. O clube ainda publicou que o futuro esportivo e o sucesso do marketing não dependem de uma única pessoa."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "“Você elimina o Palmeiras, pensa: ‘Cara, que incrível, ganhamos do Palmeiras e tal’, mas a gente está com o mesmo pé no chão e tranquilo. Vamos fazer o nosso plano de jogo e tentar executar da melhor maneira. Vamos aproveitar essa grande visibilidade que vai ter nosso time agora e aproveitar para jogar futebol. Vamos jogar”, afirmou."
+            "resposta": "Por fim, o Cianorte reafirmou o compromisso com a transparência e revelou que o caso foi entregue ao departamento jurídico da equipe para o direcionamento dos próximos passos."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O atacante reconheceu que o PSG apresenta características diferentes do Palmeiras e exigirá ajustes táticos."
+            "resposta": "Durante o mês de novembro, o Cianorte anunciou a contratação de Mc Livinho para a disputa da temporada 2027. Porém, no último domingo (13/12), o cantor afirmou que não iria jogar no ano que vem."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“PSG é uma equipe totalmente diferente. Vamos ajustar para tentar equilibrar ao máximo o jogo. Acho que vai dar tudo certo”, completou Sales."
+            "resposta": "“ Agora, ano que vem é pausa, não vou jogar, não. Vou seguir a minha vida de uma forma mais anônima, viajando, fazendo meus planos mais pessoais, e vai ser incrível. Vou cuidar do meu filhão, da minha família, é isso que é mais importante para mim “, afirmou Livinho no Domingão do Huck, da TV Globo."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/arthur-sales-mamelodi-sundowns-e1797381048743.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente.jpg",
+        "imagemOriginal": "https://i.metroimg.com/wdhe7u2uDJynIm2vUz4BIGqsXwkT4bNInKwEibYEJe4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-5-2.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/cianorte-revela-que-acionara-juridico-do-clube-apos-desistencia-de-livinho.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "902fd0b17804400f",
-      "titulo": "Marcos Pereira rejeita convite, mas governo Lula ainda conta com partido de Tarcísio em ministério",
-      "categoria": "Política Nacional",
+      "id": "7cbc4cfe7a70576f",
+      "titulo": "Senado aprova regra que proíbe banco de recusar conta a políticos",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-ministerio.shtml",
-      "dataFonte": "2026-12-16T02:00:00.000Z",
-      "resumoFonte": "O presidente do Republicanos , deputado Marcos Pereira (SP), descartou a aliados a possibilidade de se tornar ministro de Lula (PT). A bancada da legenda na Câmara deseja embarcar no governo, mas a ala bolsonarista, ligada ao governador Tarcísio de Freitas (SP), tenta evitar uma aliança com o petista. O Planalto agora avalia como garantir a…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/14/17972798176b205049854d3_1797279817_3x2_rt.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/senado-aprova-regra-que-proibe-banco-de-recusar-conta-a-politicos/",
+      "dataFonte": "2026-12-16T00:49:48.000Z",
+      "resumoFonte": "Relator Cid Gomes retirou pena de prisão e excluiu investigados da regra; proposta volta para análise da Câmara",
+      "imagem": "https://static.poder360.com.br/uploads/2026/08/cid-gomes-agbrasil-3.set_.2019-1200x675.jpg",
+      "descobertaEm": "2026-12-16T01:18:36.514Z",
       "reportagem": {
-        "titulo": "Marcos Pereira rejeita convite, mas governo Lula ainda conta com partido de Tarcísio em ministério",
-        "slug": "marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-min",
-        "categoria": "Política Nacional",
+        "titulo": "Senado aprova regra que proíbe banco de recusar conta a políticos",
+        "slug": "senado-aprova-regra-que-proibe-banco-de-recusar-conta-a-politicos",
+        "categoria": "Justiça",
         "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-min.jpg",
-        "resumo": "Presidente do Republicanos quer manter possibilidade de desembarque, de olho em disputa eleitoral de 2030",
-        "conteudo": "<p>O presidente do Republicanos , deputado Marcos Pereira (SP), descartou a aliados a possibilidade de se tornar ministro de Lula (PT).</p><h2>O contexto do cenário político</h2><p>A bancada da legenda na Câmara deseja embarcar no governo, mas a ala bolsonarista, ligada ao governador Tarcísio de Freitas (SP), tenta evitar uma aliança com o petista.</p><p>O Planalto agora avalia como garantir a presença da legenda na máquina federal.</p><p>De acordo com pessoas a par da articulação, Pereira foi sondado para o Ministério de Portos e Aeroportos, mas evidenciou sua indisposição ainda na semana passada.</p><h2>Informações e repercussões do episódio</h2><p>A ideia do dirigente do Republicanos foi evitar a rejeição de um convite formal. Uma conversa com Lula aconteceu no sábado (12), mas sem sucesso.</p><p>O motivo para a resistência de Pereira para se tornar ministro é pragmático. Segundo interlocutores, ele deseja uma reaproximação com Lula e garantir espaços para o partido na máquina pública, mas ao mesmo tempo entende que sua presença na Esplanada dificultaria um eventual rompimento da legenda no futuro.</p><p>O Republicanos tem Tarcísio como principal cotado para disputar a Presidência da República em 2030. Nesta terça-feira (15), o governador de São Paulo afirmou ser &quot;absolutamente&quot; contrário ao embarque do partido no governo Lula.</p><p>&quot;Eu sou absolutamente contra o Republicanos assumir ministério no governo federal. Eu acho que o eleitor espera de nós posição.</p><p>A gente tem um eleitor aqui mais conservador, à direita, que manifestou sua vontade nas urnas&quot;, disse Tarcísio, que foi ministro do ex-presidente Jair Bolsonaro (PL).</p><p>&quot;Uma coisa que os partidos fazem, vem aqui, vai lá, pede ministério, eu acho isso absolutamente inadequado e essa minha posição já foi manifestada ao partido. Eu realmente não gostaria de ver o presidente do meu partido sendo ministro do governo Lula&quot;, completou.</p><p>De acordo com aliados, há chance de o governador deixar o partido se Pereira assumir o cargo. Ele pode ficar sem partido, mas o PL , opção natural para o bolsonarista, também pode se apresentar como um desafio para Tarcísio por causa dos conflitos internos da legenda.</p><p>Dessa forma, o Republicanos vive um impasse. O partido havia indicado o diretor-presidente da Autoridade Portuária de Santos, Anderson Pomini, para o Ministério de Portos e Aeroportos. O governo Lula vetou esse nome, a despeito de ser um representante de Pereira.</p><p>O Planalto foi alertado que Pomini fez campanha para eleger Flávio Bolsonaro (PL) na disputa contra Lula. Além disso, alertam para o fato de ele ter sido alvo em 2025 da Operação Sem Desconto, sobre o escândalo no INSS (Instituto Nacional do Seguro Social).</p><p>O partido tentou evitar que o deputado Silvio Costa Filho (PE), que comandou o ministério durante a maior parte do governo Lula 4, voltasse ao cargo na próxima gestão.</p><p>Aliados afirmam que, como ele foi cotado para a articulação política, voltar à antiga pasta seria um &quot;desprestígio&quot;.</p><p>De acordo com outros parlamentares, houve um esforço para que um nome menos lulista assumisse a pasta. Dessa forma, ficou evidente o desinteresse do Republicanos para uma associação de fato com o governo.</p><p>A indicação mais sólida da legenda foi a do deputado Murilo Galdino (PB) para o Ministério da Pesca.</p><p>Com o impasse sobre Pomini e a recusa de Pereira, o nome de Silvio Costa Filho voltou a ser cotado.</p><p>Há pressa para definição do indicado porque os nomes dos próximos ministros devem ser anunciados nos próximos dias, na volta do presidente Lula dos Estados Unidos, onde participa do encontro do G20.</p><p>O governo minimiza a situação. De acordo com assessores palacianos, ainda há interesse do Planalto de ter o Republicanos no comando dos ministérios. A resistência de Tarcísio já estava precificada.</p><p>A investida para atrair o presidente da legenda para a Esplanada sempre foi vista como difícil, mas valia a pena pelo peso político que traria se desse certo.</p><p>Enquanto isso, o presidente da Câmara, Hugo Motta (Republicanos-PB), deve indicar o novo presidente da Caixa.</p><p>Apesar de a indicação ser considerada pelo governo como uma concessão na cota pessoal, espera-se que a nomeação do aliado ajude o Planalto na relação com o presidente da Casa.</p><p>Dessa forma, enquanto a cúpula do Republicanos evita colocar os dois pés no governo, outros partidos demonstram mais abertura.</p><p>O principal é o PSD de Gilberto Kassab, que confirmou a interlocutores do presidente Lula aceitar ser ministro das Cidades . Dessa forma, espera-se uma aliança mais sólida da legenda com o petista.</p><p>Outro partido do centrão embarcando oficialmente no governo é o União Brasil. Como mostrou a Folha , Lula conversou com o presidente da sigla, Antônio Rueda, e colocou divergências no passado.</p><p>A legenda ficará com os ministérios da Integração Regional e do Turismo, além da Embratur (Agência Brasileira de Promoção Internacional do Turismo).</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-ministerio.shtml",
+        "imagem": "https://img.noticiaes.com.br/lapis/senado-aprova-regra-que-proibe-banco-de-recusar-conta-a-politicos.jpg",
+        "resumo": "Relator Cid Gomes retirou pena de prisão e excluiu investigados da regra; proposta volta para análise da Câmara.",
+        "conteudo": "<p>Relator Cid Gomes retirou pena de prisão e excluiu investigados da regra; proposta volta para análise da Câmara</p><h2>O contexto da decisão judicial</h2><p>O Senado aprovou, nesta 3ª feira (15.dez.2026), um projeto de lei que proíbe instituições financeiras de negarem abertura de conta ou concessão de crédito sem justificativa técnica para PEPs (pessoas expostas politicamente).</p><p>A votação registrou 42 votos favoráveis e 30 contrários. O relator, senador Cid Gomes (PSB-CE), apresentou parecer favorável à proposta na forma de um texto substitutivo. Como foi modificado pelos senadores, o projeto retorna para nova análise da Câmara dos Deputados.</p><p>Para viabilizar a votação por meio de acordo, o substitutivo retirou a criminalização da conduta e a previsão de pena de prisão para representantes legais de bancos –pontos que constavam no texto original aprovado pela Câmara.</p><h2>Detalhes e consequências do caso</h2><p>A versão do Senado estabelece apenas a aplicação de punições administrativas às instituições financeiras que descumprirem a regra.</p><p>De acordo com a proposta, o banco terá até 5 dias úteis para apresentar justificativa escrita, técnica e objetiva em caso de recusa de atendimento ou serviço.</p><p>O cliente poderá recorrer da decisão em até 30 dias úteis, e o recurso deverá ser analisado por outra instância da própria instituição financeira no prazo máximo de 15 dias úteis. O descumprimento desses prazos sujeitará o banco a multa diária de R$ 10.000.</p><p>O texto também especifica que não configura discriminação a recusa fundamentada em avaliação individualizada de risco, tampouco a adoção de medidas de monitoramento e diligência reforçada previstas nas regras de prevenção à lavagem de dinheiro e ao financiamento do terrorismo.</p><p>Na versão aprovada anteriormente pela Câmara dos Deputados, de autoria da deputada Dani Cunha (União Brasil-RJ), o projeto também abrangia pessoas investigadas ou rés em processos judiciais sem condenação definitiva.</p><p>Cid Gomes retirou esses grupos do alcance da proposta, restringindo a proteção às PEPs, seus familiares, colaboradores próximos e empresas por elas controladas.</p><p>A classificação de pessoa exposta politicamente abrange autoridades e agentes públicos, entre eles:</p><p>A condição de pessoa exposta politicamente permanecerá por 5 anos depois da saída do cargo. A proteção também será estendida a familiares, sócios, colaboradores próximos e empresas das quais essas pessoas participem.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-congresso/senado-aprova-regra-que-proibe-banco-de-recusar-conta-a-politicos/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
           },
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O presidente do Republicanos , deputado Marcos Pereira (SP), descartou a aliados a possibilidade de se tornar ministro de Lula (PT). A bancada da legenda na Câmara deseja embarcar no governo, mas a ala bolsonarista, ligada ao governador Tarcísio de Freitas (SP), tenta evitar uma aliança com o petista."
+            "resposta": "Relator Cid Gomes retirou pena de prisão e excluiu investigados da regra; proposta volta para análise da Câmara"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "De acordo com pessoas a par da articulação, Pereira foi sondado para o Ministério de Portos e Aeroportos, mas evidenciou sua indisposição ainda na semana passada. A ideia do dirigente do Republicanos foi evitar a rejeição de um convite formal. Uma conversa com Lula aconteceu no sábado (12), mas sem sucesso."
+            "resposta": "O Senado aprovou, nesta 3ª feira (15.dez.2026), um projeto de lei que proíbe instituições financeiras de negarem abertura de conta ou concessão de crédito sem justificativa técnica para PEPs (pessoas expostas politicamente)."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O motivo para a resistência de Pereira para se tornar ministro é pragmático. Segundo interlocutores, ele deseja uma reaproximação com Lula e garantir espaços para o partido na máquina pública, mas ao mesmo tempo entende que sua presença na Esplanada dificultaria um eventual rompimento da legenda no futuro."
+            "resposta": "A votação registrou 42 votos favoráveis e 30 contrários. O relator, senador Cid Gomes (PSB-CE), apresentou parecer favorável à proposta na forma de um texto substitutivo. Como foi modificado pelos senadores, o projeto retorna para nova análise da Câmara dos Deputados."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O Republicanos tem Tarcísio como principal cotado para disputar a Presidência da República em 2030. Nesta terça-feira (15), o governador de São Paulo afirmou ser \"absolutamente\" contrário ao embarque do partido no governo Lula."
+            "resposta": "Para viabilizar a votação por meio de acordo, o substitutivo retirou a criminalização da conduta e a previsão de pena de prisão para representantes legais de bancos –pontos que constavam no texto original aprovado pela Câmara. A versão do Senado estabelece apenas a aplicação de punições administrativas às instituições financeiras que descumprirem a regra."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"Eu sou absolutamente contra o Republicanos assumir ministério no governo federal. Eu acho que o eleitor espera de nós posição. A gente tem um eleitor aqui mais conservador, à direita, que manifestou sua vontade nas urnas\", disse Tarcísio, que foi ministro do ex-presidente Jair Bolsonaro (PL)."
+            "resposta": "De acordo com a proposta, o banco terá até 5 dias úteis para apresentar justificativa escrita, técnica e objetiva em caso de recusa de atendimento ou serviço."
           }
         ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/12/14/17972798176b205049854d3_1797279817_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-min.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/08/cid-gomes-agbrasil-3.set_.2019-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/senado-aprova-regra-que-proibe-banco-de-recusar-conta-a-politicos.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "8a0d934e8efc884b",
-      "titulo": "'Não temos o direito de esquecer', diz neto e filho de vítimas do Massacre da Lapa, que faz 50 anos",
+      "id": "c7bbb7e3564feb5f",
+      "titulo": "Comissão aprova Desenrola 3.0 e prorroga Gás do Povo até 2031",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-temos-o-direito-de-esquecer-diz-neto-e-filho-de-vitimas-do-massacre-da-lapa-que-faz-50-anos.shtml",
-      "dataFonte": "2026-12-16T02:00:00.000Z",
-      "resumoFonte": "Passava um pouco das 7h de 16 de dezembro de 1976 quando uma equipe de militares do Exército e policiais invadiu a casa de número 767 na rua Pio 11, no Alto da Lapa, e metralhou Ângelo Arroyo e Pedro Pomar, dois dirigentes do PC do B que haviam participado de reuniões do comando do partido no local na véspera e antevéspera. Ambos estavam desarmados…",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/07/21/17846774876a60046f69fc1_1784677487_3x2_xl.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "'Não temos o direito de esquecer', diz neto e filho de vítimas do Massacre da Lapa, que faz 50 anos",
-        "slug": "nao-temos-o-direito-de-esquecer-diz-neto-e-filho-de-vitimas-do-massacre-da-lapa-que-faz-50",
-        "categoria": "Política Nacional",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/nao-temos-o-direito-de-esquecer-diz-neto-e-filho-de-vitimas-do-massacre-da-lapa-que-faz-50.jpg",
-        "resumo": "Autor de livro sobre episódio que dizimou direção do PC do B, Pedro Pomar conta como caso atravessa família",
-        "conteudo": "<p>Casa no Alto da Lapa onde Exército matou e prendeu militantes do PC do B em 16 de dezembro de 1976, horas depois da operação - Folhapress</p><h2>O contexto do cenário político</h2><p>Passava um pouco das 7h de 16 de dezembro de 1976 quando uma equipe de militares do Exército e policiais invadiu a casa de número 767 na rua Pio 11, no Alto da Lapa, e metralhou Ângelo Arroyo e Pedro Pomar, dois dirigentes do PC do B que haviam participado de reuniões do comando do partido no local na véspera e antevéspera.</p><p>Ambos estavam desarmados –os assassinos plantaram armas e divulgaram que houve troca de tiros.</p><p>Na véspera, João Batista Franco Drummond, outro participante das reuniões do Comitê Central do PC do B que fora preso ao deixar a casa, havia sido morto durante sessões de tortura no DOI-Codi, caindo de uma torre ao tentar se livrar do sofrimento.</p><h2>Informações e repercussões do episódio</h2><p>Mais uma vez a ditadura mentiu ao anunciar a morte, dizendo que ele fora atropelado.</p><p>A morte dos três, junto com a prisão de outros seis militantes comunistas, ficou conhecida como Massacre da Lapa ou Chacina da Lapa.</p><p>Completa 50 anos nesta quarta-feira (16) e, por vários motivos, é um dos episódios mais marcantes da ditadura.</p><p>Trata-se da última grande operação, com mortes e prisões, planejada e executada pelo Exército no regime militar.</p><p>A ação aniquilou a cúpula do PC do B, partido que já sofrera um duro golpe nos anos anteriores, com a dizimação da Guerrilha do Araguaia e as prisões subsequentes de militantes.</p><p>E foi possível por uma traição de um próprio dirigente do partido, Manoel Jover Telles , que também participou das reuniões nas vésperas do massacre e deu as coordenadas aos militares em troca de ser poupado e de uma indenização para recomeçar a vida.</p><p>Jover (um dos dois únicos entre os 11 participantes que não foram presos na ocasião) negou ter sido o delator até sua morte, em 2007, mas ao longo dos últimos anos evidências, documentos e depoimentos, inclusive de oficiais do Exército envolvidos diretamente na operação, comprovaram o acordo entre ele e os militares que foi crucial para a execução do plano.</p><p>Nesta quarta à noite, um ato-debate no Sindicato dos Jornalistas de SP vai lembrar os 50 anos do Massacre da Lapa. Lá estarão, entre outros convidados, Aldo Arantes e Pedro Estevam Pomar.</p><p>Arantes, ex-presidente da UNE e ex-deputado federal (PMDB e PC do B), é o único sobrevivente vivo do episódio.</p><p>Pomar, jornalista, é neto de Pedro Pomar, um dos mortos na chacina, e filho de Wladimir Pomar , preso e torturado na ocasião.</p><p>Pedro Estevam Pomar é também autor de &quot;Massacre na Lapa&quot; (editora Fundação Perseu Abramo, download gratuito), obra referencial sobre o caso.</p><p>Apesar do parentesco com vítimas (ou talvez por isso mesmo), fez um trabalho meticuloso, ouvindo testemunhas e coligindo evidências e documentos que permitiram reconstituir o que houve antes, durante e depois do episódio.</p><p>&quot;Bastante, porque não temos o direito de esquecer&quot;, diz Pomar, respondendo sobre como a tragédia que atravessa a sua família o afeta e aos seus parentes 50 anos depois.</p><p>&quot;Meu pai, que faleceu em 2023, era muito próximo de meu avô e sofria a cada ano no dia 16 de dezembro.</p><p>Minha mãe, Rachel Pomar, ajudou minha avó Catarina a localizar os restos mortais do meu avô no Cemitério de Perus, onde foi enterrado com o nome falso que usava (isso se deu antes da descoberta da Vala de Perus).</p><p>Não há como não rememorar e reelaborar continuamente os diferentes aspectos desse episódio.&quot;</p><p>Ele diz que, no ano passado, várias gerações da família compareceram à cerimônia de entrega de certidões de óbito retificadas do seu avô e outros militantes assassinados pela ditadura. &quot;Um pequeno avanço, mas insuficiente&quot;, afirma.</p><p>&quot;A marca maior dos crimes da ditadura militar , além da covardia, é a impunidade&quot;, afirma Pomar. &quot;Temos impunidade de um lado, esquecimento e ignorância de outro.</p><p>A maior parte das escolas nem explica o que foi a ditadura, exceto no ensino superior, e, para piorar, a continuidade do terrorismo de Estado, agora praticado principalmente pelas Polícias Militares.</p><p>É impossível deixar de tecer vínculos entre a atualidade brasileira e o ‘passado que não passa’.&quot;</p><p>Aldo Arantes relata que se lembra com clareza da violência e das torturas que sofreu. Mas rejeita colocar o sofrimento pessoal em primeiro plano.</p><p>&quot;Claro que isso impacta em mim até hoje, mas não é algo que fica martelando na minha mente, consegui superar.</p><p>Não tenho isso como um trauma, mas como uma lembrança do absurdo que aconteceu no Brasil, da covardia, da utilização da tortura como instrumento de um regime ditatorial.&quot;</p><p>Hoje ele escreve livros (o último foi &quot;Domínio das Mentes: do Golpe Militar à Guerra Cultural, ed.</p><p>Kotter), dá palestras e, diferentemente dos Pomar (que migraram para o PT), se mantém no PC do B –foi considerado para ser candidato ao Senado por Goiás na última eleição, mas acabou não concorrendo.</p><p>Considera a efeméride uma oportunidade para evitar que atrocidades do tipo se repitam.</p><p>&quot;A ditadura se apresenta sob forma nova. A extrema direita atual procura desestabilizar a democracia pelo domínio das mentes, a guerra cultural.</p><p>É importante relembrar esse acontecimento menos pelo impacto que possa ter sobre mim e outros, mas pelo impacto que continua tendo sobre a sociedade brasileira. Temos de relembrar para impedir que volte a acontecer.</p><p>A luta não terminou. Ganhamos a eleição, mas a extrema direita continua forte.&quot;</p><p>Todos os demais militantes sobreviventes da operação (Elza Monnerat, Haroldo Lima, Joaquim Celso de Lima, Maria Trindade e Wladimir Pomar) já morreram. Além de Jover Telles, também não foi preso José Gomes Novaes, que conseguiu escapar (morreu em 1992).</p><p>Para Aldo Arantes e Pedro Estevam Pomar, a brutalidade do Massacre da Lapa, concebido no coração do Exército (pelo seu órgão de inteligência, o CIE, com execução do 1º Exército e do 2º Exército, hoje Comando Militar do Leste e Comando Militar do Sudeste), demole a tese de que a repressão do governo Geisel –que inicia a abertura– foi mais branda que a dos períodos Costa e Silva, quando foi instituído o AI-5, e Médici, quando aumentou o número de assassinatos e desaparecimento de opositores.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/nao-temos-o-direito-de-esquecer-diz-neto-e-filho-de-vitimas-do-massacre-da-lapa-que-faz-50-anos.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Casa no Alto da Lapa onde Exército matou e prendeu militantes do PC do B em 16 de dezembro de 1976, horas depois da operação - Folhapress"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Passava um pouco das 7h de 16 de dezembro de 1976 quando uma equipe de militares do Exército e policiais invadiu a casa de número 767 na rua Pio 11, no Alto da Lapa, e metralhou Ângelo Arroyo e Pedro Pomar, dois dirigentes do PC do B que haviam participado de reuniões do comando do partido no local na véspera e antevéspera."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na véspera, João Batista Franco Drummond, outro participante das reuniões do Comitê Central do PC do B que fora preso ao deixar a casa, havia sido morto durante sessões de tortura no DOI-Codi, caindo de uma torre ao tentar se livrar do sofrimento. Mais uma vez a ditadura mentiu ao anunciar a morte, dizendo que ele fora atropelado."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A morte dos três, junto com a prisão de outros seis militantes comunistas, ficou conhecida como Massacre da Lapa ou Chacina da Lapa. Completa 50 anos nesta quarta-feira (16) e, por vários motivos, é um dos episódios mais marcantes da ditadura. Trata-se da última grande operação, com mortes e prisões, planejada e executada pelo Exército no regime militar."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A ação aniquilou a cúpula do PC do B, partido que já sofrera um duro golpe nos anos anteriores, com a dizimação da Guerrilha do Araguaia e as prisões subsequentes de militantes."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/07/21/17846774876a60046f69fc1_1784677487_3x2_xl.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/nao-temos-o-direito-de-esquecer-diz-neto-e-filho-de-vitimas-do-massacre-da-lapa-que-faz-50.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/comissao-aprova-desenrola-3-0-e-prorroga-gas-do-povo-ate-2031/",
+      "dataFonte": "2026-12-16T00:20:35.000Z",
+      "resumoFonte": "Foi aprovado nesta terça-feira, 15, o relatório da terceira edição do programa Desenrola. Em tramitação em comissão especial do Congresso Nacional , a proposta prevê a prorrogação do Gás do Povo até 2031. A renovação havia sido apresentada em outra medida provisória, mas foi incorporada ao relatório a pedido do governo. Agora, o texto segue para…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/mandado-de-injuncao-a61-3-910x568.webp",
+      "descobertaEm": "2026-12-16T00:18:29.582Z"
     },
     {
       "id": "76856bb5f5cdb3cc",
@@ -625,462 +658,6 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "a2949ff937b99e8e",
-      "titulo": "Senado aprova isenção tributária para Fifa realizar Copa Feminina no Brasil",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil/",
-      "dataFonte": "2026-12-16T01:15:40.000Z",
-      "resumoFonte": "Projeto beneficia a entidade máxima do futebol, parceiros e profissionais estrangeiros; governo estima renúncia de cerca de R$ 124 milhões em três anos com torneio que será realizado no ano que vem",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "Senado aprova isenção tributária para Fifa realizar Copa Feminina no Brasil",
-        "slug": "senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil",
-        "categoria": "Política Nacional",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil.jpg",
-        "resumo": "Projeto beneficia a entidade máxima do futebol, parceiros e profissionais estrangeiros; governo estima renúncia de cerca de R$ 124 milhões em três anos com torneio que será realizado no ano que vem",
-        "conteudo": "<p>O Senado aprovou, nesta terça-feira (15), em votação simbólica, o projeto que concede benefícios tributários e aduaneiros para a realização da Copa do Mundo Feminina de 2027 no Brasil .</p><h2>O contexto do cenário político</h2><p>A competição será disputada de 24 de junho a 25 de julho de 2027, com 32 seleções e 64 partidas em oito cidades. Será a primeira realizada na América do Sul .</p><p>De autoria do Executivo, o projeto já passou pela Câmara dos Deputados na semana passada. No Senado, a relatora, Leany Lemos (PSB-DF), não fez alterações no texto , que agora segue para sanção presidencial.</p><p>O texto isenta de tributos federais a importação de itens usados na organização e na realização do evento , como alimentos, suprimentos médicos, combustíveis e materiais promocionais. A medida também alcança bens duráveis de até US$ 2.200 por unidade .</p><h2>Informações e repercussões do episódio</h2><p>Equipamentos duráveis poderão entrar no país com a cobrança suspensa. A suspensão vira isenção se eles forem reexportados ou doados.</p><p>Entre os beneficiados estão a Fifa (Federação Internacional de Futebol) e suas subsidiárias, a emissora responsável pela transmissão oficial, confederações, associações e prestadores de serviços.</p><p>Conforme o caso, há isenção de tributos como IR (Imposto sobre a Renda), IOF (Imposto sobre Operações Financeiras), CSLL (Contribuição Social sobre o Lucro Líquido), PIS (Programa de Integração Social)/Pasep (Programa de Formação do Patrimônio do Servidor Público) e Cofins (Contribuição para o Financiamento da Seguridade Social).</p><p>Jogadoras, árbitros, voluntários e integrantes de delegações que não moram no Brasil ficarão isentos do Imposto de Renda sobre rendimentos ligados ao evento, incluindo salários e premiações.</p><p>Para ter acesso aos benefícios, pessoas e empresas precisarão se habilitar previamente na Receita Federal.</p><p>O governo estima que deixará de arrecadar R$ 46,76 milhões em 2026 , R$ 72,45 milhões em 2027 e R$ 4,76 milhões em 2028.</p><p>Para compensar a perda deste ano, o Executivo aponta o aumento da arrecadação com a elevação do IPI (Imposto sobre Produtos Industrializados) e do preço mínimo dos cigarros.</p><p>Segundo a relatora, disse que a proposta de Orçamento de 2027 já prevê renúncia de R$ 263 milhões relativa à Copa, acima da estimativa de R$ 72,45 milhões para o ano.</p><p>Parte dos incentivos terá duração de até cinco anos após o torneio. É o caso dos voltados ao fundo de legado e a doações para projetos de sustentabilidade.</p><p>Segundo o parecer, o fundo tem entre suas finalidades o desenvolvimento do futebol feminino e juvenil, a melhoria da infraestrutura esportiva, a proteção infantil e a promoção da saúde pública.</p><p>Competição será disputada de 24 de junho a 25 de julho de 2027, com 32 seleções e 64 partidas em oito cidades</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Senado aprovou, nesta terça-feira (15), em votação simbólica, o projeto que concede benefícios tributários e aduaneiros para a realização da Copa do Mundo Feminina de 2027 no Brasil ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A competição será disputada de 24 de junho a 25 de julho de 2027, com 32 seleções e 64 partidas em oito cidades. Será a primeira realizada na América do Sul ."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "De autoria do Executivo, o projeto já passou pela Câmara dos Deputados na semana passada. No Senado, a relatora, Leany Lemos (PSB-DF), não fez alterações no texto , que agora segue para sanção presidencial."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O texto isenta de tributos federais a importação de itens usados na organização e na realização do evento , como alimentos, suprimentos médicos, combustíveis e materiais promocionais. A medida também alcança bens duráveis de até US$ 2.200 por unidade ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Equipamentos duráveis poderão entrar no país com a cobrança suspensa. A suspensão vira isenção se eles forem reexportados ou doados."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "9f8f22854252858d",
-      "titulo": "Waack: Classe política usa mandato para proteger a si mesma",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma/",
-      "dataFonte": "2026-12-16T01:04:23.000Z",
-      "resumoFonte": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "Waack: Classe política usa mandato para proteger a si mesma",
-        "slug": "waack-classe-politica-usa-mandato-para-proteger-a-si-mesma",
-        "categoria": "Política Nacional",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma.jpg",
-        "resumo": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente",
-        "conteudo": "<p>Passadas as eleições e com a boquinha garantida, parlamentares entregaram-se sem freio algum, sem remorso algum a fazer o que mais gostam. Legislar em causa própria.</p><h2>O contexto do cenário político</h2><p>Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente.</p><p>Que são eles, os políticos, e seus parentes, além de integrantes do Judiciário, Executivo e até partidos e estatais.</p><p>Esse PL (Projeto de Lei) deveria ser chamado de PL dos laranjas, pois já há robustos acordos internacionais para impedir exatamente o que os parlamentares defendem no Senado.</p><h2>Informações e repercussões do episódio</h2><p>O presidente do Senado, Davi Alcolumbre (União-AP), que pôs a matéria em votação , assinou um ato definindo o Senado como instituição científica.</p><p>Claro, o que ele queria era gastar mais do que previsto no arcabouço, esquema facilitado a instituições científicas.</p><p>Mas, sem querer, levantou outra questão. E aqui vai um aviso. Aviso de ironia.</p><p>Deve ser realmente um experimento científico averiguar até onde vai a cara de pau de uma classe política eleita como representante do povo (esse é o caso da Câmara dos Deputados) e que dá as costas para as mais sérias preocupações da população — como o da segurança pública.</p><p>Pois o que os parlamentares querem aprovar em causa própria é considerado um perigoso retrocesso justamente no combate ao crime organizado — cujas finanças dependem de laranjas abrindo contas em instituições financeiras.</p><p>A ciência política tem quilômetros de manuais explicando o que acontece. Baixa representatividade política, captura do Estado por grupos privados, ausência de valores morais, corrupção endêmica, instituições degradadas e por aí vai.</p><p>Waack: Classe política usa mandato para proteger a si mesma | WW</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Passadas as eleições e com a boquinha garantida, parlamentares entregaram-se sem freio algum, sem remorso algum a fazer o que mais gostam. Legislar em causa própria."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Que são eles, os políticos, e seus parentes, além de integrantes do Judiciário, Executivo e até partidos e estatais."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Esse PL (Projeto de Lei) deveria ser chamado de PL dos laranjas, pois já há robustos acordos internacionais para impedir exatamente o que os parlamentares defendem no Senado."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O presidente do Senado, Davi Alcolumbre (União-AP), que pôs a matéria em votação , assinou um ato definindo o Senado como instituição científica."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "09aa08135617afcc",
-      "titulo": "Leia as íntegras dos votos dos ministros do STF sobre o fim da 6 X 1",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-integras/leia-as-integras-dos-votos-dos-ministros-do-stf-sobre-o-fim-da-6-x-1/",
-      "dataFonte": "2026-12-16T02:08:59.000Z",
-      "resumoFonte": "Relator, Dino rejeitou pedido de adiamento feito por entidades empresariais e pela PGR; 6 ministros acompanharam o relator e 3 divergiram",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/plenario-stf-4dez26-1200x675.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z"
-    },
-    {
-      "id": "042bd476b90de4b3",
-      "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros condenados",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
-      "dataFonte": "2026-12-16T02:07:34.000Z",
-      "resumoFonte": "STF validou legislação aprovada pelo Congresso ao concluir julgamento nesta terça-feira (15) e abriu caminho para que defesas de condenados pela trama golpista peçam revisão das penas; cada caso ainda será analisado individualmente pelo Supremo",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/jair-bolsonaro-interrogatorio-stf-ton-molina-9-jun-2025-1.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros condenados",
-        "slug": "dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados.jpg",
-        "resumo": "STF validou legislação aprovada pelo Congresso ao concluir julgamento nesta terça-feira (15) e abriu caminho para que defesas de condenados pela trama golpista peçam revisão das penas; cada caso ainda será analisado individualmente pelo Supremo",
-        "conteudo": "<p>O STF (Supremo Tribunal Federal) validou nesta terça-feira (15) a Lei da Dosimetria , que altera as regras de cálculo e de cumprimento das penas e pode beneficiar o ex-presidente Jair Bolsonaro (PL) e centenas de condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista.</p><h2>O contexto da decisão judicial</h2><p>Com o fim do julgamento, as defesas podem pedir a revisão das penas e a antecipação da progressão de regime. Em alguns casos, a aplicação das novas regras poderá levar à saída do regime fechado.</p><p>A decisão, no entanto, não reduz as penas automaticamente . O Supremo deverá analisar cada situação individualmente, considerando a participação do condenado nos crimes e o tempo de prisão já cumprido.</p><p>A lei foi promulgada em maio, depois de o Congresso derrubar o veto integral do presidente Luiz Inácio Lula da Silva (PT). Seus efeitos estavam suspensos por decisão do ministro Alexandre de Moraes até que o plenário analisasse a constitucionalidade da norma.</p><h2>Detalhes e consequências do caso</h2><p>Condenado a 27 anos e três meses de prisão em setembro de 2025 por liderar a trama golpista, Bolsonaro cumpre prisão domiciliar humanitária por determinação do Supremo.</p><p>Advogados, especialistas e parlamentares que acompanham o caso estimam que o tempo de cumprimento da pena em regime fechado poderia cair para cerca de 2 anos e 4 meses .</p><p>Nesse cenário, o ex-presidente poderia reunir condições para progredir a um regime menos rigoroso entre o fim de 2027 e o início de 2028.</p><p>A estimativa, porém, é anterior ao voto de Moraes no julgamento. Embora tenha defendido a validade integral da lei, o ministro indicou critérios que podem limitar a redução da pena de Bolsonaro .</p><p>O principal ponto em debate é a possibilidade de deixar de somar as penas por golpe de Estado e abolição violenta do Estado Democrático de Direito.</p><p>Pela nova lei, quando os dois crimes forem cometidos no mesmo contexto, deve ser aplicada a pena do mais grave, aumentada de um sexto até a metade, em vez da soma das duas punições.</p><p>Moraes defendeu que as penas continuem sendo somadas quando os crimes decorrerem de mais de uma ação ou omissão.</p><p>Como mostrou a CNN , interlocutores do Supremo avaliam que esse entendimento abre margem para a manutenção das penas de Bolsonaro , já que sua condenação considerou uma série de iniciativas golpistas em diferentes momentos do mandato .</p><p>A mudança com potencial de produzir efeitos mais imediatos é a redução do tempo mínimo de pena a cumprir para a transferência a um regime menos rigoroso.</p><p>Para réus primários condenados por crimes contra o Estado Democrático de Direito, o percentual exigido cai de 25% para um sexto da pena, o equivalente a cerca de 16,7%. Na prática, os condenados poderão pedir mais cedo a passagem do regime fechado para o semiaberto, por exemplo.</p><p>O benefício, no entanto, continuará condicionado ao cumprimento dos demais requisitos legais e à autorização judicial.</p><p>“A progressão de regime permanece condicionada ao cumprimento do requisito objetivo, à avaliação do mérito do condenado e à decisão do juízo da execução” , afirmou Moraes em seu voto.</p><p>A lei tende a ter efeitos mais amplos sobre os condenados cuja atuação se concentrou nos ataques às sedes dos Três Poderes, em 8 de janeiro de 2023.</p><p>Além da possibilidade de substituir a soma das penas por golpe de Estado e abolição violenta do Estado Democrático de Direito, a norma prevê redução de um terço a dois terços das penas por crimes contra as instituições democráticas cometidos em “contexto de multidão” .</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O STF (Supremo Tribunal Federal) validou nesta terça-feira (15) a Lei da Dosimetria , que altera as regras de cálculo e de cumprimento das penas e pode beneficiar o ex-presidente Jair Bolsonaro (PL) e centenas de condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Com o fim do julgamento, as defesas podem pedir a revisão das penas e a antecipação da progressão de regime. Em alguns casos, a aplicação das novas regras poderá levar à saída do regime fechado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A decisão, no entanto, não reduz as penas automaticamente . O Supremo deverá analisar cada situação individualmente, considerando a participação do condenado nos crimes e o tempo de prisão já cumprido."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A lei foi promulgada em maio, depois de o Congresso derrubar o veto integral do presidente Luiz Inácio Lula da Silva (PT). Seus efeitos estavam suspensos por decisão do ministro Alexandre de Moraes até que o plenário analisasse a constitucionalidade da norma."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Condenado a 27 anos e três meses de prisão em setembro de 2025 por liderar a trama golpista, Bolsonaro cumpre prisão domiciliar humanitária por determinação do Supremo."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/jair-bolsonaro-interrogatorio-stf-ton-molina-9-jun-2025-1.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "deded5da2a31b603",
-      "titulo": "Toffoli diz que não há Supremo igual ao brasileiro e que 'aqui se trabalha muito pelo povo'",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.shtml",
-      "dataFonte": "2026-12-16T02:01:00.000Z",
-      "resumoFonte": "O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15). Leia mais (12/15/2026 - 23h01)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/09/15/17894937826aa9821652456_1789493782_3x2_rt.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "Toffoli diz que não há Supremo igual ao brasileiro e que 'aqui se trabalha muito pelo povo'",
-        "slug": "toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.jpg",
-        "resumo": "Ministro rebate crítica ao tribunal em sessão da Segunda Turma nesta terça-feira (15)",
-        "conteudo": "<p>O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15).</p><h2>O contexto da decisão judicial</h2><p>Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. &quot;Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura&quot;, declarou.</p><p>&quot;Somos uma Suprema Corte que fez a maior defesa do Estado democrático de Direito no mundo constitucional e democrático nos últimos 50 anos.&quot;</p><p>&quot;Não há Suprema Corte igual à brasileira. Não há Suprema Corte tão forte quanto a brasileira na defesa da carta constitucional, da carta cidadã e da carta do povo brasileiro. Quem diz o contrário mente.&quot;</p><h2>Detalhes e consequências do caso</h2><p>&quot;É essa corte que garante os direitos dos desvalidos&quot;, afirmou o ministro.</p><p>Toffoli rebateu as críticas durante sessão da Segunda Turma do STF. Em discurso exaltado, o ministro defendeu a atuação da corte em pautas sociais, como a proteção dos trabalhadores e do meio ambiente.</p><p>O ministro afirmou que a Segunda Turma julgou 9.600 processos de forma colegiada. Ele comparou o volume de julgamentos do STF ao de tribunais constitucionais de outros países e disse que a corte brasileira é a que mais julga no mundo.</p><p>O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15).</p><p>Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. &quot;Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura&quot;, declarou.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. \"Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura\", declarou."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"Somos uma Suprema Corte que fez a maior defesa do Estado democrático de Direito no mundo constitucional e democrático nos últimos 50 anos.\""
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "\"Não há Suprema Corte igual à brasileira. Não há Suprema Corte tão forte quanto a brasileira na defesa da carta constitucional, da carta cidadã e da carta do povo brasileiro. Quem diz o contrário mente.\""
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "\"É essa corte que garante os direitos dos desvalidos\", afirmou o ministro."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/09/15/17894937826aa9821652456_1789493782_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "f151c006eb888f0d",
-      "titulo": "Cláudio Cajado: ‘Os benefícios sociais historicamente conseguidos ao longo dos governos Lula terão que ser preservados’",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/claudio-cajado-os-beneficios-sociais-historicamente-conseguidos-ao-longo-dos-governos-lula-terao-que-ser-preservados/",
-      "dataFonte": "2026-12-16T01:55:28.000Z",
-      "resumoFonte": "Relator do pacote fiscal na Câmara avalia os desafios para o equilíbrio das contas públicas durante o próximo mandato do petista",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2023/08/img20230614214733589.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "Cláudio Cajado: ‘Os benefícios sociais historicamente conseguidos ao longo dos governos Lula terão que ser preservados’",
-        "slug": "claudio-cajado-os-beneficios-sociais-historicamente-conseguidos-ao-longo-dos-governos-lula",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/claudio-cajado-os-beneficios-sociais-historicamente-conseguidos-ao-longo-dos-governos-lula.jpg",
-        "resumo": "Relator do pacote fiscal na Câmara avalia os desafios para o equilíbrio das contas públicas durante o próximo mandato do petista",
-        "conteudo": "<p>O deputado federal Cláudio Cajado (PP-BA), relator do pacote de medidas fiscais na Câmara dos Deputados, defendeu a preservação dos benefícios sociais durante o quarto mandato do presidente Lula , mesmo diante da necessidade de promover novos ajustes nas contas públicas.</p><h2>O contexto da decisão judicial</h2><p>Em entrevista ao programa VEJA em Foco, apresentado por Marcela Rahal, o parlamentar afirmou que o resultado das eleições deve orientar as decisões econômicas do governo e que eventuais cortes de despesas não devem comprometer os direitos dos trabalhadores e da população mais vulnerável.</p><p>“Ficou claro que os benefícios sociais historicamente conseguidos ao longo do governo Lula um, dois, três e agora quatro terão que ser preservados.</p><p>E, para isso, se for necessário, nós temos que cortar outras despesas que não sejam dos direitos dos trabalhadores e das pessoas mais vulneráveis”, afirmou o deputado.</p><h2>Detalhes e consequências do caso</h2><p>Segundo Cajado, a manutenção da política de valorização do salário mínimo , dos direitos previdenciários e da vinculação de recursos destinados à saúde e à educação está entre os compromissos assumidos por Lula durante a campanha eleitoral.</p><p>Na avaliação do parlamentar, essas condições delimitam o espaço de atuação da equipe econômica na elaboração de novas medidas de contenção de gastos.</p><p>“Com a vitória do presidente Lula, ele deixou claro na campanha que não cortaria direitos sociais”, ressaltou.</p><p>Apesar de defender a manutenção dos benefícios, Cajado reconheceu que o crescimento das despesas obrigatórias exigirá um acompanhamento constante das contas públicas.</p><p>O deputado citou os gastos previdenciários com servidores públicos e a implementação de novos programas sociais, como o Pé-de-Meia Universitário, entre os fatores que deverão pressionar o Orçamento nos próximos anos.</p><p>O parlamentar não descartou a adoção de novas medidas fiscais ao longo de 2027 e defendeu que as decisões sejam tomadas a partir do diálogo com o Congresso, os setores produtivos e a sociedade civil.</p><p>Durante a entrevista, o deputado também criticou a postura de agentes do mercado financeiro que, segundo sua avaliação, apostaram na derrota de Lula nas eleições presidenciais.</p><p>Para Cajado, as cobranças por um ajuste fiscal mais amplo precisam considerar os compromissos assumidos pelo presidente com os eleitores.</p><p>“No regime democrático, os eleitores e a decisão advinda da vontade do povo brasileiro têm que ser respeitados”, declarou.</p><p>VEJA+IA: Este texto resume um trecho do telejornal VEJA em Foco (confira o vídeo acima). Conteúdo produzido com auxílio de inteligência artificial e supervisão humana.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/claudio-cajado-os-beneficios-sociais-historicamente-conseguidos-ao-longo-dos-governos-lula-terao-que-ser-preservados/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O deputado federal Cláudio Cajado (PP-BA), relator do pacote de medidas fiscais na Câmara dos Deputados, defendeu a preservação dos benefícios sociais durante o quarto mandato do presidente Lula , mesmo diante da necessidade de promover novos ajustes nas contas públicas."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Ficou claro que os benefícios sociais historicamente conseguidos ao longo do governo Lula um, dois, três e agora quatro terão que ser preservados. E, para isso, se for necessário, nós temos que cortar outras despesas que não sejam dos direitos dos trabalhadores e das pessoas mais vulneráveis”, afirmou o deputado."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Segundo Cajado, a manutenção da política de valorização do salário mínimo , dos direitos previdenciários e da vinculação de recursos destinados à saúde e à educação está entre os compromissos assumidos por Lula durante a campanha eleitoral."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Com a vitória do presidente Lula, ele deixou claro na campanha que não cortaria direitos sociais”, ressaltou."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Apesar de defender a manutenção dos benefícios, Cajado reconheceu que o crescimento das despesas obrigatórias exigirá um acompanhamento constante das contas públicas."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2023/08/img20230614214733589.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/claudio-cajado-os-beneficios-sociais-historicamente-conseguidos-ao-longo-dos-governos-lula.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "baa4eb76a6d17460",
-      "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
-      "dataFonte": "2026-12-16T01:33:58.000Z",
-      "resumoFonte": "Seis ministros do STF seguiram integralmente o voto de Dino, que manteve a redução da jornada para 42 horas semanais e dois dias de folga",
-      "imagem": "https://i.metroimg.com/eqWFDP_WlUpFacPQO29KKKZpuAySvBL0Uyve-DcEqig/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/stf-supremo-tribunal-federal-brasilia-metropoles-1-scaled.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z",
-      "reportagem": {
-        "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
-        "slug": "stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16.jpg",
-        "resumo": "Seis ministros do STF seguiram integralmente o voto de Dino, que manteve a redução da jornada para 42 horas semanais e dois dias de folga",
-        "conteudo": "<p>O Supremo Tribunal Federal (STF) fechou placar de 8 a 2 para o início da escala de trabalho 5×2 comece a partir desta quarta-feira (16/12).</p><h2>O contexto da decisão judicial</h2><p>Ao todo, seis ministros da Corte seguiram integralmente o voto do ministro Flávio Dino, relator de quatro Ações Diretas de Inconstitucionalidade (ADIs) que questionam as novas regras da jornada de trabalho no país.</p><p>Edson Fachin discordou somente no que diz respeito ao pagamento de horas-extras, mantendo o início para esta quarta. Já Luiz Fux e André Mendonça votaram em sentido contrário, para adiar o início da aplicação.</p><p>Pela maioria, fica mantido o cronograma estabelecido pelo Congresso Nacional, que prevê, nesta primeira etapa, a redução da jornada de trabalho de 44 para 42 horas semanais, com a garantia de dois dias de descanso remunerado, sem redução salarial.</p><h2>Detalhes e consequências do caso</h2><p>A segunda etapa da implementação da reforma constitucional, com a redução da jornada para 40 horas semanais, terá início em 16 de dezembro de 2027.</p><p>Dino julgou parcialmente procedentes os pedidos apresentados pelas entidades empresariais, estabelecendo parâmetros para a aplicação da Emenda Constitucional nº 141/2026 , do decreto presidencial e das portarias do Ministério do Trabalho e Emprego (MTE) que regulamentaram as mudanças.</p><p>O ministro rejeitou, porém, os pedidos de adiamento generalizado do início da nova jornada.</p><p>Para o relator, as dificuldades operacionais enfrentadas por determinados setores econômicos devem ser solucionadas de forma específica, sem comprometer a implementação dos direitos assegurados aos trabalhadores.</p><p>Dino argumentou que, após quase quatro décadas sem alteração do limite geral da jornada de trabalho no Brasil, os avanços tecnológicos e os ganhos de produtividade justificam a concretização dos novos direitos sem outros adiamentos.</p><p>O ministro classificou a redução da jornada de trabalho como um “relevante marco civilizatório”, ao destacar a importância de ampliar o tempo disponível para o descanso, a convivência familiar, os estudos e o desenvolvimento pessoal dos trabalhadores.</p><p>Ao estabelecer as regras para a implementação da escala 5×2, o STF autorizou que, mesmo na ausência de acordo ou convenção coletiva, as empresas distribuam as 42 horas semanais em cinco jornadas diárias de até 8 horas e 24 minutos.</p><p>Nesse caso, não haverá obrigatoriedade de pagamento de horas extras pelos 24 minutos que excederem a oitava hora diária de trabalho.</p><p>A autorização terá validade até 15 de dezembro de 2027, quando termina a etapa intermediária da reforma. É nesse ponto que Fachin diverge. O ministro acredita que os 24 minutos deveriam ser pagos.</p><p>A decisão também permite que, mediante negociação coletiva, as 42 horas semanais sejam distribuídas de forma desigual entre os cinco dias de trabalho, desde que respeitados os limites legais e realizadas as devidas compensações.</p><p>A ausência de acordo coletivo não implicará a adoção antecipada da jornada de 40 horas semanais.</p><p>Como regra geral, os trabalhadores deverão usufruir dos dois dias de descanso remunerado na mesma semana, um deles preferencialmente aos domingos.</p><p>O STF admitiu, excepcionalmente, que as folgas sejam usufruídas posteriormente, mediante acordo ou convenção coletiva de trabalho, desde que preservada a integralidade do direito aos dois dias de descanso.</p><p>A compensação deverá ocorrer por meio da concessão de dias integrais de folga, não sendo suficiente a mera compensação de horas de trabalho.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Supremo Tribunal Federal (STF) fechou placar de 8 a 2 para o início da escala de trabalho 5×2 comece a partir desta quarta-feira (16/12). Ao todo, seis ministros da Corte seguiram integralmente o voto do ministro Flávio Dino, relator de quatro Ações Diretas de Inconstitucionalidade (ADIs) que questionam as novas regras da jornada de trabalho no país."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Edson Fachin discordou somente no que diz respeito ao pagamento de horas-extras, mantendo o início para esta quarta. Já Luiz Fux e André Mendonça votaram em sentido contrário, para adiar o início da aplicação."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Pela maioria, fica mantido o cronograma estabelecido pelo Congresso Nacional, que prevê, nesta primeira etapa, a redução da jornada de trabalho de 44 para 42 horas semanais, com a garantia de dois dias de descanso remunerado, sem redução salarial."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A segunda etapa da implementação da reforma constitucional, com a redução da jornada para 40 horas semanais, terá início em 16 de dezembro de 2027."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Dino julgou parcialmente procedentes os pedidos apresentados pelas entidades empresariais, estabelecendo parâmetros para a aplicação da Emenda Constitucional nº 141/2026 , do decreto presidencial e das portarias do Ministério do Trabalho e Emprego (MTE) que regulamentaram as mudanças."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/eqWFDP_WlUpFacPQO29KKKZpuAySvBL0Uyve-DcEqig/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/stf-supremo-tribunal-federal-brasilia-metropoles-1-scaled.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "4be9a4c7b065867d",
-      "titulo": "Fachin passará a noite no hospital após sentir dores abdominais",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-passara-a-noite-no-hospital-apos-sentir-dores-abdominais",
-      "dataFonte": "2026-12-16T01:24:07.000Z",
-      "resumoFonte": "Presidente do STF está clinicamente estável e passa por exames no Hospital DF Star, em Brasília, segundo boletim médico",
-      "imagem": "https://i.metroimg.com/glxvmhbgDxdyLCRGQVXQpgtKct-eOU_ItrVLBNouCpc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/edson-fachin-presidente-do-supremo-tribunal-federal-do-brasil-stf-metropoles-2-scaled.jpg",
-      "descobertaEm": "2026-12-16T02:18:25.095Z"
-    },
-    {
-      "id": "fbe2c7195e3ecf4a",
-      "titulo": "Fux pede vista e suspende julgamento sobre CPI do Banco Master no STF",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/fux-pede-vista-e-suspende-julgamento-sobre-cpi-do-banco-master-no-stf.shtml",
-      "dataFonte": "2026-12-15T23:58:00.000Z",
-      "resumoFonte": "O ministro Luiz Fux, do STF (Supremo Tribunal Federal), suspendeu nesta terça-feira (15) o julgamento sobre o pedido para obrigar o presidente do Senado , Davi Alcolumbre ( União Brasil -AP), a instalar uma CPI (Comissão Parlamentar de Inquérito) sobre o Banco Master . Leia mais (12/15/2026 - 20h58)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2026/04/09/177576332869d7ff80c890c_1775763328_3x2_rt.jpg",
-      "descobertaEm": "2026-12-16T00:18:29.582Z",
-      "reportagem": {
-        "titulo": "Brasília Hoje: Fux pede vista e suspende julgamento sobre CPI do Banco Master no STF",
-        "slug": "brasilia-hoje-fux-pede-vista-e-suspende-julgamento-sobre-cpi-do-banco-master-no-stf",
-        "categoria": "Justiça",
-        "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/brasilia-hoje-fux-pede-vista-e-suspende-julgamento-sobre-cpi-do-banco-master-no-stf.jpg",
-        "resumo": "Moraes antecipou manifestação e acompanhou o entendimento de Zanin, contra pedido de abertur",
-        "conteudo": "<p>O ministro Luiz Fux, do STF (Supremo Tribunal Federal), suspendeu nesta terça-feira (15) o julgamento sobre o pedido para obrigar o presidente do Senado , Davi Alcolumbre ( União Brasil -AP), a instalar uma CPI (Comissão Parlamentar de Inquérito) sobre o Banco Master .</p><h2>O contexto da decisão judicial</h2><p>Esta seria a data prevista para o fim da análise. Agora, Fux tem 90 dias para devolver o processo ao colegiado para a conclusão do tema.</p><p>Até então, havia quatro votos registrados: do relator, Cristiano Zanin, seguido por Gilmar Mendes e Dias Toffoli, além de André Mendonça, com ressalvas.</p><p>Alexandre de Moraes antecipou seu voto, se manifestou depois do pedido de vista de Fux, e acompanhou o relator.</p><h2>Detalhes e consequências do caso</h2><p>Em 4 de dezembro, Zanin votou para negar o mandado de segurança. De acordo com o relator, não há prova, no caso, de que haja uma omissão do presidente da Casa para justificar uma intervenção do Supremo.</p><p>O ministro afirmou que cabe à presidência do Senado organizar a tramitação dos requerimentos de CPI, inclusive quando há pedidos sobre fatos coincidentes ou conexos.</p><p>Ressalvou, porém, que essa atribuição não permite esvaziar o direito das minorias parlamentares nem paralisar indefinidamente a análise dos pedidos.</p><p>A ação foi apresentada pelo senador Alessandro Vieira ( MDB -SE) e questiona a falta de andamento de um requerimento protocolado em março deste ano, com a leitura para instalação da comissão.</p><p>&quot;Da ausência de leitura, per se, [...] não se deduz omissão ilegal ou resistência indevida da autoridade&quot;, afirmou o ministro.</p><p>A discussão envolve o entendimento do Supremo de que a instalação de CPIs constitui um direito das minorias parlamentares.</p><p>Pela Constituição, um terço dos integrantes de cada Casa ou do Congresso Nacional pode requerer a criação de uma comissão, desde que indique um fato determinado e o prazo de funcionamento.</p><p>Em 2021, o STF determinou a instalação da CPI da Covid no Senado após o então presidente da Casa, Rodrigo Pacheco (à época no PSD-MG), não dar andamento ao requerimento apresentado por parlamentares.</p><p>Na ocasião, a corte entendeu que o cumprimento dos requisitos constitucionais assegura às minorias o direito de investigar, sem depender da conveniência política da maioria.</p><p>Zanin afirmou que não está em discussão o entendimento do STF de que a criação de CPIs é uma prerrogativa das minorias parlamentares, nem a possibilidade de a corte intervir quando atos das cúpulas do Legislativo esvaziam esse direito.</p><p>A questão, segundo o ministro, é saber se houve comprovação dessa situação no caso concreto.</p><p>O ministro Luiz Fux, do STF (Supremo Tribunal Federal), suspendeu nesta terça-feira (15) o julgamento sobre o pedido para obrigar o presidente do Senado , Davi Alcolumbre ( União Brasil -AP), a instalar uma CPI (Comissão Parlamentar de Inquérito) sobre o Banco Master .</p><p>Esta seria a data prevista para o fim da análise. Agora, Fux tem 90 dias para devolver o processo ao colegiado para a conclusão do tema.</p><p>Até então, havia quatro votos registrados: do relator, Cristiano Zanin, seguido por Gilmar Mendes e Dias Toffoli, além de André Mendonça, com ressalvas.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/fux-pede-vista-e-suspende-julgamento-sobre-cpi-do-banco-master-no-stf.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Luiz Fux, do STF (Supremo Tribunal Federal), suspendeu nesta terça-feira (15) o julgamento sobre o pedido para obrigar o presidente do Senado , Davi Alcolumbre ( União Brasil -AP), a instalar uma CPI (Comissão Parlamentar de Inquérito) sobre o Banco Master ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Esta seria a data prevista para o fim da análise. Agora, Fux tem 90 dias para devolver o processo ao colegiado para a conclusão do tema."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Até então, havia quatro votos registrados: do relator, Cristiano Zanin, seguido por Gilmar Mendes e Dias Toffoli, além de André Mendonça, com ressalvas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Alexandre de Moraes antecipou seu voto, se manifestou depois do pedido de vista de Fux, e acompanhou o relator."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Em 4 de dezembro, Zanin votou para negar o mandado de segurança. De acordo com o relator, não há prova, no caso, de que haja uma omissão do presidente da Casa para justificar uma intervenção do Supremo."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/04/09/177576332869d7ff80c890c_1775763328_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/brasilia-hoje-fux-pede-vista-e-suspende-julgamento-sobre-cpi-do-banco-master-no-stf.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5a8323f0d382cc32",
-      "titulo": "Adolescente grávida é agredida com socos e chutes pelo namorado em Colatina",
-      "categoria": "Segurança Pública",
-      "radar": null,
-      "fonteNome": "A Gazeta - Polícia",
-      "urlFonte": "https://www.agazeta.com.br/es/policia/adolescente-gravida-e-agredida-com-socos-e-chutes-pelo-namorado-em-colatina-1226",
-      "dataFonte": "2026-12-15T23:53:02.000Z",
-      "resumoFonte": "Vítima de 16 anos está grávida de 15 semanas e precisou ser levada ao hospital; suspeito, de 19 anos, fugiu e não foi localizado pela polícia",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1790609922760_midias_jpg_2019_02_21_estupro_dpj_colatina_02_6016969.jpg",
-      "descobertaEm": "2026-12-16T00:18:29.582Z"
     },
     {
       "id": "1b663699a0ea2ed8",
@@ -1263,6 +840,66 @@
       }
     },
     {
+      "id": "9f8f22854252858d",
+      "titulo": "Waack: Classe política usa mandato para proteger a si mesma",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma/",
+      "dataFonte": "2026-12-16T01:04:23.000Z",
+      "resumoFonte": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "descobertaEm": "2026-12-16T02:18:25.095Z",
+      "reportagem": {
+        "titulo": "Waack: Classe política usa mandato para proteger a si mesma",
+        "slug": "waack-classe-politica-usa-mandato-para-proteger-a-si-mesma",
+        "categoria": "Política Nacional",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma.jpg",
+        "resumo": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente",
+        "conteudo": "<p>Passadas as eleições e com a boquinha garantida, parlamentares entregaram-se sem freio algum, sem remorso algum a fazer o que mais gostam. Legislar em causa própria.</p><h2>O contexto do cenário político</h2><p>Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente.</p><p>Que são eles, os políticos, e seus parentes, além de integrantes do Judiciário, Executivo e até partidos e estatais.</p><p>Esse PL (Projeto de Lei) deveria ser chamado de PL dos laranjas, pois já há robustos acordos internacionais para impedir exatamente o que os parlamentares defendem no Senado.</p><h2>Informações e repercussões do episódio</h2><p>O presidente do Senado, Davi Alcolumbre (União-AP), que pôs a matéria em votação , assinou um ato definindo o Senado como instituição científica.</p><p>Claro, o que ele queria era gastar mais do que previsto no arcabouço, esquema facilitado a instituições científicas.</p><p>Mas, sem querer, levantou outra questão. E aqui vai um aviso. Aviso de ironia.</p><p>Deve ser realmente um experimento científico averiguar até onde vai a cara de pau de uma classe política eleita como representante do povo (esse é o caso da Câmara dos Deputados) e que dá as costas para as mais sérias preocupações da população — como o da segurança pública.</p><p>Pois o que os parlamentares querem aprovar em causa própria é considerado um perigoso retrocesso justamente no combate ao crime organizado — cujas finanças dependem de laranjas abrindo contas em instituições financeiras.</p><p>A ciência política tem quilômetros de manuais explicando o que acontece. Baixa representatividade política, captura do Estado por grupos privados, ausência de valores morais, corrupção endêmica, instituições degradadas e por aí vai.</p><p>Waack: Classe política usa mandato para proteger a si mesma | WW</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Passadas as eleições e com a boquinha garantida, parlamentares entregaram-se sem freio algum, sem remorso algum a fazer o que mais gostam. Legislar em causa própria."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Acabam de aprovar no Senado um projeto de lei que pune instituições financeiras que negarem serviços a pessoas expostas politicamente."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Que são eles, os políticos, e seus parentes, além de integrantes do Judiciário, Executivo e até partidos e estatais."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Esse PL (Projeto de Lei) deveria ser chamado de PL dos laranjas, pois já há robustos acordos internacionais para impedir exatamente o que os parlamentares defendem no Senado."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O presidente do Senado, Davi Alcolumbre (União-AP), que pôs a matéria em votação , assinou um ato definindo o Senado como instituição científica."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "f7654cd50e50245b",
       "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
       "categoria": "Política Nacional",
@@ -1395,76 +1032,64 @@
       }
     },
     {
-      "id": "23f85acf612b43aa",
-      "titulo": "Decisões do G20 não são colocadas em prática, diz Lula após cúpula",
-      "categoria": "Política Nacional",
+      "id": "d7dc495ee52d6c6c",
+      "titulo": "Resultado do Dia de Sorte 1373 (15/12): aposta feita pela internet leva R$ 1,4 milhão",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/decisoes-do-g20-nao-sao-colocadas-em-pratica-diz-lula-apos-cupula/",
-      "dataFonte": "2026-12-15T23:49:27.000Z",
-      "resumoFonte": "Afirmação do presidente da República foi feita durante uma coletiva de imprensa na noite desta terça-feira (15)",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Lula-G20.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-16T00:18:29.582Z",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/resultado-do-dia-de-sorte-1373/",
+      "dataFonte": "2026-12-16T00:46:48.000Z",
+      "resumoFonte": "Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-diadesorte.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-16T01:18:36.514Z",
       "reportagem": {
-        "titulo": "Decisões do G20 não são colocadas em prática, diz Lula após cúpula",
-        "slug": "decisoes-do-g20-nao-sao-colocadas-em-pratica-diz-lula-apos-cupula",
-        "categoria": "Política Nacional",
+        "titulo": "Resultado do Dia de Sorte 1373 (15/12): aposta feita pela internet leva R$ 1,4 milhão",
+        "slug": "resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao",
+        "categoria": "Economia",
         "data": "2026-12-15",
-        "imagem": "https://img.noticiaes.com.br/lapis/decisoes-do-g20-nao-sao-colocadas-em-pratica-diz-lula-apos-cupula.jpg",
-        "resumo": "Afirmação do presidente da República foi feita durante uma coletiva de imprensa na noite desta terça-feira (15)",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva afirmou, na noite desta terça-feira (15), que as decisões da cúpula de líderes do G20 não são colocadas em prática.</p><h2>O contexto do cenário político</h2><p>A afirmação de Lula foi feita durante uma coletiva de imprensa após a cúpula realizada na Flórida, nos EUA.</p><p>O presidente relembrou o contexto da criação da cúpula de líderes do G20, em 2008, em meio à crise financeira internacional, e afirmou que compromissos assumidos pelo grupo não foram cumpridos.</p><p>&quot;O G20 teve boa participação, mas acontece que as principais decisões do G20 não são colocadas em prática. Eu lembro que nós tomamos decisões para melhorar a participação dos países emergentes no FMI, no Banco Mundial, e essas coisas não aconteceram&quot;, declarou.</p><h2>Informações e repercussões do episódio</h2><p>Lula comparou a situação à implementação do Acordo de Paris, afirmando que, apesar das discussões sobre o tratado climático , não há disposição para colocá-lo em prática.</p><p>O presidente também defendeu que as lideranças do G20 discutam os impactos das guerras sobre a população, especialmente em relação aos preços dos combustíveis e dos fertilizantes, além da regulamentação da inteligência artificial.</p><p>&quot;Há uma falta de decisões, de lideranças, extraordinária. A questão climática não é fantasia de ONGs, não é fantasia de intelectuais ou de ambientalistas, é uma realidade&quot;, afirmou.</p><p>Lula estendeu as críticas às reuniões de outros grupos internacionais, como o G7 e o Brics, e defendeu que os documentos elaborados durante esses encontros resultem em medidas concretas.</p><p>&quot;Porque senão nós vamos acumulando uma quantidade imensa de decisões inúteis&quot;, disse.</p><p>Durante a coletiva, Lula também comentou a decisão do Brasil de não assinar a declaração final da cúpula do G20.</p><p>&quot;O G20 aqui foi um G20 pomposo, num lugar muito suntuoso&quot;, afirmou o presidente.</p><p>&quot;Mas, do ponto de vista da decisão, eu não sei o que pode ser operacional ali. Por isso que o Brasil não assinou&quot;, disse.</p><p>Lula defendeu que os países tenham autonomia para discordar dos documentos elaborados durante as reuniões do grupo.</p><p>&quot;Eu acho que o consenso deve ser o consenso possível&quot;, declarou.</p><p>Apesar das críticas, o presidente afirmou estar satisfeito com sua participação na cúpula e disse retornar ao Brasil otimista quanto à possibilidade de avançar nas relações com outros parceiros comerciais.</p><p>O presidente Luiz Inácio Lula da Silva, durante coletiva após o G20</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/decisoes-do-g20-nao-sao-colocadas-em-pratica-diz-lula-apos-cupula/",
+        "imagem": "https://img.noticiaes.com.br/lapis/resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao.jpg",
+        "resumo": "Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.",
+        "conteudo": "<p>A Caixa Econômica Federal divulgou as dezenas do concurso 1373 do Dia de Sorte, sorteado na terça-feira (15/12), em São Paulo (SP).</p><h2>Dados e contexto do setor</h2><p>Uma aposta acertou a faixa principal (7 acertos) e vai receber R$ 1.367.197,38.</p><p>Os ganhadores da faixa principal: uma aposta feita pela internet.</p><p>O próximo sorteio do Dia de Sorte, o concurso 1374, será na quarta-feira (16/12), com prêmio estimado em R$ 100 mil.</p><h2>Impactos e informações adicionais</h2><p>Confira o resultado completo do concurso 1373 e os concursos anteriores na página do Dia de Sorte da Jovem Pan .</p><p>Veja as dezenas e o Mês da Sorte no concurso 1373 do Dia de Sorte, de terça-feira (15/12), e quanto paga cada faixa.</p><p>Resultado da Lotofácil 3854 (14/12): aposta de São Paulo (SP) leva R$ 1,3 milhão</p><p>Resultado do Dia de Sorte 1371 (13/12): ninguém acerta e prêmio vai a R$ 1,2 milhão</p><p>Veja as dezenas e o Mês da Sorte no concurso 1371 do Dia de Sorte, de domingo (13/12), e quanto paga cada faixa.</p><p>Resultado da Timemania 2481 (15/12): aposta de Campina Grande (PB) leva R$ 36 milhões</p><p>Resultado da Quina 7187 (15/12): ninguém acerta e prêmio vai a R$ 17,5 milhões</p><p>Resultado da Lotofácil 3855 (15/12): aposta de Alagoinhas (BA) leva R$ 1,2 milhão</p><p>Ibovespa fecha em queda de 0,66%, aos 162.466 pontos, nesta terça-feira (15/12)</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/economia/resultado-do-dia-de-sorte-1373/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
           },
           {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva afirmou, na noite desta terça-feira (15), que as decisões da cúpula de líderes do G20 não são colocadas em prática."
+            "resposta": "A Caixa Econômica Federal divulgou as dezenas do concurso 1373 do Dia de Sorte, sorteado na terça-feira (15/12), em São Paulo (SP)."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A afirmação de Lula foi feita durante uma coletiva de imprensa após a cúpula realizada na Flórida, nos EUA."
+            "resposta": "Uma aposta acertou a faixa principal (7 acertos) e vai receber R$ 1.367.197,38."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presidente relembrou o contexto da criação da cúpula de líderes do G20, em 2008, em meio à crise financeira internacional, e afirmou que compromissos assumidos pelo grupo não foram cumpridos."
+            "resposta": "Os ganhadores da faixa principal: uma aposta feita pela internet."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "\"O G20 teve boa participação, mas acontece que as principais decisões do G20 não são colocadas em prática. Eu lembro que nós tomamos decisões para melhorar a participação dos países emergentes no FMI, no Banco Mundial, e essas coisas não aconteceram\", declarou."
+            "resposta": "O próximo sorteio do Dia de Sorte, o concurso 1374, será na quarta-feira (16/12), com prêmio estimado em R$ 100 mil."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Lula comparou a situação à implementação do Acordo de Paris, afirmando que, apesar das discussões sobre o tratado climático , não há disposição para colocá-lo em prática."
+            "resposta": "Confira o resultado completo do concurso 1373 e os concursos anteriores na página do Dia de Sorte da Jovem Pan ."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Lula-G20.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/decisoes-do-g20-nao-sao-colocadas-em-pratica-diz-lula-apos-cupula.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-diadesorte.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/resultado-do-dia-de-sorte-1373-15-12-aposta-feita-pela-internet-leva-r-1-4-milhao.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "5cde3812a5d21717",
-      "titulo": "Ao vivo: Lula fala a jornalistas depois do G20 nos EUA",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-fala-a-jornalistas-depois-do-g20-nos-eua/",
-      "dataFonte": "2026-12-15T23:46:20.000Z",
-      "resumoFonte": "Presidente da República responderá a dúvidas sobre a declaração final do grupo e a ausência de assinatura do Brasil. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/natal-alvorada-brasilia-lula-janja-5-1200x675.jpg",
-      "descobertaEm": "2026-12-16T00:18:29.582Z"
     },
     {
       "id": "20a0f2311b4ecc4e",
@@ -1549,23 +1174,299 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "2501df782f7044d6",
+      "titulo": "Definido o próximo secretário de Meio Ambiente de Vitória",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/colunas/vitor-vogas/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria-1226",
+      "dataFonte": "2026-12-16T00:28:53.000Z",
+      "resumoFonte": "Engenheiro Civil pela Ufes, Claudio Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797380657495_denicoli.jpg",
+      "descobertaEm": "2026-12-16T01:18:36.514Z",
+      "reportagem": {
+        "titulo": "Definido o próximo secretário de Meio Ambiente de Vitória",
+        "slug": "definido-o-proximo-secretario-de-meio-ambiente-de-vitoria",
+        "categoria": "Cidades",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria.jpg",
+        "resumo": "Engenheiro Civil pela Ufes, Claudio Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes",
+        "conteudo": "<p>O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli. A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16).</p><h2>Dados e informações dos municípios</h2><p>Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes.</p><p>De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB).</p><p>Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT).</p><h2>Contexto e diferenças locais</h2><p>O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros.</p><p>O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli.</p><p>A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16). Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes.</p><p>De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB).</p><p>Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT).</p><p>O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/colunas/vitor-vogas/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O próximo secretário de Meio Ambiente de Vitória, área muito sensível na cidade nos últimos tempos, será o engenheiro civil Claudio Denicoli. A prefeita Cris Samorini (PP) o convidou, ele aceitou o convite, e o anúncio deve ser feito nesta quarta-feira (16)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Engenheiro Civil pela Ufes, Denicoli tem especialização em Engenharia Ambiental e Sanitária pelo Ifes."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "De 2012 a 2013, ele foi diretor-geral do Instituto Estadual de Meio Ambiente (Iema), autarquia do Governo do Estado, no primeiro mandato de Renato Casagrande (PSB)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Até maio deste ano, era secretário municipal de Meio Ambiente da Serra, na gestão de Weverson Meireles (PDT)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O atual chefe da mesma pasta em Vitória, na administração Cris Samorini, é André Có Silva, coronel da reserva do Corpo de Bombeiros."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797380657495_denicoli.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/definido-o-proximo-secretario-de-meio-ambiente-de-vitoria.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "68a180430b903dba",
+      "titulo": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil'",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+      "dataFonte": "2026-12-16T00:35:22.000Z",
+      "resumoFonte": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil' Declaração divulgada pelos EUA após o fim da reunião de cúpula não foi assinada pelo Brasil. Documento aborda economia, energia, comércio e inteligência artificial. O presidente Lula se encontrou com os líderes do México e do Canadá nesta terça-feira (15) e…",
+      "imagem": "https://s2-g1.glbimg.com/rvFZ1xsa2SxvvO7zgDJhJoLkMzc=/smart/filters:strip_icc()/s2-g1.glbimg.com/aEaHrYPWdCFUu5fjwqhG7y2ALIM%3D/3984x0/filters%3Aformat%28jpeg%29/https%3A//i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
+      "descobertaEm": "2026-12-16T01:18:36.514Z"
+    },
+    {
+      "id": "7ce8fdf57cc4a83b",
+      "titulo": "Brasileiro do Mamelodi é cauteloso sobre PSG: “Equipe totalmente diferente”",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente/",
+      "dataFonte": "2026-12-16T00:33:25.000Z",
+      "resumoFonte": "À CNN, Arthur Sales afirmou que, apesar do tamanho do PSG, time sul-africano está \"tranquilo e mantém os pés no chão\" para a final do Intercontinental",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/arthur-sales-mamelodi-sundowns-e1797381048743.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-16T01:18:36.514Z",
+      "reportagem": {
+        "titulo": "Brasileiro do Mamelodi é cauteloso sobre PSG: \"Equipe totalmente diferente\"",
+        "slug": "brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente",
+        "categoria": "Esporte",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente.jpg",
+        "resumo": "À CNN, Arthur Sales afirmou que, apesar do tamanho do PSG, time sul-africano está \"tranquilo e mantém os pés no chão\" para a final do Intercontinental",
+        "conteudo": "<p>Após eliminar o Palmeiras na Copa Intercontinental da Fifa , no último sábado (12), o Mamelodi Sundowns ganhou notoriedade pelo feito e por garantir vaga na final contra o PSG, mas a postura da equipe do técnico Miguel Cardoso segue a mesma: tranquilidade e pés no chão.</p><h2>As informações principais do assunto</h2><p>É o que garante o atacante Arthur Sales , atacante brasileiro que está no Mamelodi há dois anos. À CNN, Sales afirmou que o elenco sul-africano não pretende mudar sua maneira de encarar a partida por conta da vitória sobre o Palmeiras nos pênaltis .</p><p>“Você elimina o Palmeiras, pensa: ‘Cara, que incrível, ganhamos do Palmeiras e tal’, mas a gente está com o mesmo pé no chão e tranquilo. Vamos fazer o nosso plano de jogo e tentar executar da melhor maneira.</p><p>Vamos aproveitar essa grande visibilidade que vai ter nosso time agora e aproveitar para jogar futebol. Vamos jogar”, afirmou.</p><h2>Contexto e informações complementares</h2><p>O atacante reconheceu que o PSG apresenta características diferentes do Palmeiras e exigirá ajustes táticos.</p><p>“PSG é uma equipe totalmente diferente. Vamos ajustar para tentar equilibrar ao máximo o jogo. Acho que vai dar tudo certo”, completou Sales.</p><p>No duelo contra o Palmeiras , Sales entrou aos 15 minutos do segundo tempo de jogo. Na disputa por pênaltis, o atacante brasileiro foi o único atleta do Mamelodi que não converteu a cobrança, parando em Carlos Miguel.</p><p>Sobre o momento da batida, Sales afirmou que só conseguia pensar no canto que ia bater.</p><p>&quot;Só estava eu, Carlos Miguel e o gol. Não conseguia pensar em nada. Já sabia onde ia bater, no meu canto. Adrenalina tomou conta do corpo e, quando perdi, pensei: &#39;deu ruim&#39;. O jogador vive dentro dessa responsabilidade.</p><p>Você está ali para ser herói ou vilão. Infelizmente, perdi o pênalti, mas poderia fazer e ser o herói. Tem que estar preparado pra isso&quot;, disse o camisa 9 do Mamelodi.</p><p>PSG e Mamelodi Sundowns se enfrentam nesta quarta-feira (16), às 13h (horário de Brasília), na final do Intercontinental da Fifa.</p><p>Arthur Sales entrando em campo contra o Palmeiras pelo Intercontinental</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Após eliminar o Palmeiras na Copa Intercontinental da Fifa , no último sábado (12), o Mamelodi Sundowns ganhou notoriedade pelo feito e por garantir vaga na final contra o PSG, mas a postura da equipe do técnico Miguel Cardoso segue a mesma: tranquilidade e pés no chão."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "É o que garante o atacante Arthur Sales , atacante brasileiro que está no Mamelodi há dois anos. À CNN, Sales afirmou que o elenco sul-africano não pretende mudar sua maneira de encarar a partida por conta da vitória sobre o Palmeiras nos pênaltis ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“Você elimina o Palmeiras, pensa: ‘Cara, que incrível, ganhamos do Palmeiras e tal’, mas a gente está com o mesmo pé no chão e tranquilo. Vamos fazer o nosso plano de jogo e tentar executar da melhor maneira. Vamos aproveitar essa grande visibilidade que vai ter nosso time agora e aproveitar para jogar futebol. Vamos jogar”, afirmou."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O atacante reconheceu que o PSG apresenta características diferentes do Palmeiras e exigirá ajustes táticos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“PSG é uma equipe totalmente diferente. Vamos ajustar para tentar equilibrar ao máximo o jogo. Acho que vai dar tudo certo”, completou Sales."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/arthur-sales-mamelodi-sundowns-e1797381048743.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "09aa08135617afcc",
+      "titulo": "Leia as íntegras dos votos dos ministros do STF sobre o fim da 6 X 1",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-integras/leia-as-integras-dos-votos-dos-ministros-do-stf-sobre-o-fim-da-6-x-1/",
+      "dataFonte": "2026-12-16T02:08:59.000Z",
+      "resumoFonte": "Relator, Dino rejeitou pedido de adiamento feito por entidades empresariais e pela PGR; 6 ministros acompanharam o relator e 3 divergiram",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/plenario-stf-4dez26-1200x675.jpg",
+      "descobertaEm": "2026-12-16T02:18:25.095Z"
+    },
+    {
+      "id": "deded5da2a31b603",
+      "titulo": "Toffoli diz que não há Supremo igual ao brasileiro e que 'aqui se trabalha muito pelo povo'",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.shtml",
+      "dataFonte": "2026-12-16T02:01:00.000Z",
+      "resumoFonte": "O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15). Leia mais (12/15/2026 - 23h01)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/09/15/17894937826aa9821652456_1789493782_3x2_rt.jpg",
+      "descobertaEm": "2026-12-16T02:18:25.095Z",
+      "reportagem": {
+        "titulo": "Toffoli diz que não há Supremo igual ao brasileiro e que 'aqui se trabalha muito pelo povo'",
+        "slug": "toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.jpg",
+        "resumo": "Ministro rebate crítica ao tribunal em sessão da Segunda Turma nesta terça-feira (15)",
+        "conteudo": "<p>O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15).</p><h2>O contexto da decisão judicial</h2><p>Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. &quot;Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura&quot;, declarou.</p><p>&quot;Somos uma Suprema Corte que fez a maior defesa do Estado democrático de Direito no mundo constitucional e democrático nos últimos 50 anos.&quot;</p><p>&quot;Não há Suprema Corte igual à brasileira. Não há Suprema Corte tão forte quanto a brasileira na defesa da carta constitucional, da carta cidadã e da carta do povo brasileiro. Quem diz o contrário mente.&quot;</p><h2>Detalhes e consequências do caso</h2><p>&quot;É essa corte que garante os direitos dos desvalidos&quot;, afirmou o ministro.</p><p>Toffoli rebateu as críticas durante sessão da Segunda Turma do STF. Em discurso exaltado, o ministro defendeu a atuação da corte em pautas sociais, como a proteção dos trabalhadores e do meio ambiente.</p><p>O ministro afirmou que a Segunda Turma julgou 9.600 processos de forma colegiada. Ele comparou o volume de julgamentos do STF ao de tribunais constitucionais de outros países e disse que a corte brasileira é a que mais julga no mundo.</p><p>O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15).</p><p>Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. &quot;Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura&quot;, declarou.</p>",
+        "fonteNome": "Folha de S.Paulo - Poder",
+        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.shtml",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), chamou de mentira a afirmação de que a corte decide de forma monocrática, com prevalência de decisões individuais, nesta terça-feira (15)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Toffoli também mencionou o julgamento relacionado à escala de trabalho 6x1. \"Aqui se trabalha muito pelo povo, pelos trabalhadores, pelo meio ambiente, pela cultura\", declarou."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "\"Somos uma Suprema Corte que fez a maior defesa do Estado democrático de Direito no mundo constitucional e democrático nos últimos 50 anos.\""
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"Não há Suprema Corte igual à brasileira. Não há Suprema Corte tão forte quanto a brasileira na defesa da carta constitucional, da carta cidadã e da carta do povo brasileiro. Quem diz o contrário mente.\""
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "\"É essa corte que garante os direitos dos desvalidos\", afirmou o ministro."
+          }
+        ],
+        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2026/09/15/17894937826aa9821652456_1789493782_3x2_rt.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/toffoli-diz-que-nao-ha-supremo-igual-ao-brasileiro-e-que-aqui-se-trabalha-muito-pelo-povo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "baa4eb76a6d17460",
+      "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
+      "dataFonte": "2026-12-16T01:33:58.000Z",
+      "resumoFonte": "Seis ministros do STF seguiram integralmente o voto de Dino, que manteve a redução da jornada para 42 horas semanais e dois dias de folga",
+      "imagem": "https://i.metroimg.com/eqWFDP_WlUpFacPQO29KKKZpuAySvBL0Uyve-DcEqig/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/stf-supremo-tribunal-federal-brasilia-metropoles-1-scaled.jpg",
+      "descobertaEm": "2026-12-16T02:18:25.095Z",
+      "reportagem": {
+        "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
+        "slug": "stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16",
+        "categoria": "Justiça",
+        "data": "2026-12-15",
+        "imagem": "https://img.noticiaes.com.br/lapis/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16.jpg",
+        "resumo": "Seis ministros do STF seguiram integralmente o voto de Dino, que manteve a redução da jornada para 42 horas semanais e dois dias de folga",
+        "conteudo": "<p>O Supremo Tribunal Federal (STF) fechou placar de 8 a 2 para o início da escala de trabalho 5×2 comece a partir desta quarta-feira (16/12).</p><h2>O contexto da decisão judicial</h2><p>Ao todo, seis ministros da Corte seguiram integralmente o voto do ministro Flávio Dino, relator de quatro Ações Diretas de Inconstitucionalidade (ADIs) que questionam as novas regras da jornada de trabalho no país.</p><p>Edson Fachin discordou somente no que diz respeito ao pagamento de horas-extras, mantendo o início para esta quarta. Já Luiz Fux e André Mendonça votaram em sentido contrário, para adiar o início da aplicação.</p><p>Pela maioria, fica mantido o cronograma estabelecido pelo Congresso Nacional, que prevê, nesta primeira etapa, a redução da jornada de trabalho de 44 para 42 horas semanais, com a garantia de dois dias de descanso remunerado, sem redução salarial.</p><h2>Detalhes e consequências do caso</h2><p>A segunda etapa da implementação da reforma constitucional, com a redução da jornada para 40 horas semanais, terá início em 16 de dezembro de 2027.</p><p>Dino julgou parcialmente procedentes os pedidos apresentados pelas entidades empresariais, estabelecendo parâmetros para a aplicação da Emenda Constitucional nº 141/2026 , do decreto presidencial e das portarias do Ministério do Trabalho e Emprego (MTE) que regulamentaram as mudanças.</p><p>O ministro rejeitou, porém, os pedidos de adiamento generalizado do início da nova jornada.</p><p>Para o relator, as dificuldades operacionais enfrentadas por determinados setores econômicos devem ser solucionadas de forma específica, sem comprometer a implementação dos direitos assegurados aos trabalhadores.</p><p>Dino argumentou que, após quase quatro décadas sem alteração do limite geral da jornada de trabalho no Brasil, os avanços tecnológicos e os ganhos de produtividade justificam a concretização dos novos direitos sem outros adiamentos.</p><p>O ministro classificou a redução da jornada de trabalho como um “relevante marco civilizatório”, ao destacar a importância de ampliar o tempo disponível para o descanso, a convivência familiar, os estudos e o desenvolvimento pessoal dos trabalhadores.</p><p>Ao estabelecer as regras para a implementação da escala 5×2, o STF autorizou que, mesmo na ausência de acordo ou convenção coletiva, as empresas distribuam as 42 horas semanais em cinco jornadas diárias de até 8 horas e 24 minutos.</p><p>Nesse caso, não haverá obrigatoriedade de pagamento de horas extras pelos 24 minutos que excederem a oitava hora diária de trabalho.</p><p>A autorização terá validade até 15 de dezembro de 2027, quando termina a etapa intermediária da reforma. É nesse ponto que Fachin diverge. O ministro acredita que os 24 minutos deveriam ser pagos.</p><p>A decisão também permite que, mediante negociação coletiva, as 42 horas semanais sejam distribuídas de forma desigual entre os cinco dias de trabalho, desde que respeitados os limites legais e realizadas as devidas compensações.</p><p>A ausência de acordo coletivo não implicará a adoção antecipada da jornada de 40 horas semanais.</p><p>Como regra geral, os trabalhadores deverão usufruir dos dois dias de descanso remunerado na mesma semana, um deles preferencialmente aos domingos.</p><p>O STF admitiu, excepcionalmente, que as folgas sejam usufruídas posteriormente, mediante acordo ou convenção coletiva de trabalho, desde que preservada a integralidade do direito aos dois dias de descanso.</p><p>A compensação deverá ocorrer por meio da concessão de dias integrais de folga, não sendo suficiente a mera compensação de horas de trabalho.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Supremo Tribunal Federal (STF) fechou placar de 8 a 2 para o início da escala de trabalho 5×2 comece a partir desta quarta-feira (16/12). Ao todo, seis ministros da Corte seguiram integralmente o voto do ministro Flávio Dino, relator de quatro Ações Diretas de Inconstitucionalidade (ADIs) que questionam as novas regras da jornada de trabalho no país."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Edson Fachin discordou somente no que diz respeito ao pagamento de horas-extras, mantendo o início para esta quarta. Já Luiz Fux e André Mendonça votaram em sentido contrário, para adiar o início da aplicação."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Pela maioria, fica mantido o cronograma estabelecido pelo Congresso Nacional, que prevê, nesta primeira etapa, a redução da jornada de trabalho de 44 para 42 horas semanais, com a garantia de dois dias de descanso remunerado, sem redução salarial."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A segunda etapa da implementação da reforma constitucional, com a redução da jornada para 40 horas semanais, terá início em 16 de dezembro de 2027."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Dino julgou parcialmente procedentes os pedidos apresentados pelas entidades empresariais, estabelecendo parâmetros para a aplicação da Emenda Constitucional nº 141/2026 , do decreto presidencial e das portarias do Ministério do Trabalho e Emprego (MTE) que regulamentaram as mudanças."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/eqWFDP_WlUpFacPQO29KKKZpuAySvBL0Uyve-DcEqig/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/stf-supremo-tribunal-federal-brasilia-metropoles-1-scaled.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-4-16.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4be9a4c7b065867d",
+      "titulo": "Fachin passará a noite no hospital após sentir dores abdominais",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-passara-a-noite-no-hospital-apos-sentir-dores-abdominais",
+      "dataFonte": "2026-12-16T01:24:07.000Z",
+      "resumoFonte": "Presidente do STF está clinicamente estável e passa por exames no Hospital DF Star, em Brasília, segundo boletim médico",
+      "imagem": "https://i.metroimg.com/glxvmhbgDxdyLCRGQVXQpgtKct-eOU_ItrVLBNouCpc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/edson-fachin-presidente-do-supremo-tribunal-federal-do-brasil-stf-metropoles-2-scaled.jpg",
+      "descobertaEm": "2026-12-16T02:18:25.095Z"
     }
   ],
-  "reapuradoEm": "2026-12-16T02:49:01.134Z",
+  "reapuradoEm": "2026-12-16T03:49:12.086Z",
   "diagnosticoReapuracao": {
-    "produzidas": 23,
+    "produzidas": 21,
     "jaProntas": 0,
-    "incompletas": 10,
+    "incompletas": 12,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 23,
+    "geradas": 21,
     "reaproveitadas": 0,
-    "puladas": 10,
+    "puladas": 12,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 23,
+    "r2": 21,
     "locais": 0
   },
-  "lapisEm": "2026-12-16T02:50:58.886Z"
+  "lapisEm": "2026-12-16T03:50:59.757Z"
 }
