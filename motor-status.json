@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-17T22:18:34.319Z",
+  "atualizadoEm": "2026-12-17T22:57:54.056Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 75,
+  "novasPautas": 63,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,9 +142,11 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": false,
-      "erro": "https://ipbvit.org.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -198,9 +200,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -302,7 +306,7 @@
     {
       "fonte": "Correio Braziliense - Feed",
       "ok": false,
-      "erro": "https://www.correiobraziliense.com.br/rss/politica -> The operation was aborted due to timeout"
+      "erro": "https://www.correiobraziliense.com.br/rss/politica -> 404 Not Found"
     },
     {
       "fonte": "g1 - Política",
@@ -321,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 8,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -374,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-17T22:21:59.467Z",
-    "novas": 7,
+    "atualizadoEm": "2026-12-17T23:00:53.065Z",
+    "novas": 6,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -435,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-17T22:22:00.756Z",
+    "atualizadoEm": "2026-12-17T23:00:53.878Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-17T22:22:01.991Z",
+    "atualizadoEm": "2026-12-17T23:00:55.003Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-17T22:22:12.564Z",
+    "atualizadoEm": "2026-12-17T23:01:05.564Z",
     "novas": 0,
     "fontes": [
       {
