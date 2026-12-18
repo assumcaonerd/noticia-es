@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T02:19:05.849Z",
+  "atualizadoEm": "2026-12-18T02:28:22.961Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 52,
+  "novasPautas": 54,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -172,9 +172,11 @@
     },
     {
       "fonte": "Correio Braziliense - Política",
-      "ok": false,
-      "erro": "https://www.correiobraziliense.com.br/politica/ -> The operation was aborted due to timeout",
-      "capa": false
+      "ok": true,
+      "encontrados": 6,
+      "capa": false,
+      "rota": "https://www.correiobraziliense.com.br/politica/",
+      "fallback": false
     },
     {
       "fonte": "Band - Política",
@@ -268,8 +270,10 @@
     },
     {
       "fonte": "Agência Brasil - Política",
-      "ok": false,
-      "erro": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml -> The operation was aborted due to timeout"
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "fallback": false
     },
     {
       "fonte": "Folha de S.Paulo - Poder",
@@ -302,7 +306,7 @@
     {
       "fonte": "Correio Braziliense - Feed",
       "ok": false,
-      "erro": "https://www.correiobraziliense.com.br/rss/politica -> The operation was aborted due to timeout"
+      "erro": "https://www.correiobraziliense.com.br/rss/politica -> 404 Not Found"
     },
     {
       "fonte": "g1 - Política",
@@ -321,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 13,
+      "encontrados": 11,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -355,8 +359,10 @@
     },
     {
       "fonte": "Agência Brasil - Economia",
-      "ok": false,
-      "erro": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml -> The operation was aborted due to timeout"
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+      "fallback": false
     },
     {
       "fonte": "InfoMoney",
@@ -372,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-18T02:26:38.749Z",
+    "atualizadoEm": "2026-12-18T02:31:41.796Z",
     "novas": 6,
     "fontes": [
       {
@@ -433,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-18T02:26:41.189Z",
+    "atualizadoEm": "2026-12-18T02:31:43.484Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-18T02:26:42.431Z",
+    "atualizadoEm": "2026-12-18T02:31:44.649Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-18T02:26:52.987Z",
+    "atualizadoEm": "2026-12-18T02:31:55.220Z",
     "novas": 0,
     "fontes": [
       {
