@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T02:28:22.961Z",
+  "atualizadoEm": "2026-12-18T03:18:29.157Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 54,
+  "novasPautas": 57,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -263,10 +263,8 @@
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -299,14 +297,14 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 5,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
     {
       "fonte": "Correio Braziliense - Feed",
       "ok": false,
-      "erro": "https://www.correiobraziliense.com.br/rss/politica -> 404 Not Found"
+      "erro": "https://www.correiobraziliense.com.br/rss/politica -> The operation was aborted due to timeout"
     },
     {
       "fonte": "g1 - Política",
@@ -378,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-18T02:31:41.796Z",
+    "atualizadoEm": "2026-12-18T03:22:55.632Z",
     "novas": 6,
     "fontes": [
       {
@@ -439,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-18T02:31:43.484Z",
+    "atualizadoEm": "2026-12-18T03:22:57.252Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-18T02:31:44.649Z",
+    "atualizadoEm": "2026-12-18T03:22:58.442Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-18T02:31:55.220Z",
+    "atualizadoEm": "2026-12-18T03:23:08.991Z",
     "novas": 0,
     "fontes": [
       {
