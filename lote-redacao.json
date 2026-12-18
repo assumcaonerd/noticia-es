@@ -1,225 +1,79 @@
 {
-  "geradoEm": "2026-12-18T21:49:39.183Z",
+  "geradoEm": "2026-12-18T22:49:02.397Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 5,
+    "bloqueadasEditoriais": 6,
     "semImagem": 0,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 4,
-    "foraCategorias": 42
+    "duplicadasSemanticas": 3,
+    "foraCategorias": 44
   },
-  "quantidadeCandidatas": 29,
+  "quantidadeCandidatas": 27,
   "tentativasRecentes": {
-    "b44240dc6dbc461c": 1797630579183,
-    "52413e1ef5199512": 1797630579183,
-    "c58f0a94e628a069": 1797630579183,
-    "46cdc27371a2074f": 1797630579183,
-    "2ac5edf3513e7041": 1797630579183,
-    "08425c1e5d933451": 1797630579183,
-    "7c1bd01eb4294b6a": 1797630579183,
-    "78ed8c29acb4654d": 1797630579183,
-    "035b70ed05fcd922": 1797630579183,
-    "f4851761111cae17": 1797630579183,
-    "3c34c16fa0b4a8c1": 1797630579183,
-    "e07d1e9bd4483014": 1797630579183,
-    "82358181578dde1d": 1797630579183,
-    "c51f7b5b01ff53fb": 1797630579183,
-    "d06a874f7039da23": 1797630579183,
-    "ef60cadb0f1e3dea": 1797630579183,
-    "e5553b60c7bf50ee": 1797630579183,
-    "51748957d5eeee71": 1797630579183,
-    "4ebd686698bec1ba": 1797630579183,
-    "431a86f03573ed8e": 1797630579183,
-    "925d0357535ff3d0": 1797630579183,
-    "e9dca53a69e14d6f": 1797630579183,
-    "f395b9e6647c65f6": 1797630579183,
-    "5056471786f221e1": 1797630579183,
-    "d30bd0fa8256aeb0": 1797630579183,
-    "0cccd9738773acb7": 1797630579183,
-    "718581cbd4ef2ad7": 1797630579183,
-    "4847317d4b0eb4bd": 1797630579183,
-    "b8c318627e8264c0": 1797630579183
+    "52413e1ef5199512": 1797634142397,
+    "c58f0a94e628a069": 1797634142397,
+    "46cdc27371a2074f": 1797634142397,
+    "08425c1e5d933451": 1797634142397,
+    "d06a874f7039da23": 1797634142397,
+    "e5553b60c7bf50ee": 1797634142397,
+    "51748957d5eeee71": 1797634142397,
+    "431a86f03573ed8e": 1797634142397,
+    "925d0357535ff3d0": 1797634142397,
+    "e9dca53a69e14d6f": 1797634142397,
+    "f395b9e6647c65f6": 1797634142397,
+    "5056471786f221e1": 1797634142397,
+    "d30bd0fa8256aeb0": 1797634142397,
+    "0cccd9738773acb7": 1797634142397,
+    "718581cbd4ef2ad7": 1797634142397,
+    "4847317d4b0eb4bd": 1797634142397,
+    "7088c5f80a9743a3": 1797634142397,
+    "4ac1856681729a02": 1797634142397,
+    "fd3f31241a172f4d": 1797634142397,
+    "69813444951ed1ab": 1797634142397,
+    "5c6ad3271591862a": 1797634142397,
+    "bed692f306dfc3e4": 1797634142397,
+    "7182a576a6d81ac5": 1797634142397,
+    "cf580abf9d3c0c9b": 1797634142397,
+    "0a2a5ff6751331df": 1797634142397,
+    "2453133ffbc3a29a": 1797634142397,
+    "0e113bd4581b733b": 1797634142397
   },
   "candidatas": [
     {
-      "id": "d06a874f7039da23",
-      "titulo": "Nikolas admite concorrer à presidência da Câmara",
+      "id": "7088c5f80a9743a3",
+      "titulo": "Prefeitura de Vitória: presidente da Câmara assume interinamente",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/politica/prefeitura-de-vitoria-presidente-camara/",
+      "dataFonte": "2026-12-18T21:00:37.000Z",
+      "resumoFonte": "Prefeitura de Vitória terá comando interino do presidente da Câmara Municipal, vereador Anderson Goggi, que assume o cargo de prefeito por um dia.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/anderson-goggi-e-cris-samorini-og.jpg",
+      "descobertaEm": "2026-12-18T22:18:48.003Z"
+    },
+    {
+      "id": "4ac1856681729a02",
+      "titulo": "Lula: Tarcísio inaugura moradias do governo federal “como se fossem dele”",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/nikolas-admite-concorrer-a-presidencia-da-camara/",
-      "dataFonte": "2026-12-18T20:57:49.000Z",
-      "resumoFonte": "O deputado federal Nikolas Ferreira (PL-MG) colocou seu nome à disposição para disputar a presidência da Câmara dos Deputados em 2027 e negou que esteja brigado com integrantes da família Bolsonaro. O parlamentar defendeu a ideia de que o PL não apoie a reeleição de Hugo Motta (Republicanos-PB) e reafirmou sua intenção de permanecer no partido de…",
-      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Jair_Bolsonaro_2022.jpg/800px-Jair_Bolsonaro_2022.jpg",
-      "descobertaEm": "2026-12-18T21:12:49.769Z"
-    },
-    {
-      "id": "ef60cadb0f1e3dea",
-      "titulo": "Famílias de brasileiros pedem ajuda depois de prisões na Malásia: ‘Vítimas de trabalho escravo’",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/familias-de-brasileiros-pedem-ajuda-depois-de-prisoes-na-malasia-vitimas-de-trabalho-escravo/",
-      "dataFonte": "2026-12-18T21:14:55.000Z",
-      "resumoFonte": "Eles aceitaram proposta de emprego, mas quando chegaram ao país asiático, tiveram passaportes e pertences retidos, informaram parentes",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-16.43.11.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T21:18:24.974Z",
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/sao-paulo/lula-tarcisio-inaugura-moradias-do-governo-federal-como-se-fossem-dele",
+      "dataFonte": "2026-12-18T22:12:01.000Z",
+      "resumoFonte": "Presidente da República chamou governador Tarcísio de Freitas de “plagiador de projetos” durante cerimônia de entrega de 196 casas em SP",
+      "imagem": "https://i.metroimg.com/XjXZ9GvIGMyGFZ-IfWvWUJ9DQtD6IrNhIsx9dOUWQNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/lula-sbc.jpeg",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
       "reportagem": {
-        "titulo": "Famílias de brasileiros pedem ajuda depois de prisões na Malásia: ‘Vítimas de trabalho escravo’",
-        "slug": "familias-de-brasileiros-pedem-ajuda-depois-de-prisoes-na-malasia-vitimas-de-trabalho-escra",
-        "categoria": "Economia",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/familias-de-brasileiros-pedem-ajuda-depois-de-prisoes-na-malasia-vitimas-de-trabalho-escra.jpg",
-        "resumo": "Eles aceitaram proposta de emprego, mas quando chegaram ao país asiático, tiveram passaportes e pertences retidos, informaram parentes",
-        "conteudo": "<p>Famílias de São Paulo e São José do Rio Preto buscam uma forma de chamar atenção das autoridades brasileiras em uma tentativa de tirar da cadeia três jovens presos na Malásia acusados de roubo.</p><h2>Dados e contexto do setor</h2><p>Os parentes sustentam que Myke Bryann Lima Schueler de Araújo , Felipe Pavan de Farias e Matheus Nunes Barbosa foram vítimas de um golpe e atraídos para o país asiático para um trabalho análogo à escravidão.</p><p>Eles estão detidos pelo menos desde o começo deste mês.</p><p>Denilson Farias Barbosa, pai de Matheus, disse a VEJA nesta sexta-feira, 18, que o filho e os dois amigos se conheceram quando trabalharam no Camboja (também na ásia). Eles sempre gostaram de trabalhar fora do Brasil.</p><h2>Impactos e informações adicionais</h2><p>“Recentemente, eles estavam na Polônia, mas receberam uma proposta de trabalho na Malásia. Ao chegarem lá, eles descobriram que era golpe. Eles sofreram golpe e queriam sequestrá-los para trabalho escravo”, afirmou.</p><p>As penas aos brasileiros podem chegar a 20 anos de prisão, de acordo com a lei penal local.</p><p>Os jovens brasileiros tiveram passaporte e demais pertences retidos por um homem originário do Paquistão e dois chineses. “Quando perceberam, eles pediram os pertences de volta e não quiseram entregar.</p><p>Disseram que eles seriam obrigados a ficar”, disse Denilson. Aos três brasileiros não restou alternativa a não ser entrar em luta com o paquistanês.</p><p>“Eles brigaram e pegaram os passaportes, pertences. Eles pegaram o celular do paquistanês pra evitar que ele ligasse para alguém pedindo ajuda para segurá-los”, disse o pai de Matheus.</p><p>Na sequência, os brasileiros foram para uma delegacia, mas não foram ouvidos, segundo Denilson. “Falaram para eles irem até a Embaixada, que pediu para eles voltarem no outro dia.</p><p>Eles foram para um hotel, mas o paquistanês fez denúncia por roubo e agressão. O delegado foi atrás dos meninos e prenderam eles. Nunca foram escutados”, afirmou.</p><p>A mãe de Mike, Gisele Lima, afirmou a VEJA que o filho nunca cometeu nenhum crime no Brasil. “Jamais acreditaria que meu filho cometeu roubo.</p><p>Meu filho nunca me deu problema na escola, sempre estudou, sempre trabalhou”, disse. “Não sabemos se estão comendo, se estão apanhando. Cada hora chega algo diferente.</p><p>Eu criei o meu filho e sei que ele caiu numa emboscada”, afirmou.</p><p>Denilson e Gisele disseram que as informações desencontradas desde a Malásia complicam a situação. Isso porque eles receberam mensagens de supostos advogados cobrando valores para tirar os jovens da cadeia.</p><p>“De 21 mil para 12 mil reais. Depois, 5 mil reais e agora falaram 700 reais. Não existe isso”, disse Gisele.</p><p>VEJA encaminhou questionamento sobre o caso para o Itamaraty, que afirmou ter conhecimento do caso.</p><p>“O Ministério das Relações Exteriores, por meio da Embaixada do Brasil em Kuala Lumpur, está ciente do caso e presta a assistência consular cabível aos nacionais brasileiros.</p><p>O atendimento consular prestado pelo estado brasileiro é feito a partir de contato do cidadão interessado ou, a depender do caso, de sua família.</p><p>A atuação consular do Brasil pauta-se pela legislação internacional e nacional. Para conhecer as atribuições das repartições consulares do Brasil, recomenda-se consulta à seguinte seção do Portal Consular do Itamaraty: https://www.gov.br/mre/pt-br/assuntos/portal-consular/assistencia-consular .</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/brasil/familias-de-brasileiros-pedem-ajuda-depois-de-prisoes-na-malasia-vitimas-de-trabalho-escravo/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Famílias de São Paulo e São José do Rio Preto buscam uma forma de chamar atenção das autoridades brasileiras em uma tentativa de tirar da cadeia três jovens presos na Malásia acusados de roubo."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Denilson Farias Barbosa, pai de Matheus, disse a VEJA nesta sexta-feira, 18, que o filho e os dois amigos se conheceram quando trabalharam no Camboja (também na ásia). Eles sempre gostaram de trabalhar fora do Brasil. “Recentemente, eles estavam na Polônia, mas receberam uma proposta de trabalho na Malásia. Ao chegarem lá, eles descobriram que era golpe."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Os jovens brasileiros tiveram passaporte e demais pertences retidos por um homem originário do Paquistão e dois chineses. “Quando perceberam, eles pediram os pertences de volta e não quiseram entregar. Disseram que eles seriam obrigados a ficar”, disse Denilson. Aos três brasileiros não restou alternativa a não ser entrar em luta com o paquistanês."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "“Eles brigaram e pegaram os passaportes, pertences. Eles pegaram o celular do paquistanês pra evitar que ele ligasse para alguém pedindo ajuda para segurá-los”, disse o pai de Matheus. Na sequência, os brasileiros foram para uma delegacia, mas não foram ouvidos, segundo Denilson."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A mãe de Mike, Gisele Lima, afirmou a VEJA que o filho nunca cometeu nenhum crime no Brasil. “Jamais acreditaria que meu filho cometeu roubo. Meu filho nunca me deu problema na escola, sempre estudou, sempre trabalhou”, disse. “Não sabemos se estão comendo, se estão apanhando. Cada hora chega algo diferente."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-16.43.11.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/familias-de-brasileiros-pedem-ajuda-depois-de-prisoes-na-malasia-vitimas-de-trabalho-escra.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "e5553b60c7bf50ee",
-      "titulo": "Acordo com a Fifa leva Vitru Educação à Copa do Mundo Feminina de 2027 no Brasil",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/esporte/acordo-com-a-fifa-leva-vitru-educacao-a-copa-do-mundo-feminina-de-2027-no-brasil/",
-      "dataFonte": "2026-12-18T20:30:35.000Z",
-      "resumoFonte": "Investimento de 2 milhões de dólares em bolsas e programa de 100 voluntários integram o acerto com a entidade máxima do futebol",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-17.53.58-1.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T21:12:49.769Z"
-    },
-    {
-      "id": "51748957d5eeee71",
-      "titulo": "MPES denuncia motoristas em caso de racha e morte de universitária no ES",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/es/policia/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es-1226",
-      "dataFonte": "2026-12-18T20:59:14.000Z",
-      "resumoFonte": "O ex-namorado da universitária responde por homicídio, enquanto os outros dois motoristas são acusados de participação na disputa automobilística; as defesas negam a prática de racha",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1782376187985_copia_de_template_radar_a_gazeta.jpg",
-      "descobertaEm": "2026-12-18T21:12:49.769Z",
-      "reportagem": {
-        "titulo": "MPES denuncia motoristas em caso de racha e morte de universitária no ES",
-        "slug": "mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es",
-        "categoria": "Justiça",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es.jpg",
-        "resumo": "O ex-namorado da universitária responde por homicídio, enquanto os outros dois motoristas são acusados de participação na disputa automobilística; as defesas negam a prática de racha",
-        "conteudo": "<p>O Ministério Público do Espírito Santo (MPES) denunciou à Justiça um homem pelo homicídio qualificado de Sara Gimenes Torres, de 22 anos, morta em um acidente de trânsito durante uma suposta disputa de racha na Rodovia Leste-Oeste, em Cariacica .</p><h2>O contexto da decisão judicial</h2><p>A denúncia foi apresentada após a conclusão do inquérito da Polícia Civil, que indiciou três motoristas envolvidos na investigação , conforme havia antecipado a colunista Vilmara Fernandes, de A Gazeta.</p><p>O denunciado é Ramon Mapelli dos Santos, que conduzia o Toyota Etios em que estavam Sara e outra jovem, de 23 anos, que ficou ferida. O acidente aconteceu no dia 21 de abril, na altura do bairro Castelo Branco.</p><p>Segundo a investigação policial, Ramon perdeu o controle do veículo, atingiu um poste e, na sequência, caiu na vala de drenagem que divide as pistas da rodovia.</p><h2>Detalhes e consequências do caso</h2><p>Ramon estava foragido desde o acidente, e teve a prisão preventiva decretada pela Justiça capixaba. Ele foi localizado no dia 6 de dezembro , em Niterói, no Rio de Janeiro, após uma denúncia anônima.</p><p>Durante a abordagem, apresentou uma Carteira Nacional de Habilitação (CNH) falsa, mas foi identificado pelos policiais por meio de verificação biométrica.</p><p>Além do mandado de prisão por homicídio, Ramon passou a responder por falsa identidade e posse de entorpecentes para uso pessoal, após policiais encontrarem drogas no imóvel que ele alugava.</p><p>Além de Ramon, o MPES denunciou André Ramos Bergamini e Rodrigo Maklen da Silva Faria pelo suposto envolvimento na disputa automobilística. Os dois conduziam veículos BMW que, segundo a investigação, trafegavam em alta velocidade pela rodovia.</p><p>Ramon é representado pelos advogados Ricardo Luiz de Oliveira Rocha Filho e Maria Eduarda Tacon.</p><p>À reportagem, a defesa informou que ainda não teve acesso total ao processo, o que inviabiliza a possibilidade de uma manifestação no momento. “Nos comprometemos a falar sobre o caso assim que o quadro mudar.</p><p>Mas podemos adiantar que há documentos no processo não revelados”, informou Ricardo.</p><p>O advogado acrescentou que assumiu a defesa de Ramon e que se preparava para acompanhá-lo em uma apresentação à polícia.</p><p>“Já estávamos até com horário marcado, o que foi inviabilizado quando a polícia obteve um mandado de prisão”, relatou Oliveira. Ramon, no entanto, acabou detido no Rio de Janeiro.</p><p>As defesas de André e Rodrigo negam a participação de seus clientes em um racha e destacam que o Ministério Público não atribuiu a eles responsabilidade pela morte de Sara.</p><p>A advogada Eriane Moreira, que representa André Ramos Bergamini, afirmou que a denúncia do MPES atribui exclusivamente ao condutor do outro veículo a responsabilidade pela morte da universitária.</p><p>Segundo ela, André se apresentou espontaneamente à polícia após reconhecer seu carro nas imagens divulgadas pela imprensa.</p><p>A defesa também nega que ele tenha participado de uma disputa automobilística. &quot;A velocidade, por si só, não caracteriza racha&quot;, argumentou a advogada. Ela afirmou que vai contestar as acusações durante o processo.</p><p>Fabio Marçal, advogado de Rodrigo Maklen, também destacou que seu cliente não foi responsabilizado pelo acidente que provocou a morte de Sara. Segundo ele, a acusação se limita à suposta participação em um racha, o que é negado pela defesa.</p><p>&quot;Não houve disputa ou competição de qualquer tipo. Trafegar em determinada velocidade pode configurar, no máximo, infração de trânsito, mas não crime&quot;, afirmou.</p><p>Ramon é representado pelos advogados Ricardo Luiz de Oliveira Rocha Filho e Maria Eduarda Tacon.</p><p>À reportagem, a defesa informou que ainda não teve acesso total ao processo, o que inviabiliza a possibilidade de uma manifestação no momento. “Nos comprometemos a falar sobre o caso assim que o quadro mudar.</p><p>Mas podemos adiantar que há documentos no processo não revelados”, informou Ricardo. O advogado acrescentou que assumiu a defesa de Ramon e que se preparava para acompanhá-lo em uma apresentação à polícia.</p><p>“Já estávamos até com horário marcado, o que foi inviabilizado quando a polícia obteve um mandado de prisão”, relatou Oliveira. Ramon, no entanto, acabou detido no Rio de Janeiro.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/es/policia/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es-1226",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Ministério Público do Espírito Santo (MPES) denunciou à Justiça um homem pelo homicídio qualificado de Sara Gimenes Torres, de 22 anos, morta em um acidente de trânsito durante uma suposta disputa de racha na Rodovia Leste-Oeste, em Cariacica ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O denunciado é Ramon Mapelli dos Santos, que conduzia o Toyota Etios em que estavam Sara e outra jovem, de 23 anos, que ficou ferida. O acidente aconteceu no dia 21 de abril, na altura do bairro Castelo Branco."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ramon estava foragido desde o acidente, e teve a prisão preventiva decretada pela Justiça capixaba. Ele foi localizado no dia 6 de dezembro , em Niterói, no Rio de Janeiro, após uma denúncia anônima. Durante a abordagem, apresentou uma Carteira Nacional de Habilitação (CNH) falsa, mas foi identificado pelos policiais por meio de verificação biométrica."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Além do mandado de prisão por homicídio, Ramon passou a responder por falsa identidade e posse de entorpecentes para uso pessoal, após policiais encontrarem drogas no imóvel que ele alugava."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Além de Ramon, o MPES denunciou André Ramos Bergamini e Rodrigo Maklen da Silva Faria pelo suposto envolvimento na disputa automobilística. Os dois conduziam veículos BMW que, segundo a investigação, trafegavam em alta velocidade pela rodovia."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1782376187985_copia_de_template_radar_a_gazeta.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "b44240dc6dbc461c",
-      "titulo": "Com avanço de políticas de segurança, Avantia estima crescer 30% no início de 2027",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/brasil/com-avanco-de-politicas-de-seguranca-avantia-estima-crescer-30-no-inicio-de-2027/",
-      "dataFonte": "2026-12-18T19:30:27.000Z",
-      "resumoFonte": "Empresa aposta em inteligência artificial, modernização de monitoramento e diversificação do portfólio",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/IMG_0134_imprensa.jpg.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z"
-    },
-    {
-      "id": "4ebd686698bec1ba",
-      "titulo": "Erika Hilton disputará prévias do PT à prefeitura de SP e buscará apoio de Lula",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
-      "dataFonte": "2026-12-18T20:42:46.000Z",
-      "resumoFonte": "A deputada federal, Erika Hilton (PSOL-SP). Foto: Jessica Marschner / Câmara dos Deputados \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/01/erikahilton.jpg?fit=768%2C473&quality=70&strip=all\" />Deputada federal se filiou ao Partido dos Trabalhadores nesta sexta-feira, após sair do PSOL The post Erika Hilton disputará…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/01/erikahilton.jpg",
-      "descobertaEm": "2026-12-18T21:12:49.769Z",
-      "reportagem": {
-        "titulo": "Erika Hilton disputará prévias do PT à prefeitura de SP e buscará apoio de Lula",
-        "slug": "erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula",
+        "titulo": "Lula: Tarcísio inaugura moradias do governo federal “como se fossem dele”",
+        "slug": "lula-tarcisio-inaugura-moradias-do-governo-federal-como-se-fossem-dele",
         "categoria": "Política Nacional",
         "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula.jpg",
-        "resumo": "Deputada federal se filiou ao Partido dos Trabalhadores nesta sexta-feira, após sair do PSOL",
-        "conteudo": "<p>A deputada federal Erika Hilton (PSOL-SP) afirmou, em entrevista exclusiva ao Estadão/Broadcast , (sistema de notícias em tempo real do Grupo Estado), que disputará as prévias do PT para concorrer à Prefeitura de São Paulo em 2028 e que pretende procurar o presidente Luiz Inácio Lula da Silva (PT) no primeiro semestre de 2027 em busca de apoio à candidatura.</p><h2>O contexto do cenário político</h2><p>A declaração foi dada horas antes do ato de filiação de Erika ao PT, marcado para às 17h30 desta sexta-feira (18) no Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo, com a presença prevista de Lula e da ex-presidente Dilma Rousseff.</p><p>O ministro da Secretaria-Geral da Presidência, Guilherme Boulos, também trocará o PSOL pela legenda petista.</p><p>A deputada reconheceu que a mudança de sigla tornou mais difícil o caminho até a disputa municipal, mas avaliou que o desempenho nas urnas neste ano lhe dá credenciais para reivindicar a candidatura.</p><h2>Informações e repercussões do episódio</h2><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>“Mesmo que a disputa agora não esteja tão fácil e tão dada como estava no PSOL, eu ainda sigo colocando meu nome à disposição”, afirmou depois da cerimônia de diplomação dos eleitos pelo Tribunal Regional Eleitoral de São Paulo (TRE-SP), na Sala São Paulo, no centro da capital.</p><p>Erika esteve com Lula na quinta-feira (17) para acertar os últimos detalhes de sua filiação ao PT. A deputada disse que considerou prematuro negociar uma candidatura à Prefeitura no mesmo encontro em que selou seu ingresso na sigla.</p><p>“Devo procurá-lo no primeiro semestre de 2027 para buscar o apoio do presidente. Já manifestei o meu interesse ao Edinho Silva, presidente do PT”, disse.</p><p>O nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias</p><p>Segundo a parlamentar, a possibilidade de disputar a sucessão do prefeito Ricardo Nunes (MDB) surgiu como uma tentativa do PSOL de convencê-la a permanecer na legenda. Erika afirmou que a candidatura seria certa caso tivesse optado por ficar no partido.</p><p>“Essa discussão não nasceu comigo. Ela começou com o próprio PSOL para me prender no partido, mas, de repente, eu me vi interessada”, declarou. “Então, sim, vou disputar as prévias e vou disputar a Prefeitura em 2028.”</p><p>A deputada afirmou que sua pretensão eleitoral foi recebida com “muito bons olhos” pelas diferentes alas do PT com as quais conversou.</p><p>Na avaliação de Erika, o governador de São Paulo, Tarcísio de Freitas (Republicanos), terá mais influência do que o próprio Nunes na escolha do candidato governista à Prefeitura em 2028. Reeleito em 2024, o emedebista não poderá concorrer a um terceiro mandato consecutivo.</p><p>A parlamentar ponderou que a viabilidade de sua candidatura também dependerá da reorganização da direita após as eleições deste ano e de como o campo bolsonarista se posicionará na disputa pela capital paulista.</p><p>Conforme apurou o Estadão/Broadcast , o atual prefeito pretende emplacar um nome do MDB na disputa pelo comando da capital paulista.</p><p>Entre eles, estão o deputado federal eleito Sidney Cruz, ex-secretário municipal de Habitação, e o atual secretário municipal das Subprefeituras, Fabrício Cobra.</p><p>Reeleito em 2024, Nunes não poderá disputar um terceiro mandato consecutivo. Entre os nomes cotados pelo PL para a prefeitura, está o do deputado federal eleito Lucas Pavanato.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
+        "imagem": "https://img.noticiaes.com.br/lapis/lula-tarcisio-inaugura-moradias-do-governo-federal-como-se-fossem-dele.jpg",
+        "resumo": "Presidente da República chamou governador Tarcísio de Freitas de “plagiador de projetos” durante cerimônia de entrega de 196 casas em SP",
+        "conteudo": "<p>São Paulo — O presidente Luiz Inácio Lula da Silva (PT) afirmou, nesta sexta-feira (18/12), que o governador de São Paulo, Tarcísio de Freitas (Republicanos) inaugura moradias populares do governo federal como se fossem obras dele .</p><h2>O contexto do cenário político</h2><p>Lula ainda acusou Tarcísio de “plagiar” os projetos .</p><p>A fala ocorreu durante a cerimônia de entrega de 196 unidades habitacionais do Conjunto Habitacional Silvina Audi, em São Bernardo do Campo, na Grande São Paulo .</p><p>“Aqui tem uma parte do governo federal e uma pequena parte do governo do estado, que inaugura as casas que nós fazemos como se fossem dele. Plagiador de projeto”, disse Lula.</p><h2>Informações e repercussões do episódio</h2><p>O petista ainda afirmou que, muitas vezes, a União é quem financia as moradias, mas o governador as inaugura sem citar o governo federal . “Nem cita. Para agradecer. Isso não tem importância, porque eles perderam as eleições e eu vou ter mais quatro anos de mandato”, seguiu ele.</p><p>Presidente Lula em evento de entrega de casas populares em São Paulo</p><p>Lula durante evento com catadores em São Paulo nesta sexta-feira (18/12)</p><p>O evento fez parte de uma mobilização nacional de entrega simultânea de 2.254 moradias dos programas Minha Casa, Minha Vida e Periferia Viva, distribuídos em oito estados: São Paulo, Rio de Janeiro, Amazonas, Minas Gerais, Mato Grosso, Piauí, Paraná e Mato Grosso do Sul.</p><p>Lula esteve acompanhado dos ministros Vladimir Lima e Miriam Belchior, dos deputados André Janones (Rede) e Túlio Gadelha (PT) e do senador Randolfe Rodrigues (PT), líder do governo no Congresso Nacional.</p><p>Declaração de Lula: o presidente Luiz Inácio Lula da Silva acusou o governador Tarcísio de Freitas de inaugurar moradias populares do governo federal como se fossem obras próprias; Evento habitacional: Lula participou da entrega de 196 unidades do Conjunto Habitacional Silvina Audi, em São Bernardo do Campo, em cerimônia que integrou a entrega nacional de 2.254 moradias; Agenda no PT: o presidente esteve no Sindicato dos Metalúrgicos do ABC para o ato de filiação de novos membros ao partido.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/sao-paulo/lula-tarcisio-inaugura-moradias-do-governo-federal-como-se-fossem-dele",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -234,27 +88,447 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "A deputada federal Erika Hilton (PSOL-SP) afirmou, em entrevista exclusiva ao Estadão/Broadcast , (sistema de notícias em tempo real do Grupo Estado), que disputará as prévias do PT para concorrer à Prefeitura de São Paulo em 2028 e que pretende procurar o presidente Luiz Inácio Lula da Silva (PT) no primeiro semestre de 2027 em busca de apoio à candidatura."
+            "resposta": "São Paulo — O presidente Luiz Inácio Lula da Silva (PT) afirmou, nesta sexta-feira (18/12), que o governador de São Paulo, Tarcísio de Freitas (Republicanos) inaugura moradias populares do governo federal como se fossem obras dele . Lula ainda acusou Tarcísio de “plagiar” os projetos ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "A declaração foi dada horas antes do ato de filiação de Erika ao PT, marcado para às 17h30 desta sexta-feira (18) no Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo, com a presença prevista de Lula e da ex-presidente Dilma Rousseff. O ministro da Secretaria-Geral da Presidência, Guilherme Boulos, também trocará o PSOL pela legenda petista."
+            "resposta": "A fala ocorreu durante a cerimônia de entrega de 196 unidades habitacionais do Conjunto Habitacional Silvina Audi, em São Bernardo do Campo, na Grande São Paulo ."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A deputada reconheceu que a mudança de sigla tornou mais difícil o caminho até a disputa municipal, mas avaliou que o desempenho nas urnas neste ano lhe dá credenciais para reivindicar a candidatura."
+            "resposta": "“Aqui tem uma parte do governo federal e uma pequena parte do governo do estado, que inaugura as casas que nós fazemos como se fossem dele. Plagiador de projeto”, disse Lula."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
+            "resposta": "O petista ainda afirmou que, muitas vezes, a União é quem financia as moradias, mas o governador as inaugura sem citar o governo federal . “Nem cita. Para agradecer. Isso não tem importância, porque eles perderam as eleições e eu vou ter mais quatro anos de mandato”, seguiu ele."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Mesmo que a disputa agora não esteja tão fácil e tão dada como estava no PSOL, eu ainda sigo colocando meu nome à disposição”, afirmou depois da cerimônia de diplomação dos eleitos pelo Tribunal Regional Eleitoral de São Paulo (TRE-SP), na Sala São Paulo, no centro da capital."
+            "resposta": "Presidente Lula em evento de entrega de casas populares em São Paulo"
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/01/erikahilton.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula.jpg",
+        "imagemOriginal": "https://i.metroimg.com/XjXZ9GvIGMyGFZ-IfWvWUJ9DQtD6IrNhIsx9dOUWQNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/lula-sbc.jpeg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/lula-tarcisio-inaugura-moradias-do-governo-federal-como-se-fossem-dele.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "fd3f31241a172f4d",
+      "titulo": "Caixa vai abrir linha de liquidez de R$ 3 bilhões para salvar BRB",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb/",
+      "dataFonte": "2026-12-18T22:05:54.000Z",
+      "resumoFonte": "Acordo homologado por Luiz Fux estabelece a transferência de ativos ligados ao Master para estatal do DF. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/caixa-brb-1200x675.png",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
+      "reportagem": {
+        "titulo": "Caixa vai abrir linha de liquidez de R$ 3 bilhões para salvar BRB",
+        "slug": "caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb",
+        "categoria": "Economia",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb.jpg",
+        "resumo": "Acordo homologado por Luiz Fux estabelece a transferência de ativos ligados ao Master para estatal do DF.",
+        "conteudo": "<p>Acordo homologado por Luiz Fux estabelece a transferência de ativos ligados ao Master para estatal do DF</p><h2>O contexto da decisão judicial</h2><p>O ministro do Supremo Tribunal Federal Luiz Fux homologou nesta 6ª feira (18.dez.2026) o acordo firmado entre a União, o governo do Distrito Federal, o Banco de Brasília, a Caixa Econômica Federal e tribunais de Justiça para reorganizar as obrigações do banco.</p><p>A instituição enfrenta dificuldades depois de operações com o Banco Master. Entre as medidas está uma linha de liquidez de R$ 3 bilhões da Caixa, com prazo de 10 anos para quitação.</p><p>Pelo acordo, o governo do Distrito Federal criará uma empresa pública não financeira para assumir compromissos do BRB com depósitos judiciais e administrativos, precatórios, requisições de pequeno valor e fianças.</p><h2>Impactos e informações adicionais</h2><p>Em troca, a estatal receberá os ativos do banco relacionados a operações com instituições do conglomerado Master. A transferência será feita pelo valor contábil bruto, sem descontar as provisões constituídas para cobrir possíveis perdas.</p><p>Com a operação, o BRB retirará do balanço esses ativos e as obrigações correspondentes aos depósitos judiciais. A nova empresa também assumirá a posição do banco nos processos judiciais e administrativos ligados aos valores transferidos.</p><p>A Caixa será responsável pela administração dos recursos e pelo pagamento das obrigações. Os tribunais que aderirem ao modelo terão de celebrar novos contratos com o banco público, com duração mínima de 15 anos. A remuneração dos depósitos ficará limitada a 75% da taxa Selic.</p><p>A Caixa oferecerá R$ 3 bilhões ao BRB, com remuneração limitada à taxa média dos CDIs (Certificados de Depósito Interbancário).</p><p>O banco deverá pagar o crédito por meio da cessão de direitos creditórios ou de outros ativos financeiros do Distrito Federal e de entidades de sua administração direta ou indireta.</p><p>Na decisão, Fux afirmou que o acordo oferece uma solução razoável para o impasse e reforça a segurança jurídica. Segundo o ministro, o modelo também reduz o tempo de uma disputa custosa e com resultado incerto.</p><p>A União não será responsável por obrigações financeiras, patrimoniais ou creditícias do GDF, do BRB ou da nova empresa pública. A execução do acordo depende ainda da adesão dos tribunais que mantêm contratos ou convênios com o banco.</p><p>Os tribunais da Paraíba, do Maranhão e de Alagoas já haviam sinalizado concordância. O da Bahia solicitou prazo adicional, enquanto o TJDFT (Justiça do Distrito Federal e dos Territórios) não se manifestou dentro do período estabelecido por Fux.</p><p>O novo entendimento foi apresentado depois que a primeira tentativa de solução não avançou. Homologada por Fux em maio, a proposta anterior previa um empréstimo de R$ 6,6 bilhões do FGC (Fundo Garantidor de Créditos), com garantias de bancos públicos.</p><p>A proposta estabelece a criação de um Fundo de Reserva Extraordinário na Caixa para garantir o pagamento dos depósitos.</p><p>O fundo receberá os valores líquidos obtidos com a recuperação e a venda dos ativos transferidos pelo BRB, além de pelo menos 25% da remuneração calculada com base na Selic sobre os depósitos abrangidos pelo acordo.</p><p>Outra fonte será a transferência de 70% dos novos depósitos judiciais do TJDFT em processos nos quais o governo distrital seja parte.</p><p>O GDF também deverá aportar recursos próprios. Entre as contribuições estão valores equivalentes ao crescimento nominal anual dos repasses do FCDF (Fundo Constitucional do Distrito Federal) e até 50% dos dividendos obrigatórios pagos pelo BRB ao governo, seu acionista controlador.</p><p>Se o patrimônio do fundo não for suficiente para cobrir os saques, o governo distrital terá de contratar um empréstimo com a Caixa.</p><p>A garantia poderá incluir parcelas de livre disponibilidade dos fundos de participação dos Estados e dos Municípios e receitas de outros fundos constitucionais.</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Acordo homologado por Luiz Fux estabelece a transferência de ativos ligados ao Master para estatal do DF"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O ministro do Supremo Tribunal Federal Luiz Fux homologou nesta 6ª feira (18.dez.2026) o acordo firmado entre a União, o governo do Distrito Federal, o Banco de Brasília, a Caixa Econômica Federal e tribunais de Justiça para reorganizar as obrigações do banco. A instituição enfrenta dificuldades depois de operações com o Banco Master."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Pelo acordo, o governo do Distrito Federal criará uma empresa pública não financeira para assumir compromissos do BRB com depósitos judiciais e administrativos, precatórios, requisições de pequeno valor e fianças."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em troca, a estatal receberá os ativos do banco relacionados a operações com instituições do conglomerado Master. A transferência será feita pelo valor contábil bruto, sem descontar as provisões constituídas para cobrir possíveis perdas."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Com a operação, o BRB retirará do balanço esses ativos e as obrigações correspondentes aos depósitos judiciais. A nova empresa também assumirá a posição do banco nos processos judiciais e administrativos ligados aos valores transferidos."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/caixa-brb-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "69813444951ed1ab",
+      "titulo": "Bayern de Munique vence o Werder Bremen por 2 a 0",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/esportes/futebol/bayern-de-munique-vence-o-werder-bremen-por-2-a-0-18-12-2026/",
+      "dataFonte": "2026-12-18T21:23:50.000Z",
+      "resumoFonte": "Nesta sexta-feira (18), no Allianz Arena, em Munique, o Bayern de Munique fez 2 a 0 no Werder Bremen, pela 14ª rodada da Bundesliga.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bayern-de-munique-x-werder-bremen-1575257.png?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
+      "reportagem": {
+        "titulo": "Bayern de Munique vence o Werder Bremen por 2 a 0",
+        "slug": "bayern-de-munique-vence-o-werder-bremen-por-2-a-0",
+        "categoria": "Esporte",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/bayern-de-munique-vence-o-werder-bremen-por-2-a-0.jpg",
+        "resumo": "Nesta sexta-feira (18), no Allianz Arena, em Munique, o Bayern de Munique fez 2 a 0 no Werder Bremen, pela 14ª rodada da Bundesliga.",
+        "conteudo": "<p>Nesta sexta-feira (18), no Allianz Arena, em Munique, o Bayern de Munique fez 2 a 0 no Werder Bremen, pela 14ª rodada da Bundesliga.</p><h2>As informações principais do assunto</h2><p>A vitória leva o Bayern de Munique a 29 pontos. O Werder Bremen permanece com 19 pontos. São três derrotas seguidas do Werder Bremen.</p><p>O placar foi aberto aos 13 minutos do primeiro tempo: Luis Díaz marcou para o Bayern de Munique, após assistência de Alphonso Davies.</p><p>Aos 21 minutos do segundo tempo saiu o segundo do Bayern de Munique, com Dayot Upamecano, após assistência de Tom Bischof.</p><h2>Contexto e informações complementares</h2><p>O Bayern de Munique finalizou 19 vezes, e o Werder Bremen, 7. No alvo, foram 9 do Bayern de Munique e 4 do Werder Bremen. A posse de bola foi do Bayern de Munique, com 64%.</p><p>Não perca nenhum jogo: agenda, classificação e notícias estão na página de futebol da Jovem Pan .</p><p>Matéria produzida automaticamente com dados da partida.</p><p>PSG vence o Mamelodi Sundowns e é campeão da Copa Intercontinental</p><p>Bayern de Munique x Werder Bremen hoje: onde assistir ao vivo e escalações</p><p>Está chegando a hora de Bayern de Munique x Werder Bremen: o jogo é às 16h30 (de Brasília) nesta sexta-feira (18), no Allianz Arena, em Munique, pela 14ª rodada do Campeonato Alemão 2026/27.</p><p>Nurnberg evita derrota para o Osnabruck nos minutos finais</p><p>Nurnberg x Osnabruck hoje: onde assistir ao vivo e escalações</p><p>Energie Cottbus x Holstein Kiel hoje: onde assistir ao vivo e escalações</p><p>Justiça libera provisoriamente posse de Janikian no Corinthians em 4 de janeiro</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/esportes/futebol/bayern-de-munique-vence-o-werder-bremen-por-2-a-0-18-12-2026/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Nesta sexta-feira (18), no Allianz Arena, em Munique, o Bayern de Munique fez 2 a 0 no Werder Bremen, pela 14ª rodada da Bundesliga."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A vitória leva o Bayern de Munique a 29 pontos. O Werder Bremen permanece com 19 pontos. São três derrotas seguidas do Werder Bremen."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O placar foi aberto aos 13 minutos do primeiro tempo: Luis Díaz marcou para o Bayern de Munique, após assistência de Alphonso Davies."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Aos 21 minutos do segundo tempo saiu o segundo do Bayern de Munique, com Dayot Upamecano, após assistência de Tom Bischof."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O Bayern de Munique finalizou 19 vezes, e o Werder Bremen, 7. No alvo, foram 9 do Bayern de Munique e 4 do Werder Bremen. A posse de bola foi do Bayern de Munique, com 64%."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/bayern-de-munique-x-werder-bremen-1575257.png?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/bayern-de-munique-vence-o-werder-bremen-por-2-a-0.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5c6ad3271591862a",
+      "titulo": "Governo defende criação de 561 cargos comissionados no MPES em ação no STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "A Gazeta - Política",
+      "urlFonte": "https://www.agazeta.com.br/es/politica/governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf-1226",
+      "dataFonte": "2026-12-18T22:11:53.000Z",
+      "resumoFonte": "Em manifestação assinada pelo governador Ricardo Ferraço, Estado sustenta que a medida é constitucional",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669552373_midias_jpg_2016_03_18_mpes_4265326.jpg",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
+      "reportagem": {
+        "titulo": "Governo defende criação de 561 cargos comissionados no MPES em ação no STF",
+        "slug": "governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf",
+        "categoria": "Justiça",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf.jpg",
+        "resumo": "Em manifestação assinada pelo governador Ricardo Ferraço, Estado sustenta que a medida é constitucional",
+        "conteudo": "<p>Em manifestação encaminhada ao Supremo Tribunal Federal (STF) na tarde desta sexta-feira (18), o governo do Espírito do Santo se posicionou pela constitucionalidade da lei que cria 561 cargos comissionados na estrutura do Ministério Público do Espírito Santo (MPES) .</p><h2>O contexto da decisão judicial</h2><p>O posicionamento do Executivo estadual é parte dos desdobramentos de Ações Diretas de Inconstitucionalidade (ADIs) movidas pelo Partido Novo contra a iniciativa do órgão ministerial.</p><p>O documento de 37 páginas, ao qual a reportagem de A Gazeta teve acesso, foi elaborado pela Procuradoria-Geral do Estado (PGE) e assinado pelo governador Ricardo Ferraço (MDB).</p><p>Nele, o Executivo argumenta que a criação dos cargos respeita a autonomia administrativa do Ministério Público, atende ao aumento das demandas da instituição e observa as exigências legais de responsabilidade fiscal.</p><h2>Detalhes e consequências do caso</h2><p>Com a aprovação da lei pela Assembleia Legislativa , em novembro, o número de cargos comissionados no MPES passou de 519 para 1.080, enquanto o de efetivos passou de 1.295 para 1.300.</p><p>A medida foi contestada no STF sob a alegação de desproporcionalidade entre os dois tipos de cargos.</p><p>Ainda na resposta à Corte Suprema, o governo ressalta que, mesmo com a ampliação dos cargos comissionados, as funções de provimento efetivo continuam sendo numericamente superiores no quadro do MPES.</p><p>Atualmente, o quadro prevê 1.300 cargos efetivos (54,62%) e 1.080 cargos em comissão (45,38%) , mantendo uma vantagem de 220 posições para os efetivos.</p><p>Em outro trecho do documento, o Executivo estadual aponta que 63% dos novos cargos comissionados criados destinam-se ao assessoramento direto aos Promotores de Justiça, com o objetivo de reforçar a capacidade operacional da instituição sem necessidade de criar novos cargos de membros do MP.</p><p>Por fim, o governo frisa que foram elaboradas estimativas do impacto financeiro e que a criação legal dos cargos não implica preenchimento automático das vagas.</p><p>A previsão, ainda de acordo com o Executivo estadual, é que a ocupação dos cargos ocorra de forma gradual, conforme a necessidade do serviço e a disponibilidade orçamentária do MPES.</p><p>Além do governo do Estado, o próprio MPES e a Assembleia Legislativa do Espírito Santo (Ales), responsável por aprovar a criação dos cargos, foram intimados a se manifestarem na ação movida pelo Novo.</p><p>Até o início da noite desta sexta-feira, somente o Executivo estadual havia encaminhado resposta ao STF.</p><p>Segundo a ADI que trata da criação de cargos comissionados, o MPES mais que dobrou o número deles em sua estrutura, saltando de 519 para 1.080. Em contrapartida, os cargos efetivos, considerando cinco novos criados pela mesma lei, somam 1.300.</p><p>Para o autor da ADI, o grande número de comissionados demonstra uma prática do MPES de “tentar burlar o entendimento do Supremo Tribunal Federal de proporcionalidade entre cargos em comissão e cargos efetivos na composição da força de trabalho da entidade da Administração Pública”.</p><p>Além disso, é pontuado que o MPES não considerou os custos financeiro-orçamentários da medida, visto que o valor de R$ 9,8 milhões informado pelo órgão diz respeito apenas a gastos extras relativos à “alteração de código de cargo”, ao reajuste e ao acréscimo decorrente de promoção de servidores em final de carreira.</p><p>No início do mês, o procurador-geral de Justiça, Francisco Berdeal, revelou o impacto financeiro total em caso de provimento de todos os cargos criados pelo pacote de reestruturação do MPES (sendo 561 comissionados, cinco efetivos, novas funções gratificadas e nove vagas de procuradores de Justiça): R$ 124,1 milhões por ano.</p><p>“É importante a gente assentar que o valor de todo mundo somado, tudo somado, todos os assessores contratados, todos os procuradores providos, tudo isso é um valor que não é para agora e não é para depois de amanhã, ou seja, é um valor em abstrato”, ponderou Berdeal, na ocasião.</p><p>O governo pediu ao ministro Dias Toffoli, relator da ação, que seja negado o pedido de suspensão da lei e que, no julgamento definitivo, os dispositivos questionados sejam considerados constitucionais.</p><p>Na avaliação do Executivo, a suspensão da medida poderá comprometer o planejamento administrativo do Ministério Público e o reforço das equipes de assessoramento.</p><p>Caso o STF reconheça alguma inconstitucionalidade, o governo solicitou que sejam preservados os trechos da legislação considerados válidos e que seja concedido prazo para a instituição adequar sua estrutura administrativa.</p>",
+        "fonteNome": "A Gazeta - Política",
+        "fonteUrl": "https://www.agazeta.com.br/es/politica/governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Em manifestação encaminhada ao Supremo Tribunal Federal (STF) na tarde desta sexta-feira (18), o governo do Espírito do Santo se posicionou pela constitucionalidade da lei que cria 561 cargos comissionados na estrutura do Ministério Público do Espírito Santo (MPES) ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O documento de 37 páginas, ao qual a reportagem de A Gazeta teve acesso, foi elaborado pela Procuradoria-Geral do Estado (PGE) e assinado pelo governador Ricardo Ferraço (MDB)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Com a aprovação da lei pela Assembleia Legislativa , em novembro, o número de cargos comissionados no MPES passou de 519 para 1.080, enquanto o de efetivos passou de 1.295 para 1.300. A medida foi contestada no STF sob a alegação de desproporcionalidade entre os dois tipos de cargos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Ainda na resposta à Corte Suprema, o governo ressalta que, mesmo com a ampliação dos cargos comissionados, as funções de provimento efetivo continuam sendo numericamente superiores no quadro do MPES. Atualmente, o quadro prevê 1.300 cargos efetivos (54,62%) e 1.080 cargos em comissão (45,38%) , mantendo uma vantagem de 220 posições para os efetivos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Em outro trecho do documento, o Executivo estadual aponta que 63% dos novos cargos comissionados criados destinam-se ao assessoramento direto aos Promotores de Justiça, com o objetivo de reforçar a capacidade operacional da instituição sem necessidade de criar novos cargos de membros do MP."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669552373_midias_jpg_2016_03_18_mpes_4265326.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "bed692f306dfc3e4",
+      "titulo": "Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/politica/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula/",
+      "dataFonte": "2026-12-18T22:05:39.000Z",
+      "resumoFonte": "O presidente do Brasil, Luiz Inácio Lula da Silva, candidato do Partido dos Trabalhadores (PT) à reeleição, faz gestos ao discursar para apoiadores após sua vitória no segundo turno da eleição presidencial, na Avenida Paulista, em São Paulo, Brasil, 26 de outubro de 2026. REUTERS/Amanda Perobelli \"…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-26T054432Z_137283973_RC2RAOAPBZM3_RTRMADP_3_BRAZIL-ELECTION.jpg",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
+      "reportagem": {
+        "titulo": "Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula",
+        "slug": "quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula",
+        "categoria": "Política ES",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula.jpg",
+        "resumo": "No discurso, Lula disse que terá como tarefa neste quarto mandato a geração de mais empregos e prometeu fazer mais investimentos",
+        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que deseja que o quarto mandato seja o “melhor da vida” e que está com muita energia.</p><h2>O contexto do cenário político</h2><p>A declaração foi feita durante uma cerimônia de entrega de residências do Minha Casa, Minha Vida (MCMV) e da Periferia Viva em São Bernardo do Campo (SP).</p><p>“Quero fazer o melhor mandato da minha vida. Estou com 81 anos de idade, tenho saúde de um jovem de 40 e tenho muita energia”, declarou.</p><p>Ele seguiu o costume das agendas após as eleições e agradeceu às mobilizações, que foram essenciais para a virada histórica sobre o senador Flávio Bolsonaro (PL) no segundo turno.</p><h2>Informações e repercussões do episódio</h2><p>Deputada federal se filiou ao Partido dos Trabalhadores nesta sexta-feira, após sair do PSOL</p><p>No discurso, Lula disse que terá como tarefa neste quarto mandato a geração de mais empregos e prometeu fazer mais investimentos, sobretudo na educação. O presidente declarou ainda que pretende fazer uma revolução digital no País.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p><p>Sobre o Minha Casa, Minha Vida, Lula declarou que o governo não poderá parar com a construção de casas e que isso não vai ocorrer devido à derrota do bolsonarismo nas urnas.</p><p>Lula disse ainda que planejou, neste terceiro mandato, construir dois milhões de unidades habitacionais, mas as contratações superam três milhões.</p><p>O nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias</p><p>Lula também criticou o ex-presidente Jair Bolsonaro (PL) na condução das ações habitacionais do governo federal. Segundo o presidente, ele deixou 87 mil casas inacabadas, sendo que um número não foi possível haver recuperação.</p><p>“O Minha Casa, Minha Vida é o mais importante programa habitacional construído na história desse País. Nunca teve um programa da qualidade e quantidade do Minha Casa, Minha Vida”, afirmou.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/politica/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula/",
+        "fontesAdicionais": [
+          {
+            "nome": "Assembleia Legislativa do ES",
+            "url": "https://www.al.es.gov.br/"
+          },
+          {
+            "nome": "Governo do Estado do ES",
+            "url": "https://www.es.gov.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que deseja que o quarto mandato seja o “melhor da vida” e que está com muita energia. A declaração foi feita durante uma cerimônia de entrega de residências do Minha Casa, Minha Vida (MCMV) e da Periferia Viva em São Bernardo do Campo (SP)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“Quero fazer o melhor mandato da minha vida. Estou com 81 anos de idade, tenho saúde de um jovem de 40 e tenho muita energia”, declarou. Ele seguiu o costume das agendas após as eleições e agradeceu às mobilizações, que foram essenciais para a virada histórica sobre o senador Flávio Bolsonaro (PL) no segundo turno."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Deputada federal se filiou ao Partido dos Trabalhadores nesta sexta-feira, após sair do PSOL"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "No discurso, Lula disse que terá como tarefa neste quarto mandato a geração de mais empregos e prometeu fazer mais investimentos, sobretudo na educação. O presidente declarou ainda que pretende fazer uma revolução digital no País."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney"
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-26T054432Z_137283973_RC2RAOAPBZM3_RTRMADP_3_BRAZIL-ELECTION.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7182a576a6d81ac5",
+      "titulo": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca/",
+      "dataFonte": "2026-12-18T21:56:00.000Z",
+      "resumoFonte": "Notas de dólar e iene 23/09/2022. REUTERS/Florence Lo/File Photo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/04/Captura-de-tela-2024-04-29-084645.png?fit=1083%2C717&quality=70&strip=all\" />Mesmo o iene não conseguiu sustentar alta após a decisão de política monetária do Banco do Japão (BoJ) The post Moedas Globais: dólar…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/04/Captura-de-tela-2024-04-29-084645.png",
+      "descobertaEm": "2026-12-18T22:18:48.003Z",
+      "reportagem": {
+        "titulo": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força",
+        "slug": "moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca",
+        "categoria": "Economia",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca.jpg",
+        "resumo": "Mesmo o iene não conseguiu sustentar alta após a decisão de política monetária do Banco do Japão (BoJ)",
+        "conteudo": "<p>O dólar operou em alta ante moedas fortes nesta sexta-feira, 18, avaliando expectativas de alta dos juros dos Estados Unidos em 2027. Enquanto isso, mesmo o iene não conseguiu sustentar alta após a decisão de política monetária do Banco do Japão (BoJ).</p><h2>Dados e contexto do setor</h2><p>Por volta das 17h50 (de Brasília), o dólar subia a 161,78 ienes, enquanto o euro recuava a US$ 1,0678 e a libra cedia a US$ 1,2779.</p><p>Já o índice DXY, que mede o desempenho do dólar frente a uma cesta de seis moedas fortes, subiu em 0,23%, a 106,292 pontos. Na semana, avançou 0,74%.</p><p>A moeda americana retomou alta durante a manhã após as perdas da véspera. Para o ING, o dólar ainda pode apresentar novas correções até o fim do ano, impulsionado por fluxos sazonais, mas não há indícios de mudanças mais expressivas na tendência altista.</p><h2>Impactos e informações adicionais</h2><p>“Para que isso ocorra, seriam necessárias evidências de que as pressões sobre os preços estão diminuindo, ou, talvez, a sinalização de que o Fed não vê necessidade de um novo aumento de juros em sua reunião de 27 de janeiro”.</p><p>Mais cedo, o presidente do Federal Reserve de Nova York, John Williams, defendeu uma postura mais restritiva na política monetária em meio às pressões inflacionárias dos investimentos em inteligência artificial.</p><p>Na agenda de indicadores, o índice de sentimento do consumidor nos EUA avançou acima do esperado, enquanto as expectativas de inflação para os próximos 12 meses e cinco anos recuaram.</p><p>Investidores avaliaram a aprovação das propostas da Lei de Diretrizes Orçamentárias e do Orçamento para o ano que vem, realizada na noite de quinta-feira</p><p>No Japão, o iene reduziu os ganhos contra o dólar logo após a alta a 1,50% ao ano da taxa de juros do país pelo BoJ, e passou a cair contra a rival americana tempo depois.</p><p>O JP Morgan Asset Management explica que o aperto monetário e a retórica mais hawkish já eram precificados pelos mercados, o que pode explicar a reação do mercado de câmbio.</p><p>O banco prevê uma outra alta nas taxas por volta de março de 2027.</p><p>Dentre as emergentes, o peso colombiano subiu ante o dólar após o Banco da República da Colômbia subir a taxa de juros.</p><p>O rublo recuou frente ao dólar após o Banco Central da Rússia manter a taxa básica de juros em meio à intensificação das pressões inflacionárias e à persistência de expectativas elevadas para os preços.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O dólar operou em alta ante moedas fortes nesta sexta-feira, 18, avaliando expectativas de alta dos juros dos Estados Unidos em 2027. Enquanto isso, mesmo o iene não conseguiu sustentar alta após a decisão de política monetária do Banco do Japão (BoJ)."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Por volta das 17h50 (de Brasília), o dólar subia a 161,78 ienes, enquanto o euro recuava a US$ 1,0678 e a libra cedia a US$ 1,2779. Já o índice DXY, que mede o desempenho do dólar frente a uma cesta de seis moedas fortes, subiu em 0,23%, a 106,292 pontos. Na semana, avançou 0,74%."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A moeda americana retomou alta durante a manhã após as perdas da véspera. Para o ING, o dólar ainda pode apresentar novas correções até o fim do ano, impulsionado por fluxos sazonais, mas não há indícios de mudanças mais expressivas na tendência altista."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Mais cedo, o presidente do Federal Reserve de Nova York, John Williams, defendeu uma postura mais restritiva na política monetária em meio às pressões inflacionárias dos investimentos em inteligência artificial."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Investidores avaliaram a aprovação das propostas da Lei de Diretrizes Orçamentárias e do Orçamento para o ano que vem, realizada na noite de quinta-feira"
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2024/04/Captura-de-tela-2024-04-29-084645.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "cf580abf9d3c0c9b",
+      "titulo": "Euro fecha em queda de 0,36% a R$ 6,0552 nesta sexta-feira (18/12)",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/euro-fecha-18-12-2026/",
+      "dataFonte": "2026-12-18T21:32:00.000Z",
+      "resumoFonte": "O euro fechou em queda de 0,36%, cotado a R$ 6,0552.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-auto-euro.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-18T22:18:48.003Z"
+    },
+    {
+      "id": "0a2a5ff6751331df",
+      "titulo": "Ibovespa fecha em alta de 0,02%, aos 165.061 pontos, nesta sexta-feira (18/12)",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/economia/ibovespa-fecha-18-12-2026/",
+      "dataFonte": "2026-12-18T21:32:00.000Z",
+      "resumoFonte": "O Ibovespa fechou em alta de 0,02%, aos 165.061 pontos.",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/ato20250110060.jpg?w=1010&h=600&crop=1",
+      "descobertaEm": "2026-12-18T22:18:48.003Z"
+    },
+    {
+      "id": "2453133ffbc3a29a",
+      "titulo": "Mãe de Deolane chora ao fazer denúncia sobre penitenciária",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/deixa-baixo/mae-de-deolane-chora-ao-fazer-denuncia-sobre-penitenciaria",
+      "dataFonte": "2026-12-18T22:13:57.000Z",
+      "resumoFonte": "Mãe da influenciadora demonstrou preocupação com as condições do presídio e cobrou investigação sobre o incêndio",
+      "imagem": "https://i.metroimg.com/4_MkPTEc88koFA6t0Yk68V9nMxRnPdfc5I2LVl_Ua5I/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/mae-deolane-chora-ao-fazer-denuncia-penitenciaria.jpg",
+      "descobertaEm": "2026-12-18T22:18:48.003Z"
+    },
+    {
+      "id": "0e113bd4581b733b",
+      "titulo": "Petrobras tem decisão favorável em processo sobre perdas por falhas de informação",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mercados/petrobras-tem-decisao-favoravel-em-processo-sobre-perdas-por-falhas-de-informacao/",
+      "dataFonte": "2026-12-18T22:02:14.000Z",
+      "resumoFonte": "(Foto: Pedro Teixeira/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/05/petrobras-agencia-brasil.webp?fit=1024%2C614&quality=70&strip=all\" />A arbitragem é ⁠confidencial, segundo a companhia The post Petrobras tem decisão favorável em processo sobre perdas por falhas de informação appeared first on InfoMoney…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/05/petrobras-agencia-brasil.webp",
+      "descobertaEm": "2026-12-18T22:18:48.003Z"
+    },
+    {
+      "id": "d06a874f7039da23",
+      "titulo": "Nikolas admite concorrer à presidência da Câmara",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/nikolas-admite-concorrer-a-presidencia-da-camara/",
+      "dataFonte": "2026-12-18T20:57:49.000Z",
+      "resumoFonte": "O deputado federal Nikolas Ferreira (PL-MG) colocou seu nome à disposição para disputar a presidência da Câmara dos Deputados em 2027 e negou que esteja brigado com integrantes da família Bolsonaro. O parlamentar defendeu a ideia de que o PL não apoie a reeleição de Hugo Motta (Republicanos-PB) e reafirmou sua intenção de permanecer no partido de…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Jair_Bolsonaro_2022.jpg/800px-Jair_Bolsonaro_2022.jpg",
+      "descobertaEm": "2026-12-18T21:12:49.769Z"
+    },
+    {
+      "id": "46cdc27371a2074f",
+      "titulo": "O cálculo de Derrite sobre as eleições para a presidência do Senado",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado/",
+      "dataFonte": "2026-12-18T20:12:33.000Z",
+      "resumoFonte": "Parlamentar eleito disse que Rogério Marinho está em vantagem em relação a Tereza Cristina, mas vai disputar palmo a palmo os votos com Alcolumbre",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/10/derrite.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2026-12-18T20:18:34.608Z",
+      "reportagem": {
+        "titulo": "O cálculo de Derrite sobre as eleições para a presidência do Senado",
+        "slug": "o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado",
+        "categoria": "Política Nacional",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado.jpg",
+        "resumo": "Parlamentar eleito disse que Rogério Marinho está em vantagem em relação a Tereza Cristina, mas vai disputar palmo a palmo os votos com Alcolumbre",
+        "conteudo": "<p>O senador eleito Guilherme Derrite (PP) disse nesta sexta-feira, 18, que os senadores Rogério Marinho (PL) e Tereza Cristina (PP) não disputarão um contra o outro a presidência do Senado Federal.</p><h2>O contexto do cenário político</h2><p>Segundo o ex-secretário de Segurança Pública de São Paulo, quem tiver menos intenções de votos contabilizados deverá abrir mão em favor do outro, para não dividir os parlamentares do campo da direita.</p><p>Apesar de Derrite e Tereza Cristina serem do mesmo partido, o apoio do senador eleito está com o coordenador da campanha de Flávio Bolsonaro.</p><p>“Posso garantir: Rogério Marinho e Tereza Cristina não disputarão a mesma eleição. Um vai abrir mão para o outro, para que a nossa chance aumente e não haja divisão de votos.</p><h2>Informações e repercussões do episódio</h2><p>Nesse caso, Marinho acaba saindo na frente, porque o PL tem 30 senadores. Eu faço parte do partido da Tereza Cristina, o PP. Eu declarei desde o início meu apoio ao senador Rogério Marinho”, disse Derrite.</p><p>Ele também disse que, na contagem dos bastidores, o coordenador da campanha de Flávio está na frente.</p><p>“Acredito, sim, que ele ( Marinho ) tem mais chance, mas isso não quer dizer que Tereza Cristina não tenha todas as qualidades possíveis &amp;mdash; é uma pessoa fantástica, uma pessoa que eu admiro e respeito muito &amp;mdash; e não possa no futuro, daqui a 2 anos, entrar para a história como a primeira mulher a presidir o Senado”, disse o senador eleito.</p><p>Os parlamentares à direita estão se organizando para viabilizar a candidatura de Rogério Marinho à presidência do Senado no ano que vem.</p><p>A ideia é vencer o candidato à reeleição, Davi Alcolumbre (União Brasil), para pautar temas que são do interesse desse campo político &amp;mdash; o primeiro e mais importante deles é o impeachment de ministros do Supremo Tribunal Federal (STF).</p><p>Questionado sobre o impeachment de ministros do Supremo, Derrite disse que essa é a vontade dos mais de 13 milhões de eleitores que o levaram ao Senado. “Não sou eu que tenho que defender, a população espera isso de nós.</p><p>Foram 13. 273. 880 votos. O senador mais votado da história. Mas, antes desse debate ( sobre o impeachment ), primeiro temos que eleger um novo presidente do Senado Federal”, afirmou.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O senador eleito Guilherme Derrite (PP) disse nesta sexta-feira, 18, que os senadores Rogério Marinho (PL) e Tereza Cristina (PP) não disputarão um contra o outro a presidência do Senado Federal."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“Posso garantir: Rogério Marinho e Tereza Cristina não disputarão a mesma eleição. Um vai abrir mão para o outro, para que a nossa chance aumente e não haja divisão de votos. Nesse caso, Marinho acaba saindo na frente, porque o PL tem 30 senadores. Eu faço parte do partido da Tereza Cristina, o PP."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Ele também disse que, na contagem dos bastidores, o coordenador da campanha de Flávio está na frente."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Os parlamentares à direita estão se organizando para viabilizar a candidatura de Rogério Marinho à presidência do Senado no ano que vem."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Questionado sobre o impeachment de ministros do Supremo, Derrite disse que essa é a vontade dos mais de 13 milhões de eleitores que o levaram ao Senado. “Não sou eu que tenho que defender, a população espera isso de nós. Foram 13. 273. 880 votos. O senador mais votado da história."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/10/derrite.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -401,7 +675,55 @@
       "dataFonte": "2026-12-18T20:36:27.000Z",
       "resumoFonte": "Moeda norte-americana recuou 1,58% na semana; Ibovespa avançava 0,05%, aos 165.110,80 pontos, às 17h06",
       "imagem": "https://static.poder360.com.br/uploads/2026/12/valor-dolar-trajetoria-diaria-18-dez-2026-02-1200x675.png",
-      "descobertaEm": "2026-12-18T21:12:49.769Z"
+      "descobertaEm": "2026-12-18T21:12:49.769Z",
+      "reportagem": {
+        "titulo": "Dólar fecha a R$ 5,659 com queda de 0,32% e Bolsa tem leve alta",
+        "slug": "dolar-fecha-a-r-5-659-com-queda-de-0-32-e-bolsa-tem-leve-alta",
+        "categoria": "Economia",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/dolar-fecha-a-r-5-659-com-queda-de-0-32-e-bolsa-tem-leve-alta.jpg",
+        "resumo": "Moeda norte-americana recuou 1,58% na semana; Ibovespa avançava 0,05%, aos 165.110,80 pontos, às 17h06.",
+        "conteudo": "<p>Moeda norte-americana recuou 1,58% na semana; Ibovespa avançava 0,05%, aos 165.110,80 pontos, às 17h06</p><h2>Dados e contexto do setor</h2><p>O dólar comercial fechou em queda de 0,32%, vendido a R$ 5,659, nesta 6ª feira (18.dez.2026). A moeda norte-americana atingiu a máxima de R$ 5,693 e a mínima de R$ 5,653 durante a sessão.</p><p>O Ibovespa, da B3 (Bolsa de Valores de São Paulo), subia 0,05%, aos 165.110,80 pontos, às 17h06. O índice reverteu as perdas registradas ao longo do dia.</p><p>Na semana, o dólar acumulou desvalorização de 1,58% ante o real. O Ibovespa registrou queda de 0,07% no período.</p><h2>Impactos e informações adicionais</h2><p>Os investidores repercutiram os dados das contas externas brasileiras, a arrecadação federal e as projeções do Tesouro Nacional para o endividamento do governo em 2027.</p><p>O Brasil registrou deficit de US$ 4,375 bilhões nas transações correntes em novembro. Os investimentos diretos no país, porém, somaram US$ 11,27 bilhões, acima das expectativas do mercado.</p><p>Na agenda fiscal, o Tesouro divulgou o PAF (Plano Anual de Financiamento) de 2027. Estima que a dívida pública federal encerrará o próximo ano entre R$ 10,9 trilhões e R$ 11,5 trilhões.</p><p>A Bolsa brasileira oscilou entre perdas e ganhos, com movimentos de realização de lucros depois da valorização de 0,87% na véspera. A queda das ações da Vale pressionou o índice, enquanto a recuperação dos papéis da Petrobras contribuiu para melhorar o desempenho.</p><p>No exterior, o Banco do Japão elevou a taxa básica de juros em 0,25 ponto percentual, para 1,5%, na 3ª alta de 2026. É o maior patamar desde 1995.</p><p>O aperto monetário nas principais economias do mundo aumenta a atratividade dos investimentos em renda fixa no exterior e pode dificultar a redução dos juros no Brasil.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-economia/dolar-fecha-a-r-5659-com-queda-de-032-e-bolsa-tem-leve-alta/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Moeda norte-americana recuou 1,58% na semana; Ibovespa avançava 0,05%, aos 165.110,80 pontos, às 17h06"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O dólar comercial fechou em queda de 0,32%, vendido a R$ 5,659, nesta 6ª feira (18.dez.2026). A moeda norte-americana atingiu a máxima de R$ 5,693 e a mínima de R$ 5,653 durante a sessão."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O Ibovespa, da B3 (Bolsa de Valores de São Paulo), subia 0,05%, aos 165.110,80 pontos, às 17h06. O índice reverteu as perdas registradas ao longo do dia."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na semana, o dólar acumulou desvalorização de 1,58% ante o real. O Ibovespa registrou queda de 0,07% no período."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Os investidores repercutiram os dados das contas externas brasileiras, a arrecadação federal e as projeções do Tesouro Nacional para o endividamento do governo em 2027."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/valor-dolar-trajetoria-diaria-18-dez-2026-02-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/dolar-fecha-a-r-5-659-com-queda-de-0-32-e-bolsa-tem-leve-alta.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "5056471786f221e1",
@@ -413,6 +735,30 @@
       "dataFonte": "2026-12-18T20:17:43.588Z",
       "resumoFonte": "Acordo também prevê empréstimo de R$ 3 bilhões da Caixa",
       "imagem": "https://s2-cbn.glbimg.com/j3_TGev2Z6zZ2r6scyeMIItO3Mk=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/l/v/oklxZ8QZaIAvcJ3g3TwA/0d4a9209.jpg",
+      "descobertaEm": "2026-12-18T21:12:49.769Z"
+    },
+    {
+      "id": "08425c1e5d933451",
+      "titulo": "GDF terá de criar estatal para assumir ativos do Master e dívidas do BRB",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/colunas/dinheiro-e-negocios/gdf-tera-de-criar-estatal-para-assumir-ativos-do-master-e-dividas-do-brb",
+      "dataFonte": "2026-12-18T20:12:08.000Z",
+      "resumoFonte": "Nova empresa receberá bens públicos e até metade dos dividendos obrigatórios pagos pelo Banco de Brasília ao governo distrital",
+      "imagem": "https://i.metroimg.com/1GQ-YPt3iN3BI_KpXn8Uywwk81qy-U2Tnbw7E8ErV1g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/02/fachada-do-banco-de-brasilia-brb-no-centro-empresarial-cnc-regiao-central-de-brasilia-metropoles-6-scaled.jpeg",
+      "descobertaEm": "2026-12-18T20:18:34.608Z"
+    },
+    {
+      "id": "e5553b60c7bf50ee",
+      "titulo": "Acordo com a Fifa leva Vitru Educação à Copa do Mundo Feminina de 2027 no Brasil",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/esporte/acordo-com-a-fifa-leva-vitru-educacao-a-copa-do-mundo-feminina-de-2027-no-brasil/",
+      "dataFonte": "2026-12-18T20:30:35.000Z",
+      "resumoFonte": "Investimento de 2 milhões de dólares em bolsas e programa de 100 voluntários integram o acerto com a entidade máxima do futebol",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-17.53.58-1.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
       "descobertaEm": "2026-12-18T21:12:49.769Z"
     },
     {
@@ -476,6 +822,126 @@
       }
     },
     {
+      "id": "52413e1ef5199512",
+      "titulo": "Olympique de Marselha é punido pela Uefa após confusão na Liga Europa",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
+      "dataFonte": "2026-12-18T20:14:16.000Z",
+      "resumoFonte": "O clube francês foi punido após uma grande confusão no Estádio Velodrome na quinta rodada da Liga Europa",
+      "imagem": "https://i.metroimg.com/AkvI8ZcClGlhRxioAgt-l5dpZw2Qkl8GNJPNMlz-TBA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-25.jpg",
+      "descobertaEm": "2026-12-18T20:18:34.608Z",
+      "reportagem": {
+        "titulo": "Olympique de Marselha é punido pela Uefa após confusão na Liga Europa",
+        "slug": "olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
+        "categoria": "Esporte",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa.jpg",
+        "resumo": "O clube francês foi punido após uma grande confusão no Estádio Velodrome na quinta rodada da Liga Europa",
+        "conteudo": "<p>O Olympique de Marselha não contará com seus torcedores no decorrer da Liga Europa 2026/27 . O clube francês foi punido pela Uefa após os adeptos do clube entrarem em confronto com rivais do Levski Sofia dentro do Estádio Velodrome , casa do Marselha.</p><h2>As informações principais do assunto</h2><p>A equipe francesa jogará com os portões fechados os dois últimos compromissos pela primeira fase da competição europeia. Caso se classifique e continue na briga pelo troféu do torneio, o Olympique de Marselha seguirá sem torcedores até o encerramento da Liga Europa.</p><p>A punição também serve para os torcedores como visitantes, que não poderão viajar para acompanhar a equipe. Além da sanção com o impedimento de torcedores durante a Liga Europa, o clube foi punido com 200 mil euros, pouco mais de R$ 1,2 milhão na cotação atual.</p><p>De acordo com L’Équipe, jornal da França, o Olympique de Marselha também recebeu uma proibição cautelar.</p><h2>Contexto e informações complementares</h2><p>Caso se classifique para um torneio à nível europeu para a temporada 2027/28 e haja novamente alguma confusão na temporada 2026/27, a equipe estará proibido de jogar a competição.</p><p>Ainda segundo o jornal, o presidente do Olympique de Marselha recorrerá da decisão da Uefa.</p><p>Olympique #Marseille fans stormed the #Levski Sofia stands and brutally beat the away team’s supporters.</p><p>— World_Breaking_News03 (@Breaking2003) November 27, 2026</p><p>Punição da Uefa: o Olympique de Marselha jogará sem torcedores, em casa e fora, na Liga Europa 2026/27; Multa aplicada: o clube francês foi multado em € 200 mil devido a confrontos ocorridos no dia 26 de novembro; Feridos no confronto: a briga entre torcedores do Olympique e do Levski Sofia deixou 11 pessoas feridas, sendo três com gravidade; Recurso da decisão: o presidente do clube declarou que recorrerá da sanção imposta pela entidade.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/esportes/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Olympique de Marselha não contará com seus torcedores no decorrer da Liga Europa 2026/27 . O clube francês foi punido pela Uefa após os adeptos do clube entrarem em confronto com rivais do Levski Sofia dentro do Estádio Velodrome , casa do Marselha."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A equipe francesa jogará com os portões fechados os dois últimos compromissos pela primeira fase da competição europeia. Caso se classifique e continue na briga pelo troféu do torneio, o Olympique de Marselha seguirá sem torcedores até o encerramento da Liga Europa."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A punição também serve para os torcedores como visitantes, que não poderão viajar para acompanhar a equipe. Além da sanção com o impedimento de torcedores durante a Liga Europa, o clube foi punido com 200 mil euros, pouco mais de R$ 1,2 milhão na cotação atual."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "De acordo com L’Équipe, jornal da França, o Olympique de Marselha também recebeu uma proibição cautelar. Caso se classifique para um torneio à nível europeu para a temporada 2027/28 e haja novamente alguma confusão na temporada 2026/27, a equipe estará proibido de jogar a competição."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Ainda segundo o jornal, o presidente do Olympique de Marselha recorrerá da decisão da Uefa."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/AkvI8ZcClGlhRxioAgt-l5dpZw2Qkl8GNJPNMlz-TBA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-25.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "51748957d5eeee71",
+      "titulo": "MPES denuncia motoristas em caso de racha e morte de universitária no ES",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/policia/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es-1226",
+      "dataFonte": "2026-12-18T20:59:14.000Z",
+      "resumoFonte": "O ex-namorado da universitária responde por homicídio, enquanto os outros dois motoristas são acusados de participação na disputa automobilística; as defesas negam a prática de racha",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1782376187985_copia_de_template_radar_a_gazeta.jpg",
+      "descobertaEm": "2026-12-18T21:12:49.769Z",
+      "reportagem": {
+        "titulo": "MPES denuncia motoristas em caso de racha e morte de universitária no ES",
+        "slug": "mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es",
+        "categoria": "Justiça",
+        "data": "2026-12-18",
+        "imagem": "https://img.noticiaes.com.br/lapis/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es.jpg",
+        "resumo": "O ex-namorado da universitária responde por homicídio, enquanto os outros dois motoristas são acusados de participação na disputa automobilística; as defesas negam a prática de racha",
+        "conteudo": "<p>O Ministério Público do Espírito Santo (MPES) denunciou à Justiça um homem pelo homicídio qualificado de Sara Gimenes Torres, de 22 anos, morta em um acidente de trânsito durante uma suposta disputa de racha na Rodovia Leste-Oeste, em Cariacica .</p><h2>O contexto da decisão judicial</h2><p>A denúncia foi apresentada após a conclusão do inquérito da Polícia Civil, que indiciou três motoristas envolvidos na investigação , conforme havia antecipado a colunista Vilmara Fernandes, de A Gazeta.</p><p>O denunciado é Ramon Mapelli dos Santos, que conduzia o Toyota Etios em que estavam Sara e outra jovem, de 23 anos, que ficou ferida. O acidente aconteceu no dia 21 de abril, na altura do bairro Castelo Branco.</p><p>Segundo a investigação policial, Ramon perdeu o controle do veículo, atingiu um poste e, na sequência, caiu na vala de drenagem que divide as pistas da rodovia.</p><h2>Detalhes e consequências do caso</h2><p>Ramon estava foragido desde o acidente, e teve a prisão preventiva decretada pela Justiça capixaba. Ele foi localizado no dia 6 de dezembro , em Niterói, no Rio de Janeiro, após uma denúncia anônima.</p><p>Durante a abordagem, apresentou uma Carteira Nacional de Habilitação (CNH) falsa, mas foi identificado pelos policiais por meio de verificação biométrica.</p><p>Além do mandado de prisão por homicídio, Ramon passou a responder por falsa identidade e posse de entorpecentes para uso pessoal, após policiais encontrarem drogas no imóvel que ele alugava.</p><p>Além de Ramon, o MPES denunciou André Ramos Bergamini e Rodrigo Maklen da Silva Faria pelo suposto envolvimento na disputa automobilística. Os dois conduziam veículos BMW que, segundo a investigação, trafegavam em alta velocidade pela rodovia.</p><p>Ramon é representado pelos advogados Ricardo Luiz de Oliveira Rocha Filho e Maria Eduarda Tacon.</p><p>À reportagem, a defesa informou que ainda não teve acesso total ao processo, o que inviabiliza a possibilidade de uma manifestação no momento. “Nos comprometemos a falar sobre o caso assim que o quadro mudar.</p><p>Mas podemos adiantar que há documentos no processo não revelados”, informou Ricardo.</p><p>O advogado acrescentou que assumiu a defesa de Ramon e que se preparava para acompanhá-lo em uma apresentação à polícia.</p><p>“Já estávamos até com horário marcado, o que foi inviabilizado quando a polícia obteve um mandado de prisão”, relatou Oliveira. Ramon, no entanto, acabou detido no Rio de Janeiro.</p><p>As defesas de André e Rodrigo negam a participação de seus clientes em um racha e destacam que o Ministério Público não atribuiu a eles responsabilidade pela morte de Sara.</p><p>A advogada Eriane Moreira, que representa André Ramos Bergamini, afirmou que a denúncia do MPES atribui exclusivamente ao condutor do outro veículo a responsabilidade pela morte da universitária.</p><p>Segundo ela, André se apresentou espontaneamente à polícia após reconhecer seu carro nas imagens divulgadas pela imprensa.</p><p>A defesa também nega que ele tenha participado de uma disputa automobilística. &quot;A velocidade, por si só, não caracteriza racha&quot;, argumentou a advogada. Ela afirmou que vai contestar as acusações durante o processo.</p><p>Fabio Marçal, advogado de Rodrigo Maklen, também destacou que seu cliente não foi responsabilizado pelo acidente que provocou a morte de Sara. Segundo ele, a acusação se limita à suposta participação em um racha, o que é negado pela defesa.</p><p>&quot;Não houve disputa ou competição de qualquer tipo. Trafegar em determinada velocidade pode configurar, no máximo, infração de trânsito, mas não crime&quot;, afirmou.</p><p>Ramon é representado pelos advogados Ricardo Luiz de Oliveira Rocha Filho e Maria Eduarda Tacon.</p><p>À reportagem, a defesa informou que ainda não teve acesso total ao processo, o que inviabiliza a possibilidade de uma manifestação no momento. “Nos comprometemos a falar sobre o caso assim que o quadro mudar.</p><p>Mas podemos adiantar que há documentos no processo não revelados”, informou Ricardo. O advogado acrescentou que assumiu a defesa de Ramon e que se preparava para acompanhá-lo em uma apresentação à polícia.</p><p>“Já estávamos até com horário marcado, o que foi inviabilizado quando a polícia obteve um mandado de prisão”, relatou Oliveira. Ramon, no entanto, acabou detido no Rio de Janeiro.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/es/policia/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O Ministério Público do Espírito Santo (MPES) denunciou à Justiça um homem pelo homicídio qualificado de Sara Gimenes Torres, de 22 anos, morta em um acidente de trânsito durante uma suposta disputa de racha na Rodovia Leste-Oeste, em Cariacica ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O denunciado é Ramon Mapelli dos Santos, que conduzia o Toyota Etios em que estavam Sara e outra jovem, de 23 anos, que ficou ferida. O acidente aconteceu no dia 21 de abril, na altura do bairro Castelo Branco."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Ramon estava foragido desde o acidente, e teve a prisão preventiva decretada pela Justiça capixaba. Ele foi localizado no dia 6 de dezembro , em Niterói, no Rio de Janeiro, após uma denúncia anônima. Durante a abordagem, apresentou uma Carteira Nacional de Habilitação (CNH) falsa, mas foi identificado pelos policiais por meio de verificação biométrica."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Além do mandado de prisão por homicídio, Ramon passou a responder por falsa identidade e posse de entorpecentes para uso pessoal, após policiais encontrarem drogas no imóvel que ele alugava."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Além de Ramon, o MPES denunciou André Ramos Bergamini e Rodrigo Maklen da Silva Faria pelo suposto envolvimento na disputa automobilística. Os dois conduziam veículos BMW que, segundo a investigação, trafegavam em alta velocidade pela rodovia."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1782376187985_copia_de_template_radar_a_gazeta.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "0cccd9738773acb7",
       "titulo": "Gilmar critica ‘liminares autofágicas’ no STF",
       "categoria": "Justiça",
@@ -505,7 +971,7 @@
         "data": "2026-12-18",
         "imagem": "https://img.noticiaes.com.br/lapis/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses-de-prisao.jpg",
         "resumo": "Ministro do STF já revisou as penas de 67 condenados pelos atos de 8 de janeiro. Análise do caso de Jair Bolsonaro deve ficar para o final.",
-        "conteudo": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 14 anos para 9 anos e 6 meses de prisão a pena de Débora Rodrigues dos Santos, conhecida como Débora do Batom.</p><h2>O contexto da decisão judicial</h2><p>Ela ficou conhecida por pichar a frase “Perdeu, Mané” na estátua da Justiça, em frente ao STF, durante os atos golpistas de 8 de janeiro de 2023.</p><p>Débora cumpria prisão domiciliar desde março. A revisão da pena ocorreu após a validação da Lei da Dosimetria.</p><p>Moraes entendeu que ela poderia ser beneficiada por duas regras, uma vez que os crimes de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito foram cometidos no mesmo contexto dos atos de 8 de janeiro.</p><h2>Detalhes e consequências do caso</h2><p>Até o momento, Moraes já reduziu as penas de 67 condenados com base na nova legislação. A prioridade tem sido analisar os casos de réus que estão presos e que receberam penas menores.</p><p>Com esse critério, a revisão da condenação do ex-presidente Jair Bolsonaro deve ficar para o final. Bolsonaro foi condenado a 27 anos e 3 meses de prisão.</p><p>‘Antes de saber se Código de Conduta do STF é suficiente, é preciso saber se ele vai adiante’</p><p>Quais os desafios para a aprovação do Código de Conduta para ministros do STF?</p><p>Suspensão da diplomação de Deltan Dallagnol e a escolha de Padilha e Elias Rosa para os ministérios do governo Lula</p><p>Embate no Supremo, os desdobramentos do caso Janones e as disputas políticas na cúpula do G20</p><p>&#39;Convite de Lula a presidente do Republicanos para assumir ministério abriu crise na legenda&#39;</p>",
+        "conteudo": "<p>Moraes reduz pena de Débora do Batom para 9 anos e 6 meses de prisão</p><h2>O contexto da decisão judicial</h2><p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 14 anos para 9 anos e 6 meses de prisão a pena de Débora Rodrigues dos Santos, conhecida como Débora do Batom.</p><p>Ela ficou conhecida por pichar a frase “Perdeu, Mané” na estátua da Justiça, em frente ao STF, durante os atos golpistas de 8 de janeiro de 2023.</p><p>Débora cumpria prisão domiciliar desde março. A revisão da pena ocorreu após a validação da Lei da Dosimetria.</p><h2>Detalhes e consequências do caso</h2><p>Moraes entendeu que ela poderia ser beneficiada por duas regras, uma vez que os crimes de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito foram cometidos no mesmo contexto dos atos de 8 de janeiro.</p><p>Até o momento, Moraes já reduziu as penas de 67 condenados com base na nova legislação. A prioridade tem sido analisar os casos de réus que estão presos e que receberam penas menores.</p><p>Com esse critério, a revisão da condenação do ex-presidente Jair Bolsonaro deve ficar para o final. Bolsonaro foi condenado a 27 anos e 3 meses de prisão.</p><p>‘Antes de saber se Código de Conduta do STF é suficiente, é preciso saber se ele vai adiante’</p><p>Quais os desafios para a aprovação do Código de Conduta para ministros do STF?</p><p>Suspensão da diplomação de Deltan Dallagnol e a escolha de Padilha e Elias Rosa para os ministérios do governo Lula</p><p>Embate no Supremo, os desdobramentos do caso Janones e as disputas políticas na cúpula do G20</p><p>&#39;Convite de Lula a presidente do Republicanos para assumir ministério abriu crise na legenda&#39;</p>",
         "fonteNome": "CBN - Política",
         "fonteUrl": "https://cbn.globo.com/politica/noticia/2026/12/18/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses-de-prisao.ghtml",
         "fontesAdicionais": [
@@ -522,23 +988,23 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 14 anos para 9 anos e 6 meses de prisão a pena de Débora Rodrigues dos Santos, conhecida como Débora do Batom. Ela ficou conhecida por pichar a frase “Perdeu, Mané” na estátua da Justiça, em frente ao STF, durante os atos golpistas de 8 de janeiro de 2023."
+            "resposta": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses de prisão"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Débora cumpria prisão domiciliar desde março. A revisão da pena ocorreu após a validação da Lei da Dosimetria. Moraes entendeu que ela poderia ser beneficiada por duas regras, uma vez que os crimes de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito foram cometidos no mesmo contexto dos atos de 8 de janeiro."
+            "resposta": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 14 anos para 9 anos e 6 meses de prisão a pena de Débora Rodrigues dos Santos, conhecida como Débora do Batom. Ela ficou conhecida por pichar a frase “Perdeu, Mané” na estátua da Justiça, em frente ao STF, durante os atos golpistas de 8 de janeiro de 2023."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Até o momento, Moraes já reduziu as penas de 67 condenados com base na nova legislação. A prioridade tem sido analisar os casos de réus que estão presos e que receberam penas menores."
+            "resposta": "Débora cumpria prisão domiciliar desde março. A revisão da pena ocorreu após a validação da Lei da Dosimetria. Moraes entendeu que ela poderia ser beneficiada por duas regras, uma vez que os crimes de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito foram cometidos no mesmo contexto dos atos de 8 de janeiro."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Com esse critério, a revisão da condenação do ex-presidente Jair Bolsonaro deve ficar para o final. Bolsonaro foi condenado a 27 anos e 3 meses de prisão."
+            "resposta": "Até o momento, Moraes já reduziu as penas de 67 condenados com base na nova legislação. A prioridade tem sido analisar os casos de réus que estão presos e que receberam penas menores."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "‘Antes de saber se Código de Conduta do STF é suficiente, é preciso saber se ele vai adiante’"
+            "resposta": "Com esse critério, a revisão da condenação do ex-presidente Jair Bolsonaro deve ficar para o final. Bolsonaro foi condenado a 27 anos e 3 meses de prisão."
           }
         ],
         "imagemOriginal": "https://s2-cbn.glbimg.com/EwK_CbB7NUU7S2K0MbCFIeIXp-A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2025/v/r/ypcNnYT7q359V16uomDw/site-template-grade-de-fotos-2025-01-07t160639.493.png",
@@ -608,510 +1074,6 @@
       }
     },
     {
-      "id": "b8c318627e8264c0",
-      "titulo": "Caixa emprestará R$ 3 bilhões para socorrer BRB, e STF homologa acordo",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo/",
-      "dataFonte": "2026-12-18T20:29:04.000Z",
-      "resumoFonte": "Plano negociado prevê transferir ativos problemáticos do Banco Master para uma nova empresa pública",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/055_AGIF282284.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T21:12:49.769Z",
-      "reportagem": {
-        "titulo": "Caixa emprestará R$ 3 bilhões para socorrer BRB, e STF homologa acordo",
-        "slug": "caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo",
-        "categoria": "Justiça",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo.jpg",
-        "resumo": "Plano negociado prevê transferir ativos problemáticos do Banco Master para uma nova empresa pública",
-        "conteudo": "<p>O governo federal e o Distrito Federal chegaram a um acordo para tentar evitar o colapso financeiro do Banco de Brasília (BRB), instituição atingida pela crise do Banco Master.</p><h2>O contexto da decisão judicial</h2><p>O plano, homologado nesta sexta-feira (18) pelo ministro Luiz Fux, do Supremo Tribunal Federal (STF), prevê um empréstimo de 3 bilhões de reais da Caixa Econômica Federal e uma ampla reorganização patrimonial do banco brasiliense.</p><p>A solução negociada pelas duas esferas de governo envolve a criação de uma empresa pública pelo Distrito Federal, para a qual serão transferidas as carteiras de crédito problemáticas adquiridas do Master e os depósitos judiciais atualmente mantidos no BRB.</p><p>A implementação do acordo, entretanto, ainda depende da adesão dos cinco tribunais de Justiça que mantêm recursos depositados na instituição financeira.</p><h2>Detalhes e consequências do caso</h2><p>O novo arranjo afasta, por ora, a possibilidade de federalização ou privatização do BRB, alternativas discutidas nas últimas semanas diante da deterioração das contas da instituição.</p><p>O banco permanecerá sob controle do governo distrital, que assumirá a responsabilidade pela administração das obrigações financeiras transferidas.</p><p>Um dos pontos centrais do acordo é a retirada de aproximadamente 24 bilhões de reais em depósitos judiciais do balanço do BRB, segundo o ministro da Fazenda, Dario Durigan.</p><p>Esses recursos correspondem a valores depositados por pessoas físicas e empresas no decorrer de processos judiciais. O dinheiro permanece sob custódia da instituição financeira até que a Justiça determine sua destinação.</p><p>O acordo depende da adesão dos tribunais de Justiça do Distrito Federal, de Alagoas, da Bahia, do Maranhão e da Paraíba. A Procuradoria-Geral da República (PGR) informou ao Supremo que não se opõe à proposta.</p><p>Para administrar os compromissos financeiros, o governo distrital deverá recorrer a receitas do Fundo Constitucional do Distrito Federal e dos fundos de Participação dos Estados (FPE) e dos Municípios (FPM).</p><p>Segundo Durigan, a operação não contará com garantias do Tesouro Nacional. A responsabilidade financeira pela solução da crise permanecerá com o Distrito Federal, embora a União participe da estruturação do acordo.</p><p>A linha de crédito de 3 bilhões de reais da Caixa Econômica Federal terá prazo de dez anos para pagamento e remuneração equivalente a, no máximo, 100% do CDI, taxa de referência para operações do mercado financeiro.</p><p>A operação deverá contar com garantias lastreadas em direitos creditórios ou outros ativos financeiros do Distrito Federal, segundo informações publicadas pela Folha de S.Paulo.</p><p>O objetivo imediato é reforçar a liquidez do BRB, ou seja, sua capacidade de dispor de dinheiro para honrar compromissos financeiros e atender às demandas dos clientes.</p><p>Uma tentativa anterior de socorro, homologada pelo STF em maio, previa um empréstimo de até 6,5 bilhões de reais do Fundo Garantidor de Créditos (FGC).</p><p>A operação não avançou diante das dificuldades do banco para apresentar as demonstrações financeiras exigidas.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O governo federal e o Distrito Federal chegaram a um acordo para tentar evitar o colapso financeiro do Banco de Brasília (BRB), instituição atingida pela crise do Banco Master."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O plano, homologado nesta sexta-feira (18) pelo ministro Luiz Fux, do Supremo Tribunal Federal (STF), prevê um empréstimo de 3 bilhões de reais da Caixa Econômica Federal e uma ampla reorganização patrimonial do banco brasiliense."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A solução negociada pelas duas esferas de governo envolve a criação de uma empresa pública pelo Distrito Federal, para a qual serão transferidas as carteiras de crédito problemáticas adquiridas do Master e os depósitos judiciais atualmente mantidos no BRB."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A implementação do acordo, entretanto, ainda depende da adesão dos cinco tribunais de Justiça que mantêm recursos depositados na instituição financeira."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O novo arranjo afasta, por ora, a possibilidade de federalização ou privatização do BRB, alternativas discutidas nas últimas semanas diante da deterioração das contas da instituição."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/11/055_AGIF282284.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "46cdc27371a2074f",
-      "titulo": "O cálculo de Derrite sobre as eleições para a presidência do Senado",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/politica/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado/",
-      "dataFonte": "2026-12-18T20:12:33.000Z",
-      "resumoFonte": "Parlamentar eleito disse que Rogério Marinho está em vantagem em relação a Tereza Cristina, mas vai disputar palmo a palmo os votos com Alcolumbre",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/10/derrite.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "O cálculo de Derrite sobre as eleições para a presidência do Senado",
-        "slug": "o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado",
-        "categoria": "Política Nacional",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado.jpg",
-        "resumo": "Parlamentar eleito disse que Rogério Marinho está em vantagem em relação a Tereza Cristina, mas vai disputar palmo a palmo os votos com Alcolumbre",
-        "conteudo": "<p>O senador eleito Guilherme Derrite (PP) disse nesta sexta-feira, 18, que os senadores Rogério Marinho (PL) e Tereza Cristina (PP) não disputarão um contra o outro a presidência do Senado Federal.</p><h2>O contexto do cenário político</h2><p>Segundo o ex-secretário de Segurança Pública de São Paulo, quem tiver menos intenções de votos contabilizados deverá abrir mão em favor do outro, para não dividir os parlamentares do campo da direita.</p><p>Apesar de Derrite e Tereza Cristina serem do mesmo partido, o apoio do senador eleito está com o coordenador da campanha de Flávio Bolsonaro.</p><p>“Posso garantir: Rogério Marinho e Tereza Cristina não disputarão a mesma eleição. Um vai abrir mão para o outro, para que a nossa chance aumente e não haja divisão de votos.</p><h2>Informações e repercussões do episódio</h2><p>Nesse caso, Marinho acaba saindo na frente, porque o PL tem 30 senadores. Eu faço parte do partido da Tereza Cristina, o PP. Eu declarei desde o início meu apoio ao senador Rogério Marinho”, disse Derrite.</p><p>Ele também disse que, na contagem dos bastidores, o coordenador da campanha de Flávio está na frente.</p><p>“Acredito, sim, que ele ( Marinho ) tem mais chance, mas isso não quer dizer que Tereza Cristina não tenha todas as qualidades possíveis &amp;mdash; é uma pessoa fantástica, uma pessoa que eu admiro e respeito muito &amp;mdash; e não possa no futuro, daqui a 2 anos, entrar para a história como a primeira mulher a presidir o Senado”, disse o senador eleito.</p><p>Os parlamentares à direita estão se organizando para viabilizar a candidatura de Rogério Marinho à presidência do Senado no ano que vem.</p><p>A ideia é vencer o candidato à reeleição, Davi Alcolumbre (União Brasil), para pautar temas que são do interesse desse campo político &amp;mdash; o primeiro e mais importante deles é o impeachment de ministros do Supremo Tribunal Federal (STF).</p><p>Questionado sobre o impeachment de ministros do Supremo, Derrite disse que essa é a vontade dos mais de 13 milhões de eleitores que o levaram ao Senado. “Não sou eu que tenho que defender, a população espera isso de nós.</p><p>Foram 13. 273. 880 votos. O senador mais votado da história. Mas, antes desse debate ( sobre o impeachment ), primeiro temos que eleger um novo presidente do Senado Federal”, afirmou.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/politica/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O senador eleito Guilherme Derrite (PP) disse nesta sexta-feira, 18, que os senadores Rogério Marinho (PL) e Tereza Cristina (PP) não disputarão um contra o outro a presidência do Senado Federal."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Posso garantir: Rogério Marinho e Tereza Cristina não disputarão a mesma eleição. Um vai abrir mão para o outro, para que a nossa chance aumente e não haja divisão de votos. Nesse caso, Marinho acaba saindo na frente, porque o PL tem 30 senadores. Eu faço parte do partido da Tereza Cristina, o PP."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Ele também disse que, na contagem dos bastidores, o coordenador da campanha de Flávio está na frente."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Os parlamentares à direita estão se organizando para viabilizar a candidatura de Rogério Marinho à presidência do Senado no ano que vem."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Questionado sobre o impeachment de ministros do Supremo, Derrite disse que essa é a vontade dos mais de 13 milhões de eleitores que o levaram ao Senado. “Não sou eu que tenho que defender, a população espera isso de nós. Foram 13. 273. 880 votos. O senador mais votado da história."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/10/derrite.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/o-calculo-de-derrite-sobre-as-eleicoes-para-a-presidencia-do-senado.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "2ac5edf3513e7041",
-      "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Agência Brasil - Política",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-      "dataFonte": "2026-12-18T19:45:00.000Z",
-      "resumoFonte": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado, priorizando três frentes: retomada territorial, asfixia financeira e combate aos crimes digitais. “O Estado…",
-      "imagem": "https://imagens.ebc.com.br/0yJ3pyYK8Tp2IrlZXaEs4Kndk8o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/55715586571_6ff0fa0c8a_6k.jpg?itok=fH7s1Tdv",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-        "slug": "futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-        "categoria": "Política Nacional",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime.jpg",
-        "resumo": "Vice-presidente prega retomada de áreas e asfixia financeira de facções. O diretor-geral da PF, Andrei Rodrigues, destacou a autonomia institucional da instituição.",
-        "conteudo": "<p>Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado, priorizando três frentes: retomada territorial, asfixia financeira e combate aos crimes digitais.</p><h2>O contexto do cenário político</h2><p>“O Estado brasileiro não deve pedir licença para entrar em nenhum lugar. E não vai pedir.</p><p>Seja no enfrentamento aos ilícitos cibernéticos, na asfixia financeira das organizações criminosas ou na retomada dos territórios ocupados”, declarou Alckmin ao participar, na manhã desta sexta-feira (18), da cerimônia de encerramento do 64º Curso de Formação Profissional de Agente da Polícia Federal.</p><p>A solenidade marca a conclusão da última etapa do concurso público para ingresso no cargo de agente. As nomeações dos 757 formandos - homens e mulheres com idade média de 31 anos – foram publicadas na edição de hoje do Diário Oficial da União.</p><h2>Informações e repercussões do episódio</h2><p>Ao mencionar o rigor do processo de seleção e do curso de formação, Alckmin destacou que os novos formandos estão aptos a atuar em nome do Estado, com “autoridade legítima, preparo técnico, inteligência tática e rigor ético, sem jamais perder o senso de humanidade e justiça”.</p><p>“Vocês assumem esta missão no momento em que a segurança pública está no centro das preocupações do povo brasileiro”, acrescentou Alckmin, observando que, nos últimos tempos, a criminalidade mudou de escala e de método, infiltrando-se na economia formal e nas redes digitais para movimentar fortunas e submeter moradores a suas próprias regras, impostas por meio do medo.</p><p>“Não há cidadania plena onde o cidadão vive sob o medo. E não há soberania onde o crime organizado dita as regras do território ou viola o ambiente digital do país”, ressaltou o vice-presidente.</p><p>Segundo ele, as leis, por si só, não asseguram segurança e justiça para toda a sociedade.</p><p>“O que realmente torna as leis efetivas são os homens e as mulheres que as fazem valer todos os dias.</p><p>O que realmente transforma a lei em segurança e justiça são cidadãos e cidadãs como vocês, que haverão de encarná-la na prática e exercê-la com integridade e excelência”, finalizou o vice-presidente.</p><p>Na mesma cerimônia, o diretor-geral da PF, Andrei Rodrigues, destacou a autonomia institucional da instituição.</p><p>“Tenho total tranquilidade para afirmar que, nesta gestão, trabalhamos com transparência e foco na missão institucional, sem proteger ou perseguir, com atuação técnica e imparcial, vigorosa e intransigente no combate ao crime organizado”, assegurou Rodrigues.</p><p>Na avaliação do diretor-geral da PF, o Brasil vive um “momento singular”, com a promulgação da Emenda Constitucional nº 142 , que repactua as atribuições de cada ente federativo (União, estados e municípios) em relação à segurança pública e determina o endurecimento das penas e do regime prisional para integrantes e líderes de facções criminosas e milícias, e a criação do Ministério da Segurança Pública .</p><p>“Temos a oportunidade sem precedentes de obter avanços concretos na segurança pública do país”, disse Rodrigues ao lembrar que o Ministério da Segurança Pública será responsável por planejar e coordenar nacionalmente as políticas de segurança, promovendo a integração e a cooperação entre União, estados e municípios, entre outras medidas.</p><p>“Cabe a todos nós exercermos nossas funções com firmeza, no interesse da inegociável missão de promover a justiça e assegurar o Estado de Direito”, frisou o diretor-geral.</p><p>“E nunca se esqueçam de que a atuação técnica, imparcial, livre de qualquer viés político, é o que nos permite defender nossa instituição de qualquer ataque, não importa de onde venha.</p><p>Meio Ambiente Novas manchas de óleo devem chegar ao litoral da Paraíba sex, 18/12/2026 - 18:43</p><p>Justiça STF mantém início da reforma tributária em janeiro de 2027 sex, 18/12/2026 - 18:42</p><p>Geral Nova plataforma vai facilitar o reaproveitamento de bens públicos sex, 18/12/2026 - 18:18</p>",
-        "fonteNome": "Agência Brasil - Política",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-        "fontesAdicionais": [
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          },
-          {
-            "nome": "Câmara dos Deputados",
-            "url": "https://www.camara.leg.br/noticias/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado, priorizando três frentes: retomada territorial, asfixia financeira e combate aos crimes digitais."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "“O Estado brasileiro não deve pedir licença para entrar em nenhum lugar. E não vai pedir."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A solenidade marca a conclusão da última etapa do concurso público para ingresso no cargo de agente. As nomeações dos 757 formandos - homens e mulheres com idade média de 31 anos – foram publicadas na edição de hoje do Diário Oficial da União."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Ao mencionar o rigor do processo de seleção e do curso de formação, Alckmin destacou que os novos formandos estão aptos a atuar em nome do Estado, com “autoridade legítima, preparo técnico, inteligência tática e rigor ético, sem jamais perder o senso de humanidade e justiça”."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Vocês assumem esta missão no momento em que a segurança pública está no centro das preocupações do povo brasileiro”, acrescentou Alckmin, observando que, nos últimos tempos, a criminalidade mudou de escala e de método, infiltrando-se na economia formal e nas redes digitais para movimentar fortunas e submeter moradores a suas próprias regras, impostas por meio do medo."
-          }
-        ],
-        "imagemOriginal": "https://imagens.ebc.com.br/0yJ3pyYK8Tp2IrlZXaEs4Kndk8o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/55715586571_6ff0fa0c8a_6k.jpg?itok=fH7s1Tdv",
-        "imagemX": "https://img.noticiaes.com.br/lapis/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "08425c1e5d933451",
-      "titulo": "GDF terá de criar estatal para assumir ativos do Master e dívidas do BRB",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/dinheiro-e-negocios/gdf-tera-de-criar-estatal-para-assumir-ativos-do-master-e-dividas-do-brb",
-      "dataFonte": "2026-12-18T20:12:08.000Z",
-      "resumoFonte": "Nova empresa receberá bens públicos e até metade dos dividendos obrigatórios pagos pelo Banco de Brasília ao governo distrital",
-      "imagem": "https://i.metroimg.com/1GQ-YPt3iN3BI_KpXn8Uywwk81qy-U2Tnbw7E8ErV1g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/02/fachada-do-banco-de-brasilia-brb-no-centro-empresarial-cnc-regiao-central-de-brasilia-metropoles-6-scaled.jpeg",
-      "descobertaEm": "2026-12-18T20:18:34.608Z"
-    },
-    {
-      "id": "7c1bd01eb4294b6a",
-      "titulo": "Fux homologa acordo entre União e GDF para socorrer o BRB",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil - Capa",
-      "urlFonte": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
-      "dataFonte": "2026-12-18T20:08:09.000Z",
-      "resumoFonte": "Medida prevê linha de crédito de R$ 3 bilhões da Caixa e criação de empresa pública; eficácia do acordo depende da adesão dos tribunais envolvidos",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/ministro-luiz-fux-plenario-stf.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-18T20:20:29.426Z",
-      "reportagem": {
-        "titulo": "Fux homologa acordo entre União e GDF para socorrer o BRB",
-        "slug": "fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb",
-        "categoria": "Economia",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb.jpg",
-        "resumo": "Medida prevê linha de crédito de R$ 3 bilhões da Caixa e criação de empresa pública; eficácia do acordo depende da adesão dos tribunais envolvidos",
-        "conteudo": "<p>O ministro Luiz Fux, do STF (Supremo Tribunal Federal), homologou nesta sexta-feira (18) um acordo entre a União e o GDF (Governo do Distrito Federal) para socorrer o BRB (Banco de Brasília) .</p><h2>Dados e contexto do setor</h2><p>Como mostrou a CNN , a Caixa Econômica Federal deve conceder uma linha de liquidez de R$ 3 bilhões ao BRB , como parte do acordo para equacionar as obrigações financeiras da instituição.</p><p>O banco público federal também vai assumir a administração dos novos depósitos judiciais dos tribunais de Justiça abrangidos pelo acordo.</p><p>A CNN teve acesso aos pontos do acordo, que foi homologado pelo ministro do STF (Supremo Tribunal Federal) Luiz Fux, nesta sexta-feita (18).</p><h2>Detalhes e consequências do caso</h2><p>O documento prevê que a linha de liquidez seja concedida na data da homologação do acordo pelo STF (Supremo Tribunal Federal) , no âmbito da ACO (Ação Cível Originária) sobre o tema.</p><p>A operação terá prazo de dez anos para reembolso e remuneração máxima equivalente a 100% da taxa média do CDI (Certificados de Depósito Interbancário).</p><p>O pagamento deverá ser realizado mediante a cessão de direitos creditórios de outros ativos financeiros de titularidade do Distrito Federal, ou de órgãos e entidades de sua administração direta ou indireta.</p><p>Além da linha de liquidez, o acordo prevê a possibilidade de contratação de uma segunda operação de crédito junto à Caixa, desta vez pelo governo distrital .</p><p>Os recursos serão destinados a assegurar o pagamento das obrigações relativas aos depósitos judiciais atualmente mantidos no BRB, caso os mecanismos de financiamento previstos no acordo sejam insuficientes.</p><p>O GDF também deverá criar uma empresa pública para receber os ativos do Banco de Brasília provenientes de operações realizadas com instituições integrantes do conglomerado Banco Master .</p><p>Em contrapartida, a estatal vai assumir obrigações financeiras do banco relacionadas aos depósitos judiciais e demais valores mantidos por tribunais de Justiça.</p><p>O ministro do STF (Supremo Tribunal Federal) Luiz Fux</p>",
-        "fonteNome": "CNN Brasil - Capa",
-        "fonteUrl": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ministro Luiz Fux, do STF (Supremo Tribunal Federal), homologou nesta sexta-feira (18) um acordo entre a União e o GDF (Governo do Distrito Federal) para socorrer o BRB (Banco de Brasília) ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O banco público federal também vai assumir a administração dos novos depósitos judiciais dos tribunais de Justiça abrangidos pelo acordo."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A CNN teve acesso aos pontos do acordo, que foi homologado pelo ministro do STF (Supremo Tribunal Federal) Luiz Fux, nesta sexta-feita (18)."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O documento prevê que a linha de liquidez seja concedida na data da homologação do acordo pelo STF (Supremo Tribunal Federal) , no âmbito da ACO (Ação Cível Originária) sobre o tema. A operação terá prazo de dez anos para reembolso e remuneração máxima equivalente a 100% da taxa média do CDI (Certificados de Depósito Interbancário)."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O pagamento deverá ser realizado mediante a cessão de direitos creditórios de outros ativos financeiros de titularidade do Distrito Federal, ou de órgãos e entidades de sua administração direta ou indireta."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/ministro-luiz-fux-plenario-stf.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "78ed8c29acb4654d",
-      "titulo": "Restaurantes em SP planejam aumentar preços com fim da 6 X 1, diz estudo",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/restaurantes-em-sp-planejam-aumentar-precos-com-fim-da-6-x-1-diz-estudo/",
-      "dataFonte": "2026-12-18T19:46:00.000Z",
-      "resumoFonte": "Abrasel mostra que 25% dos empresários ouvidos pela associação se disseram desanimados e pensam em fechar os seus negócios",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/bares-restaurantes-sao-paulo-26abr2021-1200x675.jpeg",
-      "descobertaEm": "2026-12-18T20:18:34.608Z"
-    },
-    {
-      "id": "035b70ed05fcd922",
-      "titulo": "Lula sanciona lei que reduz tributação sobre a reciclagem e beneficia catadores",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/lula-sanciona-lei-que-reduz-tributacao-sobre-a-reciclagem-e-beneficia-catadores/",
-      "dataFonte": "2026-12-18T19:33:44.000Z",
-      "resumoFonte": "Medida busca estimular o uso de materiais recicláveis pela indústria e ampliar a renda dos trabalhadores do setor",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/08/A63A6929.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Lula sanciona lei que reduz tributação sobre a reciclagem e beneficia catadores",
-        "slug": "lula-sanciona-lei-que-reduz-tributacao-sobre-a-reciclagem-e-beneficia-catadores",
-        "categoria": "Economia",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/lula-sanciona-lei-que-reduz-tributacao-sobre-a-reciclagem-e-beneficia-catadores.jpg",
-        "resumo": "Medida busca estimular o uso de materiais recicláveis pela indústria e ampliar a renda dos trabalhadores do setor",
-        "conteudo": "<p>O presidente Luiz Inácio Lula da Silva sancionou nesta sexta-feira (18) uma lei que amplia os incentivos fiscais à cadeia produtiva da reciclagem no Brasil.</p><h2>Dados e contexto do setor</h2><p>A medida estabelece vantagens tributárias para empresas que adquirem materiais recicláveis e beneficia trabalhadores autônomos que vivem da coleta e da comercialização de resíduos sólidos.</p><p>A iniciativa busca reduzir os custos da utilização de matérias-primas recicladas pela indústria, estimular a formalização da atividade e ampliar as oportunidades de geração de renda para catadores e cooperativas.</p><p>A sanção ocorreu durante o Natal dos Catadores, evento realizado em São Paulo do qual Lula participa desde 2003.</p><h2>Impactos e informações adicionais</h2><p>Na ocasião, o governo federal também anunciou 274 milhões de reais em investimentos e programas destinados ao fortalecimento da cadeia da reciclagem.</p><p>A legislação sancionada teve origem no Projeto de Lei Complementar (PLP) 321/2026, aprovado pelo Senado na quarta-feira (16).</p><p>O texto modifica regras relacionadas à reforma tributária, com efeitos sobre o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS).</p><p>Uma das principais mudanças é a ampliação dos créditos tributários presumidos concedidos às empresas que compram resíduos sólidos de catadores autônomos, associações e cooperativas.</p><p>Na prática, o mecanismo permite que essas companhias abatam parte dos impostos devidos, tornando a aquisição de materiais recicláveis economicamente mais atrativa.</p><p>A legislação também prevê o adiamento do recolhimento de tributos em operações realizadas pelos catadores, incluindo serviços de coleta, triagem, transporte e logística reversa.</p><p>O tratamento tributário diferenciado busca melhorar a competitividade dos materiais reciclados em relação às matérias-primas virgens.</p><p>A expectativa é que a redução dos custos estimule a demanda industrial por papel, plástico, vidro e metais recuperados, com potenciais reflexos sobre a remuneração dos trabalhadores responsáveis pela coleta.</p><p>A expansão dos incentivos ocorre em um mercado ainda marcado pela informalidade e pela precariedade das condições de trabalho.</p><p>Segundo levantamento do Instituto Brasileiro de Geografia e Estatística (IBGE), referente a 2023, catadores informais estavam presentes em 73% dos municípios brasileiros que dispunham de serviços de limpeza urbana e manejo de resíduos sólidos, o equivalente a 4.093 cidades.</p><p>As cooperativas e associações de catadores, por sua vez, atuavam na coleta seletiva de apenas 27% desses municípios.</p><p>A organização dos trabalhadores em cooperativas permite reunir maiores volumes de materiais, negociar diretamente com a indústria e reduzir a dependência de intermediários.</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/lula-sanciona-lei-que-reduz-tributacao-sobre-a-reciclagem-e-beneficia-catadores/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva sancionou nesta sexta-feira (18) uma lei que amplia os incentivos fiscais à cadeia produtiva da reciclagem no Brasil."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A medida estabelece vantagens tributárias para empresas que adquirem materiais recicláveis e beneficia trabalhadores autônomos que vivem da coleta e da comercialização de resíduos sólidos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A iniciativa busca reduzir os custos da utilização de matérias-primas recicladas pela indústria, estimular a formalização da atividade e ampliar as oportunidades de geração de renda para catadores e cooperativas."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A sanção ocorreu durante o Natal dos Catadores, evento realizado em São Paulo do qual Lula participa desde 2003."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Na ocasião, o governo federal também anunciou 274 milhões de reais em investimentos e programas destinados ao fortalecimento da cadeia da reciclagem."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2025/08/A63A6929.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/lula-sanciona-lei-que-reduz-tributacao-sobre-a-reciclagem-e-beneficia-catadores.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "52413e1ef5199512",
-      "titulo": "Olympique de Marselha é punido pela Uefa após confusão na Liga Europa",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
-      "dataFonte": "2026-12-18T20:14:16.000Z",
-      "resumoFonte": "O clube francês foi punido após uma grande confusão no Estádio Velodrome na quinta rodada da Liga Europa",
-      "imagem": "https://i.metroimg.com/AkvI8ZcClGlhRxioAgt-l5dpZw2Qkl8GNJPNMlz-TBA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-25.jpg",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Olympique de Marselha é punido pela Uefa após confusão na Liga Europa",
-        "slug": "olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
-        "categoria": "Esporte",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa.jpg",
-        "resumo": "O clube francês foi punido após uma grande confusão no Estádio Velodrome na quinta rodada da Liga Europa",
-        "conteudo": "<p>O Olympique de Marselha não contará com seus torcedores no decorrer da Liga Europa 2026/27 . O clube francês foi punido pela Uefa após os adeptos do clube entrarem em confronto com rivais do Levski Sofia dentro do Estádio Velodrome , casa do Marselha.</p><h2>As informações principais do assunto</h2><p>A equipe francesa jogará com os portões fechados os dois últimos compromissos pela primeira fase da competição europeia. Caso se classifique e continue na briga pelo troféu do torneio, o Olympique de Marselha seguirá sem torcedores até o encerramento da Liga Europa.</p><p>A punição também serve para os torcedores como visitantes, que não poderão viajar para acompanhar a equipe. Além da sanção com o impedimento de torcedores durante a Liga Europa, o clube foi punido com 200 mil euros, pouco mais de R$ 1,2 milhão na cotação atual.</p><p>De acordo com L’Équipe, jornal da França, o Olympique de Marselha também recebeu uma proibição cautelar.</p><h2>Contexto e informações complementares</h2><p>Caso se classifique para um torneio à nível europeu para a temporada 2027/28 e haja novamente alguma confusão na temporada 2026/27, a equipe estará proibido de jogar a competição.</p><p>Ainda segundo o jornal, o presidente do Olympique de Marselha recorrerá da decisão da Uefa.</p><p>Olympique #Marseille fans stormed the #Levski Sofia stands and brutally beat the away team’s supporters.</p><p>— World_Breaking_News03 (@Breaking2003) November 27, 2026</p><p>Punição da Uefa: o Olympique de Marselha jogará sem torcedores, em casa e fora, na Liga Europa 2026/27; Multa aplicada: o clube francês foi multado em € 200 mil devido a confrontos ocorridos no dia 26 de novembro; Feridos no confronto: a briga entre torcedores do Olympique e do Levski Sofia deixou 11 pessoas feridas, sendo três com gravidade; Recurso da decisão: o presidente do clube declarou que recorrerá da sanção imposta pela entidade.</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/esportes/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Olympique de Marselha não contará com seus torcedores no decorrer da Liga Europa 2026/27 . O clube francês foi punido pela Uefa após os adeptos do clube entrarem em confronto com rivais do Levski Sofia dentro do Estádio Velodrome , casa do Marselha."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A equipe francesa jogará com os portões fechados os dois últimos compromissos pela primeira fase da competição europeia. Caso se classifique e continue na briga pelo troféu do torneio, o Olympique de Marselha seguirá sem torcedores até o encerramento da Liga Europa."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A punição também serve para os torcedores como visitantes, que não poderão viajar para acompanhar a equipe. Além da sanção com o impedimento de torcedores durante a Liga Europa, o clube foi punido com 200 mil euros, pouco mais de R$ 1,2 milhão na cotação atual."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "De acordo com L’Équipe, jornal da França, o Olympique de Marselha também recebeu uma proibição cautelar. Caso se classifique para um torneio à nível europeu para a temporada 2027/28 e haja novamente alguma confusão na temporada 2026/27, a equipe estará proibido de jogar a competição."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ainda segundo o jornal, o presidente do Olympique de Marselha recorrerá da decisão da Uefa."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/AkvI8ZcClGlhRxioAgt-l5dpZw2Qkl8GNJPNMlz-TBA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/design-sem-nome-25.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/olympique-de-marselha-e-punido-pela-uefa-apos-confusao-na-liga-europa.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "f4851761111cae17",
-      "titulo": "Energie Cottbus vence o Holstein Kiel com gol de Justin Butler nos minutos finais",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/energie-cottbus-vence-o-holstein-kiel-com-gol-de-justin-butler-nos-minutos-finais-18-12-2026/",
-      "dataFonte": "2026-12-18T19:27:44.000Z",
-      "resumoFonte": "O jogo caminhava para o empate quando saiu o gol de Justin Butler: o Energie Cottbus venceu o Holstein Kiel por 1 a 0 nesta sexta-feira (18), no Stadion der Freundschaft, em Cottbus, pela 16ª rodada da 2ª divisão alemã.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/energie-cottbus-x-holstein-kiel-1576270.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Energie Cottbus vence o Holstein Kiel com gol de Justin Butler nos minutos finais",
-        "slug": "energie-cottbus-vence-o-holstein-kiel-com-gol-de-justin-butler-nos-minutos-finais",
-        "categoria": "Esporte",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/energie-cottbus-vence-o-holstein-kiel-com-gol-de-justin-butler-nos-minutos-finais.jpg",
-        "resumo": "O jogo caminhava para o empate quando saiu o gol de Justin Butler: o Energie Cottbus venceu o Holstein Kiel por 1 a 0 nesta sexta-feira (18), no Stadion der Freundschaft, em Cottbus, pela 16ª rodada da 2ª divisão alemã.",
-        "conteudo": "<p>O jogo caminhava para o empate quando saiu o gol de Justin Butler: o Energie Cottbus venceu o Holstein Kiel por 1 a 0 nesta sexta-feira (18), no Stadion der Freundschaft, em Cottbus, pela 16ª rodada da 2ª divisão alemã.</p><h2>As informações principais do assunto</h2><p>Aos 41 minutos do segundo tempo, Justin Butler cobrou pênalti e fez 1 a 0 para o Energie Cottbus.</p><p>Foram 10 finalizações do Energie Cottbus, contra 7 do Holstein Kiel. No alvo, foram 2 de cada lado.</p><p>A vitória leva o Energie Cottbus a 17 pontos. O Holstein Kiel permanece com 17 pontos.</p><h2>Contexto e informações complementares</h2><p>Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias.</p><p>Matéria produzida automaticamente com dados da partida.</p><p>PSG vence o Mamelodi Sundowns e é campeão da Copa Intercontinental</p><p>Energie Cottbus x Holstein Kiel hoje: onde assistir ao vivo e escalações</p><p>O Energie Cottbus e o Holstein Kiel se enfrentam às 14h30 (de Brasília) nesta sexta-feira (18), no Stadion der Freundschaft, em Cottbus, pela 16ª rodada da segunda divisão do Campeonato Alemão 2026/27.</p><p>Bayern de Munique x Werder Bremen hoje: onde assistir ao vivo e escalações</p><p>Nurnberg x Osnabruck hoje: onde assistir ao vivo e escalações</p><p>Justiça libera provisoriamente posse de Janikian no Corinthians em 4 de janeiro</p><p>Nurnberg x Osnabruck: onde assistir ao vivo, horário e escalações</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/energie-cottbus-vence-o-holstein-kiel-com-gol-de-justin-butler-nos-minutos-finais-18-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O jogo caminhava para o empate quando saiu o gol de Justin Butler: o Energie Cottbus venceu o Holstein Kiel por 1 a 0 nesta sexta-feira (18), no Stadion der Freundschaft, em Cottbus, pela 16ª rodada da 2ª divisão alemã."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Aos 41 minutos do segundo tempo, Justin Butler cobrou pênalti e fez 1 a 0 para o Energie Cottbus."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Foram 10 finalizações do Energie Cottbus, contra 7 do Holstein Kiel. No alvo, foram 2 de cada lado."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A vitória leva o Energie Cottbus a 17 pontos. O Holstein Kiel permanece com 17 pontos."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/energie-cottbus-x-holstein-kiel-1576270.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/energie-cottbus-vence-o-holstein-kiel-com-gol-de-justin-butler-nos-minutos-finais.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "3c34c16fa0b4a8c1",
-      "titulo": "Nurnberg evita derrota para o Osnabruck nos minutos finais",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/esportes/futebol/nurnberg-evita-derrota-para-o-osnabruck-nos-minutos-finais-18-12-2026/",
-      "dataFonte": "2026-12-18T19:26:43.000Z",
-      "resumoFonte": "O empate do Nurnberg saiu no fim: Javier Fernández marcou e deixou o jogo com o Osnabruck em 2 a 2 nesta sexta-feira (18), no Max-Morlock-Stadion, em Nuremberg, pela 16ª rodada da 2ª divisão alemã.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/nurnberg-x-osnabruck-1576275.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Nurnberg evita derrota para o Osnabruck nos minutos finais",
-        "slug": "nurnberg-evita-derrota-para-o-osnabruck-nos-minutos-finais",
-        "categoria": "Esporte",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/nurnberg-evita-derrota-para-o-osnabruck-nos-minutos-finais.jpg",
-        "resumo": "O empate do Nurnberg saiu no fim: Javier Fernández marcou e deixou o jogo com o Osnabruck em 2 a 2 nesta sexta-feira (18), no Max-Morlock-Stadion, em Nuremberg, pela 16ª rodada da 2ª divisão alemã.",
-        "conteudo": "<p>O empate do Nurnberg saiu no fim: Javier Fernández marcou e deixou o jogo com o Osnabruck em 2 a 2 nesta sexta-feira (18), no Max-Morlock-Stadion, em Nuremberg, pela 16ª rodada da 2ª divisão alemã.</p><h2>As informações principais do assunto</h2><p>O Nurnberg abriu o placar de pênalti, com Adam Markhiev, aos 31 minutos do primeiro tempo.</p><p>O empate do Osnabruck veio aos 17 minutos do segundo tempo, com Leon Opitz. O Nurnberg teve um gol de Sigurd Haugen anulado pelo VAR aos 18.</p><p>Leon Opitz pôs o Osnabruck na frente aos 24, após assistência de Robin Fabinski: 2 a 1. Foi o segundo dele no jogo. Javier Fernández, que tinha entrado 19 minutos antes, empatou aos 41, com assistência de Julian Justvan.</p><h2>Contexto e informações complementares</h2><p>O Nurnberg finalizou 17 vezes, e o Osnabruck, 13. No alvo, foram 7 do Nurnberg e 4 do Osnabruck. A posse de bola foi do Nurnberg, com 68%.</p><p>O Nurnberg chega a 26 pontos. O Osnabruck passa a somar 14 pontos. A sequência sem vitórias do Osnabruck chega a sete jogos.</p><p>Para seguir o seu time de perto, acompanhe a cobertura de futebol da Jovem Pan , com jogos, tabelas e notícias.</p><p>Matéria produzida automaticamente com dados da partida.</p><p>Energie Cottbus x Holstein Kiel: onde assistir ao vivo, horário e escalações</p><p>Nurnberg x Osnabruck: onde assistir ao vivo, horário e escalações</p><p>Saiba onde assistir, horário e local do jogo pela 2ª divisão alemã</p><p>Energie Cottbus vence o Holstein Kiel com gol de Justin Butler nos minutos finais</p><p>Bayern de Munique x Werder Bremen hoje: onde assistir ao vivo e escalações</p><p>Energie Cottbus x Holstein Kiel hoje: onde assistir ao vivo e escalações</p><p>Justiça libera provisoriamente posse de Janikian no Corinthians em 4 de janeiro</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/esportes/futebol/nurnberg-evita-derrota-para-o-osnabruck-nos-minutos-finais-18-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O empate do Nurnberg saiu no fim: Javier Fernández marcou e deixou o jogo com o Osnabruck em 2 a 2 nesta sexta-feira (18), no Max-Morlock-Stadion, em Nuremberg, pela 16ª rodada da 2ª divisão alemã."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O Nurnberg abriu o placar de pênalti, com Adam Markhiev, aos 31 minutos do primeiro tempo."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O empate do Osnabruck veio aos 17 minutos do segundo tempo, com Leon Opitz. O Nurnberg teve um gol de Sigurd Haugen anulado pelo VAR aos 18. Leon Opitz pôs o Osnabruck na frente aos 24, após assistência de Robin Fabinski: 2 a 1. Foi o segundo dele no jogo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O Nurnberg finalizou 17 vezes, e o Osnabruck, 13. No alvo, foram 7 do Nurnberg e 4 do Osnabruck. A posse de bola foi do Nurnberg, com 68%."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O Nurnberg chega a 26 pontos. O Osnabruck passa a somar 14 pontos. A sequência sem vitórias do Osnabruck chega a sete jogos."
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/nurnberg-x-osnabruck-1576275.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/nurnberg-evita-derrota-para-o-osnabruck-nos-minutos-finais.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "c58f0a94e628a069",
       "titulo": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
       "categoria": "Justiça",
@@ -1121,29 +1083,17 @@
       "dataFonte": "2026-12-18T20:13:54.000Z",
       "resumoFonte": "Decisão do ministro do STF valida solução negociada entre o Distrito Federal e a União para reorganizar passivos do banco. Leia no Poder360.",
       "imagem": "https://static.poder360.com.br/uploads/2026/10/Luiz-Fux-1200x675.jpg",
-      "descobertaEm": "2026-12-18T20:18:34.608Z"
-    },
-    {
-      "id": "e07d1e9bd4483014",
-      "titulo": "CFM pede a Alckmin equiparação de bolsa paga aos médicos residentes com a do Mais Médicos",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/cfm-pede-a-alckmin-equiparacao-de-bolsa-paga-aos-medicos-residentes-com-a-do-mais-medicos.shtml",
-      "dataFonte": "2026-12-18T19:46:00.000Z",
-      "resumoFonte": "Em reunião com o vice-presidente da República, Geraldo Alckmin ( PSB ), o presidente do CFM (Conselho Federal de Medicina ), José Hiran Gallo, pediu a equiparação da bolsa paga pelo governo aos médicos residentes com a dos profissionais que atuam no Mais Médicos . Leia mais (12/18/2026 - 16h46)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2025/06/05/1749166040684227d8ed76a_1749166040_3x2_rt.jpg",
       "descobertaEm": "2026-12-18T20:18:34.608Z",
       "reportagem": {
-        "titulo": "Painel: CFM pede a Alckmin equiparação de bolsa paga aos médicos residentes com a do Mais Médicos",
-        "slug": "painel-cfm-pede-a-alckmin-equiparacao-de-bolsa-paga-aos-medicos-residentes-com-a-do-mais-m",
+        "titulo": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
+        "slug": "fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia",
         "categoria": "Justiça",
         "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/painel-cfm-pede-a-alckmin-equiparacao-de-bolsa-paga-aos-medicos-residentes-com-a-do-mais-m.jpg",
-        "resumo": "Médicos do programa recebem mais que o triplo dos profissionais que estão em formação",
-        "conteudo": "<p>Em reunião com o vice-presidente da República, Geraldo Alckmin ( PSB ), o presidente do CFM (Conselho Federal de Medicina ), José Hiran Gallo, pediu a equiparação da bolsa paga pelo governo aos médicos residentes com a dos profissionais que atuam no Mais Médicos .</p><h2>O contexto da decisão judicial</h2><p>Isso porque os médicos que estão em formação recebem cerca de R$ 4 mil, contando com uma ajuda de custo, para uma jornada de 60 horas semanais. Já os que atuam no Mais Médicos recebem mais que o triplo, R$ 14.121,00.</p><p>O argumento usado pelo CFM é que os mais de 58 mil residentes não têm reajuste desde 2022.</p><p>Na avaliação da entidade, a diferença pode inviabilizar a formação de novos especialistas porque os recém formados preferem entrar direto no mercado de trabalho em vez de passar alguns anos em uma especialização com remuneração baixa.</p><h2>Detalhes e consequências do caso</h2><p>A reunião com o vice-presidente ocorreu nesta quarta-feira (16).</p><p>O CFM lembra que são eles que reforçam a linha de frente dos hospitais públicos e universitários, fazendo atendimentos de emergência e consultas. A estimativa é que apenas os residentes realizam entre 40 e 60 milhões de atendimentos por ano no SUS .</p><p>A preocupação já tinha sido apresentada ao presidente Lula , que pediu que o ministro da Saúde , Alexandre Padilha (PT), cuidasse do tema. Agora, a ofensiva foi feita junto ao vice-presidente, que também é médico.</p><p>Alckmin prometeu se empenhar pessoalmente no tema junto ao governo e disse que dará alguns encaminhamentos. Não há promessa nem algo concreto sobre o assunto, no entanto.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cfm-pede-a-alckmin-equiparacao-de-bolsa-paga-aos-medicos-residentes-com-a-do-mais-medicos.shtml",
+        "imagem": "https://img.noticiaes.com.br/lapis/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia.jpg",
+        "resumo": "Decisão do ministro do STF valida acordo entre Distrito Federal e União para reorganizar passivos; solução envolve empréstimo de R$ 3 bi.",
+        "conteudo": "<p>Decisão do ministro do STF valida acordo entre Distrito Federal e União para reorganizar passivos; solução envolve empréstimo de R$ 3 bi</p><h2>O contexto da decisão judicial</h2><p>O ministro Luiz Fux , do Supremo Tribunal Federal, homologou nesta 6ª feira (18.dez.2026) o acordo firmado entre o governo do Distrito Federal e a União para garantir a continuidade das operações do BRB (Banco de Brasília) em um arranjo que envolve um empréstimo de R$ 3 bilhões da Caixa Econômica Federal.</p><p>O financiamento deverá contribuir para a estruturação da solução e para a transferência das obrigações para o novo veículo controlado pelo governo distrital. Eis a íntegra do documento (PDF – 153 kB).</p><p>Com a decisão, o banco permanecerá público e sob controle do GDF (Governo do Distrito Federal), que assumirá a responsabilidade pela administração de parte das obrigações financeiras da instituição.</p><h2>Detalhes e consequências do caso</h2><p>A solução foi construída em negociação entre a governadora do Distrito Federal, Celina Leão (PP), e representantes do governo federal, com participação do Ministério da Fazenda e do Banco Central .</p><p>O entendimento foi encaminhado ao Supremo para homologação depois de uma série de tratativas para evitar uma crise de liquidez e preservar o funcionamento do banco.</p><p>O futuro ministro da pasta, Luiz Carlos Trabuco, também participou das discussões. A proposta foi apresentada a Fux na 5ª feira (17.dez.2026).</p><p>O entendimento foi encaminhado ao Supremo depois de uma série de tratativas para evitar uma crise de liquidez e preservar o funcionamento do banco.</p><p>Para proteger a instituição e garantir a segurança dos depósitos da Justiça, as partes concordaram em separar temporariamente os recursos em uma conta própria.</p><p>O Distrito Federal criará uma empresa pública não financeira encarregada de assumir o estoque de depósitos judiciais e administrativos, precatórios, RPVs (requisições de pequeno valor) e fianças abrangidas pelos contratos mantidos entre o BRB e os tribunais de Justiça.</p><p>A estrutura permitirá reorganizar esses compromissos e reduzir a pressão sobre o balanço do banco.</p><p>Pelo acordo, o Distrito Federal criará uma empresa pública não financeira para assumir obrigações relacionadas a depósitos judiciais e administrativos, precatórios, RPVs (requisições de pequeno valor) e fianças abrangidas pelos contratos mantidos entre o BRB e os tribunais de Justiça.</p><p>A estrutura permitirá reorganizar esses compromissos e reduzir a pressão sobre o balanço da instituição.</p><p>A nova estrutura também receberá as carteiras de crédito adquiridas do Banco Master, que serão retiradas do balanço do BRB junto com os depósitos judiciais.</p><p>A separação dos ativos e passivos busca permitir que o banco reorganize suas contas, volte a divulgar balanços financeiros e retome a captação de recursos no mercado.</p><p>A Caixa Econômica Federal atuará como agente pagador das obrigações. O modelo também determina a criação de um Fundo de Reserva Extraordinário para garantir os recursos necessários aos pagamentos e uma linha de crédito contingente, com desembolsos vinculados às necessidades efetivas.</p><p>O Distrito Federal deverá oferecer garantias e assumir compromissos fiscais e financeiros para viabilizar a operação.</p><p>Fux homologou o acordo depois de parecer favorável da Procuradoria Geral da República.</p><p>A medida depende da adesão formal e expressa dos tribunais de Justiça que mantêm convênios com o BRB –TJ-DFT (Tribunal de Justiça do Distrito Federal e dos Territórios), TJ-AL, TJ-BA, TJ-MA e TJ-PB– e da assinatura de novos contratos diretos com a Caixa.</p><p>Os tribunais de Alagoas, Maranhão e Paraíba já se manifestaram a favor. A transição dos pagamentos e da gestão financeira será realizada à medida que cada Corte formalizar sua concordância.</p><p>A decisão também estabelece a criação de um comitê gestor, com representantes do Conselho Nacional de Justiça, da Caixa e do Executivo distrital, para acompanhar a destinação dos recursos.</p><p>A homologação, no entanto, não significa que o acordo esteja em execução. Fux condicionou a eficácia da solução à adesão integral das cortes que mantêm contratos com o BRB.</p><p>O magistrado considerou que a falta de todas as manifestações não impedia a homologação, mas manteve a exigência para a implementação do regime transitório.</p><p>A situação financeira do BRB se agravou depois da compra de carteiras de crédito do Banco Master . A instituição identificou problemas nas operações e passou a enfrentar a necessidade de provisionar recursos para cobrir possíveis perdas.</p><p>O episódio levou o banco a buscar alternativas para reforçar sua estrutura de capital e preservar sua capacidade de operação.</p><p>O governo distrital também procurou soluções para evitar que os problemas financeiros da instituição comprometessem os serviços prestados a clientes e órgãos públicos.</p><p>Em maio de 2026, Fux já havia homologado um 1º acordo entre União, Distrito Federal, Banco Central e BRB.</p><p>O entendimento autorizou o GDF a contratar uma operação de crédito junto ao FGC (Fundo Garantidor de Créditos), limitada a 16% da Receita Corrente Líquida do Distrito Federal, para capitalizar o banco.</p><p>A nova solução estabelece uma estrutura para reorganizar obrigações financeiras relacionadas aos contratos do BRB com os tribunais, com participação do governo distrital e da Caixa Econômica Federal. A implementação depende da adesão integral dos tribunais envolvidos.</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -1158,167 +1108,47 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Em reunião com o vice-presidente da República, Geraldo Alckmin ( PSB ), o presidente do CFM (Conselho Federal de Medicina ), José Hiran Gallo, pediu a equiparação da bolsa paga pelo governo aos médicos residentes com a dos profissionais que atuam no Mais Médicos ."
+            "resposta": "Decisão do ministro do STF valida acordo entre Distrito Federal e União para reorganizar passivos; solução envolve empréstimo de R$ 3 bi"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Isso porque os médicos que estão em formação recebem cerca de R$ 4 mil, contando com uma ajuda de custo, para uma jornada de 60 horas semanais. Já os que atuam no Mais Médicos recebem mais que o triplo, R$ 14.121,00."
+            "resposta": "O ministro Luiz Fux , do Supremo Tribunal Federal, homologou nesta 6ª feira (18.dez.2026) o acordo firmado entre o governo do Distrito Federal e a União para garantir a continuidade das operações do BRB (Banco de Brasília) em um arranjo que envolve um empréstimo de R$ 3 bilhões da Caixa Econômica Federal."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O argumento usado pelo CFM é que os mais de 58 mil residentes não têm reajuste desde 2022. Na avaliação da entidade, a diferença pode inviabilizar a formação de novos especialistas porque os recém formados preferem entrar direto no mercado de trabalho em vez de passar alguns anos em uma especialização com remuneração baixa."
+            "resposta": "Com a decisão, o banco permanecerá público e sob controle do GDF (Governo do Distrito Federal), que assumirá a responsabilidade pela administração de parte das obrigações financeiras da instituição."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O CFM lembra que são eles que reforçam a linha de frente dos hospitais públicos e universitários, fazendo atendimentos de emergência e consultas. A estimativa é que apenas os residentes realizam entre 40 e 60 milhões de atendimentos por ano no SUS ."
+            "resposta": "A solução foi construída em negociação entre a governadora do Distrito Federal, Celina Leão (PP), e representantes do governo federal, com participação do Ministério da Fazenda e do Banco Central ."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A preocupação já tinha sido apresentada ao presidente Lula , que pediu que o ministro da Saúde , Alexandre Padilha (PT), cuidasse do tema. Agora, a ofensiva foi feita junto ao vice-presidente, que também é médico."
+            "resposta": "Para proteger a instituição e garantir a segurança dos depósitos da Justiça, as partes concordaram em separar temporariamente os recursos em uma conta própria."
           }
         ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2025/06/05/1749166040684227d8ed76a_1749166040_3x2_rt.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/painel-cfm-pede-a-alckmin-equiparacao-de-bolsa-paga-aos-medicos-residentes-com-a-do-mais-m.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "82358181578dde1d",
-      "titulo": "Márcio Canella é diplomado como deputado por procuração no mesmo dia em que sai da prisão no RJ",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Folha de S.Paulo - Poder",
-      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-sai-da-prisao-no-rj.shtml",
-      "dataFonte": "2026-12-18T19:23:00.000Z",
-      "resumoFonte": "O ex-prefeito de Belford Roxo (RJ) Márcio Canella (União Brasil) foi solto nesta sexta-feira (18) por ordem do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal). Ele deixou o presídio de Bangu 8 no mesmo dia em que foi diplomado, por procuração, como deputado estadual eleito no Rio de Janeiro. Leia mais (12/18/2026 - 16h23)",
-      "imagem": "https://f.i.uol.com.br/fotografia/2024/10/01/172780496366fc36234d839_1727804963_3x2_lg.jpg",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Márcio Canella é diplomado como deputado por procuração no mesmo dia em que sai da prisão no RJ",
-        "slug": "marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-que-sai-da-prisao-",
-        "categoria": "Justiça",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-que-sai-da-prisao-.jpg",
-        "resumo": "Moraes determinou soltura de ex-prefeito de Belford Roxo, preso após ser o segundo mais votado no estado",
-        "conteudo": "<p>O ex-prefeito de Belford Roxo (RJ) Márcio Canella (União Brasil) foi solto nesta sexta-feira (18) por ordem do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal).</p><h2>O contexto da decisão judicial</h2><p>Ele deixou o presídio de Bangu 8 no mesmo dia em que foi diplomado, por procuração, como deputado estadual eleito no Rio de Janeiro.</p><p>A diplomação ocorreu no Theatro Municipal. O responsável por buscar o diploma foi Marcelo Canella, irmão do ex-prefeito.</p><p>O Ministério Público Eleitoral tentou impedir a diplomação de Canella, utilizando como argumento um artigo da PEC da Segurança, promulgada neste mês, que prevê a cassação dos direitos políticos durante prisão provisória.</p><h2>Detalhes e consequências do caso</h2><p>O desembargador Guilherme Calmon negou o pedido, por entender que a emenda à Constituição só passou a valer após a eleição de outubro.</p><p>Segundo mais votado no estado, com 197 mil votos, Canella é investigado sob suspeita de participação num esquema de lavagem de dinheiro em postos de combustíveis. Ele foi preso em outubro, após as eleições .</p><p>Canella é suspeito de ser beneficiário recorrente de valores cuja origem não está esclarecida, como aproximadamente R$ 2,5 milhões em créditos pela sua empresa de empreendimentos e por repasses em espécie de quase R$ 140 mil.</p><p>A defesa de Canella diz que o ex-prefeito &quot;confia em Deus, na Justiça e que tem certeza de que tudo será esclarecido&quot;.</p><p>O Ministério Público Eleitoral também tenta impedir a posse do deputado, por meio da anulação do registro de candidatura do ex-prefeito.</p><p>A Procuradoria aponta que ele mantém vínculos com milicianos de Belford Roxo, que chegaram a ser nomeados secretários em sua gestão. O caso ainda não foi julgado no TSE (Tribunal Superior Eleitoral).</p><p>A defesa diz que Canella exonerou os funcionários após decisão definitiva, respeitando o direito de defesa, e afirma que ele combateu facções durante a gestão.</p><p>Em fevereiro, o nome de Canella foi escolhido pelo senador Flávio Bolsonaro ( PL ), candidato à Presidência da República, como um dos possíveis candidatos ao Senado de sua aliança no Rio de Janeiro.</p><p>Ele desistiu da candidatura depois de ser preso em flagrante após a Polícia Federal encontrar um fuzil em seu carro.</p><p>Foi solto dias depois por determinação de Moraes , que cobrou explicações sobre a arma e determinou uso de tornozeleira eletrônica. A defesa sustenta que a arma pertencia a um policial da escolta do ex-prefeito.</p><p>Canella decidiu, então, concorrer a uma vaga na Assembleia Legislativa, onde atuou entre 2015 e 2024.</p><p>A manutenção de Canella como candidato servia aos interesses do presidente nacional do União Brasil , Antônio Rueda, que se candidatou a deputado federal tendo com base eleitoral Belford Roxo. Ele fez campanha casada com o ex-prefeito na cidade.</p><p>A Procuradoria Eleitoral também pediu a anulação do registro de candidatura de Rueda, em razão de sua aliança com Canella. O caso ainda está pendente de análise no TSE.</p><p>A defesa de Rueda afirma que o candidato não tem como conhecer todos os aliados dos postulantes com que faz &quot;dobrada&quot; e classificou o caso como uma &quot;quarteirização&quot; de responsabilidade.</p><p>Rueda também foi diplomado nesta sexta (18), na cerimônia no Theatro Municipal.</p><p>O ex-prefeito de Belford Roxo (RJ) Márcio Canella (União Brasil) foi solto nesta sexta-feira (18) por ordem do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal).</p><p>Ele deixou o presídio de Bangu 8 no mesmo dia em que foi diplomado, por procuração, como deputado estadual eleito no Rio de Janeiro. A diplomação ocorreu no Theatro Municipal.</p><p>O responsável por buscar o diploma foi Marcelo Canella, irmão do ex-prefeito. O Ministério Público Eleitoral tentou impedir a diplomação de Canella, utilizando como argumento um artigo da PEC da Segurança, promulgada neste mês, que prevê a cassação dos direitos políticos durante prisão provisória.</p><p>O desembargador Guilherme Calmon negou o pedido, por entender que a emenda à Constituição só passou a valer após a eleição de outubro.</p>",
-        "fonteNome": "Folha de S.Paulo - Poder",
-        "fonteUrl": "https://www1.folha.uol.com.br/poder/2026/12/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-sai-da-prisao-no-rj.shtml",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O ex-prefeito de Belford Roxo (RJ) Márcio Canella (União Brasil) foi solto nesta sexta-feira (18) por ordem do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal). Ele deixou o presídio de Bangu 8 no mesmo dia em que foi diplomado, por procuração, como deputado estadual eleito no Rio de Janeiro."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A diplomação ocorreu no Theatro Municipal. O responsável por buscar o diploma foi Marcelo Canella, irmão do ex-prefeito."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Ministério Público Eleitoral tentou impedir a diplomação de Canella, utilizando como argumento um artigo da PEC da Segurança, promulgada neste mês, que prevê a cassação dos direitos políticos durante prisão provisória. O desembargador Guilherme Calmon negou o pedido, por entender que a emenda à Constituição só passou a valer após a eleição de outubro."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Segundo mais votado no estado, com 197 mil votos, Canella é investigado sob suspeita de participação num esquema de lavagem de dinheiro em postos de combustíveis. Ele foi preso em outubro, após as eleições ."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Canella é suspeito de ser beneficiário recorrente de valores cuja origem não está esclarecida, como aproximadamente R$ 2,5 milhões em créditos pela sua empresa de empreendimentos e por repasses em espécie de quase R$ 140 mil."
-          }
-        ],
-        "imagemOriginal": "https://f.i.uol.com.br/fotografia/2024/10/01/172780496366fc36234d839_1727804963_3x2_lg.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-que-sai-da-prisao-.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "c51f7b5b01ff53fb",
-      "titulo": "Márcio Canella deixa presídio com tornozeleira após decisão do STF",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf/",
-      "dataFonte": "2026-12-18T19:22:52.000Z",
-      "resumoFonte": "Político deixou a cadeia no mesmo dia em que foi diplomado por procuração durante cerimônia realizada pelo TRE-RJ",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/CANELLA-PRESO-PF-1.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-18T20:18:34.608Z",
-      "reportagem": {
-        "titulo": "Márcio Canella deixa presídio com tornozeleira após decisão do STF",
-        "slug": "marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf",
-        "categoria": "Justiça",
-        "data": "2026-12-18",
-        "imagem": "https://img.noticiaes.com.br/lapis/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf.jpg",
-        "resumo": "Político deixou a cadeia no mesmo dia em que foi diplomado por procuração durante cerimônia realizada pelo TRE-RJ",
-        "conteudo": "<p>O deputado eleito Márcio Canella (União Brasil) deixou o Presídio Pedrolino Werling de Oliveira, no Complexo de Gericinó, em Bangu, no Rio de Janeiro, nesta sexta-feira (18), após decisão do Supremo Tribunal Federal (STF).</p><h2>O contexto da decisão judicial</h2><p>A Secretaria de Estado de Polícia Penal (Seppen) informou à CNN Brasil que Canella teve de colocar uma tornozeleira eletrônica pela equipe de Monitoração Eletrônica antes de deixar o presídio.</p><p>Márcio Canella estava preso há mais de dois meses.</p><p>A Secretaria de Estado de Polícia Penal (Seppen) informa que Márcio Correia de Oliveira deixou o Presídio Pedrolino Werling de Oliveira, no Complexo de Gericinó, nesta sexta-feira (18/12).</p><h2>Detalhes e consequências do caso</h2><p>Conforme decisão do Supremo Tribunal Federal (STF), foi instalada tornozeleira pela equipe de Monitoração Eletrônica da Seppen.</p><p>O político deixou a cadeia no mesmo dia em que foi diplomado por procuração durante cerimônia realizada pelo TRE-RJ (Tribunal Regional Eleitoral do Rio de Janeiro), no Theatro Municipal, no Centro da capital fluminense.</p><p>Ex-prefeito de Belford Roxo, na Baixada Fluminense, Canella recebeu 197.178 votos nas eleições de outubro, sendo o segundo candidato mais votado para a Alerj (Assembleia Legislativa do Estado do Rio de Janeiro) .</p><p>Canella foi preso preventivamente em 15 de outubro, durante a oitava fase da Operação Unha e Carne , da PF (Polícia Federal) .</p><p>A investigação apura suspeitas de envolvimento do ex-prefeito com organizações criminosas, incluindo possíveis ligações com milicianos e integrantes do Comando Vermelho .</p><p>Segundo a Polícia Federal, há indícios de que grupos armados teriam atuado para favorecer o domínio eleitoral de Canella em Belford Roxo, inclusive por meio de ameaças e coação de eleitores.</p><p>A operação também investiga um suposto esquema de lavagem de dinheiro que teria movimentado mais de R$ 7 bilhões.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O deputado eleito Márcio Canella (União Brasil) deixou o Presídio Pedrolino Werling de Oliveira, no Complexo de Gericinó, em Bangu, no Rio de Janeiro, nesta sexta-feira (18), após decisão do Supremo Tribunal Federal (STF)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A Secretaria de Estado de Polícia Penal (Seppen) informou à CNN Brasil que Canella teve de colocar uma tornozeleira eletrônica pela equipe de Monitoração Eletrônica antes de deixar o presídio."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Márcio Canella estava preso há mais de dois meses."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Secretaria de Estado de Polícia Penal (Seppen) informa que Márcio Correia de Oliveira deixou o Presídio Pedrolino Werling de Oliveira, no Complexo de Gericinó, nesta sexta-feira (18/12). Conforme decisão do Supremo Tribunal Federal (STF), foi instalada tornozeleira pela equipe de Monitoração Eletrônica da Seppen."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O político deixou a cadeia no mesmo dia em que foi diplomado por procuração durante cerimônia realizada pelo TRE-RJ (Tribunal Regional Eleitoral do Rio de Janeiro), no Theatro Municipal, no Centro da capital fluminense."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/CANELLA-PRESO-PF-1.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/10/Luiz-Fux-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     }
   ],
-  "reapuradoEm": "2026-12-18T21:49:46.106Z",
+  "reapuradoEm": "2026-12-18T22:49:07.948Z",
   "diagnosticoReapuracao": {
-    "produzidas": 19,
+    "produzidas": 16,
     "jaProntas": 0,
-    "incompletas": 10,
+    "incompletas": 11,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 19,
+    "geradas": 16,
     "reaproveitadas": 0,
-    "puladas": 10,
+    "puladas": 11,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 19,
+    "r2": 16,
     "locais": 0
   },
-  "lapisEm": "2026-12-18T21:51:28.737Z"
+  "lapisEm": "2026-12-18T22:50:19.486Z"
 }
