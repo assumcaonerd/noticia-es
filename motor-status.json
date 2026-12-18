@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T01:18:30.231Z",
+  "atualizadoEm": "2026-12-18T02:19:05.849Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 76,
+  "novasPautas": 52,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -172,11 +172,9 @@
     },
     {
       "fonte": "Correio Braziliense - Política",
-      "ok": true,
-      "encontrados": 6,
-      "capa": false,
-      "rota": "https://www.correiobraziliense.com.br/politica/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.correiobraziliense.com.br/politica/ -> The operation was aborted due to timeout",
+      "capa": false
     },
     {
       "fonte": "Band - Política",
@@ -270,10 +268,8 @@
     },
     {
       "fonte": "Agência Brasil - Política",
-      "ok": true,
-      "encontrados": 10,
-      "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
-      "fallback": false
+      "ok": false,
+      "erro": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml -> The operation was aborted due to timeout"
     },
     {
       "fonte": "Folha de S.Paulo - Poder",
@@ -292,14 +288,14 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -325,7 +321,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 13,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -359,10 +355,8 @@
     },
     {
       "fonte": "Agência Brasil - Economia",
-      "ok": true,
-      "encontrados": 10,
-      "rota": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
-      "fallback": false
+      "ok": false,
+      "erro": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml -> The operation was aborted due to timeout"
     },
     {
       "fonte": "InfoMoney",
@@ -378,7 +372,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-18T01:22:05.369Z",
+    "atualizadoEm": "2026-12-18T02:26:38.749Z",
     "novas": 6,
     "fontes": [
       {
@@ -439,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-18T01:22:07.060Z",
+    "atualizadoEm": "2026-12-18T02:26:41.189Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +449,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-18T01:22:08.069Z",
+    "atualizadoEm": "2026-12-18T02:26:42.431Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-18T01:22:18.643Z",
+    "atualizadoEm": "2026-12-18T02:26:52.987Z",
     "novas": 0,
     "fontes": [
       {
