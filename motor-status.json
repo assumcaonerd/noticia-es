@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-25T19:55:23.526Z",
+  "atualizadoEm": "2026-12-25T20:17:59.342Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 70,
+  "novasPautas": 67,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -256,13 +256,17 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": false,
-      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
+      "fallback": false
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -295,7 +299,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 2,
+      "encontrados": 1,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -374,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-25T19:58:27.222Z",
+    "atualizadoEm": "2026-12-25T20:20:52.950Z",
     "novas": 4,
     "fontes": [
       {
@@ -435,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-25T19:58:28.351Z",
+    "atualizadoEm": "2026-12-25T20:20:56.953Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-25T19:58:29.635Z",
+    "atualizadoEm": "2026-12-25T20:20:58.230Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-25T19:58:40.204Z",
+    "atualizadoEm": "2026-12-25T20:21:08.788Z",
     "novas": 0,
     "fontes": [
       {
