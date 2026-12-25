@@ -1,0 +1,45 @@
+const noticiasAutoRedacao20261030185104 = [
+  {
+    id: 26103018510401,
+    pautaId: "76291f3f48e7787b",
+    slug: "arbitros-da-espanha-vao-receber-para-explicar-decisoes",
+    titulo: "Árbitros da Espanha vão receber para explicar decisões",
+    categoria: "Esporte",
+    data: "2026-10-30",
+    imagem: "https://img.noticiaes.com.br/lapis/arbitros-da-espanha-vao-receber-para-explicar-decisoes.jpg",
+    resumo: "La Liga testará entrevistas com árbitros após partidas da 11ª rodada; o acordo prevê participação nas transmissões e uma verba coletiva de 500 mil euros.",
+    conteudo: "<p>O Campeonato Espanhol vai abrir espaço para entrevistas com árbitros depois do apito final. A experiência começa na 11ª rodada da La Liga e integra um acordo entre a liga, a federação espanhola e o sindicato da categoria, conforme noticiado pela imprensa esportiva.</p><h2>Entrevistas nas transmissões</h2><p>A proposta é permitir que os árbitros expliquem decisões tomadas durante os jogos. As emissoras DAZN e Movistar+, que exibem a competição, poderão conversar com um profissional cada uma por rodada. As entrevistas serão rápidas e ocorrerão após as partidas.</p><p>Antes dessa iniciativa, já havia participação de árbitros em entrevistas realizadas antes dos jogos. A novidade amplia esse contato com o público para um momento em que lances contestados ainda repercutem entre jogadores e torcedores.</p><h2>Verba para a arbitragem</h2><p>O acordo também estabelece 500 mil euros para ações audiovisuais envolvendo os árbitros. O valor é coletivo e será distribuído entre profissionais da categoria, não correspondendo a um pagamento de 500 mil euros a cada entrevistado.</p><p>As iniciativas previstas incluem outras possibilidades de participação nas transmissões. Entre as propostas estão recursos de câmera junto aos árbitros e acesso ampliado às atividades de bastidores, conforme as condições negociadas para cada formato.</p><p>O projeto busca oferecer mais informações sobre a arbitragem e tornar as transmissões mais transparentes. A experiência será observada ao longo das rodadas para avaliar seus resultados.</p>",
+    autor: 'Redação Notícia ES',
+    fonteNome: "Jovem Pan - Feed",
+    fonteUrl: "https://jovempan.com.br/colunistas/wanderley-nogueira/arbitros-da-espanha-vao-receber-para-explicar-decisoes/",
+    fontesAdicionais: [{"nome":"ge","url":"https://ge.globo.com/google/amp/futebol/futebol-internacional/noticia/2026/10/30/arbitros-da-espanha-vao-falar-apos-jogos-e-receber-bonus-milionario-entenda.ghtml"}],
+    entidades: [],
+    aeo: [{"pergunta":"O que muda na arbitragem espanhola?","resposta":"Árbitros da La Liga passarão a conceder entrevistas após partidas em um projeto-piloto iniciado na 11ª rodada."},{"pergunta":"Quem poderá entrevistar os árbitros?","resposta":"DAZN e Movistar+ terão direito a entrevistar um árbitro por rodada cada uma, em conversas rápidas depois dos jogos."},{"pergunta":"Qual é o valor do bônus previsto?","resposta":"O acordo reserva 500 mil euros para ações audiovisuais da arbitragem, com distribuição coletiva entre os profissionais."},{"pergunta":"Por que a La Liga adotou a medida?","resposta":"A intenção é ampliar a transparência e permitir explicações sobre decisões de arbitragem nas transmissões."},{"pergunta":"O que acontece depois do lançamento?","resposta":"A participação dos árbitros será observada durante a experiência, que poderá orientar os próximos formatos de entrevistas."}],
+    redacaoPropria: true,
+    origemTexto: 'redacao-noticia-es',
+    automatico: true,
+    publicadoEm: "2026-10-30T21:51:04.246Z"
+  },
+  {
+    id: 26103018510402,
+    pautaId: "112542b6f309514b",
+    slug: "wall-st-fecha-com-forte-queda-com-onda-de-vendas-no-setor-de-tecnologia",
+    titulo: "Wall St fecha com forte queda, com onda de vendas no setor de tecnologia",
+    categoria: "Economia",
+    data: "2026-10-30",
+    imagem: "https://img.noticiaes.com.br/lapis/wall-st-fecha-com-forte-queda-com-onda-de-vendas-no-setor-de-tecnologia.jpg",
+    resumo: "Nasdaq caiu 2,86% nesta sexta-feira, enquanto Intel e outras empresas de tecnologia sofreram perdas em meio a dúvidas sobre investimentos em inteligência artificial.",
+    conteudo: "<p>As bolsas de Nova York encerraram sexta-feira, 30 de outubro, em queda, com a maior pressão sobre empresas de tecnologia. O Nasdaq recuou 2,86%, o S&amp;P 500 perdeu 1,82% e o Dow Jones caiu 1,09%, segundo dados divulgados pela Reuters.</p><h2>Resultados pressionam ações</h2><p>O movimento ganhou força após divulgações de resultados de Intel e Amazon. Investidores passaram a reavaliar o volume de recursos destinado à infraestrutura de inteligência artificial e o tempo necessário para que esses investimentos gerem retorno.</p><p>As ações da Intel caíram 28,6% no pregão. A retração se espalhou para outras fabricantes de chips: a Nvidia perdeu 4,2% e a AMD recuou 10,9%, de acordo com o balanço da agência de notícias.</p><h2>Índices e expectativas</h2><p>O S&amp;P 500 terminou a sessão aos 7.580,07 pontos, enquanto o Nasdaq fechou aos 25.437 pontos e o Dow Jones, aos 51.770,31 pontos. Os três indicadores também registraram perdas na semana.</p><p>Parte das preocupações se concentra no contraste entre a expansão dos gastos com inteligência artificial e a dificuldade de avaliar quando eles se transformarão em ganhos proporcionais para as empresas.</p><p>A queda das ações ligadas a semicondutores e servidores mostrou como essa incerteza alcançou diferentes partes da cadeia de tecnologia. Os próximos balanços e projeções de investimento deverão continuar no centro das avaliações do mercado.</p>",
+    autor: 'Redação Notícia ES',
+    fonteNome: "InfoMoney / Reuters",
+    fonteUrl: "https://www.infomoney.com.br/mercados/nasdaq-cai-forte-com-amazon-e-intel-agravando-preocupacoes-sobre-gastos-em-ia/",
+    fontesAdicionais: [{"nome":"Reuters","url":"https://www.reuters.com/legal/transactional/global-markets-global-markets-2026-10-30/"}],
+    entidades: [],
+    aeo: [{"pergunta":"Como Wall Street fechou em 30 de outubro?","resposta":"O Nasdaq caiu 2,86%, o S&P 500 perdeu 1,82% e o Dow Jones recuou 1,09% na sessão de sexta-feira."},{"pergunta":"O que pressionou as bolsas americanas?","resposta":"Os resultados de Intel e Amazon aumentaram a preocupação dos investidores com o custo e o retorno dos investimentos em inteligência artificial."},{"pergunta":"Quanto caíram as ações da Intel?","resposta":"Os papéis da Intel perderam 28,6% no pregão, segundo os dados relatados pela Reuters."},{"pergunta":"Qual setor foi mais afetado?","resposta":"Empresas de tecnologia, especialmente fabricantes de chips, sofreram perdas expressivas, incluindo Nvidia e AMD."},{"pergunta":"O que o mercado acompanha agora?","resposta":"Investidores continuam avaliando resultados corporativos e projeções de gastos para estimar o retorno dos projetos de inteligência artificial."}],
+    redacaoPropria: true,
+    origemTexto: 'redacao-noticia-es',
+    automatico: true,
+    publicadoEm: "2026-10-30T21:51:04.246Z"
+  }
+];
+if (typeof noticias !== 'undefined') noticias.unshift(...noticiasAutoRedacao20261030185104);

@@ -1,0 +1,479 @@
+{
+  "atualizadoEm": "2026-12-25T11:18:10.029Z",
+  "modo": "coleta-de-pautas-e-manchetes-de-capa",
+  "novasPautas": 84,
+  "pautasPendentes": 80,
+  "fontes": [
+    {
+      "fonte": "A Gazeta - Capa",
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.agazeta.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Folha Vitória - Capa",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://www.folhavitoria.com.br/sitemap/",
+      "fallback": true
+    },
+    {
+      "fonte": "Tribuna Online - Capa",
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://tribunaonline.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Revista Oeste - Capa",
+      "ok": false,
+      "erro": "https://revistaoeste.com/ -> 403 Forbidden | https://www.revistaoeste.com/home/ -> 403 Forbidden",
+      "capa": true
+    },
+    {
+      "fonte": "Gazeta do Povo - Capa",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://www.gazetadopovo.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "A Gazeta - Política",
+      "ok": true,
+      "encontrados": 5,
+      "capa": false,
+      "rota": "https://www.agazeta.com.br/es/politica",
+      "fallback": false
+    },
+    {
+      "fonte": "Folha Vitória - Política",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://www.folhavitoria.com.br/sitemap/",
+      "fallback": true
+    },
+    {
+      "fonte": "A Gazeta - Polícia",
+      "ok": true,
+      "encontrados": 6,
+      "capa": false,
+      "rota": "https://www.agazeta.com.br/es/policia",
+      "fallback": false
+    },
+    {
+      "fonte": "Folha Vitória - Polícia",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://www.folhavitoria.com.br/sitemap/",
+      "fallback": true
+    },
+    {
+      "fonte": "SESP-ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://sesp.es.gov.br/Noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Polícia Civil do ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://pc.es.gov.br/Noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Corpo de Bombeiros do ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://cb.es.gov.br/Noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Polícia Militar do ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://pm.es.gov.br/Noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Polícia Penal do ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://sejus.es.gov.br/noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Agentes Socioeducativos do ES",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://iases.es.gov.br/Noticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Igreja Cristã Maranata - Oficial",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://www.igrejacristamaranata.org.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Assembleia de Deus Fonte de Vida - Oficial",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://www.adfontedevida.org.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://www.batistas.es/",
+      "fallback": false
+    },
+    {
+      "fonte": "IECLB - Sínodo Espiritossantense",
+      "ok": false,
+      "erro": "https://www.ieclb.org.br/ -> fetch failed",
+      "capa": true
+    },
+    {
+      "fonte": "Estadão - Política",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://www.estadao.com.br/politica/",
+      "fallback": false
+    },
+    {
+      "fonte": "Correio Braziliense - Política",
+      "ok": true,
+      "encontrados": 6,
+      "capa": false,
+      "rota": "https://www.correiobraziliense.com.br/politica/",
+      "fallback": false
+    },
+    {
+      "fonte": "Band - Política",
+      "ok": false,
+      "erro": "https://www.band.com.br/politica/ -> 403 Forbidden",
+      "capa": false
+    },
+    {
+      "fonte": "CBN - Política",
+      "ok": true,
+      "encontrados": 6,
+      "capa": false,
+      "rota": "https://cbn.globo.com/politica/",
+      "fallback": false
+    },
+    {
+      "fonte": "ES Hoje",
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://eshoje.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Século Diário",
+      "ok": true,
+      "encontrados": 4,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "ES Hoje - Política",
+      "ok": false,
+      "erro": "https://eshoje.com.br/noticias/politica/ -> 403 Forbidden",
+      "capa": false
+    },
+    {
+      "fonte": "Poder360",
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
+    },
+    {
+      "fonte": "Congresso em Foco",
+      "ok": false,
+      "erro": "https://congressoemfoco.uol.com.br/ -> fetch failed",
+      "capa": true
+    },
+    {
+      "fonte": "Jovem Pan - Política",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://jovempan.com.br/noticias/politica",
+      "fallback": false
+    },
+    {
+      "fonte": "Metrópoles - Política",
+      "ok": true,
+      "encontrados": 0,
+      "capa": false,
+      "rota": "https://www.metropoles.com/brasil/politica-brasil",
+      "fallback": false
+    },
+    {
+      "fonte": "TSE Notícias",
+      "ok": false,
+      "erro": "https://www.tse.jus.br/comunicacao/noticias -> 403 Forbidden",
+      "capa": false
+    },
+    {
+      "fonte": "STF Notícias",
+      "ok": false,
+      "erro": "https://portal.stf.jus.br/noticias/ -> 403 Forbidden",
+      "capa": false
+    },
+    {
+      "fonte": "Senado Notícias",
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
+    },
+    {
+      "fonte": "Câmara dos Deputados",
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
+      "fallback": false
+    },
+    {
+      "fonte": "Agência Brasil - Política",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "fallback": false
+    },
+    {
+      "fonte": "Folha de S.Paulo - Poder",
+      "ok": true,
+      "encontrados": 30,
+      "rota": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+      "fallback": false
+    },
+    {
+      "fonte": "O Globo - Política",
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://oglobo.globo.com/rss.xml?secao=politica",
+      "fallback": false
+    },
+    {
+      "fonte": "Veja",
+      "ok": true,
+      "encontrados": 6,
+      "rota": "https://veja.abril.com.br/feed/",
+      "fallback": false
+    },
+    {
+      "fonte": "Revista Oeste - Feed",
+      "ok": true,
+      "encontrados": 4,
+      "rota": "https://revistaoeste.com/feed/",
+      "fallback": false
+    },
+    {
+      "fonte": "Correio Braziliense - Feed",
+      "ok": false,
+      "erro": "https://www.correiobraziliense.com.br/rss/politica -> 404 Not Found"
+    },
+    {
+      "fonte": "g1 - Política",
+      "ok": true,
+      "encontrados": 30,
+      "rota": "https://g1.globo.com/rss/g1/politica/",
+      "fallback": false
+    },
+    {
+      "fonte": "UOL Notícias",
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://rss.uol.com.br/feed/noticias.xml",
+      "fallback": false
+    },
+    {
+      "fonte": "CNN Brasil",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://www.cnnbrasil.com.br/feed/",
+      "fallback": false
+    },
+    {
+      "fonte": "Poder360 - Feed",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://www.poder360.com.br/feed/",
+      "fallback": false
+    },
+    {
+      "fonte": "Jovem Pan - Feed",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://jovempan.com.br/feed",
+      "fallback": false
+    },
+    {
+      "fonte": "Metrópoles - Feed",
+      "ok": true,
+      "encontrados": 20,
+      "rota": "https://www.metropoles.com/feed",
+      "fallback": false
+    },
+    {
+      "fonte": "BBC Brasil",
+      "ok": true,
+      "encontrados": 19,
+      "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+      "fallback": false
+    },
+    {
+      "fonte": "Agência Brasil - Economia",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+      "fallback": false
+    },
+    {
+      "fonte": "InfoMoney",
+      "ok": true,
+      "encontrados": 10,
+      "rota": "https://www.infomoney.com.br/feed/",
+      "fallback": false
+    },
+    {
+      "fonte": "R7 Brasil",
+      "ok": false,
+      "erro": "https://noticias.r7.com/brasil/feed.xml -> 404 Not Found"
+    }
+  ],
+  "redesLocais": {
+    "atualizadoEm": "2026-12-25T11:20:09.528Z",
+    "novas": 4,
+    "fontes": [
+      {
+        "fonte": "YouTube A Gazeta",
+        "ok": true,
+        "encontrados": 4
+      },
+      {
+        "fonte": "YouTube Folha Vitória",
+        "ok": true,
+        "encontrados": 4
+      },
+      {
+        "fonte": "YouTube ALES",
+        "ok": true,
+        "encontrados": 1
+      },
+      {
+        "fonte": "YouTube Polícia Civil ES",
+        "ok": true,
+        "encontrados": 2
+      },
+      {
+        "fonte": "YouTube PM Ambiental ES",
+        "ok": true,
+        "encontrados": 0
+      },
+      {
+        "fonte": "YouTube Bombeiros ES",
+        "ok": true,
+        "encontrados": 0
+      },
+      {
+        "fonte": "YouTube ALES (legado)",
+        "ok": true,
+        "encontrados": 1
+      },
+      {
+        "fonte": "X Governo ES",
+        "ok": false,
+        "erro": "404 Not Found"
+      },
+      {
+        "fonte": "X A Gazeta",
+        "ok": false,
+        "erro": "404 Not Found"
+      },
+      {
+        "fonte": "X Folha Vitória",
+        "ok": false,
+        "erro": "404 Not Found"
+      },
+      {
+        "fonte": "X ALES",
+        "ok": false,
+        "erro": "404 Not Found"
+      }
+    ]
+  },
+  "telegramEs": {
+    "atualizadoEm": "2026-12-25T11:20:10.716Z",
+    "novas": 0,
+    "fontes": [
+      {
+        "fonte": "Telegram Folha Vitória",
+        "ok": true,
+        "encontrados": 0
+      },
+      {
+        "fonte": "Telegram Tribuna Online",
+        "ok": true,
+        "encontrados": 0
+      }
+    ]
+  },
+  "ales": {
+    "atualizadoEm": "2026-12-25T11:20:11.649Z",
+    "ok": false,
+    "erro": "fetch failed",
+    "novas": 0
+  },
+  "dioes": {
+    "atualizadoEm": "2026-12-25T11:20:22.194Z",
+    "novas": 0,
+    "fontes": [
+      {
+        "fonte": "DIO/ES Notícias",
+        "ok": true,
+        "encontrados": 0
+      },
+      {
+        "fonte": "DIO/ES Edição",
+        "ok": true,
+        "encontrados": 1
+      }
+    ]
+  }
+}

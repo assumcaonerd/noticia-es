@@ -1,0 +1,138 @@
+name: Preparar lote da redação automática
+
+on:
+  schedule:
+    # UTC. Coletor roda em :17. A redação fecha o ciclo 30 minutos depois.
+    - cron: '47 * * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/preparar-lote-redacao.mjs'
+      - 'scripts/reapurar-lote-redacao.mjs'
+      - 'scripts/gerar-capa-lapis.mjs'
+      - 'scripts/redator-automatico.mjs'
+      - 'scripts/upload-r2.mjs'
+      - 'scripts/validar-imagens-r2.mjs'
+      - '.github/workflows/preparar-lote-redacao.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preparar-lote-redacao
+  cancel-in-progress: false
+
+jobs:
+  # Mudanças nos scripts disparam apenas testes de sintaxe.
+  # A publicação completa continua na agenda horária e no acionamento manual,
+  # evitando uma segunda redação enquanto outras rotinas gravam na main.
+  validar:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validar sintaxe dos scripts de redação
+        run: |
+          node --check scripts/preparar-lote-redacao.mjs
+          node --check scripts/reapurar-lote-redacao.mjs
+          node --check scripts/gerar-capa-lapis.mjs
+          node --check scripts/redator-automatico.mjs
+          node --check scripts/upload-r2.mjs
+          node --check scripts/validar-imagens-r2.mjs
+
+  redigir:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    # Capas novas vão para o Cloudflare R2; sem os secrets, seguem em imagens/lapis/.
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Sempre usar a ponta atual da main, mesmo quando o disparo foi criado antes de outra rodada terminar.
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Instalar ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core
+      - name: Gerar lote enxuto
+        run: node scripts/preparar-lote-redacao.mjs
+      - name: Reapurar pautas em reportagens completas
+        run: node scripts/reapurar-lote-redacao.mjs
+      - name: Gerar capas próprias em imagens/lapis
+        run: node scripts/gerar-capa-lapis.mjs
+      - name: Publicar reportagens que passaram no redator
+        shell: bash
+        run: |
+          set +e
+          node scripts/redator-automatico.mjs
+          codigo=$?
+          set -e
+          if [ "$codigo" -eq 0 ]; then
+            echo "Redator publicou shard nesta rodada."
+          elif [ "$codigo" -eq 4 ] || [ "$codigo" -eq 5 ]; then
+            echo "Nenhuma reportagem completa para o portal nesta rodada (código ${codigo})."
+          else
+            echo "Redator falhou com código ${codigo}."
+            exit "$codigo"
+          fi
+      - name: Gravar caderno, capas e shards
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Notícia ES Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- lote-redacao.json
+          for pathspec in 'publicacoes-pendentes/' 'imagens/lapis/' 'auto-manifest.js' 'auto-redacao-*.js'; do
+            if [[ -n "$(git ls-files --cached --others --exclude-standard -- "$pathspec")" ]]; then
+              git add -- "$pathspec"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nada novo para gravar."
+            exit 0
+          fi
+          # Bloqueia o commit se alguma capa referenciada não abrir (local ou R2).
+          node scripts/validar-imagens-r2.mjs
+          if ls auto-redacao-*.js >/dev/null 2>&1 && git diff --cached --name-only | grep -q '^auto-redacao-'; then
+            msg="motor: publica redação própria com capa a lápis"
+          else
+            msg="motor: atualiza caderno e capas sem matéria publicável"
+          fi
+          git commit -m "$msg"
+
+          for tentativa in 1 2 3 4 5; do
+            echo "Tentativa de publicação ${tentativa}/5"
+            if ! git pull --rebase origin main; then
+              echo "::error::Conflito ao atualizar a main; esta rodada não foi publicada."
+              git rebase --abort || true
+              exit 1
+            fi
+            if [ "$(git log -1 --format=%s)" != "$msg" ]; then
+              echo "::error::O commit da rodada não está no HEAD após rebase; publicação não confirmada."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Ciclo gravado."
+              exit 0
+            fi
+            if [ "$tentativa" -lt 5 ]; then
+              sleep $((tentativa * 2))
+            fi
+          done
+
+          echo "Falha ao gravar após 5 tentativas."
+          exit 1

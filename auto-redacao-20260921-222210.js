@@ -1,0 +1,28 @@
+const noticiasAutoRedacao20260921222210 = [
+{
+  "id": 20260921222210,
+  "slug": "fonte-da-vida-reta-final-celebracao-20-anos-vitoria",
+  "titulo": "Fonte da Vida entra na reta final das celebrações de 20 anos em novo templo de Vitória",
+  "categoria": "Fé e Sociedade",
+  "data": "2026-09-21",
+  "publicadoEm": "2026-09-21T22:22:10-03:00",
+  "imagem": "https://cdn.comunhao.com.br/wp-content/uploads/2026/08/ad-fonte-da-vida-20-anos-gospel-173555.webp",
+  "imagemX": "https://cdn.comunhao.com.br/wp-content/uploads/2026/08/ad-fonte-da-vida-20-anos-gospel-173555.webp",
+  "imagemLargura": 1200,
+  "imagemAltura": 630,
+  "legendaImagem": "Programação de 20 anos da Assembleia de Deus Fonte da Vida no novo campus em Vitória.",
+  "resumo": "Programação iniciada em agosto segue até 24 de setembro no novo campus ao lado do Aeroporto de Vitória, com cultos e convidados do meio evangélico.",
+  "conteudo": "<p>A Assembleia de Deus Fonte da Vida entra nesta semana na reta final das comemorações de 20 anos de fundação da igreja. A programação começou em 23 de agosto e segue até 24 de setembro, no novo campus localizado ao lado do Aeroporto de Vitória, com cultos, cantores e pastores convidados.</p>\n<p>A celebração também marcou a inauguração do novo complexo da denominação na capital. A igreja nasceu em Vitória e concentrou no aniversário de duas décadas uma programação de aproximadamente um mês. A entrada foi divulgada como gratuita, sem necessidade de inscrição.</p>\n<h2>Novo campus tem três espaços de culto</h2>\n<p>Segundo informações publicadas sobre a inauguração, o terreno possui cerca de 28 mil metros quadrados. A estrutura reúne três templos e, de acordo com dados divulgados pela própria instituição, pode receber até 10 mil pessoas somando os diferentes espaços.</p>\n<p>O templo principal tem capacidade informada para cerca de 6 mil pessoas. Outros dois espaços, incluindo um destinado a cultos infantis, podem receber aproximadamente 2 mil pessoas cada. Esses números foram apresentados pela igreja e reproduzidos pelos veículos que cobriram a inauguração.</p>\n<p>O novo campus fica na região do Aeroporto de Vitória, com acesso pela Avenida Adalberto Simão Nader. A mudança amplia a capacidade da denominação para eventos e cultos de maior porte.</p>\n<h2>Programação reuniu nomes conhecidos do gospel</h2>\n<p>Ao longo das semanas de comemoração, a agenda incluiu artistas e lideranças do meio evangélico. Entre os nomes divulgados estavam Anderson Freire, Midian Lima, Gabi Sampaio, Amanda Loyola, Julliany Souza, Sued Silva, Nair Nany e Theo Rubia, além de pastores convidados.</p>\n<p>A programação foi distribuída por várias datas, em vez de se concentrar em uma única celebração. Na primeira semana, a igreja informou abertura do templo às 18h e início dos cultos às 19h30.</p>\n<p>A Fonte da Vida afirma ter expandido sua atuação para fora do Espírito Santo ao longo de duas décadas. Os dados de presença em outras regiões e países são informações institucionais da própria denominação e devem ser entendidos dessa forma.</p>\n<p>O encerramento do calendário especial está previsto para 24 de setembro. Como agendas religiosas podem sofrer alterações de última hora, horários e convidados específicos devem ser acompanhados pelos canais oficiais da igreja.</p>\n<p>Depois do fim das comemorações, o novo campus seguirá como parte da rotina regular da Fonte da Vida. A inauguração amplia a estrutura física da denominação e encerra uma etapa de expansão que coincidiu com o aniversário de 20 anos.</p>",
+  "autor": "Redação Notícia ES",
+  "entidades": [{"nome":"Assembleia de Deus Fonte da Vida","tipo":"Organization"},{"nome":"Vitória","tipo":"Place"}],
+  "aeo": [{"pergunta":"O que a Fonte da Vida está comemorando?","resposta":"Os 20 anos de fundação da denominação e a inauguração de um novo campus em Vitória."},{"pergunta":"Até quando vai a programação?","resposta":"A programação divulgada segue até 24 de setembro de 2026."},{"pergunta":"Onde fica o novo campus?","resposta":"Ao lado do Aeroporto de Vitória, com acesso pela Avenida Adalberto Simão Nader."},{"pergunta":"A entrada foi anunciada como gratuita?","resposta":"Sim. A programação foi divulgada com entrada gratuita e sem necessidade de inscrição."},{"pergunta":"Qual é a capacidade do complexo?","resposta":"A Folha Vitória informou, com base nos dados da instituição, cerca de 10 mil pessoas somando três espaços de culto."},{"pergunta":"O que acontece após 24 de setembro?","resposta":"Termina o calendário comemorativo, e o novo campus passa a seguir a rotina regular de atividades da denominação."}],
+  "fonteUrl": "https://comunhao.com.br/ad-fonte-da-vida-celebra-20-anos-nomes-gospel/",
+  "fonteNome": "Comunhão",
+  "fontesAdicionais": [{"nome":"Folha Vitória","url":"https://www.folhavitoria.com.br/social/igreja-nascida-em-vitoria-faz-20-anos-e-inaugura-templo-no-campus-aeroporto/"},{"nome":"Rádio Ativa ES","url":"https://radioativaes.com.br/noticia/220931/ad-fonte-da-vida-celebra-20-anos-com-grandes-nomes-do-gospel"}],
+  "automatico": true,
+  "manual": false
+}
+];
+if (typeof window !== 'undefined') window.noticiasAutoRedacao20260921222210 = noticiasAutoRedacao20260921222210;
+if (typeof noticias !== 'undefined' && Array.isArray(noticias)) noticias.unshift(...noticiasAutoRedacao20260921222210);
+if (typeof window !== 'undefined' && Array.isArray(window.noticias) && (typeof noticias === 'undefined' || window.noticias !== noticias)) window.noticias.unshift(...noticiasAutoRedacao20260921222210);

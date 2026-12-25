@@ -1,0 +1,45 @@
+const noticiasAutoRedacao20261031055016 = [
+  {
+    id: 26103105501601,
+    pautaId: "67b79cbb2f10ab54",
+    slug: "mercado-reavalia-riscos-fiscais-apos-queda-de-18-do-ibovespa",
+    titulo: "Mercado reavalia riscos fiscais após queda de 18% do Ibovespa",
+    categoria: "Economia",
+    data: "2026-10-31",
+    imagem: "https://img.noticiaes.com.br/lapis/mercado-reavalia-riscos-fiscais-apos-queda-de-18-do-ibovespa.jpg",
+    resumo: "Bolsa brasileira passa por reprecificação de ativos após reeleição de Lula; mercado aguarda novos sinais para comando da Fazenda e política fiscal",
+    conteudo: "<p>O Ibovespa encerrou a semana seguinte ao segundo turno das eleições presidenciais com perda acumulada superior a 18%, segundo balanço publicado pela CNN Brasil. O recuo veio acompanhado de valorização do dólar e elevação dos juros futuros, em meio a dúvidas sobre a condução da política econômica no próximo mandato de Luiz Inácio Lula da Silva.</p><h2>Reação do mercado após a eleição</h2><p>A segunda-feira (26), primeiro dia de negociação após a votação, concentrou o movimento mais brusco: o índice cedeu quase 14% e a Bolsa acionou o circuit breaker, mecanismo que suspende temporariamente os negócios em episódios de queda intensa.</p><p>Nos pregões seguintes, o Ibovespa passou a oscilar na faixa de 167 mil a 169 mil pontos. Apesar da desvalorização recente, o índice ainda acumulava alta aproximada de 4% no ano, conforme os dados apresentados na reportagem.</p><p>Entre 23 e 30 de outubro, o valor de mercado das empresas listadas na B3 diminuiu cerca de R$ 963 bilhões, ou 16,94%, segundo levantamento da Elos Ayta citado pela CNN Brasil. A retração quase anulou os R$ 972 bilhões acrescentados desde o fim de 2025 até 23 de outubro.</p><h2>Setores afetados e próximas decisões</h2><p>Varejo, construção e mercado imobiliário, bancos e companhias de menor capitalização estiveram entre os grupos mais afetados. A analista Bruna Sene, da Rico, relacionou essa vulnerabilidade à dependência de crédito e às perspectivas para os juros. Exportadoras e empresas de commodities tiveram parte das perdas amortecidas pelo câmbio e pelo petróleo.</p><p>Gustavo Cruz, diretor de investimentos da Sincra, observou à CNN Money que as posições expressivas de investidores brasileiros e estrangeiros em ativos locais contribuíram para ampliar a reação. A instabilidade também coincidiu com preocupação internacional sobre resultados de empresas de tecnologia, preços do petróleo e tensões geopolíticas.</p><p>O foco agora recai sobre a composição da equipe econômica, os sinais para as contas públicas e a próxima decisão do Banco Central. Na avaliação de Bruna Centeno, da Blue3 Investimentos, a manutenção dos juros poderia transmitir cautela diante dos riscos, enquanto um corte inesperado poderia aumentar a preocupação do mercado.</p>",
+    autor: 'Redação Notícia ES',
+    fonteNome: "CNN Brasil - Capa",
+    fonteUrl: "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-reavalia-riscos-fiscais-apos-queda-de-18-do-ibovespa/",
+    fontesAdicionais: [],
+    entidades: [],
+    aeo: [{"pergunta":"O que aconteceu?","resposta":"O Ibovespa caiu mais de 18% na semana posterior ao segundo turno presidencial de 2026, de acordo com dados apresentados pela CNN Brasil."},{"pergunta":"Qual é o ponto principal?","resposta":"Investidores reavaliaram o risco fiscal e as perspectivas para os juros, num período de alta do dólar e perdas nas ações brasileiras."},{"pergunta":"Quais são os dados mais importantes?","resposta":"A queda de quase 14% no pregão de 26 de outubro acionou o circuit breaker. Um levantamento da Elos Ayta apontou perda de cerca de R$ 963 bilhões em valor de mercado entre 23 e 30 de outubro."},{"pergunta":"Qual é o contexto?","resposta":"O Ibovespa passou a negociar na faixa de 167 mil a 169 mil pontos. Setores dependentes de crédito sofreram mais, enquanto exportadoras tiveram algum amortecimento pelo câmbio."},{"pergunta":"Quais são os próximos desdobramentos?","resposta":"O mercado acompanha a definição da equipe econômica, os sinais de política fiscal e a decisão do Banco Central sobre os juros."}],
+    redacaoPropria: true,
+    origemTexto: 'redacao-noticia-es',
+    automatico: true,
+    publicadoEm: "2026-10-31T08:50:16.870Z"
+  },
+  {
+    id: 26103105501602,
+    pautaId: "c3c45ee690940e69",
+    slug: "apos-euforia-bolsas-em-ny-vivem-semana-de-ressaca-com-pressao-de-ia",
+    titulo: "Após euforia, bolsas em NY vivem semana de ressaca com pressão de IA",
+    categoria: "Tecnologia",
+    data: "2026-10-31",
+    imagem: "https://img.noticiaes.com.br/lapis/apos-euforia-bolsas-em-ny-vivem-semana-de-ressaca-com-pressao-de-ia.jpg",
+    resumo: "Nasdaq acumula queda de 7,8% em relação à sua máxima histórica registrada no início deste mês e sofreu seu pior declínio mensal desde março de 2025",
+    conteudo: "<p>As principais bolsas dos Estados Unidos terminaram a sexta-feira (30) em queda, com ações de tecnologia sob pressão. A CNN Brasil relacionou o movimento à preocupação dos investidores com o volume de recursos destinado à inteligência artificial e com o tempo necessário para transformar esses investimentos em lucro.</p><h2>Quedas nos principais índices</h2><p>O Nasdaq Composite recuou 2,86% no dia, enquanto o S&amp;P 500 perdeu 1,82%. O Dow Jones caiu cerca de 572 pontos, equivalente a 1,1%. Depois de registrar máximas históricas no início do mês, o Nasdaq passou a acumular baixa de 7,8% em relação ao pico; o S&amp;P 500 ficou aproximadamente 3% abaixo do seu recorde.</p><p>A Intel sofreu queda de 28,58% após apresentar uma projeção mais fraca para o quarto trimestre e apontar dificuldades no mercado de computadores pessoais. A Amazon perdeu 1,4%, em meio a preocupações com o avanço dos gastos com IA e resultados aquém das expectativas.</p><p>Na quinta-feira (29), a Alphabet, controladora do Google, já havia registrado recuo superior a 12%. Na sexta, a Nvidia caiu 4,2%, e um índice de fabricantes de semicondutores perdeu 7,2%, de acordo com os números relatados pela CNN Brasil.</p><h2>Custos elevados e retorno incerto</h2><p>Alphabet, Microsoft, Meta e Amazon investem somas elevadas em infraestrutura e centros de dados. O mercado passou a exigir uma relação mais clara entre essas despesas, o crescimento das receitas e a geração de caixa das empresas.</p><p>A reportagem apontou dois trimestres consecutivos de fluxo de caixa livre negativo na Alphabet e um trimestre negativo na Meta. No caso da Amazon, o fluxo de caixa livre teria ficado negativo em US$ 42,4 bilhões no acumulado de 12 meses.</p><p>Joe Tigay, da Equity Armor Investments, avaliou que investidores agora cobram resultados mensuráveis, em lugar de apenas promessas sobre o potencial da inteligência artificial. Matt Maley, da Miller Tabak, também manifestou dúvida sobre o prazo e a dimensão do retorno esperado desses projetos.</p><p>Nas próximas divulgações de resultados, o mercado deverá observar especialmente o ritmo dos investimentos, o fluxo de caixa e as projeções de receita das empresas de tecnologia. Esses indicadores ajudarão a dimensionar se a expansão da IA está produzindo resultados financeiros compatíveis com seu custo.</p>",
+    autor: 'Redação Notícia ES',
+    fonteNome: "CNN Brasil - Capa",
+    fonteUrl: "https://www.cnnbrasil.com.br/economia/money/mercado/apos-euforia-bolsas-em-ny-vivem-semana-de-ressaca-com-pressao-de-ia/",
+    fontesAdicionais: [],
+    entidades: [],
+    aeo: [{"pergunta":"O que aconteceu?","resposta":"As bolsas de Nova York caíram em 30 de outubro, pressionadas por dúvidas sobre os gastos das grandes empresas de tecnologia com inteligência artificial."},{"pergunta":"Qual é o ponto principal?","resposta":"Investidores querem comprovação de que os investimentos em infraestrutura de IA serão convertidos em lucros e geração de caixa."},{"pergunta":"Quais são os dados mais importantes?","resposta":"O Nasdaq recuou 2,86%, o S&P 500 caiu 1,82% e o Dow Jones perdeu cerca de 572 pontos na sexta-feira. A Intel caiu 28,58%."},{"pergunta":"Qual é o contexto?","resposta":"Grandes empresas de tecnologia ampliaram gastos com centros de dados, enquanto resultados e projeções trouxeram preocupações com rentabilidade."},{"pergunta":"Quais são os próximos desdobramentos?","resposta":"O mercado acompanhará os próximos balanços, as despesas com IA e os indicadores de fluxo de caixa para avaliar a sustentabilidade dos investimentos."}],
+    redacaoPropria: true,
+    origemTexto: 'redacao-noticia-es',
+    automatico: true,
+    publicadoEm: "2026-10-31T08:50:16.870Z"
+  }
+];
+if (typeof noticias !== 'undefined') noticias.unshift(...noticiasAutoRedacao20261031055016);

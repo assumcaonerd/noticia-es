@@ -1,0 +1,163 @@
+name: Coletor automático de pautas
+
+on:
+  schedule:
+    # GitHub Actions usa UTC. A coleta roda uma vez por hora.
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/atualizar-noticias.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coletor-pautas-noticia-es
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # O coletor não envia imagens; só precisa saber qual é o domínio público do R2 para validar.
+    env:
+      R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      # A execução pode aguardar outras coletas enquanto a main avança.
+      # O checkout padrão fixa o commit que disparou o workflow, então
+      # sincronize antes de coletar para preservar pautas/status já gravados.
+      - name: Sincronizar a main mais recente antes da coleta
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Base atualizada para $(git rev-parse --short HEAD)"
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Registrar matérias já publicadas
+        shell: bash
+        run: |
+          node scripts/marcar-rodada6.mjs
+          node scripts/marcar-rodada7.mjs
+          node scripts/marcar-rodada8.mjs
+          node scripts/finalizar-rodada10.mjs
+          node scripts/marcar-rodada11.mjs
+          node scripts/marcar-rodada12.mjs
+          node scripts/marcar-rodada13.mjs
+          node scripts/marcar-rodada14.mjs
+          node scripts/marcar-rodada16.mjs
+          node scripts/marcar-rodada17.mjs
+          node scripts/marcar-rodada18.mjs
+          node scripts/marcar-rodada19.mjs
+
+      - name: Validar sintaxe e integridade do coletor
+        shell: bash
+        run: |
+          node --check scripts/coletar-pautas.mjs
+          node --check scripts/resolver-imagem.mjs
+          node --check scripts/coletar-portais-extra.mjs
+          node --check scripts/refinar-fontes-nacionais.mjs
+          node --check scripts/coletar-flavio-bolsonaro.mjs
+          node --check scripts/coletar-redes-locais.mjs
+          node --check scripts/coletar-telegram-es.mjs
+          node --check scripts/coletar-ales.mjs
+          node --check scripts/coletar-dioes.mjs
+          node --check scripts/enriquecer-imagens-pautas.mjs
+          node --check scripts/fiscal-imagens.mjs
+          node --check scripts/upload-r2.mjs
+          node --check scripts/validar-imagens-r2.mjs
+          node --check scripts/migrar-imagens-antigas-r2.mjs
+          node scripts/validar-coletor.mjs
+
+      - name: Coletar pautas, manchetes e imagens originais
+        run: |
+          node scripts/coletar-pautas.mjs
+          node scripts/coletar-portais-extra.mjs
+          node scripts/refinar-fontes-nacionais.mjs
+          node scripts/coletar-flavio-bolsonaro.mjs
+          node scripts/coletar-redes-locais.mjs
+          node scripts/coletar-telegram-es.mjs
+          node scripts/coletar-ales.mjs
+          node scripts/coletar-dioes.mjs
+          node scripts/enriquecer-imagens-pautas.mjs
+          node scripts/fiscal-imagens.mjs
+
+      - name: Publicar alterações manuais do coletor
+        shell: bash
+        run: |
+          git config user.name "Notícia ES Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nenhuma novidade para registrar."
+            exit 0
+          fi
+          # Nenhum commit pode publicar link de capa quebrado (local ou R2).
+          node scripts/validar-imagens-r2.mjs
+          git commit -m "pautas: atualiza fila e imagens do motor"
+          # Outras rotinas também atualizam pautas.json durante a coleta.
+          # Se houver conflito, nunca escolher unilateralmente um dos lados:
+          # recomecar a coleta a partir da main atual preserva as outras publicacoes.
+          for tentativa in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin main; then
+              echo "Coleta publicada na tentativa $tentativa."
+              exit 0
+            fi
+
+            # O rebase pode ficar parado com conflitos; abortar antes de sincronizar.
+            git rebase --abort 2>/dev/null || true
+            if [ "$tentativa" -eq 4 ]; then
+              echo "::error::Falha ao publicar a coleta após quatro tentativas."
+              exit 1
+            fi
+
+            echo "::warning::A main mudou durante a coleta; regenerando da versão atual (tentativa $tentativa de 4)."
+            sleep "$((tentativa * 2))"
+            git fetch origin main
+            git reset --hard origin/main
+
+            # Refazer as mesmas etapas de marcação e coleta, sem descartar
+            # pautas/publicações que outras rotinas gravaram enquanto esta rodava.
+            node scripts/marcar-rodada6.mjs
+            node scripts/marcar-rodada7.mjs
+            node scripts/marcar-rodada8.mjs
+            node scripts/finalizar-rodada10.mjs
+            node scripts/marcar-rodada11.mjs
+            node scripts/marcar-rodada12.mjs
+            node scripts/marcar-rodada13.mjs
+            node scripts/marcar-rodada14.mjs
+            node scripts/marcar-rodada16.mjs
+            node scripts/marcar-rodada17.mjs
+            node scripts/marcar-rodada18.mjs
+            node scripts/marcar-rodada19.mjs
+            node scripts/coletar-pautas.mjs
+            node scripts/coletar-portais-extra.mjs
+            node scripts/refinar-fontes-nacionais.mjs
+            node scripts/coletar-flavio-bolsonaro.mjs
+            node scripts/coletar-redes-locais.mjs
+            node scripts/coletar-telegram-es.mjs
+            node scripts/coletar-ales.mjs
+            node scripts/coletar-dioes.mjs
+            node scripts/enriquecer-imagens-pautas.mjs
+            node scripts/fiscal-imagens.mjs
+
+            git add -A
+            if git diff --cached --quiet; then
+              echo "Nenhuma novidade para registrar após sincronizar com a main."
+              exit 0
+            fi
+            node scripts/validar-imagens-r2.mjs
+            git commit -m "pautas: atualiza fila e imagens do motor"
+          done
