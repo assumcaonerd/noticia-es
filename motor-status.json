@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-26T04:17:55.863Z",
+  "atualizadoEm": "2026-12-26T05:17:53.339Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 67,
+  "novasPautas": 65,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -193,7 +193,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -256,13 +256,17 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": false,
-      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
+      "fallback": false
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -374,43 +378,43 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-26T04:22:10.155Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-26T05:19:56.273Z",
+    "novas": 3,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 4
       },
       {
         "fonte": "YouTube Folha Vitória",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 4
       },
       {
         "fonte": "YouTube ALES",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 0
       },
       {
         "fonte": "YouTube Polícia Civil ES",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 2
       },
       {
         "fonte": "YouTube PM Ambiental ES",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 0
       },
       {
         "fonte": "YouTube Bombeiros ES",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 0
       },
       {
         "fonte": "YouTube ALES (legado)",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 0
       },
       {
         "fonte": "X Governo ES",
@@ -435,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-26T04:22:27.240Z",
+    "atualizadoEm": "2026-12-26T05:19:57.670Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-26T04:22:28.394Z",
+    "atualizadoEm": "2026-12-26T05:19:58.500Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-26T04:22:38.948Z",
+    "atualizadoEm": "2026-12-26T05:20:09.062Z",
     "novas": 0,
     "fontes": [
       {
