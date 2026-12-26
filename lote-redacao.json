@@ -1,32 +1,349 @@
 {
-  "geradoEm": "2026-12-26T13:48:23.865Z",
+  "geradoEm": "2026-12-26T14:48:14.597Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 4,
+    "bloqueadasEditoriais": 2,
     "semImagem": 0,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 0,
-    "foraCategorias": 63
+    "duplicadasSemanticas": 1,
+    "foraCategorias": 59
   },
-  "quantidadeCandidatas": 13,
+  "quantidadeCandidatas": 18,
   "tentativasRecentes": {
-    "3c2ef8857b539a6a": 1798292903865,
-    "eeaf1a95efd90112": 1798292903865,
-    "c211aeb70e7dafdd": 1798292903865,
-    "da9116eed1237342": 1798292903865,
-    "5c87b167c65507b5": 1798292903865,
-    "4898ee77e1dfc650": 1798292903865,
-    "76dbb9ad9d3d13df": 1798292903865,
-    "d45c23b876113206": 1798292903865,
-    "4126a6966fbe8d8f": 1798292903865,
-    "775eab912f241efa": 1798292903865,
-    "6c2ab4f772970b6b": 1798292903865,
-    "6f8f4168107c1fa7": 1798292903865,
-    "86f0bbc9aa59c463": 1798292903865
+    "eeaf1a95efd90112": 1798296494597,
+    "c211aeb70e7dafdd": 1798296494597,
+    "5c87b167c65507b5": 1798296494597,
+    "4898ee77e1dfc650": 1798296494597,
+    "76dbb9ad9d3d13df": 1798296494597,
+    "d45c23b876113206": 1798296494597,
+    "4126a6966fbe8d8f": 1798296494597,
+    "775eab912f241efa": 1798296494597,
+    "6c2ab4f772970b6b": 1798296494597,
+    "6f8f4168107c1fa7": 1798296494597,
+    "86f0bbc9aa59c463": 1798296494597,
+    "0fd64ba82cdd04bf": 1798296494597,
+    "7f7118614b721a1d": 1798296494597,
+    "85ec9637849691a1": 1798296494597,
+    "18cb4717ae468f8d": 1798296494597,
+    "d2c1695d0b6b3030": 1798296494597,
+    "b15b086312dee5e2": 1798296494597,
+    "7d1e2fc0d59af30d": 1798296494597
   },
   "candidatas": [
+    {
+      "id": "0fd64ba82cdd04bf",
+      "titulo": "Exército dos EUA instalou aplicativo chinês com falha de segurança comprometedora, diz especialista",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-especialista/",
+      "dataFonte": "2026-12-26T14:00:37.000Z",
+      "resumoFonte": "Programa supostamente defeituoso poderia ser usado por hackers para interromper funcionamento de sistemas e inserir uma \"porta dos fundos\" para conseguir acesso contínuo a informações do Pentágono",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/dados-ia-back-up.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "reportagem": {
+        "titulo": "Exército dos EUA instalou aplicativo chinês com falha de segurança comprometedora, diz especialista",
+        "slug": "exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe",
+        "categoria": "Política Nacional",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe.jpg",
+        "resumo": "Programa supostamente defeituoso poderia ser usado por hackers para interromper funcionamento de sistemas e inserir uma \"porta dos fundos\" para conseguir acesso contínuo a informações do Pentágono",
+        "conteudo": "<p>Uma vulnerabilidade em um software de fabricação chinesa foi descoberta escondida na cadeia de suprimentos de TI de um dos ramos das Forças Armadas dos Estados Unidos , segundo um prestador de serviços de cibersegurança que analisou o software e falou com exclusividade à CNN .</p><h2>O contexto do cenário político</h2><p>Um hacker que já possuísse o acesso necessário a um sistema do Pentágono — o qual utiliza o software defeituoso — poderia, em teoria, roubar dados, interromper o funcionamento do sistema ou inserir uma &quot;porta dos fundos&quot; para garantir acesso secreto contínuo.</p><p>A informação é da Hunted Labs, empresa contratada para a análise, que optou por não revelar qual ramo das Forças Armadas estava envolvido. O código vulnerável, contudo, não chegou a ser instalado nos sistemas militares.</p><p>&quot;A principal preocupação é que uma dependência pequena e amplamente reutilizada, contendo essa vulnerabilidade, possa se tornar um ponto de acesso oculto, permitindo consequências graves — desde a coleta de informações de inteligência até a degradação de missões e/ou falhas estratégicas&quot;, afirmou a Hunted Labs em um relatório publicado na segunda-feira (21).</p><h2>Informações e repercussões do episódio</h2><p>O software em questão foi desenvolvido originalmente por engenheiros da gigante tecnológica chinesa Alibaba — uma das várias empresas que, segundo o Pentágono, possuem supostos vínculos com as Forças Armadas da China.</p><p>Em geral, companhias que constam nessa lista estão impedidas de realizar negócios com agências de defesa dos EUA.</p><p>A Alibaba nega ser uma &quot;empresa militar chinesa&quot; e contestou a inclusão na lista do Pentágono perante um tribunal federal.</p><p>No início deste ano, o ramo das Forças Armadas dos EUA adquiriu, por meio de uma empresa norte-americana, um software que continha esse código de origem chinesa.</p><p>Antes da instalação, o órgão solicitou à Hunted Labs que realizasse uma varredura em busca de falhas de segurança. Segundo a empresa de cibersegurança, o ramo militar desconhecia a existência do software vulnerável até que a Hunted Labs o identificou.</p><p>A descoberta evidencia o enorme desafio enfrentado pelo Departamento de Defesa dos EUA para eliminar códigos vulneráveis ​​de origem chinesa de sua vasta rede de fornecedores de software.</p><p>Uma diretriz do Pentágono, em vigor desde setembro, exige que as agências examinem com mais rigor a propriedade ou a influência estrangeira justamente no tipo de software que foi inspecionado pela Hunted Labs.</p><p>Há anos, autoridades norte-americanas acusam governos como os da China e da Rússia de conduzirem operações de invasão cibernética em larga escala para roubar segredos de empresas que prestam serviços ao setor de defesa dos EUA (Pequim e Moscou negam tais acusações).</p><p>Um ponto central de preocupação para as autoridades dos EUA diz respeito a softwares desenvolvidos nesses países, que poderiam oferecer aos serviços de inteligência chineses ou russos uma porta de entrada na cadeia de suprimentos de defesa norte-americana .</p><p>O elevado número de desenvolvedores de software cujos códigos são utilizados por agências do governo dos EUA torna a transparência um grande desafio.</p><p>“Acredito que muitas pessoas ainda estão tentando se adequar a essa política”, disse Hayden Smith, cofundador da Hunted Labs, à CNN , referindo-se à diretiva do Pentágono emitida em setembro.</p><p>Alguns fornecedores de software para o Pentágono “nem sequer sabem da existência dela”, afirmou. “Muitos se perguntam: ‘O que devo fazer? Como resolvo esse problema?’”, adicionou.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-especialista/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Uma vulnerabilidade em um software de fabricação chinesa foi descoberta escondida na cadeia de suprimentos de TI de um dos ramos das Forças Armadas dos Estados Unidos , segundo um prestador de serviços de cibersegurança que analisou o software e falou com exclusividade à CNN ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Um hacker que já possuísse o acesso necessário a um sistema do Pentágono — o qual utiliza o software defeituoso — poderia, em teoria, roubar dados, interromper o funcionamento do sistema ou inserir uma \"porta dos fundos\" para garantir acesso secreto contínuo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A informação é da Hunted Labs, empresa contratada para a análise, que optou por não revelar qual ramo das Forças Armadas estava envolvido. O código vulnerável, contudo, não chegou a ser instalado nos sistemas militares."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "\"A principal preocupação é que uma dependência pequena e amplamente reutilizada, contendo essa vulnerabilidade, possa se tornar um ponto de acesso oculto, permitindo consequências graves — desde a coleta de informações de inteligência até a degradação de missões e/ou falhas estratégicas\", afirmou a Hunted Labs em um relatório publicado na segunda-feira (21)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O software em questão foi desenvolvido originalmente por engenheiros da gigante tecnológica chinesa Alibaba — uma das várias empresas que, segundo o Pentágono, possuem supostos vínculos com as Forças Armadas da China."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/dados-ia-back-up.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "7f7118614b721a1d",
+      "titulo": "Saque-aniversário ou saque-rescisão: qual deles está ativo no seu FGTS?",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/minhas-financas/saque-aniversario-rescisao-qual-esta-ativo-fgts/",
+      "dataFonte": "2026-12-26T14:00:00.000Z",
+      "resumoFonte": "FGTS (Foto: Joédson Alves/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/03/fgts.jpg?fit=1170%2C700&quality=70&strip=all\" />Por meio de uma consulta simples, é possível saber qual das duas modalidades está ativa no FGTS The post Saque-aniversário ou saque-rescisão: qual deles está ativo no seu FGTS? appeared…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/03/fgts.jpg?fit=1170%2C700&quality=70&strip=all",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "reportagem": {
+        "titulo": "Saque-aniversário ou saque-rescisão: qual deles está ativo no seu FGTS?",
+        "slug": "saque-aniversario-ou-saque-rescisao-qual-deles-esta-ativo-no-seu-fgts",
+        "categoria": "Economia",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/saque-aniversario-ou-saque-rescisao-qual-deles-esta-ativo-no-seu-fgts.jpg",
+        "resumo": "Quem trabalha com carteira assinada pode acessar o Fundo de Garantia por Tempo de Serviço (FGTS) por meio do saque-rescisão, que é o padrão, e também pelo saque-aniversário, que vem sendo utilizado no planejamento financeiro de muita gente.",
+        "conteudo": "<p>Quem trabalha com carteira assinada pode acessar o Fundo de Garantia por Tempo de Serviço (FGTS) por meio do saque-rescisão, que é o padrão, e também pelo saque-aniversário, que vem sendo utilizado no planejamento financeiro de muita gente.</p><h2>Dados e contexto do setor</h2><p>A modalidade tradicional do FGTS é o saque-rescisão. Nesse formato, quando existe demissão sem justa causa, o trabalhador pode ter acesso ao saldo integral do fundo acrescido da multa rescisória de 40% – ou de 20% nos casos de acordo.</p><p>Já o saque-aniversário, criado pela Lei n.° 13.932/2019, permite que o trabalhador retire todos os anos uma parte do saldo do FGTS no mês do seu aniversário.</p><p>No entanto, quem opta por essa modalidade, perde o direito de sacar a quantia integral do fundo caso ocorra demissão sem justa causa, podendo ter acesso somente à multa rescisória (se houver).</p><h2>Impactos e informações adicionais</h2><p>Por meio de uma consulta simples, é possível saber qual das duas modalidades está ativa no FGTS. Vale lembrar que toda mudança é reversível, desde que siga alguns requisitos.</p><p>Para conferir qual dos dois modelos do benefício está ativo, basta acessar o aplicativo do FGTS, operado pela Caixa. Veja o passo a passo:</p><p>Quem não puder verificar online, ainda consegue ligar para o telefone 0800 726 0207 ou ir presencialmente a uma agência da Caixa com documento de identificação e CPF.</p><p>Se o trabalhador optar pelo saque-aniversário e quiser retornar ao saque-rescisão, ele pode fazer isso a qualquer momento.</p><p>Porém, a efetivação do retorno somente se dará depois de 24 meses contados da data da última alteração. Durante esse prazo, continuam valendo as regras do saque-aniversário.</p><p>Se houver demissão sem justa causa nesse período, o trabalhador não poderá sacar o saldo integral do FGTS. Somente a multa estará disponível para saque.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/minhas-financas/saque-aniversario-rescisao-qual-esta-ativo-fgts/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Quem trabalha com carteira assinada pode acessar o Fundo de Garantia por Tempo de Serviço (FGTS) por meio do saque-rescisão, que é o padrão, e também pelo saque-aniversário, que vem sendo utilizado no planejamento financeiro de muita gente."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A modalidade tradicional do FGTS é o saque-rescisão. Nesse formato, quando existe demissão sem justa causa, o trabalhador pode ter acesso ao saldo integral do fundo acrescido da multa rescisória de 40% – ou de 20% nos casos de acordo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Já o saque-aniversário, criado pela Lei n.° 13.932/2019, permite que o trabalhador retire todos os anos uma parte do saldo do FGTS no mês do seu aniversário. No entanto, quem opta por essa modalidade, perde o direito de sacar a quantia integral do fundo caso ocorra demissão sem justa causa, podendo ter acesso somente à multa rescisória (se houver)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Por meio de uma consulta simples, é possível saber qual das duas modalidades está ativa no FGTS. Vale lembrar que toda mudança é reversível, desde que siga alguns requisitos."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Para conferir qual dos dois modelos do benefício está ativo, basta acessar o aplicativo do FGTS, operado pela Caixa. Veja o passo a passo:"
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2025/03/fgts.jpg?fit=1170%2C700&quality=70&strip=all",
+        "imagemX": "https://img.noticiaes.com.br/lapis/saque-aniversario-ou-saque-rescisao-qual-deles-esta-ativo-no-seu-fgts.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "85ec9637849691a1",
+      "titulo": "Carlos Bolsonaro manda indireta após pedido de visita de Malafaia",
+      "categoria": "Fé e Sociedade",
+      "radar": null,
+      "fonteNome": "Correio Braziliense - Política",
+      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7559772-carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.html",
+      "dataFonte": "2026-12-26T10:55:40.000Z",
+      "resumoFonte": "Senador eleito afirma que iniciativa para visitar Jair Bolsonaro nem sempre parte do ex-presidente; manifestação ocorre em meio a divergências entre pastor e filhos do ex-presidente",
+      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/10/28/675x450/1_carlos--bolsonaro-60380249.webp?20261226100708?20261226100708",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "reportagem": {
+        "titulo": "Carlos Bolsonaro manda indireta após pedido de visita de Malafaia",
+        "slug": "carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia",
+        "categoria": "Fé e Sociedade",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.jpg",
+        "resumo": "Senador eleito afirma que iniciativa para visitar Jair Bolsonaro nem sempre parte do ex-presidente; manifestação ocorre em meio a divergências entre pastor e filhos do ex-presidente",
+        "conteudo": "<p>O senador eleito Carlos Bolsonaro (PL-SC) publicou uma mensagem com críticas indiretas nas redes sociais após a defesa do ex-presidente Jair Bolsonaro (PL) pedir autorização ao Supremo Tribunal Federal (STF) para que o pastor Silas Malafaia visite o ex-chefe do Executivo.</p><h2>As informações principais do assunto</h2><p>Na publicação, feita neste sábado (26/12), Carlos afirmou ter pensado “mil vezes” antes de escrever e alertou sobre possíveis interpretações em torno dos pedidos de visita ao pai.</p><p>Fique por dentro das notícias que importam para você!</p><p>Saiba Mais Política 40% consideram ruim ou péssimo o trabalho dos ministros do STF, diz Datafolha Política Fachin promete rigor jurídico ao avaliar relatoria do caso Master Política Lula 4 começa com menos mulheres no primeiro escalão do governo Política Os destinos em discussão para Luciana Santos, Fátima Bezerra e Marina Silva no Lula 4 Política Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha Política Fachin analisará pedido de Gonet para tirar Mendonça do caso Master</p><h2>Contexto e informações complementares</h2><p>“Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita”, escreveu o senador eleito no X, antigo Twitter.</p><p>Sem mencionar diretamente Malafaia, Carlos afirmou que algumas pessoas estariam criando situações que provocam um clima ruim para o ex-presidente e para o movimento político que o apoia.</p><p>Ele também declarou que Jair Bolsonaro pode aceitar um pedido de visita por educação, mas que “jamais se colocaria contra seus filhos”.</p><p>A manifestação ocorreu três dias depois de a defesa do ex-presidente solicitar ao ministro Alexandre de Moraes, do STF, autorização para que Malafaia e o padre Paulo Marcelo o visitassem.</p><p>Em decisão de agosto deste ano, Moraes autorizou a retomada das visitas permanentes dos filhos Carlos Bolsonaro e Jair Renan (PL), mas determinou que os demais visitantes precisariam de autorização prévia do Judiciário.</p><p>Só para ciência dos senhores: pensei mil vezes antes de escrever este post, porque sei como funciona a cabeça de algumas pessoas e como elas jogam.</p><p>Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita.</p><p>O nível da maldade é tão grande que não se importam com aquele homem lá dentro, sem acesso à integralidade das informações, gerando um clima terrível para meu pai e para o movimento que tanto se sacrifica para existir.</p><p>Os detalhes, os senhores já sabem! Portanto, cuidado! Ele pode até aceitar um pedido de visita, porque não é mal-educado, mas jamais se colocaria contra seus filhos, como algumas situações dão a entender. é tudo muito surreal!</p><p>A publicação de Carlos também ocorre em meio a divergências públicas entre Silas Malafaia e os filhos do ex-presidente.</p><p>Embora seja apoiador de Jair Bolsonaro, o pastor tem feito críticas aos familiares, especialmente a Carlos e ao deputado federal cassado Eduardo Bolsonaro (PL-SP).</p><p>Nos últimos dias, Malafaia saiu em defesa do deputado federal Nikolas Ferreira (PL-MG), que se tornou alvo de críticas de integrantes da família Bolsonaro.</p><p>O parlamentar mineiro recebeu mais de 3 milhões de votos nas eleições deste ano e se tornou o deputado federal mais votado da história.</p><p>Em entrevista ao jornal Correio da Manhã , Malafaia questionou o argumento de que Nikolas só teria alcançado projeção política por causa do ex-presidente.</p><p>O pastor também criticou a postura dos filhos de Bolsonaro de classificarem como traidores aqueles que apresentam discordâncias dentro da direita.</p><p>“E eles chegaram por causa de quê? Vamos lá dar o exemplo: se eles tivessem alguma capilaridade política, tinham eleito a mãe. A mãe ficou como suplente de deputado federal. Eles são o que são porque têm o nome de Bolsonaro. Se não fosse, não seriam nada”, declarou.</p><p>Malafaia também defendeu o direito de Eduardo e do senador Flávio Bolsonaro (PL-RJ) de terem ido para os Estados Unidos, mas afirmou que eles não deveriam tentar exercer protagonismo na política brasileira à distância.</p><p>“Não adianta, lá de fora, querer ter protagonismo aqui dentro. Não vai dar. Arrumando briga, confusão”, disse.</p><p>A divergência entre Carlos e Malafaia também já havia se manifestado publicamente nas redes sociais. Ao comentar o vídeo da entrevista do pastor, o senador eleito escreveu: “O revezamento boçal continua&amp;hellip; basta ter dois neurônios para perceber!”.</p><p>A declaração foi interpretada como uma crítica à atuação de Malafaia e à sequência de manifestações contrárias aos filhos do ex-presidente.</p>",
+        "fonteNome": "Correio Braziliense - Política",
+        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7559772-carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.html",
+        "fontesAdicionais": [
+          {
+            "nome": "Igreja Cristã Maranata",
+            "url": "https://www.igrejacristamaranata.org.br/"
+          },
+          {
+            "nome": "Convenção Batista do ES",
+            "url": "https://www.batistas.es/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O senador eleito Carlos Bolsonaro (PL-SC) publicou uma mensagem com críticas indiretas nas redes sociais após a defesa do ex-presidente Jair Bolsonaro (PL) pedir autorização ao Supremo Tribunal Federal (STF) para que o pastor Silas Malafaia visite o ex-chefe do Executivo."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Na publicação, feita neste sábado (26/12), Carlos afirmou ter pensado “mil vezes” antes de escrever e alertou sobre possíveis interpretações em torno dos pedidos de visita ao pai."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Fique por dentro das notícias que importam para você!"
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Saiba Mais Política 40% consideram ruim ou péssimo o trabalho dos ministros do STF, diz Datafolha Política Fachin promete rigor jurídico ao avaliar relatoria do caso Master Política Lula 4 começa com menos mulheres no primeiro escalão do governo Política Os destinos em discussão para Luciana Santos, Fátima Bezerra e Marina Silva no Lula 4 Política Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha Política Fachin analisará pedido de Gonet para tirar Mendonça do caso Master"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita”, escreveu o senador eleito no X, antigo Twitter."
+          }
+        ],
+        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/10/28/675x450/1_carlos--bolsonaro-60380249.webp?20261226100708?20261226100708",
+        "imagemX": "https://img.noticiaes.com.br/lapis/carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "18cb4717ae468f8d",
+      "titulo": "Em meio à onda de calor, 175 cidades de MG têm alerta de chuva de granizo",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/minas-gerais/em-meio-a-onda-de-calor-175-cidades-de-mg-tem-alerta-de-chuva-de-granizo",
+      "dataFonte": "2026-12-26T14:13:46.000Z",
+      "resumoFonte": "Inmet prevê chuva de até 50 mm, rajadas de vento de até 60 km/h e possibilidade de queda de granizo neste sábado (26/12)",
+      "imagem": "https://i.metroimg.com/ucrp7J1KC9oJ8J8ndeELuk82VxZKfthqGurQOpnBnrg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/metadinha-2x-1797683580077.jpg",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "reportagem": {
+        "titulo": "Em meio à onda de calor, 175 cidades de MG têm alerta de chuva de granizo",
+        "slug": "em-meio-a-onda-de-calor-175-cidades-de-mg-tem-alerta-de-chuva-de-granizo",
+        "categoria": "Cidades",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/em-meio-a-onda-de-calor-175-cidades-de-mg-tem-alerta-de-chuva-de-granizo.jpg",
+        "resumo": "Inmet prevê chuva de até 50 mm, rajadas de vento de até 60 km/h e possibilidade de queda de granizo neste sábado (26/12)",
+        "conteudo": "<p>B elo Horizonte – Em meio à onda de calor que atinge grande parte de Minas Gerais , o Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de tempestade para 175 municípios mineiros neste sábado (26/12).</p><h2>Dados e informações dos municípios</h2><p>O aviso amarelo, classificado como de perigo potencial, vale até as 23h59.</p><p>Segundo o Inmet, há previsão de chuva entre 20 e 30 milímetros por hora ou de até 50 milímetros ao longo do dia, além de ventos intensos, com rajadas entre 40 e 60 km/h, e possibilidade de queda de granizo.</p><p>Há baixo risco de interrupção no fornecimento de energia elétrica, estragos em plantações, queda de galhos de árvores e alagamentos.</p><h2>Contexto e diferenças locais</h2><p>Em caso de rajadas de vento, o Inmet orienta que a população não se abrigue debaixo de árvores, devido ao risco de quedas e descargas elétricas, nem estacione veículos próximos a torres de transmissão e placas de propaganda.</p><p>A recomendação também é evitar o uso de aparelhos eletrônicos ligados à tomada durante as tempestades .</p><p>Em caso de emergência, a população pode acionar a Defesa Civil, pelo telefone 199, ou o Corpo de Bombeiros, pelo 193. Confira lista completa</p><p>Fique por dentro do que acontece em Minas Gerais. Siga o perfil do Metrópoles MG no Instagram .</p><p>Alerta meteorológico: o Instituto Nacional de Meteorologia emitiu aviso de tempestade para 175 municípios de Minas Gerais; Período de validade: o alerta amarelo, que indica perigo potencial, vigora até as 23h59 de 26 de dezembro; Previsão climática: há possibilidade de chuvas de até 50 milímetros e rajadas de vento entre 40 e 60 km/h, além de queda de granizo em diversas regiões do estado.</p>",
+        "fonteNome": "Metrópoles - Feed",
+        "fonteUrl": "https://www.metropoles.com/minas-gerais/em-meio-a-onda-de-calor-175-cidades-de-mg-tem-alerta-de-chuva-de-granizo",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "B elo Horizonte – Em meio à onda de calor que atinge grande parte de Minas Gerais , o Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de tempestade para 175 municípios mineiros neste sábado (26/12). O aviso amarelo, classificado como de perigo potencial, vale até as 23h59."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Segundo o Inmet, há previsão de chuva entre 20 e 30 milímetros por hora ou de até 50 milímetros ao longo do dia, além de ventos intensos, com rajadas entre 40 e 60 km/h, e possibilidade de queda de granizo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Há baixo risco de interrupção no fornecimento de energia elétrica, estragos em plantações, queda de galhos de árvores e alagamentos."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em caso de rajadas de vento, o Inmet orienta que a população não se abrigue debaixo de árvores, devido ao risco de quedas e descargas elétricas, nem estacione veículos próximos a torres de transmissão e placas de propaganda."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A recomendação também é evitar o uso de aparelhos eletrônicos ligados à tomada durante as tempestades ."
+          }
+        ],
+        "imagemOriginal": "https://i.metroimg.com/ucrp7J1KC9oJ8J8ndeELuk82VxZKfthqGurQOpnBnrg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/metadinha-2x-1797683580077.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/em-meio-a-onda-de-calor-175-cidades-de-mg-tem-alerta-de-chuva-de-granizo.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "d2c1695d0b6b3030",
+      "titulo": "Avaliação negativa do STF cai para 40%, diz Datafolha",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/",
+      "dataFonte": "2026-12-26T14:14:31.000Z",
+      "resumoFonte": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2025/07/imagem-stf.jpg",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "reportagem": {
+        "titulo": "Avaliação negativa do STF cai para 40%, diz Datafolha",
+        "slug": "avaliacao-negativa-do-stf-cai-para-40-diz-datafolha",
+        "categoria": "Justiça",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha.jpg",
+        "resumo": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%.",
+        "conteudo": "<p>Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%</p><h2>Os números do levantamento</h2><p>A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa Datafolha divulgada neste sábado (26.dez.2026).</p><p>O percentual de brasileiros que consideram a atuação dos magistrados ruim ou péssima passou de 47% , em setembro, para 40%.</p><p>No mesmo intervalo, a avaliação positiva (ótimo ou bom) subiu de 18% para 26%. Outros 30% classificaram o trabalho dos ministros como regular, resultado semelhante ao do levantamento anterior.</p><h2>Detalhes e consequências do caso</h2><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% avaliam a atuação dos ministros do STF como ótima ou boa. Outros 35% consideram o desempenho regular e 15% o classificam como ruim ou péssimo.</p><p>Já entre os eleitores de Flávio Bolsonaro (PL), a avaliação negativa chega a 69%. Só 6% desse grupo consideram o trabalho dos magistrados ótimo ou bom, enquanto 23% o classificam como regular.</p><p>O Datafolha entrevistou 2.002 eleitores em 117 municípios, de 16 a 17 de dezembro. A margem de erro é de 2 pontos percentuais, para mais ou para menos, com nível de confiança de 95%.</p><p>A avaliação negativa do STF alcançou o maior percentual da série histórica em setembro, quando chegou a 47%. O resultado foi em um período de desgaste da imagem da Corte, durante as controvérsias envolvendo ministros e o Banco Master.</p><p>Entre os episódios que ganharam repercussão estão as informações sobre o resort Tayayá , ligado ao ministro Dias Toffoli, e o contrato de R$ 131 milhões do escritório da mulher do ministro Alexandre de Moraes com o banco.</p><p>A pesquisa também mostra diferenças na avaliação conforme o perfil dos entrevistados. A rejeição é maior entre homens (48%) do que entre mulheres (33%).</p><p>O índice também cresce conforme a escolaridade: vai de 31% entre pessoas com ensino fundamental a 51% entre aquelas com ensino superior.</p><p>Na divisão por renda, a avaliação negativa é de 34% entre quem recebe até 2 salários mínimos e chega a 52% na faixa acima de 5 salários mínimos.</p><p>O Nordeste registra a menor avaliação negativa, de 31%, e o maior percentual de avaliações positivas, de 37%. Entre os evangélicos, 48% consideram o trabalho dos ministros ruim ou péssimo. Entre os católicos, são 37%.</p><p>A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa Datafolha divulgada neste sábado (26.dez.2026). O percentual de brasileiros que consideram a atuação dos magistrados ruim ou péssima passou de 47% , em setembro, para 40%."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "No mesmo intervalo, a avaliação positiva (ótimo ou bom) subiu de 18% para 26%. Outros 30% classificaram o trabalho dos ministros como regular, resultado semelhante ao do levantamento anterior."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% avaliam a atuação dos ministros do STF como ótima ou boa. Outros 35% consideram o desempenho regular e 15% o classificam como ruim ou péssimo."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Já entre os eleitores de Flávio Bolsonaro (PL), a avaliação negativa chega a 69%. Só 6% desse grupo consideram o trabalho dos magistrados ótimo ou bom, enquanto 23% o classificam como regular."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2025/07/imagem-stf.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "5c87b167c65507b5",
+      "titulo": "Prefeitura de Vila Velha é autorizada a leiloar 11 imóveis públicos - Século Diário",
+      "categoria": "Política ES",
+      "radar": null,
+      "fonteNome": "Século Diário",
+      "urlFonte": "https://seculodiario.com.br/politica/prefeitura-de-vila-velha-e-autorizada-a-leiloar-11-imoveis-publicos/",
+      "dataFonte": "2026-12-26T12:00:00.000Z",
+      "resumoFonte": "Vereador vai denunciar supostas irregularidades no projeto de Arnaldinho Borgo",
+      "imagem": "https://seculodiario.com.br/wp-content/uploads/2026/01/b2ap3_large_arnaldinho_camara_3_cmvv.webp",
+      "descobertaEm": "2026-12-26T12:18:02.946Z"
+    },
     {
       "id": "4126a6966fbe8d8f",
       "titulo": "PM da reserva é morto a tiros após reagir a assalto dentro de casa",
@@ -37,18 +354,6 @@
       "dataFonte": "2026-12-26T13:12:07.000Z",
       "resumoFonte": "Depois de ser baleado, PM da reserva chegou a ser levado para o Hospital João Paulo II, mas não resistiu aos ferimentos e morreu",
       "imagem": "https://i.metroimg.com/8EuxgjbDLHGI1P_Lj_OAK-FFC4vDyLO9mjHDxQR41N4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/0ad7b26f-9af9-4731-a282-b10ea1eb6409.jpg",
-      "descobertaEm": "2026-12-26T13:18:01.424Z"
-    },
-    {
-      "id": "775eab912f241efa",
-      "titulo": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
-      "dataFonte": "2026-12-26T13:17:48.000Z",
-      "resumoFonte": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
-      "imagem": "https://i.metroimg.com/5k0sP1r21bthsMryl-z5DhvdwJwUroV2CxMel51AoYE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/10/25190757/54878666497_aad459c334_k.jpg",
       "descobertaEm": "2026-12-26T13:18:01.424Z"
     },
     {
@@ -172,26 +477,26 @@
       }
     },
     {
-      "id": "86f0bbc9aa59c463",
-      "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
+      "id": "b15b086312dee5e2",
+      "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR",
       "categoria": "Justiça",
       "radar": null,
       "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
-      "dataFonte": "2026-12-26T13:08:44.000Z",
-      "resumoFonte": "Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55506514514_1da74318c6_o.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-26T13:18:01.424Z",
+      "urlFonte": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
+      "dataFonte": "2026-12-26T14:09:43.000Z",
+      "resumoFonte": "Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/52720475278_3c0df40d2c_k-e1733753698857.jpg?w=1000&h=630&crop=1",
+      "descobertaEm": "2026-12-26T14:17:52.909Z",
       "reportagem": {
-        "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
-        "slug": "datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf",
+        "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR",
+        "slug": "fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr",
         "categoria": "Justiça",
         "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf.jpg",
-        "resumo": "Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%",
-        "conteudo": "<p>Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) .</p><h2>O contexto da decisão judicial</h2><p>Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa.</p><p>Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa.</p><p>Em setembro, durante a crise envolvendo as investigações sobre o Banco Master, 47% dos entrevistados classificavam negativamente o trabalho dos ministros, ante 31% que o consideravam regular e 18% que tinham uma percepção positiva.</p><h2>Detalhes e consequências do caso</h2><p>O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%.</p><p>O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados.</p><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL).</p><p>A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro.</p><p>Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações.</p><p>Os documentos envolvem os ministros Alexandre de Moraes, Dias Toffoli, André Mendonça e Kassio Nunes Marques. Os magistrados negam irregularidades e vínculos com Vorcaro.</p><p>Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%</p><p>Fachin analisa pedido da PGR para tirar Mendonça da relatoria do Caso Master</p><p>Procurador-geral da República, Paulo Gonet, argumentou que a manutenção do ministro à frente das investigações pode abrir caminho para futuras nulidades</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p><p>Tarifaço, 6x1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato</p><p>Secretário de Turismo de SP entrega cargo após polêmica sobre decoração de Natal; Abduch é sondado</p>",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr.jpg",
+        "resumo": "Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento",
+        "conteudo": "<p>O presidente do Supremo Tribunal Federal (STF), Edson Fachin, concedeu prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria dos processos relacionados ao caso Banco Master .</p><h2>O contexto da decisão judicial</h2><p>O despacho foi assinado neste sábado (26), e o prazo começará a contar em 7 de janeiro de 2027.</p><p>Em manifestação apresentada na quinta-feira (24), a PGR solicitou o afastamento imediato de Mendonça e a transferência definitiva da relatoria dos processos à Presidência do Supremo.</p><p>Alternativamente, o órgão pediu a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros da Corte.</p><h2>Detalhes e consequências do caso</h2><p>Fachin decidiu ouvir Mendonça antes de analisar a admissibilidade do requerimento, considerando a garantia do juiz natural e as atribuições do relator previstas no Regimento Interno do STF.</p><p>O presidente da Corte ressaltou que a determinação não representa o acolhimento do pedido da PGR nem a abertura de um procedimento para afastar Mendonça . A análise sobre o cabimento, a urgência e o mérito da solicitação ficará para um momento posterior.</p><p>“A ciência ora determinada não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual, ficando integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência”, escreveu Fachin.</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>PGR pede que Fachin reassuma imediatamente supervisão de todos os processos do caso Master</p><p>Presidente do STF devolveu as investigações ao ministro André Mendonça há duas semanas, após 90 dias à frente do caso</p><p>Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p><p>Tarifaço, 6x1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato</p>",
         "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
+        "fonteUrl": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -206,42 +511,90 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) . Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa."
+            "resposta": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, concedeu prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria dos processos relacionados ao caso Banco Master ."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa."
+            "resposta": "Em manifestação apresentada na quinta-feira (24), a PGR solicitou o afastamento imediato de Mendonça e a transferência definitiva da relatoria dos processos à Presidência do Supremo. Alternativamente, o órgão pediu a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros da Corte."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%."
+            "resposta": "Fachin decidiu ouvir Mendonça antes de analisar a admissibilidade do requerimento, considerando a garantia do juiz natural e as atribuições do relator previstas no Regimento Interno do STF."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados. Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL)."
+            "resposta": "O presidente da Corte ressaltou que a determinação não representa o acolhimento do pedido da PGR nem a abertura de um procedimento para afastar Mendonça . A análise sobre o cabimento, a urgência e o mérito da solicitação ficará para um momento posterior."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro. Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações."
+            "resposta": "“A ciência ora determinada não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual, ficando integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência”, escreveu Fachin."
           }
         ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55506514514_1da74318c6_o.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/52720475278_3c0df40d2c_k-e1733753698857.jpg?w=1000&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "5c87b167c65507b5",
-      "titulo": "Prefeitura de Vila Velha é autorizada a leiloar 11 imóveis públicos - Século Diário",
-      "categoria": "Política ES",
+      "id": "7d1e2fc0d59af30d",
+      "titulo": "Fachin dá cinco dias para Mendonça se manifestar sobre pedido de mudança na relatoria do Master",
+      "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Século Diário",
-      "urlFonte": "https://seculodiario.com.br/politica/prefeitura-de-vila-velha-e-autorizada-a-leiloar-11-imoveis-publicos/",
-      "dataFonte": "2026-12-26T12:00:00.000Z",
-      "resumoFonte": "Vereador vai denunciar supostas irregularidades no projeto de Arnaldinho Borgo",
-      "imagem": "https://seculodiario.com.br/wp-content/uploads/2026/01/b2ap3_large_arnaldinho_camara_3_cmvv.webp",
-      "descobertaEm": "2026-12-26T12:18:02.946Z"
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
+      "dataFonte": "2026-12-26T14:01:14.000Z",
+      "resumoFonte": "Prazo começa a contar em 7 de janeiro de 2027; presidente do STF ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/andre-mendonca-plenario-stf.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-26T14:19:42.141Z",
+      "reportagem": {
+        "titulo": "Fachin dá cinco dias para Mendonça se manifestar sobre pedido de mudança na relatoria do Master",
+        "slug": "fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-m",
+        "categoria": "Justiça",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-m.jpg",
+        "resumo": "Prazo começa a contar em 7 de janeiro de 2027; presidente do STF ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR",
+        "conteudo": "<p>O presidente do STF (Supremo Tribunal Federal), Edson Fachin , concedeu neste sábado (26) prazo de cinco dias corridos para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da PGR (Procuradoria-Geral da República) para retirá-lo da relatoria das investigações do Banco Master.</p><h2>O contexto da decisão judicial</h2><p>Em manifestação enviada a Fachin na véspera de Natal, o procurador-geral da República, Paulo Gonet , defendeu que Mendonça deixe imediatamente as investigações e que o plenário confirme Fachin como relator definitivo.</p><p>Na decisão deste sábado, Fachin ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR.</p><p>&quot;Em momento antecedente a qualquer exame de admissibilidade do requerimento apresentado, e em atenção à garantia do juiz natural e às atribuições regimentais do Ministro Relator, cabe prévia manifestação&quot;, justificou Fachin.</p><h2>Detalhes e consequências do caso</h2><p>Em seu pedido, Gonet argumenta que episódios da condução do caso por Mendonça, entre eles o afastamento de integrantes da cúpula da PF (Polícia Federal) em setembro, podem abrir margem para questionamentos sobre a imparcialidade do ministro e futuras nulidades processuais .</p><p>Caso o plenário não mantenha Fachin na relatoria, o procurador-geral propõe um novo sorteio, sem a participação de Mendonça, Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques . Os quatro são objeto de relatórios da PF ainda sob análise da Procuradoria.</p><p>Em nota divulgada na sexta-feira (25), Fachin afirmou que o pedido está sob análise e que se manifestará nos autos . Como mostrou a CNN , Fachin avalia, neste momento, que Mendonça reúne condições éticas e técnicas para permanecer à frente do caso .</p><p>A relatoria das investigações sobre o Master foi devolvida para Mendonça em 10 de dezembro.</p><p>A devolução ocorreu após a PF (Polícia Federal) entregar relatórios complementares sobre integrantes da Corte citados no caso Master com possíveis ligações com o ex-banqueiro Daniel Vorcaro .</p><p>Sobre Mendonça, os investigadores afirmaram não ter encontrado elementos suficientes que demonstrassem &quot;fato de aparente relevância penal&quot; .</p><p>O ministro André Mendonça durante sessão plenária do STF</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , concedeu neste sábado (26) prazo de cinco dias corridos para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da PGR (Procuradoria-Geral da República) para retirá-lo da relatoria das investigações do Banco Master. O prazo começa a contar em 7 de janeiro de 2027."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em manifestação enviada a Fachin na véspera de Natal, o procurador-geral da República, Paulo Gonet , defendeu que Mendonça deixe imediatamente as investigações e que o plenário confirme Fachin como relator definitivo."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Na decisão deste sábado, Fachin ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR. \"Em momento antecedente a qualquer exame de admissibilidade do requerimento apresentado, e em atenção à garantia do juiz natural e às atribuições regimentais do Ministro Relator, cabe prévia manifestação\", justificou Fachin."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Em seu pedido, Gonet argumenta que episódios da condução do caso por Mendonça, entre eles o afastamento de integrantes da cúpula da PF (Polícia Federal) em setembro, podem abrir margem para questionamentos sobre a imparcialidade do ministro e futuras nulidades processuais ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Caso o plenário não mantenha Fachin na relatoria, o procurador-geral propõe um novo sorteio, sem a participação de Mendonça, Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques . Os quatro são objeto de relatórios da PF ainda sob análise da Procuradoria."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/andre-mendonca-plenario-stf.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-m.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "c211aeb70e7dafdd",
@@ -256,64 +609,16 @@
       "descobertaEm": "2026-12-26T11:17:55.107Z"
     },
     {
-      "id": "3c2ef8857b539a6a",
-      "titulo": "Apagão do Banestes: não conseguiu pagar conta e boleto tem multa? Veja seus direitos",
-      "categoria": "Economia",
+      "id": "775eab912f241efa",
+      "titulo": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
+      "categoria": "Cidades",
       "radar": null,
-      "fonteNome": "A Gazeta - Capa",
-      "urlFonte": "https://www.agazeta.com.br/ta-no-lucro/apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos-1226",
-      "dataFonte": "2026-12-26T10:02:39.000Z",
-      "resumoFonte": "Clientes do banco têm relatado problemas para realizar transações financeiras; especialista dá dicas para consumidor que se sentir prejudicado",
-      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797980332556_template_radar_a_gazeta_4.png",
-      "descobertaEm": "2026-12-26T10:17:57.784Z",
-      "reportagem": {
-        "titulo": "Apagão do Banestes: não conseguiu pagar conta e boleto tem multa? Veja seus direitos",
-        "slug": "apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos",
-        "categoria": "Economia",
-        "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos.jpg",
-        "resumo": "Clientes do banco têm relatado problemas para realizar transações financeiras; especialista dá dicas para consumidor que se sentir prejudicado",
-        "conteudo": "<p>Desde a última terça-feira (22), clientes do Banestes têm relatado problemas para realizar operações financeiras pelo aplicativo do banco.</p><h2>Dados e contexto do setor</h2><p>O que começou como uma instabilidade no Pix se transformou em um apagão de serviços, com falhas técnicas em outros tipos de transferências, conferências de saldo e até mesmo no acesso ao aplicativo do banco.</p><p>Os clientes que se sentiram lesados — com contas em atraso por impossibilidade pagamento, por exemplo — podem ter até direito a indenizações por danos materiais e morais.</p><p>É o que aponta o advogado Hugo Weyn, especialista em Direito do Consumidor, ressaltando que não se trata de uma falha momentânea, mas que se arrasta há dias e torna o cenário mais grave.</p><h2>Impactos e informações adicionais</h2><p>&quot;Os consumidores necessitam de segurança na prestação de serviços e os bancos se enquadram nessa relação de consumo — cliente e instituição. Q uando há essa relação, incide a lei consumerista (Código de Defesa do Consumidor)&quot;, explica Hugo.</p><p>O apagão digital, às vésperas do Natal e no dia do pagamento dos servidores do Estado, deixou milhares de clientes sem acesso ao salário.</p><p>No caso do Banestes, ele diz que pode ser aplicado o artigo 14 da legislação que trata sobre a responsabilidade objetiva de um prestador de serviço que, quando falha nessa atividade, deve reparar o dano, independentemente de culpa.</p><p>&quot;Imagine uma família que vai viajar para a Bahia e reserva R$ 10 mil para fazer os pagamentos via Pix e ocorre essa falha. Ou para no posto para abastecer e não consegue fazer o pagamento.</p><p>É uma situação grave porque a instituição está deixando de prestar serviço. Se o consumidor entender que foi lesado, que a prestação foi malfeita, pode ingressar com uma ação por dano moral&quot;, afirma o advogado.</p><p>Hugo Weyn observa que mesmo um cliente que tenha outros meios de fazer transações financeiras, como um cartão de crédito, pode se sentir prejudicado diante das falhas no aplicativo do Banestes, seja por um pagamento que não conseguiu ser efetuado, seja porque o dinheiro ficou preso na conta.</p><p>Questionado se todo e qualquer consumidor pode ingressar com uma ação, o advogado diz que só caberá eventual processo se o cliente de fato tiver algum dano decorrente das falhas do sistema bancário.</p><p>&quot;Aquela pessoa que não usou o serviço, não precisou e não sofreu nenhum abalo e transtorno, entendo que não é possível uma ação. É preciso ter sofrido um dano&quot;, reforça.</p><p>E, se cabe o dano moral, Hugo Weyn aponta que também pode haver ação por dano material como, por exemplo, nas situações em que um cliente pagou multa e outros encargos em contas devido às restrições de acesso ao dinheiro no app do Banestes.</p><p>Em casos de apagão digital ou falha nos sistemas de bancos, o cliente tem direito a não arcar com multas, juros ou prejuízos causados pela indisponibilidade.</p><p>O banco deve oferecer alternativas ou ressarcir danos, podendo ser acionado no Procon, da Secretaria do Consumidor e nos canais do Banco Central.</p><p>Para correr atrás de seus direitos, é importante que o consumidor adote algunas cuidados.</p><p>Primeiro, confira se teve algum prejuízo em razão da falha, seja com o não pagamento de alguma conta ou com o pagamento de juros ou multa, por exemplo. Reúna prints dos avisos de falha técnica.</p><p>Verifique ainda se contas em débito automático foram pagas. Caso tenha algum prejuízo, primeiro abra uma reclamação formal no serviço de atendimento do próprio banco e anote os números de protocolo.</p><p>Também é possível registrar a ocorrência no Procon da sua cidade ou Estado, no site Consumidor.gov.br e no Banco Central . Se mesmo assim o problema não for resolvido, procure o Juizado Especial.</p><p>Clientes do Banestes relataram dificuldades para efetuar transações via Pix na tarde de terça-feira (22). Uma mensagem exibida após o login no aplicativo do banco, informava a indisponibilidade temporária do sistema.</p><p>A instabilidade no aplicativo do Banestes nesta semana, que começou na terça-feira (22) e se arrasta até este feriado de Natal, vai além dos problemas nas transações via Pix .</p><p>Apesar de o banco concentrar seus comunicados na ferramenta de transferência de valores, relatos de clientes apontam dificuldades no acesso a diversos outros serviços bancários, como saques, pagamentos de contas, transferências via TED, consultas de saldo e até acesso ao app.</p><p>&quot;Natal sem Pix, sem pagar contas, sem transferências e com o sistema fora do ar. E a fatura do cartão, como vamos pagar? Se vencer, os juros vêm normalmente, né? O banco falha, mas o prejuízo fica para o cliente.</p><p>E depois, quem vai arcar com os danos? Banestes, mais respeito com seus clientes!&quot;, diz Adriano Viana.</p>",
-        "fonteNome": "A Gazeta - Capa",
-        "fonteUrl": "https://www.agazeta.com.br/ta-no-lucro/apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos-1226",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Desde a última terça-feira (22), clientes do Banestes têm relatado problemas para realizar operações financeiras pelo aplicativo do banco. O que começou como uma instabilidade no Pix se transformou em um apagão de serviços, com falhas técnicas em outros tipos de transferências, conferências de saldo e até mesmo no acesso ao aplicativo do banco."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "É o que aponta o advogado Hugo Weyn, especialista em Direito do Consumidor, ressaltando que não se trata de uma falha momentânea, mas que se arrasta há dias e torna o cenário mais grave."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "\"Os consumidores necessitam de segurança na prestação de serviços e os bancos se enquadram nessa relação de consumo — cliente e instituição. Q uando há essa relação, incide a lei consumerista (Código de Defesa do Consumidor)\", explica Hugo."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O apagão digital, às vésperas do Natal e no dia do pagamento dos servidores do Estado, deixou milhares de clientes sem acesso ao salário."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No caso do Banestes, ele diz que pode ser aplicado o artigo 14 da legislação que trata sobre a responsabilidade objetiva de um prestador de serviço que, quando falha nessa atividade, deve reparar o dano, independentemente de culpa."
-          }
-        ],
-        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1797980332556_template_radar_a_gazeta_4.png",
-        "imagemX": "https://img.noticiaes.com.br/lapis/apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
+      "dataFonte": "2026-12-26T13:17:48.000Z",
+      "resumoFonte": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
+      "imagem": "https://i.metroimg.com/5k0sP1r21bthsMryl-z5DhvdwJwUroV2CxMel51AoYE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/10/25190757/54878666497_aad459c334_k.jpg",
+      "descobertaEm": "2026-12-26T13:18:01.424Z"
     },
     {
       "id": "d45c23b876113206",
@@ -333,7 +638,7 @@
         "data": "2026-12-26",
         "imagem": "https://img.noticiaes.com.br/lapis/inmet-emite-alerta-laranja-de-tempestade-para-5-estados-veja-as-cidades.jpg",
         "resumo": "Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.",
-        "conteudo": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja (perigo) de tempestade para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul. O aviso vale das 11h às 23h59 de domingo (27/12).</p><h2>Dados e informações dos municípios</h2><p>Segundo o Inmet, o que se espera: Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos.</p><p>O alerta abrange 553 municípios em 5 estados: Paraná, Santa Catarina, Rio Grande do Sul, São Paulo e Mato Grosso do Sul.</p><p>Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.</p><h2>Contexto e diferenças locais</h2><p>Inmet emite alerta laranja de tempestade para 2 estados; veja as cidades</p><p>Alerta laranja de tempestade vale das 0h às 23h59 de quinta-feira (24/12) para áreas do Rio Grande do Sul e de Santa Catarina.</p><p>Após Natal mais quente em 83 anos, SP pode bater novo recorde de calor</p><p>Mega da Virada 2026: como apostar no concurso da Caixa com prêmio estimado em R$ 1 bi</p><p>Incêndio em casa de repouso deixa 14 mortos em Porto Belo, em Santa Catarina</p><p>Justiça ordena que Light restabeleça energia no Rio em até 24 horas</p>",
+        "conteudo": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja (perigo) de tempestade para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul. O aviso vale das 11h às 23h59 de domingo (27/12).</p><h2>Dados e informações dos municípios</h2><p>Segundo o Inmet, o que se espera: Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos.</p><p>O alerta abrange 553 municípios em 5 estados: Paraná, Santa Catarina, Rio Grande do Sul, São Paulo e Mato Grosso do Sul.</p><p>Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.</p><h2>Contexto e diferenças locais</h2><p>Inmet emite alerta laranja de tempestade para áreas do Rio Grande do Sul; veja as cidades</p><p>Alerta laranja de tempestade vale das 0h às 23h59 de sexta-feira (25/12) para áreas do Rio Grande do Sul.</p><p>Após Natal mais quente em 83 anos, SP pode bater novo recorde de calor</p><p>Mega da Virada 2026: como apostar no concurso da Caixa com prêmio estimado em R$ 1 bi</p><p>Incêndio em casa de repouso deixa 14 mortos em Porto Belo, em Santa Catarina</p><p>Justiça ordena que Light restabeleça energia no Rio em até 24 horas</p>",
         "fonteNome": "Jovem Pan - Feed",
         "fonteUrl": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-27-12-2026/",
         "fontesAdicionais": [
@@ -366,7 +671,7 @@
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inmet emite alerta laranja de tempestade para 2 estados; veja as cidades"
+            "resposta": "Inmet emite alerta laranja de tempestade para áreas do Rio Grande do Sul; veja as cidades"
           }
         ],
         "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/imagem-jvp-54-1.png?w=1000&h=600&crop=1",
@@ -436,66 +741,6 @@
       }
     },
     {
-      "id": "da9116eed1237342",
-      "titulo": "Calor extremo: show de Natal em Copacabana terá pontos de hidratação; veja outros locais de resfriamento oferecidos pela prefeitura",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "O Globo - Capa",
-      "urlFonte": "https://oglobo.globo.com/rio/noticia/2026/12/26/calor-extremo-show-de-natal-em-copacabana-tera-pontos-de-hidratacao-veja-outros-locais-de-resfriamento-oferecidos-pela-prefeitura.ghtml",
-      "dataFonte": "2026-12-26T08:00:00.717Z",
-      "resumoFonte": "Inédito na cidade, evento contará com Zeca Pagodinho, Alcione e Jorge Aragão para a inauguração do Palco Rio, o principal do revéillon",
-      "imagem": "https://s2-oglobo.glbimg.com/dJ1wRGsH4tw-9a3z740DWHDA_AA=/1291x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/l/OUnyG6Q4SOy2sfNhbEgQ/117278727-ri-rio-de-janeiro-rj-22-12-2026-palco-do-reveillon-de-copacabana-2027.-localc.jpg",
-      "descobertaEm": "2026-12-26T11:19:57.204Z",
-      "reportagem": {
-        "titulo": "Calor extremo: show de Natal em Copacabana terá pontos de hidratação; veja outros locais de resfriamento oferecidos pela prefeitura",
-        "slug": "calor-extremo-show-de-natal-em-copacabana-tera-pontos-de-hidratacao-veja-outros-locais-de-",
-        "categoria": "Cultura",
-        "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/calor-extremo-show-de-natal-em-copacabana-tera-pontos-de-hidratacao-veja-outros-locais-de-.jpg",
-        "resumo": "Inédito na cidade, evento contará com Zeca Pagodinho, Alcione e Jorge Aragão para a inauguração do Palco Rio, o principal do revéillon",
-        "conteudo": "<p>Durante o Encontro de Natal neste sábado em Copacabana, que terá grandes nomes do samba para a inauguração do Palco Rio, o principal do revéillon, haverá três pontos de resfriamento com distribuição de água para o público.</p><h2>As informações principais do assunto</h2><p>Segundo a Prefeitura do Rio, o funcionamento do serviço será a partir das 17h, horário de início do evento. A iniciativa contará com o apoio da Águas do Rio e da Cedae.</p><p>Entre as nove capitais que podem bater recorde de calor, Rio sofre também com apagões Mais de quatro mil fluminenses carregam o Natal no nome</p><p>Dois pontos de resfriamento ficarão ao lado dos postos médicos montados para o evento, na altura da Praça do Lido e da Rua República do Peru. O terceiro ficará no canteiro central da Avenida Atlântica, na altura do hotel Copacabana Palace.</p><h2>Contexto e informações complementares</h2><p>A Águas do Rio vai disponibilizar dois caminhões-pipa, com capacidade de 10 mil litros cada, além de instalar dois bebedouros, com quatro torneiras cada, junto a cada um dos postos médicos, para que o público possa abastecer suas garrafas.</p><p>No terceiro ponto de resfriamento, na altura do Copacabana Palace, a Cedae vai disponibilizar seis bicicletas com capacidade de armazenamento de 400 litros de água cada, no canteiro central da Av. Atlântica.</p><p>A operação contará com o apoio de um caminhão-pipa de 10 mil litros para o reabastecimento das bicicletas e de um caminhão de gelo.</p><p>Essa é a primeira vez que o público poderá aproveitar o Palco Rio antes do revillon.</p><p>Na programação deste sábado, a abertura será com Pretinho da Serrinha, enquanto a atração principal é o encontro de Zeca Pagodinho, Alcione e Jorge Aragão, que apresentarão o espetáculo “O Maior Encontro do Samba”.</p><p>Quem for curtir os shows terá uma prévia do que foi preparado para a festa de Ano-Novo. O Palco Rio é o maior já montado nas edições do réveillon na orla de Copacaban com mais de 1.700 metros quadrados de painéis de LED.</p><p>Há mais de 160 pontos espalhados por toda a cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais, como as Naves do Conhecimento. Segundo a prefeitura, os espaços oferecem água potável gratuita, banheiros e áreas de sombra ou climatizadas.</p><p>Principais notícias sobre segurança, saúde e meio ambiente</p>",
-        "fonteNome": "O Globo - Capa",
-        "fonteUrl": "https://oglobo.globo.com/rio/noticia/2026/12/26/calor-extremo-show-de-natal-em-copacabana-tera-pontos-de-hidratacao-veja-outros-locais-de-resfriamento-oferecidos-pela-prefeitura.ghtml",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Durante o Encontro de Natal neste sábado em Copacabana, que terá grandes nomes do samba para a inauguração do Palco Rio, o principal do revéillon, haverá três pontos de resfriamento com distribuição de água para o público. Segundo a Prefeitura do Rio, o funcionamento do serviço será a partir das 17h, horário de início do evento."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Entre as nove capitais que podem bater recorde de calor, Rio sofre também com apagões Mais de quatro mil fluminenses carregam o Natal no nome"
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Dois pontos de resfriamento ficarão ao lado dos postos médicos montados para o evento, na altura da Praça do Lido e da Rua República do Peru. O terceiro ficará no canteiro central da Avenida Atlântica, na altura do hotel Copacabana Palace."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A Águas do Rio vai disponibilizar dois caminhões-pipa, com capacidade de 10 mil litros cada, além de instalar dois bebedouros, com quatro torneiras cada, junto a cada um dos postos médicos, para que o público possa abastecer suas garrafas."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No terceiro ponto de resfriamento, na altura do Copacabana Palace, a Cedae vai disponibilizar seis bicicletas com capacidade de armazenamento de 400 litros de água cada, no canteiro central da Av. Atlântica. A operação contará com o apoio de um caminhão-pipa de 10 mil litros para o reabastecimento das bicicletas e de um caminhão de gelo."
-          }
-        ],
-        "imagemOriginal": "https://s2-oglobo.glbimg.com/dJ1wRGsH4tw-9a3z740DWHDA_AA=/1291x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/l/OUnyG6Q4SOy2sfNhbEgQ/117278727-ri-rio-de-janeiro-rj-22-12-2026-palco-do-reveillon-de-copacabana-2027.-localc.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/calor-extremo-show-de-natal-em-copacabana-tera-pontos-de-hidratacao-veja-outros-locais-de-.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
       "id": "eeaf1a95efd90112",
       "titulo": "Morre Dilson Honório, aos 75 anos, professor apaixonado por futebol",
       "categoria": "Esporte",
@@ -506,6 +751,66 @@
       "resumoFonte": "Botafoguense, o professor também era membro do Grupo de Pelada Congraçamento, tradicional coletivo de futebol amador de Brasília",
       "imagem": "https://i.metroimg.com/lJTzxjyYl2emD_5VQNu1yYEneUWPoRLiT9dzLKy_EeQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/morre-dilson-oliveira.jpeg",
       "descobertaEm": "2026-12-26T10:17:57.784Z"
+    },
+    {
+      "id": "86f0bbc9aa59c463",
+      "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
+      "dataFonte": "2026-12-26T13:08:44.000Z",
+      "resumoFonte": "Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55506514514_1da74318c6_o.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-26T13:18:01.424Z",
+      "reportagem": {
+        "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
+        "slug": "datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf",
+        "categoria": "Justiça",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf.jpg",
+        "resumo": "Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%",
+        "conteudo": "<p>Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) .</p><h2>O contexto da decisão judicial</h2><p>Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa.</p><p>Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa.</p><p>Em setembro, durante a crise envolvendo as investigações sobre o Banco Master, 47% dos entrevistados classificavam negativamente o trabalho dos ministros, ante 31% que o consideravam regular e 18% que tinham uma percepção positiva.</p><h2>Detalhes e consequências do caso</h2><p>O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%.</p><p>O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados.</p><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL).</p><p>A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro.</p><p>Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações.</p><p>Os documentos envolvem os ministros Alexandre de Moraes, Dias Toffoli, André Mendonça e Kassio Nunes Marques. Os magistrados negam irregularidades e vínculos com Vorcaro.</p><p>Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%</p><p>Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>Fachin analisa pedido da PGR para tirar Mendonça da relatoria do Caso Master</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p><p>Tarifaço, 6x1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) . Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados. Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL)."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro. Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55506514514_1da74318c6_o.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
       "id": "76dbb9ad9d3d13df",
@@ -520,21 +825,21 @@
       "descobertaEm": "2026-12-26T12:18:02.946Z"
     }
   ],
-  "reapuradoEm": "2026-12-26T13:48:30.117Z",
+  "reapuradoEm": "2026-12-26T14:48:22.157Z",
   "diagnosticoReapuracao": {
-    "produzidas": 7,
+    "produzidas": 12,
     "jaProntas": 0,
     "incompletas": 6,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 7,
+    "geradas": 12,
     "reaproveitadas": 0,
     "puladas": 6,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 7,
+    "r2": 12,
     "locais": 0
   },
-  "lapisEm": "2026-12-26T13:49:08.358Z"
+  "lapisEm": "2026-12-26T14:49:14.394Z"
 }
