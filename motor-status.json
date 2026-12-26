@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-26T11:17:55.107Z",
+  "atualizadoEm": "2026-12-26T12:18:02.946Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 71,
+  "novasPautas": 67,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -193,7 +193,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -201,7 +201,7 @@
     {
       "fonte": "Século Diário",
       "ok": true,
-      "encontrados": 3,
+      "encontrados": 4,
       "capa": true,
       "rota": "https://www.seculodiario.com.br/",
       "fallback": false
@@ -214,11 +214,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -256,17 +254,13 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -299,7 +293,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -378,8 +372,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-26T11:20:19.305Z",
-    "novas": 8,
+    "atualizadoEm": "2026-12-26T12:22:10.471Z",
+    "novas": 7,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -439,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-26T11:20:20.506Z",
+    "atualizadoEm": "2026-12-26T12:22:12.762Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +449,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-26T11:20:21.651Z",
+    "atualizadoEm": "2026-12-26T12:22:13.938Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-26T11:20:32.216Z",
+    "atualizadoEm": "2026-12-26T12:22:24.488Z",
     "novas": 0,
     "fontes": [
       {
