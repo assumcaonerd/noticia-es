@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-26T12:18:02.946Z",
+  "atualizadoEm": "2026-12-26T13:18:01.424Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 67,
+  "novasPautas": 70,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -193,7 +193,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -214,9 +214,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -254,13 +256,17 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": false,
-      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
+      "fallback": false
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -293,7 +299,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 4,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -372,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-26T12:22:10.471Z",
+    "atualizadoEm": "2026-12-26T13:20:57.411Z",
     "novas": 7,
     "fontes": [
       {
@@ -433,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-26T12:22:12.762Z",
+    "atualizadoEm": "2026-12-26T13:21:01.314Z",
     "novas": 0,
     "fontes": [
       {
@@ -449,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-26T12:22:13.938Z",
+    "atualizadoEm": "2026-12-26T13:21:02.504Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-26T12:22:24.488Z",
+    "atualizadoEm": "2026-12-26T13:21:13.061Z",
     "novas": 0,
     "fontes": [
       {
