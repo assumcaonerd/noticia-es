@@ -1,58 +1,71 @@
 {
-  "geradoEm": "2026-12-26T14:48:14.597Z",
+  "geradoEm": "2026-12-26T15:48:09.448Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
     "bloqueadasEditoriais": 2,
-    "semImagem": 0,
+    "semImagem": 1,
     "duplicadasBasicas": 0,
-    "duplicadasSemanticas": 1,
-    "foraCategorias": 59
+    "duplicadasSemanticas": 3,
+    "foraCategorias": 55
   },
-  "quantidadeCandidatas": 18,
+  "quantidadeCandidatas": 19,
   "tentativasRecentes": {
-    "eeaf1a95efd90112": 1798296494597,
-    "c211aeb70e7dafdd": 1798296494597,
-    "5c87b167c65507b5": 1798296494597,
-    "4898ee77e1dfc650": 1798296494597,
-    "76dbb9ad9d3d13df": 1798296494597,
-    "d45c23b876113206": 1798296494597,
-    "4126a6966fbe8d8f": 1798296494597,
-    "775eab912f241efa": 1798296494597,
-    "6c2ab4f772970b6b": 1798296494597,
-    "6f8f4168107c1fa7": 1798296494597,
-    "86f0bbc9aa59c463": 1798296494597,
-    "0fd64ba82cdd04bf": 1798296494597,
-    "7f7118614b721a1d": 1798296494597,
-    "85ec9637849691a1": 1798296494597,
-    "18cb4717ae468f8d": 1798296494597,
-    "d2c1695d0b6b3030": 1798296494597,
-    "b15b086312dee5e2": 1798296494597,
-    "7d1e2fc0d59af30d": 1798296494597
+    "4126a6966fbe8d8f": 1798300089448,
+    "775eab912f241efa": 1798300089448,
+    "6c2ab4f772970b6b": 1798300089448,
+    "6f8f4168107c1fa7": 1798300089448,
+    "86f0bbc9aa59c463": 1798300089448,
+    "7f7118614b721a1d": 1798300089448,
+    "18cb4717ae468f8d": 1798300089448,
+    "b15b086312dee5e2": 1798300089448,
+    "7d1e2fc0d59af30d": 1798300089448,
+    "1210888f5503cfa3": 1798300089448,
+    "693436892cb130ca": 1798300089448,
+    "222b34bdc695142e": 1798300089448,
+    "3f6c253fcbeae7c2": 1798300089448,
+    "931f23dcca6c3b7f": 1798300089448,
+    "76d6fa3f81d4f49c": 1798300089448,
+    "7f56586542fd75d5": 1798300089448,
+    "7f9716bbaae29c77": 1798300089448,
+    "df21a1bf634f422f": 1798300089448,
+    "8a57bd6f89b89697": 1798300089448
   },
   "candidatas": [
     {
-      "id": "0fd64ba82cdd04bf",
-      "titulo": "Exército dos EUA instalou aplicativo chinês com falha de segurança comprometedora, diz especialista",
+      "id": "1210888f5503cfa3",
+      "titulo": "Homem é morto a facadas na Praia do Morro, em Guarapari",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Polícia",
+      "urlFonte": "https://www.agazeta.com.br/es/policia/homem-e-morto-a-facadas-na-praia-do-morro-em-guarapari-1226",
+      "dataFonte": "2026-12-26T14:19:26.000Z",
+      "resumoFonte": "Suspeito de 25 anos, que usava tornozeleira eletrônica, foi preso em flagrante e encaminhado ao sistema prisional",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1796669605241_midias_jpg_2019_01_19_praia_do_morrooo_5965017.jpg",
+      "descobertaEm": "2026-12-26T15:17:54.235Z"
+    },
+    {
+      "id": "693436892cb130ca",
+      "titulo": "Psol terá candidatura contra reeleição de Hugo Motta, diz deputado",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-especialista/",
-      "dataFonte": "2026-12-26T14:00:37.000Z",
-      "resumoFonte": "Programa supostamente defeituoso poderia ser usado por hackers para interromper funcionamento de sistemas e inserir uma \"porta dos fundos\" para conseguir acesso contínuo a informações do Pentágono",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/dados-ia-back-up.jpg?w=1200&h=630&crop=1",
-      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-congresso/psol-tera-candidatura-contra-reeleicao-de-hugo-motta-diz-deputado/",
+      "dataFonte": "2026-12-26T15:09:56.000Z",
+      "resumoFonte": "A candidatura não terá apoio de outras siglas; nome será escolhido pelo partido em 2027",
+      "imagem": "https://static.poder360.com.br/uploads/2025/12/Deputado-Glauber-Braga-Plenario-Camara-1080.png",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
       "reportagem": {
-        "titulo": "Exército dos EUA instalou aplicativo chinês com falha de segurança comprometedora, diz especialista",
-        "slug": "exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe",
+        "titulo": "Psol anuncia candidatura própria contra reeleição de Hugo Motta",
+        "slug": "psol-anuncia-candidatura-propria-contra-reeleicao-de-hugo-motta",
         "categoria": "Política Nacional",
         "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe.jpg",
-        "resumo": "Programa supostamente defeituoso poderia ser usado por hackers para interromper funcionamento de sistemas e inserir uma \"porta dos fundos\" para conseguir acesso contínuo a informações do Pentágono",
-        "conteudo": "<p>Uma vulnerabilidade em um software de fabricação chinesa foi descoberta escondida na cadeia de suprimentos de TI de um dos ramos das Forças Armadas dos Estados Unidos , segundo um prestador de serviços de cibersegurança que analisou o software e falou com exclusividade à CNN .</p><h2>O contexto do cenário político</h2><p>Um hacker que já possuísse o acesso necessário a um sistema do Pentágono — o qual utiliza o software defeituoso — poderia, em teoria, roubar dados, interromper o funcionamento do sistema ou inserir uma &quot;porta dos fundos&quot; para garantir acesso secreto contínuo.</p><p>A informação é da Hunted Labs, empresa contratada para a análise, que optou por não revelar qual ramo das Forças Armadas estava envolvido. O código vulnerável, contudo, não chegou a ser instalado nos sistemas militares.</p><p>&quot;A principal preocupação é que uma dependência pequena e amplamente reutilizada, contendo essa vulnerabilidade, possa se tornar um ponto de acesso oculto, permitindo consequências graves — desde a coleta de informações de inteligência até a degradação de missões e/ou falhas estratégicas&quot;, afirmou a Hunted Labs em um relatório publicado na segunda-feira (21).</p><h2>Informações e repercussões do episódio</h2><p>O software em questão foi desenvolvido originalmente por engenheiros da gigante tecnológica chinesa Alibaba — uma das várias empresas que, segundo o Pentágono, possuem supostos vínculos com as Forças Armadas da China.</p><p>Em geral, companhias que constam nessa lista estão impedidas de realizar negócios com agências de defesa dos EUA.</p><p>A Alibaba nega ser uma &quot;empresa militar chinesa&quot; e contestou a inclusão na lista do Pentágono perante um tribunal federal.</p><p>No início deste ano, o ramo das Forças Armadas dos EUA adquiriu, por meio de uma empresa norte-americana, um software que continha esse código de origem chinesa.</p><p>Antes da instalação, o órgão solicitou à Hunted Labs que realizasse uma varredura em busca de falhas de segurança. Segundo a empresa de cibersegurança, o ramo militar desconhecia a existência do software vulnerável até que a Hunted Labs o identificou.</p><p>A descoberta evidencia o enorme desafio enfrentado pelo Departamento de Defesa dos EUA para eliminar códigos vulneráveis ​​de origem chinesa de sua vasta rede de fornecedores de software.</p><p>Uma diretriz do Pentágono, em vigor desde setembro, exige que as agências examinem com mais rigor a propriedade ou a influência estrangeira justamente no tipo de software que foi inspecionado pela Hunted Labs.</p><p>Há anos, autoridades norte-americanas acusam governos como os da China e da Rússia de conduzirem operações de invasão cibernética em larga escala para roubar segredos de empresas que prestam serviços ao setor de defesa dos EUA (Pequim e Moscou negam tais acusações).</p><p>Um ponto central de preocupação para as autoridades dos EUA diz respeito a softwares desenvolvidos nesses países, que poderiam oferecer aos serviços de inteligência chineses ou russos uma porta de entrada na cadeia de suprimentos de defesa norte-americana .</p><p>O elevado número de desenvolvedores de software cujos códigos são utilizados por agências do governo dos EUA torna a transparência um grande desafio.</p><p>“Acredito que muitas pessoas ainda estão tentando se adequar a essa política”, disse Hayden Smith, cofundador da Hunted Labs, à CNN , referindo-se à diretiva do Pentágono emitida em setembro.</p><p>Alguns fornecedores de software para o Pentágono “nem sequer sabem da existência dela”, afirmou. “Muitos se perguntam: ‘O que devo fazer? Como resolvo esse problema?’”, adicionou.</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-especialista/",
+        "imagem": "https://img.noticiaes.com.br/lapis/psol-anuncia-candidatura-propria-contra-reeleicao-de-hugo-motta.jpg",
+        "resumo": "A candidatura não terá apoio de outras siglas; nome será escolhido pelo partido em 2027.",
+        "conteudo": "<p>A candidatura não terá apoio de outras siglas; nome será escolhido pelo partido em 2027</p><h2>O contexto do cenário político</h2><p>O deputado federal Glauber Braga (Psol-RJ) afirmou que o Psol não apoiará a reeleição do presidente da Câmara, Hugo Motta (Republicanos-PB), e terá uma candidatura própria para o cargo. A candidatura não terá apoio de outras siglas.</p><p>O deputado disse que as correntes internas do Psol MRB (Movimento Revolucionário Brasileiro) e MES (Movimento Esquerda Socialista) apoiam o lançamento da candidatura, formando maioria na bancada. Ao Poder360 , Glauber declarou que o candidato só deve ser escolhido em 2027.</p><p>O Psol terá 10 deputados federais em 2027. Foram eleitos 14 em 2026, mas Erika Hilton , Luciene Cavalcante , Natália Boulos e Rick Azevedo deixaram o partido e se filiaram ao PT em 18 de dezembro.</p><h2>Informações e repercussões do episódio</h2><p>Um bloco de 15 partidos apoia a reeleição de Hugo Motta. Declararam apoio a Motta a federação PT-PCdoB-PV, PSB, PDT, MDB, União Brasil, PP, PSD, Republicanos, PSDB, Avante, Podemos, PRD e Solidariedade.</p><p>As bancadas negra, feminina e o governo, representado por Paulo Pimenta (PT-RS), também declararam apoio.</p><p>Juntas, as 15 siglas somam 365 deputados –108 a mais que os 257 votos necessários para vencer a eleição em 1º turno. Em 2025, Motta venceu com 444.</p><p>Com 74 deputados, o PT é o maior partido do grupo apoiador e terá prioridade na escolha das comissões da Câmara, caso Motta vença a eleição.</p><p>O PL não apoiará a reeleição de Motta e terá de negociar separadamente o comando de comissões ou buscar acordos com outras bancadas para ampliar sua influência na distribuição dos colegiados.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-congresso/psol-tera-candidatura-contra-reeleicao-de-hugo-motta-diz-deputado/",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -67,30 +80,222 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Uma vulnerabilidade em um software de fabricação chinesa foi descoberta escondida na cadeia de suprimentos de TI de um dos ramos das Forças Armadas dos Estados Unidos , segundo um prestador de serviços de cibersegurança que analisou o software e falou com exclusividade à CNN ."
+            "resposta": "A candidatura não terá apoio de outras siglas; nome será escolhido pelo partido em 2027"
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Um hacker que já possuísse o acesso necessário a um sistema do Pentágono — o qual utiliza o software defeituoso — poderia, em teoria, roubar dados, interromper o funcionamento do sistema ou inserir uma \"porta dos fundos\" para garantir acesso secreto contínuo."
+            "resposta": "O deputado federal Glauber Braga (Psol-RJ) afirmou que o Psol não apoiará a reeleição do presidente da Câmara, Hugo Motta (Republicanos-PB), e terá uma candidatura própria para o cargo. A candidatura não terá apoio de outras siglas."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A informação é da Hunted Labs, empresa contratada para a análise, que optou por não revelar qual ramo das Forças Armadas estava envolvido. O código vulnerável, contudo, não chegou a ser instalado nos sistemas militares."
+            "resposta": "O deputado disse que as correntes internas do Psol MRB (Movimento Revolucionário Brasileiro) e MES (Movimento Esquerda Socialista) apoiam o lançamento da candidatura, formando maioria na bancada. Ao Poder360 , Glauber declarou que o candidato só deve ser escolhido em 2027."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "\"A principal preocupação é que uma dependência pequena e amplamente reutilizada, contendo essa vulnerabilidade, possa se tornar um ponto de acesso oculto, permitindo consequências graves — desde a coleta de informações de inteligência até a degradação de missões e/ou falhas estratégicas\", afirmou a Hunted Labs em um relatório publicado na segunda-feira (21)."
+            "resposta": "O Psol terá 10 deputados federais em 2027. Foram eleitos 14 em 2026, mas Erika Hilton , Luciene Cavalcante , Natália Boulos e Rick Azevedo deixaram o partido e se filiaram ao PT em 18 de dezembro."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O software em questão foi desenvolvido originalmente por engenheiros da gigante tecnológica chinesa Alibaba — uma das várias empresas que, segundo o Pentágono, possuem supostos vínculos com as Forças Armadas da China."
+            "resposta": "Um bloco de 15 partidos apoia a reeleição de Hugo Motta. Declararam apoio a Motta a federação PT-PCdoB-PV, PSB, PDT, MDB, União Brasil, PP, PSD, Republicanos, PSDB, Avante, Podemos, PRD e Solidariedade. As bancadas negra, feminina e o governo, representado por Paulo Pimenta (PT-RS), também declararam apoio."
           }
         ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/dados-ia-back-up.jpg?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-espe.jpg",
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2025/12/Deputado-Glauber-Braga-Plenario-Camara-1080.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/psol-anuncia-candidatura-propria-contra-reeleicao-de-hugo-motta.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "222b34bdc695142e",
+      "titulo": "Ano-Novo: confira o que funciona na Grande Vitória",
+      "categoria": "Cidades",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/cotidiano/ano-novo-confira-o-que-funciona-na-grande-vitoria-1226",
+      "dataFonte": "2026-12-26T13:43:50.000Z",
+      "resumoFonte": "Por ser uma época em que muitos setores não operam, A Gazeta listou o que abre na Grande Vitória a partir deste sábado (26)",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794509266744_2025_12_31_reveillon_2024_com_queima_de_fogos_na_praia_de_camburi_vitoria_3076961_article.webp",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
+      "reportagem": {
+        "titulo": "Ano-Novo: confira o que funciona na Grande Vitória",
+        "slug": "ano-novo-confira-o-que-funciona-na-grande-vitoria",
+        "categoria": "Cidades",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/ano-novo-confira-o-que-funciona-na-grande-vitoria.jpg",
+        "resumo": "Por ser uma época em que muitos setores não operam, A Gazeta listou o que abre na Grande Vitória a partir deste sábado (26)",
+        "conteudo": "<p>A última semana de 2026 chegou, com o próximo ano começando na sexta-feira (1°).</p><h2>Dados e informações dos municípios</h2><p>Este é um período em que muitas empresas e órgãos públicos capixabas aderem ao recesso coletivo ou dão folga aos colaboradores para celebrar mais um réveillon.</p><p>Por ser uma época em que muitos setores não operam, A Gazeta listou o que abre na Grande Vitória a partir deste sábado (26).</p><p>Os supermercados capixabas vão funcionar com horários especiais em alguns dias no período que compreende os dias 26 de dezembro e 1° de janeiro de 2027.</p><h2>Contexto e diferenças locais</h2><p>Além disso, uma decisão envolvendo sindicatos do ramo e a Federação do Comércio de Bens, Serviços e Turismo do Espírito Santo (Fecomércio-ES) permite a reabertura desses estabelecimentos neste domingo (27).</p><p>Confira os filmes em cartaz e programação dos cinemas na Agenda HZ .</p><p>Na Capital capixaba, apenas os serviços essenciais vão funcionar na sexta-feira (1°). O município orienta os moradores a entrarem em contato pelo telefone do Fala Vitória 156, aplicativo Vitória Online — disponível em Android e iOS — ou pelo pelo site da prefeitura .</p><p>Na Serra, a maioria dos serviços municipais não vão funcionar na quinta (31) e sexta-feira (1°). No entanto, os serviços essenciais estão mantidos nesses dias.</p><p>Em Viana, apenas os serviços essenciais vão funcionar na quinta (31) e sexta-feira (1°).</p><p>Defesa Civil: estará de plantão e poderá ser acionada pelos telefones (27) 99860-4360 e (27) 3255-1942.</p><p>Prontos Atendimentos: as unidades de Arlindo Villaschi e Viana Sede com funcionamento 24 horas.</p><p>Guarda Municipal: acionamentos pelo telefone (27) 99738-8787.</p><p>Conselho Tutelar: funcionamento em forma de plantão, pelo telefone (27) 99818-4446.</p><p>Cemitérios: funcionamento de 7h às 16h. Para mais informações, a prefeitura disponibiliza os números (27) 99944-8918 ou (27) 99926-1424.</p><p>Em Cariacica, não haverá o funcionamento dos serviços administrativos na quinta (31) e sexta-feira (1°). Já na quarta-feira (30), o expediente nas repartições será das 8h às 12h.</p><p>Em Vila Velha, apenas os serviços essenciais vão funcionar na quinta (31) e sexta-feira de Natal (1°).</p><p>Saúde : os prontos atendimentos da Glória e de Cobilândia, a UPA de Riviera da Barra e o Hospital Maternidade de Cobilândia funcionarão normalmente em regime de 24 horas.</p><p>Defesa Civil : equipes estarão de plantão. Os registros podem ser feitos pelo 199 ou 193.</p><p>Guarda Municipal: atuação normal. Os acionamentos podem ser realizados pelo telefone 153.</p>",
+        "fonteNome": "A Gazeta - Capa",
+        "fonteUrl": "https://www.agazeta.com.br/es/cotidiano/ano-novo-confira-o-que-funciona-na-grande-vitoria-1226",
+        "fontesAdicionais": [
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          },
+          {
+            "nome": "Tribuna Online",
+            "url": "https://tribunaonline.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A última semana de 2026 chegou, com o próximo ano começando na sexta-feira (1°). Este é um período em que muitas empresas e órgãos públicos capixabas aderem ao recesso coletivo ou dão folga aos colaboradores para celebrar mais um réveillon."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Os supermercados capixabas vão funcionar com horários especiais em alguns dias no período que compreende os dias 26 de dezembro e 1° de janeiro de 2027. Além disso, uma decisão envolvendo sindicatos do ramo e a Federação do Comércio de Bens, Serviços e Turismo do Espírito Santo (Fecomércio-ES) permite a reabertura desses estabelecimentos neste domingo (27)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Confira os filmes em cartaz e programação dos cinemas na Agenda HZ ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na Capital capixaba, apenas os serviços essenciais vão funcionar na sexta-feira (1°). O município orienta os moradores a entrarem em contato pelo telefone do Fala Vitória 156, aplicativo Vitória Online — disponível em Android e iOS — ou pelo pelo site da prefeitura ."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na Serra, a maioria dos serviços municipais não vão funcionar na quinta (31) e sexta-feira (1°). No entanto, os serviços essenciais estão mantidos nesses dias."
+          }
+        ],
+        "imagemOriginal": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1794509266744_2025_12_31_reveillon_2024_com_queima_de_fogos_na_praia_de_camburi_vitoria_3076961_article.webp",
+        "imagemX": "https://img.noticiaes.com.br/lapis/ano-novo-confira-o-que-funciona-na-grande-vitoria.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "3f6c253fcbeae7c2",
+      "titulo": "Roupa Nova anuncia o fim da banda após 46 anos",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-cultura/roupa-nova-anuncia-o-fim-da-banda-apos-46-anos/",
+      "dataFonte": "2026-12-26T15:08:29.000Z",
+      "resumoFonte": "\"O tempo impõe seu ritmo e chegou a hora de descansar\", declarou o grupo nas redes sociais",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/banda-Roupa-Nova-Fabio-Jr-21dez2026-1200x675.jpg",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
+      "reportagem": {
+        "titulo": "Roupa Nova anuncia o fim da banda após 46 anos",
+        "slug": "roupa-nova-anuncia-o-fim-da-banda-apos-46-anos",
+        "categoria": "Cultura",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/roupa-nova-anuncia-o-fim-da-banda-apos-46-anos.jpg",
+        "resumo": "\"O tempo impõe seu ritmo e chegou a hora de descansar\", declarou o grupo nas redes sociais.",
+        "conteudo": "<p>“O tempo impõe seu ritmo e chegou a hora de descansar”, declarou o grupo nas redes sociais</p><h2>As informações principais do assunto</h2><p>O grupo Roupa Nova anunciou na manhã deste sábado (26.dez.2026), em comunicado nas redes sociais, o fim da banda formada em 1980 no Rio de Janeiro (RJ).</p><p>“O tempo impõe seu ritmo e chegou a hora de descansar” , afirmou a banda, depois de 46 anos de carreira e sucessos como “Whisky a Go-Go” , “Linda Demais” e “Dona” .</p><p>“Essa não é apenas uma despedida. É o fim de um ciclo que levou música, emoção e amor a milhões de brasileiros e incontáveis palcos” , declarou o Roupa Nova, que não mencionou turnê de despedida.</p><h2>Contexto e informações complementares</h2><p>Na última 5ª feira (24.dez), a banda se apresentou ao lado do cantor Fábio Jr. em um especial de Natal gravado e exibido pela TV Globo .</p><p>Leia a íntegra da carta aberta divulgada pelo Roupa Nova nas redes sociais:</p><p>“O tempo impõe seu ritmo e chegou a hora de descansar.</p><p>“Depois de quase 50 anos de estrada e de canções que atravessaram gerações, escrevemos esta carta para anunciar que vamos encerrar nossa jornada nos palcos.</p><p>“Após muitas conversas, decidimos juntos que este é o momento de parar. E fazemos isso com respeito, gratidão e a mesma paz e o mesmo amor que carregamos há tantos anos, certos de que deixamos no coração de vocês a mensagem de que o amor sempre vale a pena.</p><p>“Essa não é apenas uma despedida. É o fim de um ciclo que levou música, emoção e amor a milhões de brasileiros e incontáveis palcos.</p><p>“Obrigado por fazerem parte desta história e por acreditarem com a gente em um sonho que nunca foi só nosso.</p>",
+        "fonteNome": "Poder360 - Feed",
+        "fonteUrl": "https://www.poder360.com.br/poder-cultura/roupa-nova-anuncia-o-fim-da-banda-apos-46-anos/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "“O tempo impõe seu ritmo e chegou a hora de descansar”, declarou o grupo nas redes sociais"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O grupo Roupa Nova anunciou na manhã deste sábado (26.dez.2026), em comunicado nas redes sociais, o fim da banda formada em 1980 no Rio de Janeiro (RJ)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "“O tempo impõe seu ritmo e chegou a hora de descansar” , afirmou a banda, depois de 46 anos de carreira e sucessos como “Whisky a Go-Go” , “Linda Demais” e “Dona” ."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“Essa não é apenas uma despedida. É o fim de um ciclo que levou música, emoção e amor a milhões de brasileiros e incontáveis palcos” , declarou o Roupa Nova, que não mencionou turnê de despedida."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Na última 5ª feira (24.dez), a banda se apresentou ao lado do cantor Fábio Jr. em um especial de Natal gravado e exibido pela TV Globo ."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/12/banda-Roupa-Nova-Fabio-Jr-21dez2026-1200x675.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/roupa-nova-anuncia-o-fim-da-banda-apos-46-anos.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "931f23dcca6c3b7f",
+      "titulo": "Igor Thiago: “Era muito cru”, revela ex-Cruzeiro e Seleção Brasileira",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira/",
+      "dataFonte": "2026-12-26T14:25:58.000Z",
+      "resumoFonte": "Atualmente no Brentford, jogador foi revelado pelo Cruzeiro e se desenvolveu na Europa até chegar à Seleção Brasileira para 2026",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/GettyImages-2280796526.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
+      "reportagem": {
+        "titulo": "Igor Thiago: \"Era muito cru\", revela ex-Cruzeiro e Seleção Brasileira",
+        "slug": "igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira",
+        "categoria": "Esporte",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira.jpg",
+        "resumo": "Atualmente no Brentford, jogador foi revelado pelo Cruzeiro e se desenvolveu na Europa até chegar à Seleção Brasileira para 2026",
+        "conteudo": "<p>O atacante Igor Thiago, que atualmente joga no Brentford, na Inglaterra, e foi revelado pelo Cruzeiro, relembrou os obstáculos que enfrentou no começo de sua trajetória no futebol.</p><h2>As informações principais do assunto</h2><p>Em entrevista ao site GE, o jogador contou que ingressou na categoria sub-20 sem ter passado por todas as etapas tradicionais da base, necessitando de um desenvolvimento técnico acelerado.</p><p>Ele descreveu a situação como desafiadora. “Quando cheguei à categoria sub-20, não havia passado pelas diferentes categorias de base em que os garotos aprendem os fundamentos do futebol, como dominar e chutar a bola.</p><p>Eu ainda era muito cru”, disse o atleta. Igor Thiago ressaltou que teve “humildade para reconhecer minhas limitações e observava atentamente como os outros garotos faziam as coisas”.</p><h2>Contexto e informações complementares</h2><p>Para compensar a defasagem em relação aos colegas mais experientes, o atacante do Brentford destacou sua dedicação aos treinamentos extras. Ele enfatizou que essa iniciativa foi fundamental para seu progresso e para “diminuir essa diferença com trabalho extra”.</p><p>Igor Thiago explicou sua estratégia para alcançar o nível dos companheiros: “Se alguns deles não queriam realizar atividades extras, eu fazia, fossem exercícios físicos, treinos de finalização ou outras atividades na academia.</p><p>Entendi que, se fizesse apenas um pouco a mais, estaria à frente dos outros”. Ele concluiu que, mesmo com menos tempo de base, poderia compensar com esforço.</p><p>Revelado pelo Cruzeiro em 2020, Igor Thiago deixou o futebol brasileiro ainda jovem, buscando oportunidades na Europa.</p><p>Após uma passagem pela Bélgica, o atacante chegou ao Brentford, na Inglaterra, onde consolidou sua carreira e chamou a atenção da comissão técnica da Seleção Brasileira, sendo convocado para a Copa do Mundo de 2026 .</p><p>Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira/",
+        "fontesAdicionais": [
+          {
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
+          },
+          {
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O atacante Igor Thiago, que atualmente joga no Brentford, na Inglaterra, e foi revelado pelo Cruzeiro, relembrou os obstáculos que enfrentou no começo de sua trajetória no futebol."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Ele descreveu a situação como desafiadora. “Quando cheguei à categoria sub-20, não havia passado pelas diferentes categorias de base em que os garotos aprendem os fundamentos do futebol, como dominar e chutar a bola. Eu ainda era muito cru”, disse o atleta."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Para compensar a defasagem em relação aos colegas mais experientes, o atacante do Brentford destacou sua dedicação aos treinamentos extras. Ele enfatizou que essa iniciativa foi fundamental para seu progresso e para “diminuir essa diferença com trabalho extra”."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Igor Thiago explicou sua estratégia para alcançar o nível dos companheiros: “Se alguns deles não queriam realizar atividades extras, eu fazia, fossem exercícios físicos, treinos de finalização ou outras atividades na academia. Entendi que, se fizesse apenas um pouco a mais, estaria à frente dos outros”."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Revelado pelo Cruzeiro em 2020, Igor Thiago deixou o futebol brasileiro ainda jovem, buscando oportunidades na Europa. Após uma passagem pela Bélgica, o atacante chegou ao Brentford, na Inglaterra, onde consolidou sua carreira e chamou a atenção da comissão técnica da Seleção Brasileira, sendo convocado para a Copa do Mundo de 2026 ."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/GettyImages-2280796526.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "76d6fa3f81d4f49c",
+      "titulo": "Datafolha: rejeição ao STF cai para 40%, mas ainda supera aprovação",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/datafolha-rejeicao-ao-stf-cai-para-40-mas-ainda-supera-aprovacao/",
+      "dataFonte": "2026-12-26T14:31:05.000Z",
+      "resumoFonte": "A rejeição ao Supremo Tribunal Federal ( STF ) caiu de 47% para 40% em três meses, mas continua maior que a aprovação, de 26%. Os números são de pesquisa Datafolha divulgada na sexta-feira 25. Outros 30% consideram regular o trabalho dos ministros. O instituto ouviu 2.002 eleitores em 117 municípios, na quarta-feira 16 e na quinta-feira 17. A…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/MINISTROS-DESAPROVACAO-.jpg.webp",
+      "descobertaEm": "2026-12-26T15:17:54.235Z"
     },
     {
       "id": "7f7118614b721a1d",
@@ -153,64 +358,208 @@
       }
     },
     {
-      "id": "85ec9637849691a1",
-      "titulo": "Carlos Bolsonaro manda indireta após pedido de visita de Malafaia",
-      "categoria": "Fé e Sociedade",
+      "id": "7f56586542fd75d5",
+      "titulo": "Três Poderes: Camilo é o vencedor da semana e Guedes, o perdedor",
+      "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "Correio Braziliense - Política",
-      "urlFonte": "https://www.correiobraziliense.com.br/politica/2026/12/7559772-carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.html",
-      "dataFonte": "2026-12-26T10:55:40.000Z",
-      "resumoFonte": "Senador eleito afirma que iniciativa para visitar Jair Bolsonaro nem sempre parte do ex-presidente; manifestação ocorre em meio a divergências entre pastor e filhos do ex-presidente",
-      "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/10/28/675x450/1_carlos--bolsonaro-60380249.webp?20261226100708?20261226100708",
-      "descobertaEm": "2026-12-26T14:17:52.909Z",
+      "fonteNome": "Folha de S.Paulo - Poder",
+      "urlFonte": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tres-poderes-camilo-e-o-vencedor-da-semana-e-guedes-o-perdedor.shtml",
+      "dataFonte": "2026-12-26T15:00:00.000Z",
+      "resumoFonte": "Vencedor da semana : o futuro ministro da Casa Civil, Camilo Santana , que terá função estratégica no governo Lula e larga na frente para ser candidato a presidente em 2030. Leia mais (12/26/2026 - 12h00)",
+      "imagem": "https://f.i.uol.com.br/fotografia/2026/12/25/17982223466b2eb20a6e8ac_1798222346_3x2_rt.jpg",
+      "descobertaEm": "2026-12-26T15:17:54.235Z"
+    },
+    {
+      "id": "7f9716bbaae29c77",
+      "titulo": "Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/brasil/carnaval-no-brasil-enfrenta-ameaca-da-mpox-em-meio-a-falhas-no-acesso-as-vacinas/",
+      "dataFonte": "2026-12-26T14:49:50.000Z",
+      "resumoFonte": "Ilustração mostra tubo com rótulo “Mpox positivo” – 20/8/2024 (Foto: Dado Ruvic/Reuters) \" data-image-caption=\" Ilustração mostra tubo com rótulo “Mpox positivo” – 20/8/2024 (Foto: Dado Ruvic/Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/08/2024-08-22T131236Z_1_LYNXMPEK7L0HZ_RTROPTP_4_HEALTH-MPOX.jpg?fit=1280%2C75…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/08/2024-08-22T131236Z_1_LYNXMPEK7L0HZ_RTROPTP_4_HEALTH-MPOX.jpg",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
       "reportagem": {
-        "titulo": "Carlos Bolsonaro manda indireta após pedido de visita de Malafaia",
-        "slug": "carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia",
-        "categoria": "Fé e Sociedade",
+        "titulo": "Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas",
+        "slug": "carnaval-no-brasil-enfrenta-ameaca-da-mpox-em-meio-a-falhas-no-acesso-as-vacinas",
+        "categoria": "Cultura",
         "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.jpg",
-        "resumo": "Senador eleito afirma que iniciativa para visitar Jair Bolsonaro nem sempre parte do ex-presidente; manifestação ocorre em meio a divergências entre pastor e filhos do ex-presidente",
-        "conteudo": "<p>O senador eleito Carlos Bolsonaro (PL-SC) publicou uma mensagem com críticas indiretas nas redes sociais após a defesa do ex-presidente Jair Bolsonaro (PL) pedir autorização ao Supremo Tribunal Federal (STF) para que o pastor Silas Malafaia visite o ex-chefe do Executivo.</p><h2>As informações principais do assunto</h2><p>Na publicação, feita neste sábado (26/12), Carlos afirmou ter pensado “mil vezes” antes de escrever e alertou sobre possíveis interpretações em torno dos pedidos de visita ao pai.</p><p>Fique por dentro das notícias que importam para você!</p><p>Saiba Mais Política 40% consideram ruim ou péssimo o trabalho dos ministros do STF, diz Datafolha Política Fachin promete rigor jurídico ao avaliar relatoria do caso Master Política Lula 4 começa com menos mulheres no primeiro escalão do governo Política Os destinos em discussão para Luciana Santos, Fátima Bezerra e Marina Silva no Lula 4 Política Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha Política Fachin analisará pedido de Gonet para tirar Mendonça do caso Master</p><h2>Contexto e informações complementares</h2><p>“Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita”, escreveu o senador eleito no X, antigo Twitter.</p><p>Sem mencionar diretamente Malafaia, Carlos afirmou que algumas pessoas estariam criando situações que provocam um clima ruim para o ex-presidente e para o movimento político que o apoia.</p><p>Ele também declarou que Jair Bolsonaro pode aceitar um pedido de visita por educação, mas que “jamais se colocaria contra seus filhos”.</p><p>A manifestação ocorreu três dias depois de a defesa do ex-presidente solicitar ao ministro Alexandre de Moraes, do STF, autorização para que Malafaia e o padre Paulo Marcelo o visitassem.</p><p>Em decisão de agosto deste ano, Moraes autorizou a retomada das visitas permanentes dos filhos Carlos Bolsonaro e Jair Renan (PL), mas determinou que os demais visitantes precisariam de autorização prévia do Judiciário.</p><p>Só para ciência dos senhores: pensei mil vezes antes de escrever este post, porque sei como funciona a cabeça de algumas pessoas e como elas jogam.</p><p>Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita.</p><p>O nível da maldade é tão grande que não se importam com aquele homem lá dentro, sem acesso à integralidade das informações, gerando um clima terrível para meu pai e para o movimento que tanto se sacrifica para existir.</p><p>Os detalhes, os senhores já sabem! Portanto, cuidado! Ele pode até aceitar um pedido de visita, porque não é mal-educado, mas jamais se colocaria contra seus filhos, como algumas situações dão a entender. é tudo muito surreal!</p><p>A publicação de Carlos também ocorre em meio a divergências públicas entre Silas Malafaia e os filhos do ex-presidente.</p><p>Embora seja apoiador de Jair Bolsonaro, o pastor tem feito críticas aos familiares, especialmente a Carlos e ao deputado federal cassado Eduardo Bolsonaro (PL-SP).</p><p>Nos últimos dias, Malafaia saiu em defesa do deputado federal Nikolas Ferreira (PL-MG), que se tornou alvo de críticas de integrantes da família Bolsonaro.</p><p>O parlamentar mineiro recebeu mais de 3 milhões de votos nas eleições deste ano e se tornou o deputado federal mais votado da história.</p><p>Em entrevista ao jornal Correio da Manhã , Malafaia questionou o argumento de que Nikolas só teria alcançado projeção política por causa do ex-presidente.</p><p>O pastor também criticou a postura dos filhos de Bolsonaro de classificarem como traidores aqueles que apresentam discordâncias dentro da direita.</p><p>“E eles chegaram por causa de quê? Vamos lá dar o exemplo: se eles tivessem alguma capilaridade política, tinham eleito a mãe. A mãe ficou como suplente de deputado federal. Eles são o que são porque têm o nome de Bolsonaro. Se não fosse, não seriam nada”, declarou.</p><p>Malafaia também defendeu o direito de Eduardo e do senador Flávio Bolsonaro (PL-RJ) de terem ido para os Estados Unidos, mas afirmou que eles não deveriam tentar exercer protagonismo na política brasileira à distância.</p><p>“Não adianta, lá de fora, querer ter protagonismo aqui dentro. Não vai dar. Arrumando briga, confusão”, disse.</p><p>A divergência entre Carlos e Malafaia também já havia se manifestado publicamente nas redes sociais. Ao comentar o vídeo da entrevista do pastor, o senador eleito escreveu: “O revezamento boçal continua&amp;hellip; basta ter dois neurônios para perceber!”.</p><p>A declaração foi interpretada como uma crítica à atuação de Malafaia e à sequência de manifestações contrárias aos filhos do ex-presidente.</p>",
-        "fonteNome": "Correio Braziliense - Política",
-        "fonteUrl": "https://www.correiobraziliense.com.br/politica/2026/12/7559772-carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.html",
+        "imagem": "https://img.noticiaes.com.br/lapis/carnaval-no-brasil-enfrenta-ameaca-da-mpox-em-meio-a-falhas-no-acesso-as-vacinas.jpg",
+        "resumo": "Moradores de São Paulo formam filas para encontrar vacinas contra a doença em meio às celebrações de Ano Novo",
+        "conteudo": "<p>Moradores de São Paulo estão formando filas antes do amanhecer, cruzando a maior cidade do Brasil e recorrendo a grupos de WhatsApp organizados por voluntários para encontrar vacinas.</p><h2>As informações principais do assunto</h2><p>O temor da mpox se soma às celebrações de Ano-Novo e aos preparativos para o Carnaval, festa mundialmente conhecida que atrai milhões de foliões todos os anos.</p><p>As festividades tornam mais urgentes os esforços para conter o vírus, que se espalha principalmente pelo contato físico próximo e provoca lesões dolorosas na pele, febre e dores musculares.</p><p>Em casos raros, pode ser fatal. A vacinação exige duas doses, com intervalo mínimo de 28 dias entre elas. Atrasos podem deixar grupos vulneráveis sem proteção completa antes das celebrações.</p><h2>Contexto e informações complementares</h2><p>As aglomerações de fim de ano podem reverter a recente queda no número de infecções, alertou na terça-feira o ministro da Saúde, Alexandre Padilha.</p><p>A infecção viral representa uma ameaça global, e casos associados a dois clados diferentes estão se espalhando pelo Brasil, pelos Estados Unidos e por outras partes do mundo.</p><p>O Brasil registrou cerca de 3.400 casos de mpox e cinco mortes neste ano até 23 de dezembro, segundo o Ministério da Saúde. O estado de São Paulo respondeu sozinho por 1.029 casos e duas mortes.</p><p>Embora o número de infecções permaneça abaixo dos mais de 10.600 registrados em 2022, a corrida pelas vacinas evidencia o desafio de evitar um surto de maiores proporções.</p><p>As infecções vêm aumentando desde o fim de outubro. Um carregamento de 25 mil frascos da vacina fabricada pela farmacêutica dinamarquesa Bavarian Nordic A/S chegou ao Brasil em 10 de dezembro, mais de um mês depois de o governo anunciar a compra.</p><p>A distribuição aos estados começou oito dias depois.</p><p>Em resposta enviada por e-mail, a assessoria de imprensa da Bavarian Nordic afirmou que o primeiro carregamento foi enviado dentro do prazo solicitado e que a quantidade correspondia ao pedido feito pelo Brasil por meio da Organização Pan-Americana da Saúde (Opas), e não a limitações de oferta.</p><p>A capacidade anual de produção da empresa — de até 10 milhões de doses da vacina MVA-BN — supera a demanda global atual.</p><p>A companhia espera entregar o próximo lote até o fim da primeira semana de janeiro, sujeito à coordenação com a Opas, e afirmou estar pronta para fornecer mais doses caso o Brasil as solicite antes do Carnaval.</p><p>Mesmo com a chegada das vacinas aos centros de saúde de São Paulo nesta semana, moradores relataram informações desencontradas sobre a disponibilidade e procedimentos inconsistentes de cadastro.</p><p>Alguns gastaram 100 reais (US$ 18) com o transporte até as clínicas e depois esperaram quase quatro horas para serem vacinados. Outros desistiram de filas que duravam horas por causa de compromissos de trabalho.</p><p>As dificuldades persistem embora a vacinação seja restrita a grupos específicos, entre eles pessoas que vivem com HIV e aquelas que tomam medicamentos para prevenir a infecção pelo vírus.</p><p>“Ninguém estava preparado para esse aumento”, disse ele em entrevista. Segundo Dourado, tanto as autoridades federais quanto as locais poderiam ter previsto a crise, já que os casos aumentaram do fim de outubro ao início de dezembro.</p><p>A Secretaria Municipal da Saúde de São Paulo informou, em resposta enviada por e-mail, que recebeu 3.700 frascos da vacina desde 25 de novembro, incluindo 2.850 na segunda-feira.</p><p>As clínicas atendem por ordem de chegada, e os moradores podem acompanhar a disponibilidade das vacinas pela internet, informou a secretaria.</p><p>O órgão não respondeu diretamente às perguntas sobre os procedimentos inconsistentes de cadastro nem sobre os preparativos específicos para o Carnaval, quando moradores e visitantes devem ocupar as ruas no início de fevereiro.</p><p>Outros 127 mil frascos de vacinas, que podem render até 635 mil doses individuais, devem começar a chegar em janeiro, informou o Ministério da Saúde.</p><p>Ainda não está claro se essas doses serão distribuídas a tempo de proteger os foliões, nem qual será o nível de risco a que estarão expostos.</p><p>(Atualização: inclui a resposta da Bavarian Nordic no sexto parágrafo.)</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/brasil/carnaval-no-brasil-enfrenta-ameaca-da-mpox-em-meio-a-falhas-no-acesso-as-vacinas/",
         "fontesAdicionais": [
           {
-            "nome": "Igreja Cristã Maranata",
-            "url": "https://www.igrejacristamaranata.org.br/"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "Convenção Batista do ES",
-            "url": "https://www.batistas.es/"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O senador eleito Carlos Bolsonaro (PL-SC) publicou uma mensagem com críticas indiretas nas redes sociais após a defesa do ex-presidente Jair Bolsonaro (PL) pedir autorização ao Supremo Tribunal Federal (STF) para que o pastor Silas Malafaia visite o ex-chefe do Executivo."
+            "resposta": "Moradores de São Paulo estão formando filas antes do amanhecer, cruzando a maior cidade do Brasil e recorrendo a grupos de WhatsApp organizados por voluntários para encontrar vacinas. O temor da mpox se soma às celebrações de Ano-Novo e aos preparativos para o Carnaval, festa mundialmente conhecida que atrai milhões de foliões todos os anos."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Na publicação, feita neste sábado (26/12), Carlos afirmou ter pensado “mil vezes” antes de escrever e alertou sobre possíveis interpretações em torno dos pedidos de visita ao pai."
+            "resposta": "As festividades tornam mais urgentes os esforços para conter o vírus, que se espalha principalmente pelo contato físico próximo e provoca lesões dolorosas na pele, febre e dores musculares. Em casos raros, pode ser fatal. A vacinação exige duas doses, com intervalo mínimo de 28 dias entre elas."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Fique por dentro das notícias que importam para você!"
+            "resposta": "As aglomerações de fim de ano podem reverter a recente queda no número de infecções, alertou na terça-feira o ministro da Saúde, Alexandre Padilha. A infecção viral representa uma ameaça global, e casos associados a dois clados diferentes estão se espalhando pelo Brasil, pelos Estados Unidos e por outras partes do mundo."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Saiba Mais Política 40% consideram ruim ou péssimo o trabalho dos ministros do STF, diz Datafolha Política Fachin promete rigor jurídico ao avaliar relatoria do caso Master Política Lula 4 começa com menos mulheres no primeiro escalão do governo Política Os destinos em discussão para Luciana Santos, Fátima Bezerra e Marina Silva no Lula 4 Política Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha Política Fachin analisará pedido de Gonet para tirar Mendonça do caso Master"
+            "resposta": "O Brasil registrou cerca de 3.400 casos de mpox e cinco mortes neste ano até 23 de dezembro, segundo o Ministério da Saúde. O estado de São Paulo respondeu sozinho por 1.029 casos e duas mortes."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Jair Bolsonaro não tem a exclusividade da iniciativa de convidar pessoas para irem à sua casa. às vezes, o pedido parte de outra pessoa, e sua defesa protocola a petição por determinação, dando a entender, de forma simplificada, que foi ele quem solicitou determinada visita”, escreveu o senador eleito no X, antigo Twitter."
+            "resposta": "As infecções vêm aumentando desde o fim de outubro. Um carregamento de 25 mil frascos da vacina fabricada pela farmacêutica dinamarquesa Bavarian Nordic A/S chegou ao Brasil em 10 de dezembro, mais de um mês depois de o governo anunciar a compra. A distribuição aos estados começou oito dias depois."
           }
         ],
-        "imagemOriginal": "https://midias.correiobraziliense.com.br/_midias/jpg/2025/10/28/675x450/1_carlos--bolsonaro-60380249.webp?20261226100708?20261226100708",
-        "imagemX": "https://img.noticiaes.com.br/lapis/carlos-bolsonaro-manda-indireta-apos-pedido-de-visita-de-malafaia.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2024/08/2024-08-22T131236Z_1_LYNXMPEK7L0HZ_RTROPTP_4_HEALTH-MPOX.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/carnaval-no-brasil-enfrenta-ameaca-da-mpox-em-meio-a-falhas-no-acesso-as-vacinas.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "df21a1bf634f422f",
+      "titulo": "Fachin dá prazo a Mendonça antes de decidir sobre o caso Master",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Poder360",
+      "urlFonte": "https://www.poder360.com.br/poder-justica/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master/",
+      "dataFonte": "2026-12-26T15:11:51.000Z",
+      "resumoFonte": "Gonet quer que presidente do STF reassuma relatoria; como alternativa, procurador-geral pede novo sorteio sem 4 ministros. Leia no Poder360.",
+      "imagem": "https://static.poder360.com.br/uploads/2026/11/prismada-fachin-mendonca-1200x675.png",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
+      "reportagem": {
+        "titulo": "Fachin dá prazo a Mendonça antes de decidir sobre o caso Master",
+        "slug": "fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master",
+        "categoria": "Justiça",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master.jpg",
+        "resumo": "Gonet quer que presidente do STF reassuma relatoria; como alternativa, procurador-geral pede novo sorteio sem 4 ministros.",
+        "conteudo": "<p>Gonet quer que presidente do STF reassuma relatoria do caso Master; como alternativa, procurador-geral pede novo sorteio, com exclusão de 4 ministros</p><h2>O contexto da decisão judicial</h2><p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, deu 5 dias corridos, a partir de 7 de janeiro de 2027, para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria Geral da República para retirá-lo da relatoria das investigações envolvendo o Banco Master.</p><p>A manifestação foi apresentada pelo procurador-geral da República, Paulo Gonet, na 5ª feira (24.dez.2026).</p><p>Ele pediu que Fachin reassuma imediatamente a supervisão de todos os processos relacionados ao caso , até que o plenário do Supremo decida definitivamente sobre a relatoria.</p><h2>Detalhes e consequências do caso</h2><p>Como alternativa, Gonet solicitou a realização de um novo sorteio , com a exclusão de Mendonça, Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques.</p><p>A PGR argumenta que a condução das investigações por Mendonça pode gerar questionamentos sobre a imparcialidade do processo e comprometer a validade de decisões tomadas durante a apuração. Gonet também alertou para o risco de futuras contestações e anulações de atos processuais.</p><p>O pedido busca reverter a decisão de Fachin, que devolveu a Mendonça, em 10 de dezembro, a relatoria das investigações relacionadas ao Banco Master. O presidente do STF havia assumido temporariamente a condução dos procedimentos em setembro.</p><p>Em manifestação pública divulgada na 6ª feira (25.dez), Fachin afirmou que analisaria a solicitação com “serenidade, responsabilidade e rigor jurídico” .</p><p>O ministro ressaltou que a definição da relatoria deve observar a Constituição, a legislação processual e o Regimento Interno do STF, além dos princípios do devido processo legal e do juiz natural.</p><p>No despacho assinado neste sábado (26.dez), Fachin determinou que Mendonça seja comunicado para, caso queira, apresentar manifestação no prazo de 5 dias corridos, a partir de 7 de janeiro.</p><p>O presidente do Supremo ressaltou que a abertura do prazo não significa o recebimento do requerimento nem a instauração de um incidente processual. A admissibilidade, o cabimento, a urgência e o mérito do pedido da PGR serão examinados posteriormente.</p>",
+        "fonteNome": "Poder360",
+        "fonteUrl": "https://www.poder360.com.br/poder-justica/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Gonet quer que presidente do STF reassuma relatoria do caso Master; como alternativa, procurador-geral pede novo sorteio, com exclusão de 4 ministros"
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, deu 5 dias corridos, a partir de 7 de janeiro de 2027, para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria Geral da República para retirá-lo da relatoria das investigações envolvendo o Banco Master. Leia a íntegra (PDF – 87 kB)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A manifestação foi apresentada pelo procurador-geral da República, Paulo Gonet, na 5ª feira (24.dez.2026). Ele pediu que Fachin reassuma imediatamente a supervisão de todos os processos relacionados ao caso , até que o plenário do Supremo decida definitivamente sobre a relatoria."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Como alternativa, Gonet solicitou a realização de um novo sorteio , com a exclusão de Mendonça, Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A PGR argumenta que a condução das investigações por Mendonça pode gerar questionamentos sobre a imparcialidade do processo e comprometer a validade de decisões tomadas durante a apuração. Gonet também alertou para o risco de futuras contestações e anulações de atos processuais."
+          }
+        ],
+        "imagemOriginal": "https://static.poder360.com.br/uploads/2026/11/prismada-fachin-mendonca-1200x675.png",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "8a57bd6f89b89697",
+      "titulo": "Datafolha: Avaliação negativa do STF cai para 40% três meses após recorde histórico",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-stf-cai-para-40-positiva-e-de-26/",
+      "dataFonte": "2026-12-26T14:47:30.000Z",
+      "resumoFonte": "Pesquisa ouviu 2.002 eleitores paulistas entre 16 e 17 de dezembro; margem de erro é de 2 pontos percentuais, para mais ou para menos, com 95% de nível de confiança",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/55530109368_bc95bf9237_k.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2026-12-26T15:17:54.235Z",
+      "reportagem": {
+        "titulo": "Datafolha: Avaliação negativa do STF cai para 40% três meses após recorde histórico",
+        "slug": "datafolha-avaliacao-negativa-do-stf-cai-para-40-tres-meses-apos-recorde-historico",
+        "categoria": "Justiça",
+        "data": "2026-12-26",
+        "imagem": "https://img.noticiaes.com.br/lapis/datafolha-avaliacao-negativa-do-stf-cai-para-40-tres-meses-apos-recorde-historico.jpg",
+        "resumo": "Pesquisa ouviu 2.002 eleitores paulistas entre 16 e 17 de dezembro; margem de erro é de 2 pontos percentuais, para mais ou para menos, com 95% de nível de confiança",
+        "conteudo": "<p>A pesquisa Datafolha divulgada neste sábado (26) mostra que 40% dos brasileiros avaliaram o trabalho do STF (Supremo Tribunal Federal) como ruim ou péssimo, uma redução de sete pontos percentuais em comparação ao recorde histórico de 47% em setembro .</p><h2>Os números do levantamento</h2><p>O levantamento aponta ainda que no mesmo período, a avaliação positiva, entre ótimo ou bom, cresceu de 18% para 26% . Enquanto 30% afirmam que o trabalho é regular. Em setembro, a avaliação regular foi de 31%.</p><p>A pesquisa Datafolha mostra que entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% consideram ótimo ou bom o trabalho dos magistrados, 35% o avaliam como regular e, para 15% , ele é ruim ou péssimo.</p><h2>Como interpretar os resultados</h2><p>O levantamento Datafolha também mostra que entre os eleitores de Flávio Bolsonaro (PL), apenas 6% avaliam positivamente o desempenho dos magistrados da Corte. A maioria, 69% , acredita que ele é ruim ou péssimo, e outros 23% dizem que é regular.</p><p>A pesquisa Datafolha entrevistou 2.002 eleitores em 117 municípios, entre os dias 16 e 17 de dezembro . A margem de erro do levantamento é de dois pontos percentuais, para mais ou para menos, com um nível de confiança de 95% .</p><p>Sessão do STF que analisou relatório da PF sobre mensagens entre Moraes e Vorcaro</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-stf-cai-para-40-positiva-e-de-26/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A pesquisa Datafolha divulgada neste sábado (26) mostra que 40% dos brasileiros avaliaram o trabalho do STF (Supremo Tribunal Federal) como ruim ou péssimo, uma redução de sete pontos percentuais em comparação ao recorde histórico de 47% em setembro ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O levantamento aponta ainda que no mesmo período, a avaliação positiva, entre ótimo ou bom, cresceu de 18% para 26% . Enquanto 30% afirmam que o trabalho é regular. Em setembro, a avaliação regular foi de 31%."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A pesquisa Datafolha mostra que entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% consideram ótimo ou bom o trabalho dos magistrados, 35% o avaliam como regular e, para 15% , ele é ruim ou péssimo."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O levantamento Datafolha também mostra que entre os eleitores de Flávio Bolsonaro (PL), apenas 6% avaliam positivamente o desempenho dos magistrados da Corte. A maioria, 69% , acredita que ele é ruim ou péssimo, e outros 23% dizem que é regular."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A pesquisa Datafolha entrevistou 2.002 eleitores em 117 municípios, entre os dias 16 e 17 de dezembro . A margem de erro do levantamento é de dois pontos percentuais, para mais ou para menos, com um nível de confiança de 95% ."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/55530109368_bc95bf9237_k.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/datafolha-avaliacao-negativa-do-stf-cai-para-40-tres-meses-apos-recorde-historico.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4126a6966fbe8d8f",
+      "titulo": "PM da reserva é morto a tiros após reagir a assalto dentro de casa",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/distrito-federal/na-mira/pm-da-reserva-e-morto-a-tiros-apos-reagir-a-assalto-dentro-de-casa",
+      "dataFonte": "2026-12-26T13:12:07.000Z",
+      "resumoFonte": "Depois de ser baleado, PM da reserva chegou a ser levado para o Hospital João Paulo II, mas não resistiu aos ferimentos e morreu",
+      "imagem": "https://i.metroimg.com/8EuxgjbDLHGI1P_Lj_OAK-FFC4vDyLO9mjHDxQR41N4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/0ad7b26f-9af9-4731-a282-b10ea1eb6409.jpg",
+      "descobertaEm": "2026-12-26T13:18:01.424Z"
     },
     {
       "id": "18cb4717ae468f8d",
@@ -273,87 +622,15 @@
       }
     },
     {
-      "id": "d2c1695d0b6b3030",
-      "titulo": "Avaliação negativa do STF cai para 40%, diz Datafolha",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Poder360",
-      "urlFonte": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/",
-      "dataFonte": "2026-12-26T14:14:31.000Z",
-      "resumoFonte": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%. Leia no Poder360.",
-      "imagem": "https://static.poder360.com.br/uploads/2025/07/imagem-stf.jpg",
-      "descobertaEm": "2026-12-26T14:17:52.909Z",
-      "reportagem": {
-        "titulo": "Avaliação negativa do STF cai para 40%, diz Datafolha",
-        "slug": "avaliacao-negativa-do-stf-cai-para-40-diz-datafolha",
-        "categoria": "Justiça",
-        "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha.jpg",
-        "resumo": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%.",
-        "conteudo": "<p>Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%</p><h2>Os números do levantamento</h2><p>A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa Datafolha divulgada neste sábado (26.dez.2026).</p><p>O percentual de brasileiros que consideram a atuação dos magistrados ruim ou péssima passou de 47% , em setembro, para 40%.</p><p>No mesmo intervalo, a avaliação positiva (ótimo ou bom) subiu de 18% para 26%. Outros 30% classificaram o trabalho dos ministros como regular, resultado semelhante ao do levantamento anterior.</p><h2>Detalhes e consequências do caso</h2><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% avaliam a atuação dos ministros do STF como ótima ou boa. Outros 35% consideram o desempenho regular e 15% o classificam como ruim ou péssimo.</p><p>Já entre os eleitores de Flávio Bolsonaro (PL), a avaliação negativa chega a 69%. Só 6% desse grupo consideram o trabalho dos magistrados ótimo ou bom, enquanto 23% o classificam como regular.</p><p>O Datafolha entrevistou 2.002 eleitores em 117 municípios, de 16 a 17 de dezembro. A margem de erro é de 2 pontos percentuais, para mais ou para menos, com nível de confiança de 95%.</p><p>A avaliação negativa do STF alcançou o maior percentual da série histórica em setembro, quando chegou a 47%. O resultado foi em um período de desgaste da imagem da Corte, durante as controvérsias envolvendo ministros e o Banco Master.</p><p>Entre os episódios que ganharam repercussão estão as informações sobre o resort Tayayá , ligado ao ministro Dias Toffoli, e o contrato de R$ 131 milhões do escritório da mulher do ministro Alexandre de Moraes com o banco.</p><p>A pesquisa também mostra diferenças na avaliação conforme o perfil dos entrevistados. A rejeição é maior entre homens (48%) do que entre mulheres (33%).</p><p>O índice também cresce conforme a escolaridade: vai de 31% entre pessoas com ensino fundamental a 51% entre aquelas com ensino superior.</p><p>Na divisão por renda, a avaliação negativa é de 34% entre quem recebe até 2 salários mínimos e chega a 52% na faixa acima de 5 salários mínimos.</p><p>O Nordeste registra a menor avaliação negativa, de 31%, e o maior percentual de avaliações positivas, de 37%. Entre os evangélicos, 48% consideram o trabalho dos ministros ruim ou péssimo. Entre os católicos, são 37%.</p><p>A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa</p>",
-        "fonteNome": "Poder360",
-        "fonteUrl": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/",
-        "fontesAdicionais": [
-          {
-            "nome": "STF Notícias",
-            "url": "https://portal.stf.jus.br/noticias/"
-          },
-          {
-            "nome": "MPF",
-            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Índice recuou 7 pontos percentuais desde setembro, quando atingiu o recorde de 47%"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A avaliação negativa do trabalho dos ministros do Supremo Tribunal Federal caiu 7 pontos percentuais em 3 meses, segundo pesquisa Datafolha divulgada neste sábado (26.dez.2026). O percentual de brasileiros que consideram a atuação dos magistrados ruim ou péssima passou de 47% , em setembro, para 40%."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "No mesmo intervalo, a avaliação positiva (ótimo ou bom) subiu de 18% para 26%. Outros 30% classificaram o trabalho dos ministros como regular, resultado semelhante ao do levantamento anterior."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), 45% avaliam a atuação dos ministros do STF como ótima ou boa. Outros 35% consideram o desempenho regular e 15% o classificam como ruim ou péssimo."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Já entre os eleitores de Flávio Bolsonaro (PL), a avaliação negativa chega a 69%. Só 6% desse grupo consideram o trabalho dos magistrados ótimo ou bom, enquanto 23% o classificam como regular."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2025/07/imagem-stf.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "5c87b167c65507b5",
-      "titulo": "Prefeitura de Vila Velha é autorizada a leiloar 11 imóveis públicos - Século Diário",
-      "categoria": "Política ES",
-      "radar": null,
-      "fonteNome": "Século Diário",
-      "urlFonte": "https://seculodiario.com.br/politica/prefeitura-de-vila-velha-e-autorizada-a-leiloar-11-imoveis-publicos/",
-      "dataFonte": "2026-12-26T12:00:00.000Z",
-      "resumoFonte": "Vereador vai denunciar supostas irregularidades no projeto de Arnaldinho Borgo",
-      "imagem": "https://seculodiario.com.br/wp-content/uploads/2026/01/b2ap3_large_arnaldinho_camara_3_cmvv.webp",
-      "descobertaEm": "2026-12-26T12:18:02.946Z"
-    },
-    {
-      "id": "4126a6966fbe8d8f",
-      "titulo": "PM da reserva é morto a tiros após reagir a assalto dentro de casa",
-      "categoria": "Segurança Pública",
+      "id": "775eab912f241efa",
+      "titulo": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
+      "categoria": "Cidades",
       "radar": null,
       "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/distrito-federal/na-mira/pm-da-reserva-e-morto-a-tiros-apos-reagir-a-assalto-dentro-de-casa",
-      "dataFonte": "2026-12-26T13:12:07.000Z",
-      "resumoFonte": "Depois de ser baleado, PM da reserva chegou a ser levado para o Hospital João Paulo II, mas não resistiu aos ferimentos e morreu",
-      "imagem": "https://i.metroimg.com/8EuxgjbDLHGI1P_Lj_OAK-FFC4vDyLO9mjHDxQR41N4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/0ad7b26f-9af9-4731-a282-b10ea1eb6409.jpg",
+      "urlFonte": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
+      "dataFonte": "2026-12-26T13:17:48.000Z",
+      "resumoFonte": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
+      "imagem": "https://i.metroimg.com/5k0sP1r21bthsMryl-z5DhvdwJwUroV2CxMel51AoYE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/10/25190757/54878666497_aad459c334_k.jpg",
       "descobertaEm": "2026-12-26T13:18:01.424Z"
     },
     {
@@ -494,7 +771,7 @@
         "data": "2026-12-26",
         "imagem": "https://img.noticiaes.com.br/lapis/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr.jpg",
         "resumo": "Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento",
-        "conteudo": "<p>O presidente do Supremo Tribunal Federal (STF), Edson Fachin, concedeu prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria dos processos relacionados ao caso Banco Master .</p><h2>O contexto da decisão judicial</h2><p>O despacho foi assinado neste sábado (26), e o prazo começará a contar em 7 de janeiro de 2027.</p><p>Em manifestação apresentada na quinta-feira (24), a PGR solicitou o afastamento imediato de Mendonça e a transferência definitiva da relatoria dos processos à Presidência do Supremo.</p><p>Alternativamente, o órgão pediu a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros da Corte.</p><h2>Detalhes e consequências do caso</h2><p>Fachin decidiu ouvir Mendonça antes de analisar a admissibilidade do requerimento, considerando a garantia do juiz natural e as atribuições do relator previstas no Regimento Interno do STF.</p><p>O presidente da Corte ressaltou que a determinação não representa o acolhimento do pedido da PGR nem a abertura de um procedimento para afastar Mendonça . A análise sobre o cabimento, a urgência e o mérito da solicitação ficará para um momento posterior.</p><p>“A ciência ora determinada não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual, ficando integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência”, escreveu Fachin.</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>PGR pede que Fachin reassuma imediatamente supervisão de todos os processos do caso Master</p><p>Presidente do STF devolveu as investigações ao ministro André Mendonça há duas semanas, após 90 dias à frente do caso</p><p>Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p><p>Tarifaço, 6x1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato</p>",
+        "conteudo": "<p>O presidente do Supremo Tribunal Federal (STF), Edson Fachin, concedeu prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria dos processos relacionados ao caso Banco Master .</p><h2>O contexto da decisão judicial</h2><p>O despacho foi assinado neste sábado (26), e o prazo começará a contar em 7 de janeiro de 2027.</p><p>Em manifestação apresentada na quinta-feira (24), a PGR solicitou o afastamento imediato de Mendonça e a transferência definitiva da relatoria dos processos à Presidência do Supremo.</p><p>Alternativamente, o órgão pediu a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros da Corte.</p><h2>Detalhes e consequências do caso</h2><p>Fachin decidiu ouvir Mendonça antes de analisar a admissibilidade do requerimento, considerando a garantia do juiz natural e as atribuições do relator previstas no Regimento Interno do STF.</p><p>O presidente da Corte ressaltou que a determinação não representa o acolhimento do pedido da PGR nem a abertura de um procedimento para afastar Mendonça . A análise sobre o cabimento, a urgência e o mérito da solicitação ficará para um momento posterior.</p><p>“A ciência ora determinada não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual, ficando integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência”, escreveu Fachin.</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>PGR pede que Fachin reassuma imediatamente supervisão de todos os processos do caso Master</p><p>Presidente do STF devolveu as investigações ao ministro André Mendonça há duas semanas, após 90 dias à frente do caso</p><p>Lula defende fiscalização de casas de repouso após incêndio em Santa Catarina</p><p>Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p>",
         "fonteNome": "Jovem Pan - Feed",
         "fonteUrl": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
         "fontesAdicionais": [
@@ -597,162 +874,6 @@
       }
     },
     {
-      "id": "c211aeb70e7dafdd",
-      "titulo": "Lula convoca ‘soldados’ para live com Janones neste sábado",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/lula-convoca-soldados-para-emlive-em-com-janones-neste-sabado/",
-      "dataFonte": "2026-12-26T11:14:00.000Z",
-      "resumoFonte": "Neste sábado, 26, o presidente Lula e o deputado federal André Janones (Rede-MG) farão uma live em meio às expectativas de o petista anunciar mais ministros. Na sexta-feira, Lula convocou membros do “Exército do Lula”, grupo de WhatsApp coordenado por Janones, a acompanhar a transmissão. “Nossos soldados estão convocados”, escreveu o presidente, no…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2022/08/lula-1.jpg.webp",
-      "descobertaEm": "2026-12-26T11:17:55.107Z"
-    },
-    {
-      "id": "775eab912f241efa",
-      "titulo": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
-      "dataFonte": "2026-12-26T13:17:48.000Z",
-      "resumoFonte": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
-      "imagem": "https://i.metroimg.com/5k0sP1r21bthsMryl-z5DhvdwJwUroV2CxMel51AoYE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/10/25190757/54878666497_aad459c334_k.jpg",
-      "descobertaEm": "2026-12-26T13:18:01.424Z"
-    },
-    {
-      "id": "d45c23b876113206",
-      "titulo": "Inmet emite alerta laranja de tempestade para 5 estados; veja as cidades",
-      "categoria": "Cidades",
-      "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-27-12-2026/",
-      "dataFonte": "2026-12-26T12:16:51.000Z",
-      "resumoFonte": "Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/imagem-jvp-54-1.png?w=1000&h=600&crop=1",
-      "descobertaEm": "2026-12-26T12:18:02.946Z",
-      "reportagem": {
-        "titulo": "Inmet emite alerta laranja de tempestade para 5 estados; veja as cidades",
-        "slug": "inmet-emite-alerta-laranja-de-tempestade-para-5-estados-veja-as-cidades",
-        "categoria": "Cidades",
-        "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/inmet-emite-alerta-laranja-de-tempestade-para-5-estados-veja-as-cidades.jpg",
-        "resumo": "Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.",
-        "conteudo": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja (perigo) de tempestade para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul. O aviso vale das 11h às 23h59 de domingo (27/12).</p><h2>Dados e informações dos municípios</h2><p>Segundo o Inmet, o que se espera: Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos.</p><p>O alerta abrange 553 municípios em 5 estados: Paraná, Santa Catarina, Rio Grande do Sul, São Paulo e Mato Grosso do Sul.</p><p>Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul.</p><h2>Contexto e diferenças locais</h2><p>Inmet emite alerta laranja de tempestade para áreas do Rio Grande do Sul; veja as cidades</p><p>Alerta laranja de tempestade vale das 0h às 23h59 de sexta-feira (25/12) para áreas do Rio Grande do Sul.</p><p>Após Natal mais quente em 83 anos, SP pode bater novo recorde de calor</p><p>Mega da Virada 2026: como apostar no concurso da Caixa com prêmio estimado em R$ 1 bi</p><p>Incêndio em casa de repouso deixa 14 mortos em Porto Belo, em Santa Catarina</p><p>Justiça ordena que Light restabeleça energia no Rio em até 24 horas</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-27-12-2026/",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja (perigo) de tempestade para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul. O aviso vale das 11h às 23h59 de domingo (27/12)."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Segundo o Inmet, o que se espera: Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O alerta abrange 553 municípios em 5 estados: Paraná, Santa Catarina, Rio Grande do Sul, São Paulo e Mato Grosso do Sul."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Alerta laranja de tempestade vale das 11h às 23h59 de domingo (27/12) para áreas do Paraná, de Santa Catarina, do Rio Grande do Sul, de São Paulo e de Mato Grosso do Sul."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Inmet emite alerta laranja de tempestade para áreas do Rio Grande do Sul; veja as cidades"
-          }
-        ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/imagem-jvp-54-1.png?w=1000&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/inmet-emite-alerta-laranja-de-tempestade-para-5-estados-veja-as-cidades.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "4898ee77e1dfc650",
-      "titulo": "Morre Walmir Lima, ícone do samba baiano, aos 95 anos",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/celebridades/morre-walmir-lima-icone-do-samba-baiano-aos-95-anos",
-      "dataFonte": "2026-12-26T12:10:24.000Z",
-      "resumoFonte": "Autor de sucessos na voz de Alcione e Beth Carvalho, o cantor e compositor teve a morte confirmada pela filha neste sábado (26/12)",
-      "imagem": "https://i.metroimg.com/ddoPyP8VKfevEfAvnhJrP9nqmJO-Uua-jmVezsfYYkY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/walmir-lima.jpg",
-      "descobertaEm": "2026-12-26T12:18:02.946Z",
-      "reportagem": {
-        "titulo": "Morre Walmir Lima, ícone do samba baiano, aos 95 anos",
-        "slug": "morre-walmir-lima-icone-do-samba-baiano-aos-95-anos",
-        "categoria": "Cultura",
-        "data": "2026-12-26",
-        "imagem": "https://img.noticiaes.com.br/lapis/morre-walmir-lima-icone-do-samba-baiano-aos-95-anos.jpg",
-        "resumo": "Autor de sucessos na voz de Alcione e Beth Carvalho, o cantor e compositor teve a morte confirmada pela filha neste sábado (26/12)",
-        "conteudo": "<p>O cantor e compositor Walmir Lima morreu neste sábado (26/12), aos 95 anos, em Salvador (BA).</p><h2>As informações principais do assunto</h2><p>Considerado um dos pioneiros do samba baiano, o artista estava internado no Hospital Geral Roberto Santos e morreu em decorrência de complicações da Covid-19, segundo informações da TV Bahia.</p><p>A notícia foi confirmada pela filha do músico, Gabriela Lima, que prestou uma homenagem ao pai nas redes sociais. “Perdi o grande amor da minha vida hoje, no dia 26.12.26. Não tenho palavras!”, escreveu.</p><p>Natural de Salvador, Walmir cresceu em uma família ligada à música. Filho de um maestro, iniciou a carreira profissional em 1947 e assinou sua primeira composição, Sem o Seu Amor, em 1954.</p><h2>Contexto e informações complementares</h2><p>O sambista conquistou reconhecimento nacional na década de 1970, quando suas obras passaram a integrar o repertório de grandes nomes da música brasileira.</p><p>Seu maior sucesso, Ilha de Maré, composto em parceria com Lupa, ganhou a voz de Alcione em 1977 e virou símbolo da tradicional Lavagem do Bonfim.</p><p>Ao longo da carreira, Walmir também teve composições interpretadas por Beth Carvalho, Jair Rodrigues e Mariene de Castro. O músico pertenceu à mesma geração de sambistas como Riachão, Batatinha e Ederaldo Gentil.</p><p>Até o momento, a família não divulgou informações sobre o velório e o sepultamento.</p><p>Para ficar por dentro de tudo sobre o universo dos famosos e do entretenimento siga o perfil Metrópoles Fun no Instagram .</p>",
-        "fonteNome": "Metrópoles - Feed",
-        "fonteUrl": "https://www.metropoles.com/celebridades/morre-walmir-lima-icone-do-samba-baiano-aos-95-anos",
-        "fontesAdicionais": [
-          {
-            "nome": "A Gazeta",
-            "url": "https://www.agazeta.com.br/"
-          },
-          {
-            "nome": "Folha Vitória",
-            "url": "https://www.folhavitoria.com.br/"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O cantor e compositor Walmir Lima morreu neste sábado (26/12), aos 95 anos, em Salvador (BA). Considerado um dos pioneiros do samba baiano, o artista estava internado no Hospital Geral Roberto Santos e morreu em decorrência de complicações da Covid-19, segundo informações da TV Bahia."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A notícia foi confirmada pela filha do músico, Gabriela Lima, que prestou uma homenagem ao pai nas redes sociais. “Perdi o grande amor da minha vida hoje, no dia 26.12.26. Não tenho palavras!”, escreveu."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Natural de Salvador, Walmir cresceu em uma família ligada à música. Filho de um maestro, iniciou a carreira profissional em 1947 e assinou sua primeira composição, Sem o Seu Amor, em 1954."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "O sambista conquistou reconhecimento nacional na década de 1970, quando suas obras passaram a integrar o repertório de grandes nomes da música brasileira. Seu maior sucesso, Ilha de Maré, composto em parceria com Lupa, ganhou a voz de Alcione em 1977 e virou símbolo da tradicional Lavagem do Bonfim."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Ao longo da carreira, Walmir também teve composições interpretadas por Beth Carvalho, Jair Rodrigues e Mariene de Castro. O músico pertenceu à mesma geração de sambistas como Riachão, Batatinha e Ederaldo Gentil."
-          }
-        ],
-        "imagemOriginal": "https://i.metroimg.com/ddoPyP8VKfevEfAvnhJrP9nqmJO-Uua-jmVezsfYYkY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/walmir-lima.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/morre-walmir-lima-icone-do-samba-baiano-aos-95-anos.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "eeaf1a95efd90112",
-      "titulo": "Morre Dilson Honório, aos 75 anos, professor apaixonado por futebol",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/distrito-federal/morre-dilson-honorio-aos-75-anos-professor-apaixonado-por-futebol",
-      "dataFonte": "2026-12-26T10:10:21.000Z",
-      "resumoFonte": "Botafoguense, o professor também era membro do Grupo de Pelada Congraçamento, tradicional coletivo de futebol amador de Brasília",
-      "imagem": "https://i.metroimg.com/lJTzxjyYl2emD_5VQNu1yYEneUWPoRLiT9dzLKy_EeQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/morre-dilson-oliveira.jpeg",
-      "descobertaEm": "2026-12-26T10:17:57.784Z"
-    },
-    {
       "id": "86f0bbc9aa59c463",
       "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
       "categoria": "Justiça",
@@ -770,7 +891,7 @@
         "data": "2026-12-26",
         "imagem": "https://img.noticiaes.com.br/lapis/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf.jpg",
         "resumo": "Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%",
-        "conteudo": "<p>Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) .</p><h2>O contexto da decisão judicial</h2><p>Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa.</p><p>Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa.</p><p>Em setembro, durante a crise envolvendo as investigações sobre o Banco Master, 47% dos entrevistados classificavam negativamente o trabalho dos ministros, ante 31% que o consideravam regular e 18% que tinham uma percepção positiva.</p><h2>Detalhes e consequências do caso</h2><p>O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%.</p><p>O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados.</p><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL).</p><p>A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro.</p><p>Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações.</p><p>Os documentos envolvem os ministros Alexandre de Moraes, Dias Toffoli, André Mendonça e Kassio Nunes Marques. Os magistrados negam irregularidades e vínculos com Vorcaro.</p><p>Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%</p><p>Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>Fachin analisa pedido da PGR para tirar Mendonça da relatoria do Caso Master</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p><p>Tarifaço, 6x1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato</p>",
+        "conteudo": "<p>Pesquisa Datafolha divulgada neste sábado (26) aponta que 40% dos brasileiros consideram ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF) .</p><h2>O contexto da decisão judicial</h2><p>Outros 30% classificam o desempenho dos magistrados como regular, enquanto 26% avaliam a atuação da Corte como ótima ou boa.</p><p>Apesar da melhora em relação ao levantamento anterior, a avaliação negativa é a segunda mais elevada da série mencionada pela pesquisa.</p><p>Em setembro, durante a crise envolvendo as investigações sobre o Banco Master, 47% dos entrevistados classificavam negativamente o trabalho dos ministros, ante 31% que o consideravam regular e 18% que tinham uma percepção positiva.</p><h2>Detalhes e consequências do caso</h2><p>O Datafolha entrevistou 2.002 pessoas em 117 municípios brasileiros entre os dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais, com nível de confiança de 95%.</p><p>O levantamento aponta diferenças na avaliação do Supremo conforme a preferência eleitoral dos entrevistados.</p><p>Entre os eleitores do presidente Luiz Inácio Lula da Silva (PT), a aprovação do trabalho dos magistrados supera a média nacional. O cenário se inverte entre aqueles que votaram no senador Flávio Bolsonaro (PL).</p><p>A pesquisa foi realizada em meio aos desdobramentos das investigações envolvendo o Banco Master e seu proprietário, Daniel Vorcaro.</p><p>Em dezembro, a Polícia Federal encaminhou ao Supremo relatórios relacionados a menções a integrantes da Corte em materiais obtidos durante as apurações.</p><p>Os documentos envolvem os ministros Alexandre de Moraes, Dias Toffoli, André Mendonça e Kassio Nunes Marques. Os magistrados negam irregularidades e vínculos com Vorcaro.</p><p>Avaliação negativa recuou sete pontos percentuais desde setembro, enquanto a parcela dos que consideram o desempenho da Corte positivo passou de 18% para 26%</p><p>Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR</p><p>Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento</p><p>Lula defende fiscalização de casas de repouso após incêndio em Santa Catarina</p><p>Fachin analisa pedido da PGR para tirar Mendonça da relatoria do Caso Master</p><p>Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB</p><p>Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6x1, mas admite custo de vida alto</p>",
         "fonteNome": "Jovem Pan - Feed",
         "fonteUrl": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
         "fontesAdicionais": [
@@ -811,35 +932,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "76dbb9ad9d3d13df",
-      "titulo": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
-      "dataFonte": "2026-12-26T11:21:14.000Z",
-      "resumoFonte": "Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF Quarenta por cento dos brasileiros considera ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF), mostra pesquisa Datafolha divulgada neste sábado (26). O indicador só não é pior do que aquele registrado em setembro, no auge da crise causada pelo caso Master. Na…",
-      "imagem": "https://s2-g1.glbimg.com/xDR0okAxrqdfkDzU6YZjeypcqbg=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/c/96uC2bTymm5LzQzPNP1g/fellipe-sampaio-stf.jpg",
-      "descobertaEm": "2026-12-26T12:18:02.946Z"
     }
   ],
-  "reapuradoEm": "2026-12-26T14:48:22.157Z",
+  "reapuradoEm": "2026-12-26T15:48:13.238Z",
   "diagnosticoReapuracao": {
-    "produzidas": 12,
+    "produzidas": 14,
     "jaProntas": 0,
-    "incompletas": 6,
+    "incompletas": 5,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 12,
+    "geradas": 14,
     "reaproveitadas": 0,
-    "puladas": 6,
+    "puladas": 5,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 12,
+    "r2": 14,
     "locais": 0
   },
-  "lapisEm": "2026-12-26T14:49:14.394Z"
+  "lapisEm": "2026-12-26T15:49:54.446Z"
 }
