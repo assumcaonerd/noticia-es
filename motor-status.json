@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-27T19:17:52.660Z",
+  "atualizadoEm": "2026-12-27T20:18:09.917Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 72,
+  "novasPautas": 55,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -140,11 +140,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -193,18 +191,16 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 3,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -214,11 +210,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -292,14 +286,14 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 5,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 2,
+      "encontrados": 0,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -325,7 +319,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 7,
+      "encontrados": 8,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -360,7 +354,7 @@
     {
       "fonte": "Agência Brasil - Economia",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 5,
       "rota": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
       "fallback": false
     },
@@ -378,8 +372,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-27T19:19:51.689Z",
-    "novas": 4,
+    "atualizadoEm": "2026-12-27T20:21:02.625Z",
+    "novas": 5,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -439,7 +433,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-27T19:19:52.935Z",
+    "atualizadoEm": "2026-12-27T20:21:06.826Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +449,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-27T19:19:54.135Z",
+    "atualizadoEm": "2026-12-27T20:21:07.967Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-27T19:20:04.696Z",
-    "novas": 1,
+    "atualizadoEm": "2026-12-27T20:21:18.517Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
