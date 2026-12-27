@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-27T22:23:45.963Z",
+  "atualizadoEm": "2026-12-27T23:17:35.137Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 52,
+  "novasPautas": 69,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -256,17 +256,13 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
     },
     {
       "fonte": "Câmara dos Deputados",
-      "ok": true,
-      "encontrados": 0,
-      "rota": "https://www.camara.leg.br/noticias/rss/ultimas",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.camara.leg.br/noticias/rss/ultimas -> fetch failed"
     },
     {
       "fonte": "Agência Brasil - Política",
@@ -292,7 +288,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 7,
+      "encontrados": 8,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -325,7 +321,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 13,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -378,7 +374,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-27T22:27:04.673Z",
+    "atualizadoEm": "2026-12-27T23:21:10.582Z",
     "novas": 3,
     "fontes": [
       {
@@ -439,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-27T22:27:06.990Z",
+    "atualizadoEm": "2026-12-27T23:21:11.855Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +451,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-27T22:27:08.078Z",
+    "atualizadoEm": "2026-12-27T23:21:12.787Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-27T22:27:18.650Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-27T23:21:23.350Z",
+    "novas": 1,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
