@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-27T18:17:52.517Z",
+  "atualizadoEm": "2026-12-27T19:17:52.660Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 78,
+  "novasPautas": 72,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -256,8 +256,10 @@
     },
     {
       "fonte": "Senado Notícias",
-      "ok": false,
-      "erro": "https://www12.senado.leg.br/noticias/feed/todasnoticias -> fetch failed"
+      "ok": true,
+      "encontrados": 0,
+      "rota": "https://www12.senado.leg.br/noticias/feed/todasnoticias",
+      "fallback": false
     },
     {
       "fonte": "Câmara dos Deputados",
@@ -297,7 +299,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 2,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -309,7 +311,7 @@
     {
       "fonte": "g1 - Política",
       "ok": true,
-      "encontrados": 13,
+      "encontrados": 14,
       "rota": "https://g1.globo.com/rss/g1/politica/",
       "fallback": false
     },
@@ -323,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 7,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -358,7 +360,7 @@
     {
       "fonte": "Agência Brasil - Economia",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "rota": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
       "fallback": false
     },
@@ -376,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-27T18:21:14.290Z",
-    "novas": 3,
+    "atualizadoEm": "2026-12-27T19:19:51.689Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -437,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-27T18:21:16.036Z",
+    "atualizadoEm": "2026-12-27T19:19:52.935Z",
     "novas": 0,
     "fontes": [
       {
@@ -453,14 +455,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-27T18:21:17.507Z",
+    "atualizadoEm": "2026-12-27T19:19:54.135Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-27T18:21:28.064Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-27T19:20:04.696Z",
+    "novas": 1,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
