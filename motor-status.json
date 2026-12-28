@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T09:17:39.083Z",
+  "atualizadoEm": "2026-12-28T10:17:47.541Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 69,
+  "novasPautas": 78,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -30,9 +30,11 @@
     },
     {
       "fonte": "Revista Oeste - Capa",
-      "ok": false,
-      "erro": "https://revistaoeste.com/ -> 403 Forbidden | https://www.revistaoeste.com/home/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 3,
+      "capa": true,
+      "rota": "https://revistaoeste.com/",
+      "fallback": false
     },
     {
       "fonte": "Gazeta do Povo - Capa",
@@ -299,7 +301,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 8,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -311,7 +313,7 @@
     {
       "fonte": "g1 - Política",
       "ok": true,
-      "encontrados": 14,
+      "encontrados": 15,
       "rota": "https://g1.globo.com/rss/g1/politica/",
       "fallback": false
     },
@@ -325,7 +327,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 10,
+      "encontrados": 12,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -378,7 +380,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-28T09:21:08.634Z",
+    "atualizadoEm": "2026-12-28T10:20:44.058Z",
     "novas": 6,
     "fontes": [
       {
@@ -439,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-28T09:21:12.187Z",
+    "atualizadoEm": "2026-12-28T10:20:45.886Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-28T09:21:13.440Z",
+    "atualizadoEm": "2026-12-28T10:20:46.925Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-28T09:21:23.979Z",
+    "atualizadoEm": "2026-12-28T10:20:57.479Z",
     "novas": 0,
     "fontes": [
       {
