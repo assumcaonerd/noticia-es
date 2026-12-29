@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-29T04:40:24.465Z",
+  "atualizadoEm": "2026-12-29T04:55:36.762Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 60,
+  "novasPautas": 51,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -195,7 +195,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -216,11 +216,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -380,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-29T04:43:13.879Z",
+    "atualizadoEm": "2026-12-29T04:58:23.387Z",
     "novas": 0,
     "fontes": [
       {
@@ -441,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-29T04:43:29.455Z",
+    "atualizadoEm": "2026-12-29T04:58:39.528Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-29T04:43:30.424Z",
+    "atualizadoEm": "2026-12-29T04:58:40.607Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-29T04:43:40.978Z",
+    "atualizadoEm": "2026-12-29T04:58:51.157Z",
     "novas": 0,
     "fontes": [
       {
