@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-29T06:17:44.366Z",
+  "atualizadoEm": "2026-12-29T07:18:07.117Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 71,
+  "novasPautas": 56,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -47,7 +47,7 @@
     {
       "fonte": "A Gazeta - Política",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "capa": false,
       "rota": "https://www.agazeta.com.br/es/politica",
       "fallback": false
@@ -142,11 +142,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -195,18 +193,16 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 3,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -216,11 +212,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -327,7 +321,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 7,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -380,7 +374,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-29T06:19:48.718Z",
+    "atualizadoEm": "2026-12-29T07:20:58.708Z",
     "novas": 0,
     "fontes": [
       {
@@ -410,8 +404,8 @@
       },
       {
         "fonte": "YouTube Bombeiros ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES (legado)",
@@ -441,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-29T06:20:04.007Z",
+    "atualizadoEm": "2026-12-29T07:21:14.584Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +451,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-29T06:20:05.001Z",
+    "atualizadoEm": "2026-12-29T07:21:15.960Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-29T06:20:15.557Z",
+    "atualizadoEm": "2026-12-29T07:21:26.513Z",
     "novas": 0,
     "fontes": [
       {
