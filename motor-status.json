@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T17:43:09.442Z",
+  "atualizadoEm": "2026-12-30T18:17:47.582Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 73,
+  "novasPautas": 65,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,11 +142,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -195,18 +193,16 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 5,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -216,11 +212,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -294,14 +288,14 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 4,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 9,
+      "encontrados": 8,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -327,9 +321,9 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 6,
-      "rota": "https://www.cnnbrasil.com.br/feed/",
-      "fallback": false
+      "encontrados": 8,
+      "rota": "https://admin.cnnbrasil.com.br/feed/",
+      "fallback": true
     },
     {
       "fonte": "Poder360 - Feed",
@@ -380,8 +374,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-30T17:46:07.142Z",
-    "novas": 5,
+    "atualizadoEm": "2026-12-30T18:21:07.990Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -441,7 +435,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-30T17:46:08.697Z",
+    "atualizadoEm": "2026-12-30T18:21:12.750Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +451,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-30T17:46:09.655Z",
+    "atualizadoEm": "2026-12-30T18:21:14.055Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-30T17:46:20.208Z",
+    "atualizadoEm": "2026-12-30T18:21:24.603Z",
     "novas": 0,
     "fontes": [
       {
