@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T03:17:50.558Z",
+  "atualizadoEm": "2026-12-30T04:17:42.073Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 60,
+  "novasPautas": 65,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -195,7 +195,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -380,18 +380,18 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-30T03:20:40.526Z",
-    "novas": 6,
+    "atualizadoEm": "2026-12-30T04:20:34.937Z",
+    "novas": 2,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
-        "ok": false,
-        "erro": "503 Service Unavailable"
+        "ok": true,
+        "encontrados": 4
       },
       {
         "fonte": "YouTube Folha Vitória",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES",
@@ -405,8 +405,8 @@
       },
       {
         "fonte": "YouTube PM Ambiental ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Bombeiros ES",
@@ -441,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-30T03:20:52.491Z",
+    "atualizadoEm": "2026-12-30T04:20:44.600Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-30T03:20:53.693Z",
+    "atualizadoEm": "2026-12-30T04:20:45.927Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-30T03:21:04.269Z",
+    "atualizadoEm": "2026-12-30T04:20:56.495Z",
     "novas": 0,
     "fontes": [
       {
