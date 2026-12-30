@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T06:17:38.572Z",
+  "atualizadoEm": "2026-12-30T07:17:27.313Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 73,
+  "novasPautas": 65,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,11 +142,9 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": true,
-      "encontrados": 0,
-      "capa": true,
-      "rota": "https://ipbvit.org.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://ipbvit.org.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -202,11 +200,9 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": true,
-      "encontrados": 5,
-      "capa": true,
-      "rota": "https://www.seculodiario.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
+      "capa": true
     },
     {
       "fonte": "ES Hoje - Política",
@@ -327,7 +323,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 10,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -380,7 +376,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-30T06:20:30.392Z",
+    "atualizadoEm": "2026-12-30T07:19:42.513Z",
     "novas": 0,
     "fontes": [
       {
@@ -441,7 +437,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-30T06:20:45.908Z",
+    "atualizadoEm": "2026-12-30T07:19:57.702Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +453,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-30T06:20:46.878Z",
+    "atualizadoEm": "2026-12-30T07:19:58.490Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-30T06:20:57.425Z",
+    "atualizadoEm": "2026-12-30T07:20:09.058Z",
     "novas": 0,
     "fontes": [
       {
