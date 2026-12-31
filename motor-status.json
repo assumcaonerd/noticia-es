@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T06:17:32.346Z",
+  "atualizadoEm": "2026-12-31T06:37:29.745Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 66,
+  "novasPautas": 59,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -216,11 +216,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -380,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-31T06:19:37.001Z",
+    "atualizadoEm": "2026-12-31T06:40:20.554Z",
     "novas": 0,
     "fontes": [
       {
@@ -395,8 +393,8 @@
       },
       {
         "fonte": "YouTube ALES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Polícia Civil ES",
@@ -441,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-31T06:19:50.116Z",
+    "atualizadoEm": "2026-12-31T06:40:38.546Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-31T06:19:50.943Z",
+    "atualizadoEm": "2026-12-31T06:40:39.661Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-31T06:20:01.500Z",
+    "atualizadoEm": "2026-12-31T06:40:50.212Z",
     "novas": 0,
     "fontes": [
       {
