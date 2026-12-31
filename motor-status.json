@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T22:17:28.221Z",
+  "atualizadoEm": "2026-12-31T23:17:33.984Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 72,
+  "novasPautas": 81,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -202,9 +202,11 @@
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> The operation was aborted due to timeout",
-      "capa": true
+      "ok": true,
+      "encontrados": 5,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -299,7 +301,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 3,
+      "encontrados": 4,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -378,7 +380,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-31T22:20:18.321Z",
+    "atualizadoEm": "2026-12-31T23:20:23.786Z",
     "novas": 5,
     "fontes": [
       {
@@ -439,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-31T22:20:19.598Z",
+    "atualizadoEm": "2026-12-31T23:20:25.346Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-31T22:20:20.674Z",
+    "atualizadoEm": "2026-12-31T23:20:26.351Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-31T22:20:31.249Z",
+    "atualizadoEm": "2026-12-31T23:20:36.915Z",
     "novas": 0,
     "fontes": [
       {
