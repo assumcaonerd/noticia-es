@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T13:17:31.079Z",
+  "atualizadoEm": "2026-12-31T14:17:37.213Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 71,
+  "novasPautas": 88,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -47,7 +47,7 @@
     {
       "fonte": "A Gazeta - Política",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 5,
       "capa": false,
       "rota": "https://www.agazeta.com.br/es/politica",
       "fallback": false
@@ -203,7 +203,7 @@
     {
       "fonte": "Século Diário",
       "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> 403 Forbidden",
+      "erro": "https://www.seculodiario.com.br/ -> 500 Internal Server Error",
       "capa": true
     },
     {
@@ -299,7 +299,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 4,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -325,7 +325,7 @@
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 12,
+      "encontrados": 13,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -353,7 +353,7 @@
     {
       "fonte": "BBC Brasil",
       "ok": true,
-      "encontrados": 18,
+      "encontrados": 19,
       "rota": "https://feeds.bbci.co.uk/portuguese/rss.xml",
       "fallback": false
     },
@@ -378,8 +378,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2026-12-31T13:19:28.694Z",
-    "novas": 3,
+    "atualizadoEm": "2026-12-31T14:19:47.458Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -439,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2026-12-31T13:19:29.853Z",
+    "atualizadoEm": "2026-12-31T14:19:48.583Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,14 +455,14 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2026-12-31T13:19:30.662Z",
+    "atualizadoEm": "2026-12-31T14:19:49.684Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2026-12-31T13:19:41.210Z",
-    "novas": 0,
+    "atualizadoEm": "2026-12-31T14:20:00.253Z",
+    "novas": 1,
     "fontes": [
       {
         "fonte": "DIO/ES Notícias",
