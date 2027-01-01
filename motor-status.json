@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-01T08:17:59.231Z",
+  "atualizadoEm": "2027-01-01T09:17:38.513Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 64,
+  "novasPautas": 87,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -142,9 +142,11 @@
     },
     {
       "fonte": "Primeira Igreja Presbiteriana de Vitória - Oficial",
-      "ok": false,
-      "erro": "https://ipbvit.org.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 0,
+      "capa": true,
+      "rota": "https://ipbvit.org.br/",
+      "fallback": false
     },
     {
       "fonte": "Convenção Batista do Estado do Espírito Santo - Oficial",
@@ -193,16 +195,18 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
     },
     {
       "fonte": "Século Diário",
-      "ok": false,
-      "erro": "https://www.seculodiario.com.br/ -> fetch failed",
-      "capa": true
+      "ok": true,
+      "encontrados": 5,
+      "capa": true,
+      "rota": "https://www.seculodiario.com.br/",
+      "fallback": false
     },
     {
       "fonte": "ES Hoje - Política",
@@ -212,9 +216,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -288,7 +294,7 @@
     {
       "fonte": "Veja",
       "ok": true,
-      "encontrados": 8,
+      "encontrados": 7,
       "rota": "https://veja.abril.com.br/feed/",
       "fallback": false
     },
@@ -314,14 +320,14 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 3,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 8,
+      "encontrados": 9,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -374,8 +380,8 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2027-01-01T08:21:17.117Z",
-    "novas": 5,
+    "atualizadoEm": "2027-01-01T09:19:49.908Z",
+    "novas": 4,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
@@ -435,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2027-01-01T08:21:19.509Z",
+    "atualizadoEm": "2027-01-01T09:19:51.170Z",
     "novas": 0,
     "fontes": [
       {
@@ -451,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2027-01-01T08:21:20.692Z",
+    "atualizadoEm": "2027-01-01T09:19:52.086Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2027-01-01T08:21:31.240Z",
+    "atualizadoEm": "2027-01-01T09:20:02.634Z",
     "novas": 0,
     "fontes": [
       {
