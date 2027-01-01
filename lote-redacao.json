@@ -1,37 +1,185 @@
 {
-  "geradoEm": "2027-01-01T00:48:07.583Z",
+  "geradoEm": "2027-01-01T01:48:10.815Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
     "bloqueadas": 0,
-    "bloqueadasEditoriais": 3,
-    "semImagem": 1,
-    "duplicadasBasicas": 1,
+    "bloqueadasEditoriais": 1,
+    "semImagem": 0,
+    "duplicadasBasicas": 0,
     "duplicadasSemanticas": 2,
     "foraCategorias": 55
   },
-  "quantidadeCandidatas": 18,
+  "quantidadeCandidatas": 22,
   "tentativasRecentes": {
-    "71dda48b7bb0daa9": 1798764487583,
-    "61498cb7055a940d": 1798764487583,
-    "771b0b87fb3d9aa3": 1798764487583,
-    "a31013e980c1cd19": 1798764487583,
-    "1f0ac056c9d21516": 1798764487583,
-    "636c446f94047e8b": 1798764487583,
-    "1255732499bd4f6d": 1798764487583,
-    "f59d1a4dc4647ced": 1798764487583,
-    "26d0553bb6c2992c": 1798764487583,
-    "96545a1436dafec1": 1798764487583,
-    "d9a29680e226838e": 1798764487583,
-    "f7350972ee0c6bf6": 1798764487583,
-    "0be355d86806c999": 1798764487583,
-    "70dfbfd246b1e207": 1798764487583,
-    "a27bb6fb50f999d6": 1798764487583,
-    "070b8111df7f71e0": 1798764487583,
-    "67ef319de8f480e3": 1798764487583,
-    "6affdc9a12af24b0": 1798764487583
+    "61498cb7055a940d": 1798768090815,
+    "771b0b87fb3d9aa3": 1798768090815,
+    "1f0ac056c9d21516": 1798768090815,
+    "636c446f94047e8b": 1798768090815,
+    "1255732499bd4f6d": 1798768090815,
+    "f59d1a4dc4647ced": 1798768090815,
+    "26d0553bb6c2992c": 1798768090815,
+    "96545a1436dafec1": 1798768090815,
+    "d9a29680e226838e": 1798768090815,
+    "f7350972ee0c6bf6": 1798768090815,
+    "0be355d86806c999": 1798768090815,
+    "70dfbfd246b1e207": 1798768090815,
+    "a27bb6fb50f999d6": 1798768090815,
+    "070b8111df7f71e0": 1798768090815,
+    "67ef319de8f480e3": 1798768090815,
+    "6affdc9a12af24b0": 1798768090815,
+    "e7aae58baf2937d7": 1798768090815,
+    "adb1163547d492b9": 1798768090815,
+    "838d2b73945a6a0b": 1798768090815,
+    "8147977508a8a80b": 1798768090815,
+    "5dc5270661c16280": 1798768090815,
+    "57d32469c140ec27": 1798768090815
   },
   "candidatas": [
+    {
+      "id": "e7aae58baf2937d7",
+      "titulo": "Infográfico: para onde vai a verba publicitária no Brasil",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/imprensa/infografico-para-onde-vai-a-verba-publicitaria-no-brasil/",
+      "dataFonte": "2026-12-31T22:14:46.000Z",
+      "resumoFonte": "Internet supera televisão e assume a liderança como tipo de mídia com maior aporte publicitário | Foto: Revista Oeste /Gemini É a primeira vez que, de acordo com o Painel Cenp-Meios, a internet supera a televisão como principal meio para o mercado publicitário nacional no período de janeiro a setembro. Além da verba publicitária Publicada na Edição…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/02/televisao-a-cabo-interna.jpeg.webp",
+      "descobertaEm": "2026-12-31T22:17:28.221Z"
+    },
+    {
+      "id": "adb1163547d492b9",
+      "titulo": "Trump impõe tarifa de 15% sobre cobre importado pelos EUA",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua/",
+      "dataFonte": "2027-01-01T00:30:00.000Z",
+      "resumoFonte": "Medida, que dobrará em 2028, fez os preços do metal dispararem; cobre é essencial para a indústria eletrônica e o avanço da inteligência artificial",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/12/fb314a477d1df323685bf985bd99de494d141651-1.jpg?w=1000&h=630&crop=1",
+      "descobertaEm": "2027-01-01T01:17:50.834Z",
+      "reportagem": {
+        "titulo": "Trump impõe tarifa de 15% sobre cobre importado pelos EUA",
+        "slug": "trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua",
+        "categoria": "Tecnologia",
+        "data": "2026-12-31",
+        "imagem": "https://img.noticiaes.com.br/lapis/trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua.jpg",
+        "resumo": "Medida, que dobrará em 2028, fez os preços do metal dispararem; cobre é essencial para a indústria eletrônica e o avanço da inteligência artificial",
+        "conteudo": "<p>O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro de 2027, uma medida que fez disparar os preços desse metal .</p><h2>Dados e contexto do setor</h2><p>O cobre é um componente essencial de produtos eletrônicos e de centros de dados que impulsionam o avanço da inteligência artificial , o que o torna um recurso estratégico na corrida pelo domínio dessa tecnologia.</p><p>A nova tarifa, anunciada pela Casa Branca na noite dessa quarta-feira (30), entrará em vigor nesta sexta-feira (1º) e dobrará para 30% em janeiro de 2028.</p><p>Analistas alertaram que a medida poderia levar os produtores a vender o metal em outros mercados , ao mesmo tempo em que elevaria os preços.</p><h2>Impactos e informações adicionais</h2><p>Desde seu retorno ao poder, Trump tem agitado o comércio mundial com a imposição de tarifas generalizadas a quase todos os seus parceiros comerciais.</p><p>Medida, que dobrará em 2028, fez os preços do metal dispararem; cobre é essencial para a indústria eletrônica e o avanço da inteligência artificial</p><p>China repudia lei que proíbe venda de veículos do país nos EUA</p><p>Casa Branca ainda não confirmou oficialmente a assinatura do texto</p><p>Trump anuncia que Lee Zeldin será embaixador interino dos EUA junto às Nações Unidas</p><p>Ex-presidente do Panamá é condenado a 10 anos de prisão por caso Odebrecht</p><p>França mobiliza contingente de 93 mil agentes para prevenção de distúrbios na virada do ano</p><p>Guterres se despede da ONU: &#39;Não me iludo sobre o estado do nosso mundo&#39;</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro de 2027, uma medida que fez disparar os preços desse metal ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "O cobre é um componente essencial de produtos eletrônicos e de centros de dados que impulsionam o avanço da inteligência artificial , o que o torna um recurso estratégico na corrida pelo domínio dessa tecnologia."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A nova tarifa, anunciada pela Casa Branca na noite dessa quarta-feira (30), entrará em vigor nesta sexta-feira (1º) e dobrará para 30% em janeiro de 2028."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Analistas alertaram que a medida poderia levar os produtores a vender o metal em outros mercados , ao mesmo tempo em que elevaria os preços."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Desde seu retorno ao poder, Trump tem agitado o comércio mundial com a imposição de tarifas generalizadas a quase todos os seus parceiros comerciais."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/12/fb314a477d1df323685bf985bd99de494d141651-1.jpg?w=1000&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "838d2b73945a6a0b",
+      "titulo": "Fachin cobra ‘choque republicano’ e defende mudanças no STF para 2027",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/politica/fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027/",
+      "dataFonte": "2027-01-01T00:39:05.000Z",
+      "resumoFonte": "Em mensagem de fim de ano, presidente do STF apresentou suas prioridades para o Judiciário",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/55715788678_c25c3205ee_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2027-01-01T01:17:50.834Z",
+      "reportagem": {
+        "titulo": "Fachin cobra ‘choque republicano’ e defende mudanças no STF para 2027",
+        "slug": "fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027",
+        "categoria": "Justiça",
+        "data": "2026-12-31",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027.jpg",
+        "resumo": "Em mensagem de fim de ano, presidente do STF apresentou suas prioridades para o Judiciário",
+        "conteudo": "<p>O presidente do Supremo Tribunal Federal (STF), Edson Fachin , defendeu nesta quinta-feira, 31, que o Brasil passe por um “choque republicano” para reafirmar as atribuições constitucionais de cada Poder.</p><h2>O contexto da decisão judicial</h2><p>Em mensagem de fim de ano do Judiciário brasileiro, o ministro também cobrou maior contenção no exercício da autoridade, pediu mudanças no funcionamento da Corte e abordou a necessidade de garantir o cumprimento do teto remuneratório.</p><p>“O país necessita de um choque republicano que reafirme as atribuições constitucionais de cada Poder e restabeleça a centralidade da contenção no exercício da autoridade. à política o que é da política; ao Direito o que é do Direito”, afirmou Fachin.</p><p>O presidente do Supremo destacou a necessidade de fortalecer a colegialidade da Corte, aprimorar os procedimentos decisórios e assegurar maior estabilidade e coerência nas decisões do tribunal.</p><h2>Detalhes e consequências do caso</h2><p>“Defender a Constituição significa reconhecer tanto os poderes quanto as fronteiras que ela estabelece”, declarou o ministro.</p><p>Outro ponto abordado na mensagem foi a necessidade de colocar a ética no centro da agenda do Judiciário. Fachin afirmou que a independência dos magistrados é indissociável dos deveres de integridade, transparência e prestação de contas.</p><p>O ministro defendeu a elaboração de uma lei federal, em diálogo com os demais Poderes, que estabeleça regras claras e uniformes para a remuneração, de modo a garantir o cumprimento do teto constitucional e a segurança jurídica.</p><p>Fachin também elencou entre os desafios do próximo ano a redução da morosidade processual, a ampliação do acesso à Justiça e o uso responsável da inteligência artificial.</p><p>O presidente do STF destacou ainda a necessidade de combater a violência contra meninas e mulheres, a criminalidade organizada, a corrupção e a impunidade, respeitando o devido processo legal.</p><p>“A confiança da sociedade no Poder Judiciário depende da conduta de seus integrantes, da qualidade de suas decisões, da integridade na administração dos recursos públicos e da observância estrita de sua competência”, afirmou.</p><p>VEJA+IA: Este conteúdo foi produzido com auxílio de inteligência artificial e supervisão humana.</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/politica/fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin , defendeu nesta quinta-feira, 31, que o Brasil passe por um “choque republicano” para reafirmar as atribuições constitucionais de cada Poder."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“O país necessita de um choque republicano que reafirme as atribuições constitucionais de cada Poder e restabeleça a centralidade da contenção no exercício da autoridade. à política o que é da política; ao Direito o que é do Direito”, afirmou Fachin."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O presidente do Supremo destacou a necessidade de fortalecer a colegialidade da Corte, aprimorar os procedimentos decisórios e assegurar maior estabilidade e coerência nas decisões do tribunal."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“Defender a Constituição significa reconhecer tanto os poderes quanto as fronteiras que ela estabelece”, declarou o ministro."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Outro ponto abordado na mensagem foi a necessidade de colocar a ética no centro da agenda do Judiciário. Fachin afirmou que a independência dos magistrados é indissociável dos deveres de integridade, transparência e prestação de contas."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2026/12/55715788678_c25c3205ee_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "f59d1a4dc4647ced",
+      "titulo": "Alckmin escolhe ex-delegado da PF como número 2 da Segurança Pública",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/",
+      "dataFonte": "2026-12-31T22:35:08.000Z",
+      "resumoFonte": "O vice-presidente da República, Geraldo Alckmin, convidou o ex-delegado da Polícia Federal (PF) Álvaro Rogério Duboc Fajardo para a Secretaria-Executiva do Ministério da Segurança Pública. A Secretaria de Comunicação Social da Presidência divulgou a escolha nesta quinta-feira, 31. O vice-presidente vai comandar o novo ministério a partir de 2027. O…",
+      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/duboc-910x568.jpg.webp",
+      "descobertaEm": "2026-12-31T23:17:33.984Z"
+    },
     {
       "id": "0be355d86806c999",
       "titulo": "Morre aos 100 anos Seu Dino, responsável pela chegada do Tigrão a Guarapari - TribunaOnline - Espirito Santo",
@@ -93,102 +241,6 @@
       }
     },
     {
-      "id": "70dfbfd246b1e207",
-      "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada/",
-      "dataFonte": "2026-12-31T23:24:39.000Z",
-      "resumoFonte": "Fila virtual indicava espera superior a 54 minutos às 19h30; prêmio é estimado em R$ 1 bilhão",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/Caixa-tem-fila-de-espera-31-dez-2026.png",
-      "descobertaEm": "2027-01-01T00:17:33.966Z"
-    },
-    {
-      "id": "a27bb6fb50f999d6",
-      "titulo": "Governo Lula quer Lewandowski à frente de comissão para reformar o Judiciário",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/governo-lula-quer-lewandowski-a-frente-de-comissao-para-reformar-o-judiciario/",
-      "dataFonte": "2027-01-01T00:11:33.000Z",
-      "resumoFonte": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-ministro da Justiça Ricardo Lewandowski será convidado para presidir uma comissão especial destinada a discutir a reforma do Judiciário, segundo o portal g1. A iniciativa é do advogado Marco Aurélio de Carvalho, indicado na quarta-feira, 30, para comandar o Ministério da Justiça no quarto…",
-      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
-      "descobertaEm": "2027-01-01T00:17:33.966Z"
-    },
-    {
-      "id": "f59d1a4dc4647ced",
-      "titulo": "Alckmin escolhe ex-delegado da PF como número 2 da Segurança Pública",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/",
-      "dataFonte": "2026-12-31T22:35:08.000Z",
-      "resumoFonte": "O vice-presidente da República, Geraldo Alckmin, convidou o ex-delegado da Polícia Federal (PF) Álvaro Rogério Duboc Fajardo para a Secretaria-Executiva do Ministério da Segurança Pública. A Secretaria de Comunicação Social da Presidência divulgou a escolha nesta quinta-feira, 31. O vice-presidente vai comandar o novo ministério a partir de 2027. O…",
-      "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/duboc-910x568.jpg.webp",
-      "descobertaEm": "2026-12-31T23:17:33.984Z",
-      "reportagem": {
-        "titulo": "Alckmin escolhe ex-delegado da PF como número 2 da Segurança Pública",
-        "slug": "alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica",
-        "categoria": "Política Nacional",
-        "data": "2026-12-31",
-        "imagem": "https://img.noticiaes.com.br/lapis/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica.jpg",
-        "resumo": "Álvaro Duboc vai assumir a Secretaria-Executiva do novo ministério",
-        "conteudo": "<p>• Geraldo Alckmin convidou o ex-delegado da PF Álvaro Duboc para ser secretário-executivo do Ministério da Segurança Pública; • O vice-presidente vai comandar, a partir de 2027, o ministério criado por Lula em 3 de dezembro; • A nova pasta vai reunir PF, PRF e Polícia Penal Federal e coordenar o Sistema Único de Segurança Pública.</p><h2>O contexto do cenário político</h2><p>O vice-presidente da República, Geraldo Alckmin, convidou o ex-delegado da Polícia Federal (PF) Álvaro Rogério Duboc Fajardo para a Secretaria-Executiva do Ministério da Segurança Pública.</p><p>A Secretaria de Comunicação Social da Presidência divulgou a escolha nesta quinta-feira, 31. O vice-presidente vai comandar o novo ministério a partir de 2027.</p><p>O presidente Luiz Inácio Lula da Silva criou o Ministério da Segurança Pública em 3 de dezembro, por medida provisória, que ainda precisa do aval do Congresso para virar lei.</p><h2>Informações e repercussões do episódio</h2><p>A nova pasta se separa do Ministério da Justiça e passa a reunir a PF, a Polícia Rodoviária Federal e a Polícia Penal Federal. Além disso, vai coordenar o Sistema Único de Segurança Pública (Susp).</p><p>A criação ocorreu no mesmo dia em que o Congresso promulgou a PEC da Segurança Pública, atual Emenda Constitucional 142.</p><p>O texto inclui o Susp na Constituição, amplia a participação do governo federal no setor e estabelece regras para as polícias municipais.</p><p>Ele também endurece o combate a facções e milícias e prevê mais recursos para a área.</p><p>Lula havia condicionado a criação do ministério à aprovação da proposta. Em 30 de novembro , o petista escolheu Alckmin para chefiar a pasta.</p><p>Em transmissão ao vivo no dia 6 de dezembro, o presidente justificou a decisão ao afirmar que “precisava de alguém com capacidade de diálogo”.</p><p>Com 40 anos de experiência na administração pública, Duboc atuou nas áreas de segurança, planejamento estratégico, orçamento e articulação institucional. Na PF, chefiou unidades de repressão a crimes fazendários e financeiros e foi corregedor regional no Espírito Santo.</p><p>Atual secretário de Economia e Planejamento do governo capixaba, ele também comandou as pastas de Ações Estratégicas e de Governo.</p><p>Hoje, coordena ainda o Estado Presente em Defesa da Vida , programa que combina combate à criminalidade e prevenção à violência e que esteve sob seu comando em três períodos.</p><p>De acordo com a Presidência, a taxa de homicídios no Espírito Santo caiu de 58,3 para 16,8 por 100 mil habitantes entre 2009 e 2026.</p><p>Formado em Ciências Jurídicas, Duboc é especialista em Direito do Estado, tem MBA em Gestão Empresarial pela Fundação Getúlio Vargas e formação executiva pela Fundação Dom Cabral.</p>",
-        "fonteNome": "Revista Oeste - Feed",
-        "fonteUrl": "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/politica"
-          },
-          {
-            "nome": "Senado Federal",
-            "url": "https://www12.senado.leg.br/noticias"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "• Geraldo Alckmin convidou o ex-delegado da PF Álvaro Duboc para ser secretário-executivo do Ministério da Segurança Pública; • O vice-presidente vai comandar, a partir de 2027, o ministério criado por Lula em 3 de dezembro; • A nova pasta vai reunir PF, PRF e Polícia Penal Federal e coordenar o Sistema Único de Segurança Pública."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O vice-presidente da República, Geraldo Alckmin, convidou o ex-delegado da Polícia Federal (PF) Álvaro Rogério Duboc Fajardo para a Secretaria-Executiva do Ministério da Segurança Pública. A Secretaria de Comunicação Social da Presidência divulgou a escolha nesta quinta-feira, 31. O vice-presidente vai comandar o novo ministério a partir de 2027."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O presidente Luiz Inácio Lula da Silva criou o Ministério da Segurança Pública em 3 de dezembro, por medida provisória, que ainda precisa do aval do Congresso para virar lei. A nova pasta se separa do Ministério da Justiça e passa a reunir a PF, a Polícia Rodoviária Federal e a Polícia Penal Federal."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "A criação ocorreu no mesmo dia em que o Congresso promulgou a PEC da Segurança Pública, atual Emenda Constitucional 142. O texto inclui o Susp na Constituição, amplia a participação do governo federal no setor e estabelece regras para as polícias municipais. Ele também endurece o combate a facções e milícias e prevê mais recursos para a área."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Lula havia condicionado a criação do ministério à aprovação da proposta. Em 30 de novembro , o petista escolheu Alckmin para chefiar a pasta. Em transmissão ao vivo no dia 6 de dezembro, o presidente justificou a decisão ao afirmar que “precisava de alguém com capacidade de diálogo”."
-          }
-        ],
-        "imagemOriginal": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/duboc-910x568.jpg.webp",
-        "imagemX": "https://img.noticiaes.com.br/lapis/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "26d0553bb6c2992c",
-      "titulo": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
-      "dataFonte": "2026-12-31T22:42:24.000Z",
-      "resumoFonte": "Nasdaq registra o pior desempenho entre 11 índices analisados; bolsa alemã lidera os ganhos, com alta de 1,06%, e Ibovespa sobe 0,67%",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/grafico-bolsa-1200x675.png",
-      "descobertaEm": "2026-12-31T23:17:33.984Z"
-    },
-    {
       "id": "96545a1436dafec1",
       "titulo": "Homem morre atropelado por ônibus em avenida de Vitória",
       "categoria": "Cidades",
@@ -201,110 +253,146 @@
       "descobertaEm": "2026-12-31T23:17:33.984Z"
     },
     {
-      "id": "a31013e980c1cd19",
-      "titulo": "Diogo Nogueira surpreende Ivete Sangalo em show: \"Beijo na sua boca\"",
-      "categoria": "Cultura",
+      "id": "8147977508a8a80b",
+      "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/colunas/deixa-baixo/diogo-nogueira-surpreende-ivete-sangalo-em-show-beijo-na-sua-boca",
-      "dataFonte": "2026-12-31T20:25:52.000Z",
-      "resumoFonte": "O sambista declarou que queria beijar a cantora durante apresentação no Réveillon de Fortaleza, e ela respondeu com bom humor",
-      "imagem": "https://i.metroimg.com/CWkXk96SzgqAuZRMCwCNSmbkxoEU4CQyoNPnPXFL2v4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/diogo-nogueira-surpreende-ivete-sangalo-em-show-beijo-na-sua-boca.jpg",
-      "descobertaEm": "2026-12-31T21:17:27.792Z"
-    },
-    {
-      "id": "070b8111df7f71e0",
-      "titulo": "Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC",
-      "categoria": "Tecnologia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
-      "dataFonte": "2026-12-31T23:20:00.000Z",
-      "resumoFonte": "Rafael Fonteles (PT) e o presidente reeleito Luiz Inácio Lula da Silva (PT). Foto: Reprodução/Instagram \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1234%2C1024&quality=70&strip=all\" />Governo foi reeleito com mais de 70% dos votos, mas aceitou…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1440%2C1195&quality=70&strip=all",
-      "descobertaEm": "2027-01-01T00:17:33.966Z",
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio/",
+      "dataFonte": "2027-01-01T00:55:00.000Z",
+      "resumoFonte": "Mercado disparou após os ataques dos Estados Unidos e de Israel ao Irã, em 28 de fevereiro",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/design-sem-nome-64.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2027-01-01T01:17:50.834Z",
       "reportagem": {
-        "titulo": "Fonteles diz que recebeu 'chamado' para justificar troca do governo do Piauí pelo MEC",
-        "slug": "fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec",
-        "categoria": "Tecnologia",
+        "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+        "slug": "petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio",
+        "categoria": "Economia",
         "data": "2026-12-31",
-        "imagem": "https://img.noticiaes.com.br/lapis/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec.jpg",
-        "resumo": "Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério",
-        "conteudo": "<p>O governador reeleito do Piauí, Rafael Fonteles (PT), afirmou nesta quinta-feira, 31, nas redes sociais que o convite do presidente da República, Luiz Inácio Lula da Silva, para assumir o comando do Ministério da Educação (MEC) foi um “chamado” do petista e da população piauiense.</p><h2>Dados e contexto do setor</h2><p>A indicação foi anunciada na quarta-feira, 30, junto à composição completa da Esplanada dos Ministérios do quarto mandato de Lula.</p><p>“O Povo do Piauí confia muito no Presidente Lula, concedendo-lhe, mais uma vez, a maior votação proporcional dentre todos os Estados do Brasil. E o Presidente Lula confia muito no Povo do Piauí.</p><p>Logo, um chamado de Lula é um chamado do Povo do Piauí”, escreveu Fonteles no X (antigo Twitter).</p><h2>Impactos e informações adicionais</h2><p>O governador afirmou estar honrado com o convite e disse que colocará sua experiência como estudante, professor, empreendedor, gestor e governador a serviço da educação brasileira.</p><p>Fonteles também fez referência a Washington Bandeira (PT), com quem venceu as eleições estaduais, e afirmou que ambos continuarão comprometidos com a gestão do Piauí. “Como sempre disse, vencemos as eleições juntos e governaremos o Piauí juntos”, escreveu.</p><p>O petista afirmou ainda que a missão atribuída a ele por Lula representará mais investimentos e desenvolvimento para a população piauiense.</p><p>Manifestação, feita em uma rede social, ocorreu após ex-ministra ficar de fora da equipe do quarto governo Lula</p><p>Fonteles teve 1.436.697 votos no pleito de outubro – 70,9% dos votos válidos – o que cria o risco de críticas sobre deixar o cargo confiado pelo eleitorado.</p><p>Por outro lado, a entrada de Fonteles na equipe ministerial abre caminho para que ele dispute com Camilo Santana (PT-CE), futuro ministro da Casa Civil, a sucessão de Lula em 2030.</p><p>O governador desempenhou papel importante na campanha de Lula no segundo turno, quando ajudou na comunicação do petista na disputa contra o senador Flávio Bolsonaro (PL).</p><p>Fonteles foi cogitado para ocupar o Ministério da Fazenda, que será assumido por Luiz Carlos Trabuco.</p><p>Na educação, ele conquistou resultados expressivos no Piauí, onde as notas em avaliações nacionais tiveram um salto nas últimas duas décadas.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+        "imagem": "https://img.noticiaes.com.br/lapis/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.jpg",
+        "resumo": "Mercado disparou após os ataques dos Estados Unidos e de Israel ao Irã, em 28 de fevereiro",
+        "conteudo": "<p>Os preços do petróleo subiram nesta quinta-feira (31), em meio a temores de que os Estados Unidos voltem a atacar o Irã, em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%.</p><h2>Dados e contexto do setor</h2><p>O barril de Brent do Mar do Norte, referência internacional, acumulou alta de 48,45% ao longo do ano, chegando a US$ 90,33. Já seu equivalente americano, o West Texas Intermediate (WTI), disparou 40,84% e fechou a US$ 80,87 por barril.</p><p>Mercado disparou após os ataques dos Estados Unidos e de Israel ao Irã, em 28 de fevereiro.</p><p>“É importante ressaltar a importância dessa região para o mercado mundial de energia”, destacou Alejandro Reyes González, analista do BBVA.</p><h2>Impactos e informações adicionais</h2><p>Antes da guerra, um quinto do petróleo e do gás consumidos diariamente no mundo passava pelo Estreito de Ormuz.</p><p>“É difícil expressar até que ponto uma interrupção total dos fluxos de petróleo pelo Estreito de Ormuz era realmente inimaginável para a maioria dos analistas do mercado petrolífero”, recordou Rory Johnston, da Commodity Context.</p><p>Embora a navegação pelo estreito tenha melhorado desde então, o mercado continua sob tensão.</p><p>A alta desta quinta-feira, de quase 6% para o Brent, é atribuída aos temores provocados por reportagens do The New York Times e do Axios, segundo as quais Donald Trump considera uma nova ofensiva contra Teerã.</p><p>A disparada dos preços beneficiou as gigantes petrolíferas, cujos lucros aumentaram expressivamente, mas prejudicou os consumidores.</p><p>Tanto nos Estados Unidos quanto na França, os preços dos combustíveis nos postos atingiram níveis não vistos desde 2022, após a invasão russa da Ucrânia.</p><p>Trump afirmou que se tratava de “um pequeno preço a pagar”. Mas os gastos com combustíveis contribuíram para a derrota contundente de seu partido nas eleições de novembro, nas quais os democratas conquistaram o controle do Congresso.</p><p>“O mercado mundial de petróleo tem se sustentado graças a uma série de medidas para atenuar os impactos”, explicou Rory Johnston, citando, entre outras, o uso de rotas alternativas, a utilização de reservas estratégicas de petróleo e uma queda acentuada das importações chinesas.</p><p>“Se houver uma normalização gradual e frágil do tráfego marítimo no Estreito de Ormuz, os mercados petrolíferos voltarão a enfrentar um excesso de oferta” nos próximos meses, alertaram analistas da Rystad Energy.</p><p>Segundo a Agência Internacional de Energia (AIE), o excedente deverá chegar a 2,5 milhões de barris por dia em 2027.</p><p>No entanto, os analistas reconhecem que o retorno aos preços do início de 2026 pode demorar.</p><p>“Os custos do transporte marítimo e dos seguros de cargas levarão mais tempo para voltar ao normal, em um contexto de perda de confiança e mudanças nas relações geopolíticas estratégicas em toda a região”, onde os ataques persistem, observou Reyes González.</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio/",
         "fontesAdicionais": [
           {
-            "nome": "Agência Brasil",
-            "url": "https://agenciabrasil.ebc.com.br/"
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
           },
           {
-            "nome": "MCTI",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O governador reeleito do Piauí, Rafael Fonteles (PT), afirmou nesta quinta-feira, 31, nas redes sociais que o convite do presidente da República, Luiz Inácio Lula da Silva, para assumir o comando do Ministério da Educação (MEC) foi um “chamado” do petista e da população piauiense."
+            "resposta": "Os preços do petróleo subiram nesta quinta-feira (31), em meio a temores de que os Estados Unidos voltem a atacar o Irã, em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“O Povo do Piauí confia muito no Presidente Lula, concedendo-lhe, mais uma vez, a maior votação proporcional dentre todos os Estados do Brasil. E o Presidente Lula confia muito no Povo do Piauí. Logo, um chamado de Lula é um chamado do Povo do Piauí”, escreveu Fonteles no X (antigo Twitter)."
+            "resposta": "O barril de Brent do Mar do Norte, referência internacional, acumulou alta de 48,45% ao longo do ano, chegando a US$ 90,33. Já seu equivalente americano, o West Texas Intermediate (WTI), disparou 40,84% e fechou a US$ 80,87 por barril."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O governador afirmou estar honrado com o convite e disse que colocará sua experiência como estudante, professor, empreendedor, gestor e governador a serviço da educação brasileira."
+            "resposta": "Mercado disparou após os ataques dos Estados Unidos e de Israel ao Irã, em 28 de fevereiro."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Fonteles também fez referência a Washington Bandeira (PT), com quem venceu as eleições estaduais, e afirmou que ambos continuarão comprometidos com a gestão do Piauí. “Como sempre disse, vencemos as eleições juntos e governaremos o Piauí juntos”, escreveu."
+            "resposta": "“É importante ressaltar a importância dessa região para o mercado mundial de energia”, destacou Alejandro Reyes González, analista do BBVA."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O petista afirmou ainda que a missão atribuída a ele por Lula representará mais investimentos e desenvolvimento para a população piauiense."
+            "resposta": "Antes da guerra, um quinto do petróleo e do gás consumidos diariamente no mundo passava pelo Estreito de Ormuz."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1440%2C1195&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec.jpg",
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/design-sem-nome-64.png?w=1000&h=600&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "67ef319de8f480e3",
-      "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-      "categoria": "Justiça",
+      "id": "5dc5270661c16280",
+      "titulo": "A menos de três horas da virada, Copacabana tem imóveis sem energia há mais de cinco dias",
+      "categoria": "Economia",
       "radar": null,
-      "fonteNome": "g1 - Política",
-      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
-      "dataFonte": "2027-01-01T00:05:37.000Z",
-      "resumoFonte": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações. O texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo…",
-      "imagem": "https://s2-g1.glbimg.com/4lmSP3Zn_cruuCSMmUiFEaHXygc=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/D/v0NsCoTLalHcj73jFASg/54778222734-15fd164701-k.jpg",
-      "descobertaEm": "2027-01-01T00:17:33.966Z"
+      "fonteNome": "CNN Brasil - Capa",
+      "urlFonte": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias/",
+      "dataFonte": "2027-01-01T00:49:34.000Z",
+      "resumoFonte": "Bairro soma cerca de 1,9 mil unidades sem luz, segundo painel da Light; são mais de 20 mil na capital e mais de 31 mil em toda a área atendida pela empresa",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-28-at-20.21.11-1-e1798764243500.jpeg?w=1200&h=630&crop=1",
+      "descobertaEm": "2027-01-01T01:20:03.149Z",
+      "reportagem": {
+        "titulo": "A menos de três horas da virada, Copacabana tem imóveis sem energia há mais de cinco dias",
+        "slug": "a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias",
+        "categoria": "Economia",
+        "data": "2026-12-31",
+        "imagem": "https://img.noticiaes.com.br/lapis/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias.jpg",
+        "resumo": "Bairro soma cerca de 1,9 mil unidades sem luz, segundo painel da Light; são mais de 20 mil na capital e mais de 31 mil em toda a área atendida pela empresa",
+        "conteudo": "<p>A menos de três horas da virada do ano, cerca de 1,9 mil imóveis estão sem energia elétrica em Copacabana, palco da festa de Réveillon do Rio de Janeiro. Os dados são do painel da Light, consultado por volta das 21h30 desta quinta-feira (31) .</p><h2>Dados e contexto do setor</h2><p>Desse total, cerca de 310 imóveis estão sem luz há mais de 48 horas . A ocorrência mais antiga começou às 7h16 de sábado (26) e já dura mais de 134 horas, com três imóveis afetados.</p><p>A maior ocorrência do bairro atinge 165 unidades desde as 15h35 desta quinta. Outra, com 119 imóveis, começou às 11h39 de terça-feira (29).</p><p>O painel lista cerca de 160 ocorrências em Copacabana, quase todas com o status &quot;em preparação&quot;. Apenas cinco aparecem com equipe.</p><h2>Impactos e informações adicionais</h2><p>Em toda a capital, 20.319 imóveis estavam sem energia às 21h13. Na área de concessão da Light, eram 31.240. Depois do Rio, os municípios mais afetados eram São João de Meriti (4.214), Duque de Caxias (3.123) e Belford Roxo (1.817).</p><p>O número na capital é menor que o de segunda-feira (28), quando 35.175 imóveis estavam sem luz à noite.</p><p>A onda de calor levou o Centro de Operações Rio (COR) a elevar o alerta ao nível 5 pela primeira vez desde a criação do protocolo.</p><p>Em Copacabana, a programação começou às 18h e se divide entre os palcos Rio e Brasilidades. O principal, o Palco Rio, tem shows de Djavan, Simone Mendes, Xande de Pilares, Grupo Revelação com Ferrugem e Pedro Sampaio, além da escola de samba Unidos do Viradouro.</p><p>A queima de fogos terá 12 minutos, com 24 mil disparos lançados de 19 balsas . Também estão previstas duas apresentações de drones, uma antes da meia-noite e outra depois da virada, com 2.027 equipamentos.</p><p>A festa de Réveillon em Copacabana terá 3.545 policiais, 17 pontos de revista com detectores de metais e reconhecimento facial e 36 bloqueios no bairro.</p><p>O esquema inclui ainda 78 torres de observação, 182 viaturas e três drones. Por causa das revistas, a orientação é que o público chegue cedo.</p><p>O Ministério Público do Rio de Janeiro cobrou medidas emergenciais da Light em reunião virtual na quarta-feira (30). O promotor Rogério Pacheco criticou a ausência de técnicos da empresa no encontro.</p><p>A concessionária se comprometeu a enviar as medidas para restabelecer o fornecimento.</p><p>Na reunião, o gerente jurídico da Light, Cleber Tamanaha, atribuiu os problemas ao calor extremo, ao aumento do uso simultâneo de aparelhos, ao furto de cabos e à dificuldade de atuação em áreas dominadas pela criminalidade.</p><p>A Light informou que registrou recorde de consumo e que as ocorrências ficaram 140% acima da média. Segundo a empresa, a sobrecarga causou 83% dos defeitos na rede.</p><p>Imagens de Copacabana no começo do apagão próximo ao Natal</p>",
+        "fonteNome": "CNN Brasil - Capa",
+        "fonteUrl": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A menos de três horas da virada do ano, cerca de 1,9 mil imóveis estão sem energia elétrica em Copacabana, palco da festa de Réveillon do Rio de Janeiro. Os dados são do painel da Light, consultado por volta das 21h30 desta quinta-feira (31) ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Desse total, cerca de 310 imóveis estão sem luz há mais de 48 horas . A ocorrência mais antiga começou às 7h16 de sábado (26) e já dura mais de 134 horas, com três imóveis afetados."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A maior ocorrência do bairro atinge 165 unidades desde as 15h35 desta quinta. Outra, com 119 imóveis, começou às 11h39 de terça-feira (29)."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "O painel lista cerca de 160 ocorrências em Copacabana, quase todas com o status \"em preparação\". Apenas cinco aparecem com equipe."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Em toda a capital, 20.319 imóveis estavam sem energia às 21h13. Na área de concessão da Light, eram 31.240. Depois do Rio, os municípios mais afetados eram São João de Meriti (4.214), Duque de Caxias (3.123) e Belford Roxo (1.817)."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-28-at-20.21.11-1-e1798764243500.jpeg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
     },
     {
-      "id": "6affdc9a12af24b0",
-      "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão por caso Odebrecht",
+      "id": "57d32469c140ec27",
+      "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
       "categoria": "Justiça",
       "radar": null,
-      "fonteNome": "Jovem Pan - Feed",
-      "urlFonte": "https://jovempan.com.br/mundo/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht/",
-      "dataFonte": "2027-01-01T00:00:00.000Z",
-      "resumoFonte": "Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo",
-      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-2026-12-31T090549.570.png?w=1000&h=600&crop=1",
-      "descobertaEm": "2027-01-01T00:17:33.966Z",
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
+      "dataFonte": "2027-01-01T00:21:00.000Z",
+      "resumoFonte": "Reprodução/Instagram/@santosfc \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-112126.png?fit=416%2C285&quality=70&strip=all\" />Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro The post Tragédia em Búzios:…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-112126.png?fit=416%2C285&quality=70&strip=all",
+      "descobertaEm": "2027-01-01T01:17:50.834Z",
       "reportagem": {
-        "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão por caso Odebrecht",
-        "slug": "ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht",
+        "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
+        "slug": "tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos",
         "categoria": "Justiça",
         "data": "2026-12-31",
-        "imagem": "https://img.noticiaes.com.br/lapis/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht.jpg",
-        "resumo": "Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo",
-        "conteudo": "<p>O ex-presidente do Panamá Ricardo Martinelli, asilado na Colômbia, foi condenado nessa quarta-feira (30) a 10 anos de prisão por lavagem de dinheiro no escândalo de subornos envolvendo a empreiteira brasileira Odebrecht .</p><h2>O contexto da decisão judicial</h2><p>Em 2016, a Odebrecht declarou-se culpada, em um tribunal dos Estados Unidos, pela distribuição de US$ 788 milhões em propinas, principalmente em países da América Latina, entre eles o Panamá, onde reconheceu pagamentos de US$ 59 milhões durante o governo Martinelli (2009-2014).</p><p>Martinelli, 74, que já havia sido condenado em outro caso a quase 11 anos de prisão, também por lavagem de dinheiro, recebeu uma pena de “120 meses de reclusão por ser autor do crime de lavagem de capitais”, segundo a sentença, à qual a AFP teve acesso.</p><p>A juíza Baloisa Marquínez também impôs a Martinelli o pagamento de uma multa de 11 milhões de dólares.</p><h2>Detalhes e consequências do caso</h2><p>“Sou inocente”, afirmou Martinelli em um vídeo publicado em sua conta no Instagram após a sentença. No Panamá, “não há lei, não há justiça e não há devido processo legal”, acrescentou.</p><p>Além dele, outras dez pessoas foram condenadas à prisão, entre elas os ex-ministros Demetrio Papadimitriu, Federico Suárez e Frank de Lima.</p><p>O Ministério Público acusou o ex-presidente de lavagem de dinheiro, por ter recebido valores da construtora em troca de contratos, um crime cuja pena máxima no Panamá é de 12 anos de prisão.</p><p>A sentença não altera, por ora, a condição de asilado de Martinelli, que acompanhou o processo da Colômbia, por meio de videoconferência. Ele se soma a outros ex-governantes latinos condenados por receber subornos da Odebrecht.</p><p>“O senhor ex-presidente tinha conhecimento de que o dinheiro que recebia era procedente de pagamentos ilícitos, de pagamentos de propinas por meio das pagadoras da Odebrecht”, afirmou a promotora anticorrupção Ruth Morcillo durante o julgamento, que teve várias audiências ao longo do ano.</p><p>O advogado panamenho Carlos Barsallo, membro da Transparência Internacional, explicou à AFP que Martinelli pode recorrer da sentença junto a um tribunal superior e apresentar um recurso de cassação.</p><p>Os filhos do ex-governante, Ricardo Alberto e Luis Enrique Martinelli, cumpriram pena de prisão nos Estados Unidos. No julgamento, admitiram ter recebido 28 milhões da Odebrecht para “um familiar próximo”, que era um “funcionário do alto escalão”.</p><p>Empresário milionário e dono de uma rede de supermercados, Martinelli venceu as eleições de 2009 com um discurso contra a corrupção. Mas, ao fim de seu mandato, mais de dez ministros foram presos por vários escândalos.</p><p>Em meio às denúncias de corrupção, Martinelli se estabeleceu em Miami, em 2015. Três anos depois, foi extraditado para o Panamá, onde enfrentou um julgamento por suspeita de espionagem contra opositores, no qual foi absolvido.</p><p>Em 2023, Martinelli foi condenado a 10 anos e 8 meses de prisão pelo uso de verbas públicas para adquirir um grupo de meios de comunicação durante seu mandato.</p><p>Ele não chegou a cumprir a pena, pois, antes da execução da sentença, refugiou-se na embaixada da Nicarágua. Depois, obteve asilo na Colômbia.</p><p>Devido a isso, o ex-presidente não pôde disputar as eleições de 2024, apesar de ser o grande favorito. Em seu lugar, candidatou-se José Raúl Mulino, atual presidente panamenho.</p><p>Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo</p>",
-        "fonteNome": "Jovem Pan - Feed",
-        "fonteUrl": "https://jovempan.com.br/mundo/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht/",
+        "imagem": "https://img.noticiaes.com.br/lapis/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos.jpg",
+        "resumo": "Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro",
+        "conteudo": "<p>O acidente de uma lancha em Búzios (RJ) que matou quatro pessoas é investigado em três frentes.</p><h2>O contexto da decisão judicial</h2><p>Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro (MP-RJ).</p><p>Morreram o Diógenes, goleiro do Santos; o filho do jogador, Miguel Vinícius, de 11 meses; a mãe do atleta, Vilma Maria Silva; e babá da criança, Kátia Regina Nunes.</p><p>A Polícia Civil atua desde terça-feira, 29, quando houve o acidente. O marinheiro Elialdo Paes da Silva, de 41 anos foi preso em flagrante após tentar fugir e é investigado por homicídio doloso na modalidade omissiva imprópria com dolo eventual.</p><h2>Detalhes e consequências do caso</h2><p>Syllas Cabral, advogado de Paes da Silva, reiterou que o cliente era habilitado para conduzir a embarcação e negou que seu cliente tenha deixado de prestar socorro.</p><p>Pelo menos 20 testemunhas dizem o contrário, incluindo a viúva de Diógenes, Maria Clara Coutinho, que relatou que a embarcação dispunha de apenas um colete salva-vidas.</p><p>O delegado Lauro Coelho Ferreira Neto, titular da 127ª DP, ainda ouvirá outras testemunhas.</p><p>A Polícia Civil aguarda também a perícia da embarcação para saber se havia algum defeito, como fissura no casco, que pode ter contribuído para o tombamento.</p><p>Na manhã desta quarta-feira, o barco estava atracado na Praia da Armação, em Búzios, e não parecia ter sinais de colisão ou outras avarias.</p><p>A lancha que tombou não pertencia a Elialdo Paes da Silva. Ela está no nome de outra pessoa física, que alugava a embarcação para esse serviço.</p><p>O veículo estava regularizado, mas a Polícia Civil ainda apura se havia licença para que o barco fizesse que o trajeto específico do local do acidente.</p><p>Se for comprovada a falta de equipamento de segurança, o proprietário pode ser responsabilizado cível ou penalmente.</p><p>Paralelamente, o MP-RJ atua no caso por meio da 2ª Promotoria de Justiça de Armação de Búzios. A intenção é apurar as circunstâncias do acidente, como causa e eventuais responsabilidades criminais.</p><p>Isso é feito com pedidos de informações à 127ª DP, à Capitania dos Portos em Cabo Frio, à prefeitura de Armação de Búzios, ao 18º Grupamento de Bombeiros Militar (GBM) e ao Hospital Rodolpho Perissé, que recebeu vítimas.</p><p>A Capitania dos Portos em Cabo Frio, aliás, compõe a terceira frente, conduzida pela Marinha do Brasil. O trabalho é de natureza administrativa. Será analisado se houve imperícia, imprudência ou até mesmo negligência.</p><p>Após compreender as circunstâncias do acidente, cabe ao Tribunal Marítimo (TM) julgar o caso. Podem ser aplicadas multas ou suspensão da habilitação.</p><p>O acidente aconteceu às 17h de terça-feira, 29. Desde às 19h, Marinha e Corpo de Bombeiros do Rio de Janeiro realizavam buscas em Armação dos Búzios. Os trabalhos foram até às 2h desta quarta-feira, com retomada às 5h.</p><p>Quatro horas depois, foi localizado o corpo de Diógenes no mesmo local da ocorrência, a 100 metros da costa e a 12 metros de profundidade.</p><p>Diógenes estava no Santos desde 2020, quando chegou com somente 19 anos para as categorias de base e estreou no profissional em 2024.</p><p>Na reta final do Brasileirão de 2026, com a lesão de Gabriel Brazão, ganhou a concorrência com o veterano João Paulo e ajudou na arrancada do time, da zona de rebaixamento à vaga na fase prévia da Libertadores.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
         "fontesAdicionais": [
           {
             "nome": "STF Notícias",
@@ -319,27 +407,27 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "O ex-presidente do Panamá Ricardo Martinelli, asilado na Colômbia, foi condenado nessa quarta-feira (30) a 10 anos de prisão por lavagem de dinheiro no escândalo de subornos envolvendo a empreiteira brasileira Odebrecht ."
+            "resposta": "O acidente de uma lancha em Búzios (RJ) que matou quatro pessoas é investigado em três frentes. Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro (MP-RJ)."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "Em 2016, a Odebrecht declarou-se culpada, em um tribunal dos Estados Unidos, pela distribuição de US$ 788 milhões em propinas, principalmente em países da América Latina, entre eles o Panamá, onde reconheceu pagamentos de US$ 59 milhões durante o governo Martinelli (2009-2014)."
+            "resposta": "A Polícia Civil atua desde terça-feira, 29, quando houve o acidente. O marinheiro Elialdo Paes da Silva, de 41 anos foi preso em flagrante após tentar fugir e é investigado por homicídio doloso na modalidade omissiva imprópria com dolo eventual. Sua prisão deve ser convertida em preventiva."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Martinelli, 74, que já havia sido condenado em outro caso a quase 11 anos de prisão, também por lavagem de dinheiro, recebeu uma pena de “120 meses de reclusão por ser autor do crime de lavagem de capitais”, segundo a sentença, à qual a AFP teve acesso."
+            "resposta": "Syllas Cabral, advogado de Paes da Silva, reiterou que o cliente era habilitado para conduzir a embarcação e negou que seu cliente tenha deixado de prestar socorro. Pelo menos 20 testemunhas dizem o contrário, incluindo a viúva de Diógenes, Maria Clara Coutinho, que relatou que a embarcação dispunha de apenas um colete salva-vidas."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "A juíza Baloisa Marquínez também impôs a Martinelli o pagamento de uma multa de 11 milhões de dólares."
+            "resposta": "O delegado Lauro Coelho Ferreira Neto, titular da 127ª DP, ainda ouvirá outras testemunhas. A Polícia Civil aguarda também a perícia da embarcação para saber se havia algum defeito, como fissura no casco, que pode ter contribuído para o tombamento."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "“Sou inocente”, afirmou Martinelli em um vídeo publicado em sua conta no Instagram após a sentença. No Panamá, “não há lei, não há justiça e não há devido processo legal”, acrescentou."
+            "resposta": "A lancha que tombou não pertencia a Elialdo Paes da Silva. Ela está no nome de outra pessoa física, que alugava a embarcação para esse serviço. O veículo estava regularizado, mas a Polícia Civil ainda apura se havia licença para que o barco fizesse que o trajeto específico do local do acidente."
           }
         ],
-        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-2026-12-31T090549.570.png?w=1000&h=600&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht.jpg",
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-112126.png?fit=416%2C285&quality=70&strip=all",
+        "imagemX": "https://img.noticiaes.com.br/lapis/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -403,6 +491,18 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
+    },
+    {
+      "id": "26d0553bb6c2992c",
+      "titulo": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
+      "dataFonte": "2026-12-31T22:42:24.000Z",
+      "resumoFonte": "Nasdaq registra o pior desempenho entre 11 índices analisados; bolsa alemã lidera os ganhos, com alta de 1,06%, e Ibovespa sobe 0,67%",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/grafico-bolsa-1200x675.png",
+      "descobertaEm": "2026-12-31T23:17:33.984Z"
     },
     {
       "id": "636c446f94047e8b",
@@ -549,18 +649,6 @@
       }
     },
     {
-      "id": "71dda48b7bb0daa9",
-      "titulo": "Promoter ligado a Vorcaro está em país sem tratado de extradição",
-      "categoria": "Fé e Sociedade",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-internacional/promoter-ligado-a-vorcaro-esta-em-pais-sem-tratado-de-extradicao/",
-      "dataFonte": "2026-12-31T20:01:35.000Z",
-      "resumoFonte": "Diogo Batista publicou vídeos em Bali, na Indonésia; ele foi citado em investigação da PF sobre festas com modelos",
-      "imagem": "https://static.poder360.com.br/uploads/2026/12/Diogo-Batista-31-dez-2026-1200x675.jpg",
-      "descobertaEm": "2026-12-31T20:17:33.854Z"
-    },
-    {
       "id": "f7350972ee0c6bf6",
       "titulo": "Porto Alegre decreta situação de emergência após temporal",
       "categoria": "Cidades",
@@ -621,6 +709,162 @@
       }
     },
     {
+      "id": "70dfbfd246b1e207",
+      "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Poder360 - Feed",
+      "urlFonte": "https://www.poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada/",
+      "dataFonte": "2026-12-31T23:24:39.000Z",
+      "resumoFonte": "Fila virtual indicava espera superior a 54 minutos às 19h30; prêmio é estimado em R$ 1 bilhão",
+      "imagem": "https://static.poder360.com.br/uploads/2026/12/Caixa-tem-fila-de-espera-31-dez-2026.png",
+      "descobertaEm": "2027-01-01T00:17:33.966Z"
+    },
+    {
+      "id": "070b8111df7f71e0",
+      "titulo": "Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+      "dataFonte": "2026-12-31T23:20:00.000Z",
+      "resumoFonte": "Rafael Fonteles (PT) e o presidente reeleito Luiz Inácio Lula da Silva (PT). Foto: Reprodução/Instagram \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1234%2C1024&quality=70&strip=all\" />Governo foi reeleito com mais de 70% dos votos, mas aceitou…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1440%2C1195&quality=70&strip=all",
+      "descobertaEm": "2027-01-01T00:17:33.966Z",
+      "reportagem": {
+        "titulo": "Fonteles diz que recebeu 'chamado' para justificar troca do governo do Piauí pelo MEC",
+        "slug": "fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec",
+        "categoria": "Tecnologia",
+        "data": "2026-12-31",
+        "imagem": "https://img.noticiaes.com.br/lapis/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec.jpg",
+        "resumo": "Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério",
+        "conteudo": "<p>O governador reeleito do Piauí, Rafael Fonteles (PT), afirmou nesta quinta-feira, 31, nas redes sociais que o convite do presidente da República, Luiz Inácio Lula da Silva, para assumir o comando do Ministério da Educação (MEC) foi um “chamado” do petista e da população piauiense.</p><h2>Dados e contexto do setor</h2><p>A indicação foi anunciada na quarta-feira, 30, junto à composição completa da Esplanada dos Ministérios do quarto mandato de Lula.</p><p>“O Povo do Piauí confia muito no Presidente Lula, concedendo-lhe, mais uma vez, a maior votação proporcional dentre todos os Estados do Brasil. E o Presidente Lula confia muito no Povo do Piauí.</p><p>Logo, um chamado de Lula é um chamado do Povo do Piauí”, escreveu Fonteles no X (antigo Twitter).</p><h2>Impactos e informações adicionais</h2><p>O governador afirmou estar honrado com o convite e disse que colocará sua experiência como estudante, professor, empreendedor, gestor e governador a serviço da educação brasileira.</p><p>Fonteles também fez referência a Washington Bandeira (PT), com quem venceu as eleições estaduais, e afirmou que ambos continuarão comprometidos com a gestão do Piauí. “Como sempre disse, vencemos as eleições juntos e governaremos o Piauí juntos”, escreveu.</p><p>O petista afirmou ainda que a missão atribuída a ele por Lula representará mais investimentos e desenvolvimento para a população piauiense.</p><p>Manifestação, feita em uma rede social, ocorreu após ex-ministra ficar de fora da equipe do quarto governo Lula</p><p>Fonteles teve 1.436.697 votos no pleito de outubro – 70,9% dos votos válidos – o que cria o risco de críticas sobre deixar o cargo confiado pelo eleitorado.</p><p>Por outro lado, a entrada de Fonteles na equipe ministerial abre caminho para que ele dispute com Camilo Santana (PT-CE), futuro ministro da Casa Civil, a sucessão de Lula em 2030.</p><p>O governador desempenhou papel importante na campanha de Lula no segundo turno, quando ajudou na comunicação do petista na disputa contra o senador Flávio Bolsonaro (PL).</p><p>Fonteles foi cogitado para ocupar o Ministério da Fazenda, que será assumido por Luiz Carlos Trabuco.</p><p>Na educação, ele conquistou resultados expressivos no Piauí, onde as notas em avaliações nacionais tiveram um salto nas últimas duas décadas.</p><p>Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O governador reeleito do Piauí, Rafael Fonteles (PT), afirmou nesta quinta-feira, 31, nas redes sociais que o convite do presidente da República, Luiz Inácio Lula da Silva, para assumir o comando do Ministério da Educação (MEC) foi um “chamado” do petista e da população piauiense."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "“O Povo do Piauí confia muito no Presidente Lula, concedendo-lhe, mais uma vez, a maior votação proporcional dentre todos os Estados do Brasil. E o Presidente Lula confia muito no Povo do Piauí. Logo, um chamado de Lula é um chamado do Povo do Piauí”, escreveu Fonteles no X (antigo Twitter)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O governador afirmou estar honrado com o convite e disse que colocará sua experiência como estudante, professor, empreendedor, gestor e governador a serviço da educação brasileira."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Fonteles também fez referência a Washington Bandeira (PT), com quem venceu as eleições estaduais, e afirmou que ambos continuarão comprometidos com a gestão do Piauí. “Como sempre disse, vencemos as eleições juntos e governaremos o Piauí juntos”, escreveu."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O petista afirmou ainda que a missão atribuída a ele por Lula representará mais investimentos e desenvolvimento para a população piauiense."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=1440%2C1195&quality=70&strip=all",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "a27bb6fb50f999d6",
+      "titulo": "Governo Lula quer Lewandowski à frente de comissão para reformar o Judiciário",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Revista Oeste - Feed",
+      "urlFonte": "https://revistaoeste.com/politica/governo-lula-quer-lewandowski-a-frente-de-comissao-para-reformar-o-judiciario/",
+      "dataFonte": "2027-01-01T00:11:33.000Z",
+      "resumoFonte": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-ministro da Justiça Ricardo Lewandowski será convidado para presidir uma comissão especial destinada a discutir a reforma do Judiciário, segundo o portal g1. A iniciativa é do advogado Marco Aurélio de Carvalho, indicado na quarta-feira, 30, para comandar o Ministério da Justiça no quarto…",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lula_-_foto_oficial_2023.jpg/800px-Lula_-_foto_oficial_2023.jpg",
+      "descobertaEm": "2027-01-01T00:17:33.966Z"
+    },
+    {
+      "id": "67ef319de8f480e3",
+      "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+      "dataFonte": "2027-01-01T00:05:37.000Z",
+      "resumoFonte": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações. O texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo…",
+      "imagem": "https://s2-g1.glbimg.com/4lmSP3Zn_cruuCSMmUiFEaHXygc=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/D/v0NsCoTLalHcj73jFASg/54778222734-15fd164701-k.jpg",
+      "descobertaEm": "2027-01-01T00:17:33.966Z"
+    },
+    {
+      "id": "6affdc9a12af24b0",
+      "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão por caso Odebrecht",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/mundo/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht/",
+      "dataFonte": "2027-01-01T00:00:00.000Z",
+      "resumoFonte": "Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-2026-12-31T090549.570.png?w=1000&h=600&crop=1",
+      "descobertaEm": "2027-01-01T00:17:33.966Z",
+      "reportagem": {
+        "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão por caso Odebrecht",
+        "slug": "ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht",
+        "categoria": "Justiça",
+        "data": "2026-12-31",
+        "imagem": "https://img.noticiaes.com.br/lapis/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht.jpg",
+        "resumo": "Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo",
+        "conteudo": "<p>O ex-presidente do Panamá Ricardo Martinelli, asilado na Colômbia, foi condenado nessa quarta-feira (30) a 10 anos de prisão por lavagem de dinheiro no escândalo de subornos envolvendo a empreiteira brasileira Odebrecht .</p><h2>O contexto da decisão judicial</h2><p>Em 2016, a Odebrecht declarou-se culpada, em um tribunal dos Estados Unidos, pela distribuição de US$ 788 milhões em propinas, principalmente em países da América Latina, entre eles o Panamá, onde reconheceu pagamentos de US$ 59 milhões durante o governo Martinelli (2009-2014).</p><p>Martinelli, 74, que já havia sido condenado em outro caso a quase 11 anos de prisão, também por lavagem de dinheiro, recebeu uma pena de “120 meses de reclusão por ser autor do crime de lavagem de capitais”, segundo a sentença, à qual a AFP teve acesso.</p><p>A juíza Baloisa Marquínez também impôs a Martinelli o pagamento de uma multa de 11 milhões de dólares.</p><h2>Detalhes e consequências do caso</h2><p>“Sou inocente”, afirmou Martinelli em um vídeo publicado em sua conta no Instagram após a sentença. No Panamá, “não há lei, não há justiça e não há devido processo legal”, acrescentou.</p><p>Além dele, outras dez pessoas foram condenadas à prisão, entre elas os ex-ministros Demetrio Papadimitriu, Federico Suárez e Frank de Lima.</p><p>O Ministério Público acusou o ex-presidente de lavagem de dinheiro, por ter recebido valores da construtora em troca de contratos, um crime cuja pena máxima no Panamá é de 12 anos de prisão.</p><p>A sentença não altera, por ora, a condição de asilado de Martinelli, que acompanhou o processo da Colômbia, por meio de videoconferência. Ele se soma a outros ex-governantes latinos condenados por receber subornos da Odebrecht.</p><p>“O senhor ex-presidente tinha conhecimento de que o dinheiro que recebia era procedente de pagamentos ilícitos, de pagamentos de propinas por meio das pagadoras da Odebrecht”, afirmou a promotora anticorrupção Ruth Morcillo durante o julgamento, que teve várias audiências ao longo do ano.</p><p>O advogado panamenho Carlos Barsallo, membro da Transparência Internacional, explicou à AFP que Martinelli pode recorrer da sentença junto a um tribunal superior e apresentar um recurso de cassação.</p><p>Os filhos do ex-governante, Ricardo Alberto e Luis Enrique Martinelli, cumpriram pena de prisão nos Estados Unidos. No julgamento, admitiram ter recebido 28 milhões da Odebrecht para “um familiar próximo”, que era um “funcionário do alto escalão”.</p><p>Empresário milionário e dono de uma rede de supermercados, Martinelli venceu as eleições de 2009 com um discurso contra a corrupção. Mas, ao fim de seu mandato, mais de dez ministros foram presos por vários escândalos.</p><p>Em meio às denúncias de corrupção, Martinelli se estabeleceu em Miami, em 2015. Três anos depois, foi extraditado para o Panamá, onde enfrentou um julgamento por suspeita de espionagem contra opositores, no qual foi absolvido.</p><p>Em 2023, Martinelli foi condenado a 10 anos e 8 meses de prisão pelo uso de verbas públicas para adquirir um grupo de meios de comunicação durante seu mandato.</p><p>Ele não chegou a cumprir a pena, pois, antes da execução da sentença, refugiou-se na embaixada da Nicarágua. Depois, obteve asilo na Colômbia.</p><p>Devido a isso, o ex-presidente não pôde disputar as eleições de 2024, apesar de ser o grande favorito. Em seu lugar, candidatou-se José Raúl Mulino, atual presidente panamenho.</p><p>Ricardo Martinelli, asilado na Colômbia, também terá de pagar multa de US$ 11 milhões; ex-ministros e outras sete pessoas foram condenados no mesmo processo</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/mundo/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ex-presidente do Panamá Ricardo Martinelli, asilado na Colômbia, foi condenado nessa quarta-feira (30) a 10 anos de prisão por lavagem de dinheiro no escândalo de subornos envolvendo a empreiteira brasileira Odebrecht ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em 2016, a Odebrecht declarou-se culpada, em um tribunal dos Estados Unidos, pela distribuição de US$ 788 milhões em propinas, principalmente em países da América Latina, entre eles o Panamá, onde reconheceu pagamentos de US$ 59 milhões durante o governo Martinelli (2009-2014)."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Martinelli, 74, que já havia sido condenado em outro caso a quase 11 anos de prisão, também por lavagem de dinheiro, recebeu uma pena de “120 meses de reclusão por ser autor do crime de lavagem de capitais”, segundo a sentença, à qual a AFP teve acesso."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A juíza Baloisa Marquínez também impôs a Martinelli o pagamento de uma multa de 11 milhões de dólares."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Sou inocente”, afirmou Martinelli em um vídeo publicado em sua conta no Instagram após a sentença. No Panamá, “não há lei, não há justiça e não há devido processo legal”, acrescentou."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-2026-12-31T090549.570.png?w=1000&h=600&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-por-caso-odebrecht.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
       "id": "d9a29680e226838e",
       "titulo": "Vencedor do Grammy, rapper Future é acusado de estupro por ex-namorada",
       "categoria": "Justiça",
@@ -633,21 +877,21 @@
       "descobertaEm": "2026-12-31T23:17:33.984Z"
     }
   ],
-  "reapuradoEm": "2027-01-01T00:48:11.083Z",
+  "reapuradoEm": "2027-01-01T01:48:16.053Z",
   "diagnosticoReapuracao": {
-    "produzidas": 8,
+    "produzidas": 12,
     "jaProntas": 0,
     "incompletas": 10,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 8,
+    "geradas": 12,
     "reaproveitadas": 0,
     "puladas": 10,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 8,
+    "r2": 12,
     "locais": 0
   },
-  "lapisEm": "2027-01-01T00:48:52.347Z"
+  "lapisEm": "2027-01-01T01:49:17.952Z"
 }
