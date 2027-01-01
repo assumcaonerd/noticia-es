@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-01T02:17:29.054Z",
+  "atualizadoEm": "2027-01-01T02:51:20.901Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 76,
+  "novasPautas": 56,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -195,7 +195,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -216,11 +216,9 @@
     },
     {
       "fonte": "Poder360",
-      "ok": true,
-      "encontrados": 6,
-      "capa": true,
-      "rota": "https://www.poder360.com.br/",
-      "fallback": false
+      "ok": false,
+      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
+      "capa": true
     },
     {
       "fonte": "Congresso em Foco",
@@ -380,7 +378,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2027-01-01T02:20:40.855Z",
+    "atualizadoEm": "2027-01-01T02:53:27.132Z",
     "novas": 5,
     "fontes": [
       {
@@ -441,7 +439,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2027-01-01T02:20:42.662Z",
+    "atualizadoEm": "2027-01-01T02:53:29.307Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +455,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2027-01-01T02:20:43.687Z",
+    "atualizadoEm": "2027-01-01T02:53:30.380Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2027-01-01T02:20:54.260Z",
+    "atualizadoEm": "2027-01-01T02:53:40.932Z",
     "novas": 0,
     "fontes": [
       {
