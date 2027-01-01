@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-01T18:55:47.946Z",
+  "atualizadoEm": "2027-01-01T19:17:37.085Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 77,
+  "novasPautas": 85,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -47,7 +47,7 @@
     {
       "fonte": "A Gazeta - Política",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "capa": false,
       "rota": "https://www.agazeta.com.br/es/politica",
       "fallback": false
@@ -195,7 +195,7 @@
     {
       "fonte": "ES Hoje",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://eshoje.com.br/",
       "fallback": false
@@ -216,9 +216,11 @@
     },
     {
       "fonte": "Poder360",
-      "ok": false,
-      "erro": "https://www.poder360.com.br/ -> 403 Forbidden",
-      "capa": true
+      "ok": true,
+      "encontrados": 6,
+      "capa": true,
+      "rota": "https://www.poder360.com.br/",
+      "fallback": false
     },
     {
       "fonte": "Congresso em Foco",
@@ -299,7 +301,7 @@
     {
       "fonte": "Revista Oeste - Feed",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 4,
       "rota": "https://revistaoeste.com/feed/",
       "fallback": false
     },
@@ -318,7 +320,7 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 3,
+      "encontrados": 1,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
@@ -378,7 +380,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2027-01-01T18:58:27.347Z",
+    "atualizadoEm": "2027-01-01T19:21:06.133Z",
     "novas": 4,
     "fontes": [
       {
@@ -439,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2027-01-01T18:58:30.463Z",
+    "atualizadoEm": "2027-01-01T19:21:09.496Z",
     "novas": 0,
     "fontes": [
       {
@@ -455,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2027-01-01T18:58:31.617Z",
+    "atualizadoEm": "2027-01-01T19:21:10.688Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2027-01-01T18:58:42.166Z",
+    "atualizadoEm": "2027-01-01T19:21:21.241Z",
     "novas": 0,
     "fontes": [
       {
