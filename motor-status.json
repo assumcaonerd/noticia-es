@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-02T04:17:33.212Z",
+  "atualizadoEm": "2027-01-02T05:17:36.328Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 71,
+  "novasPautas": 70,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 0,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -320,7 +320,7 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 5,
+      "encontrados": 6,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
@@ -380,33 +380,33 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2027-01-02T04:20:35.172Z",
-    "novas": 3,
+    "atualizadoEm": "2027-01-02T05:20:36.278Z",
+    "novas": 0,
     "fontes": [
       {
         "fonte": "YouTube A Gazeta",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Folha Vitória",
-        "ok": true,
-        "encontrados": 4
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Polícia Civil ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube PM Ambiental ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube Bombeiros ES",
@@ -415,8 +415,8 @@
       },
       {
         "fonte": "YouTube ALES (legado)",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "X Governo ES",
@@ -441,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2027-01-02T04:20:37.055Z",
+    "atualizadoEm": "2027-01-02T05:20:53.497Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2027-01-02T04:20:38.057Z",
+    "atualizadoEm": "2027-01-02T05:20:54.665Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2027-01-02T04:20:48.630Z",
+    "atualizadoEm": "2027-01-02T05:21:05.219Z",
     "novas": 0,
     "fontes": [
       {
