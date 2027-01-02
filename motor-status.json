@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-02T05:17:36.328Z",
+  "atualizadoEm": "2027-01-02T06:17:30.804Z",
   "modo": "coleta-de-pautas-e-manchetes-de-capa",
-  "novasPautas": 70,
+  "novasPautas": 78,
   "pautasPendentes": 80,
   "fontes": [
     {
@@ -31,7 +31,7 @@
     {
       "fonte": "Revista Oeste - Capa",
       "ok": true,
-      "encontrados": 0,
+      "encontrados": 6,
       "capa": true,
       "rota": "https://revistaoeste.com/",
       "fallback": false
@@ -320,14 +320,14 @@
     {
       "fonte": "UOL Notícias",
       "ok": true,
-      "encontrados": 6,
+      "encontrados": 7,
       "rota": "https://rss.uol.com.br/feed/noticias.xml",
       "fallback": false
     },
     {
       "fonte": "CNN Brasil",
       "ok": true,
-      "encontrados": 4,
+      "encontrados": 5,
       "rota": "https://www.cnnbrasil.com.br/feed/",
       "fallback": false
     },
@@ -380,7 +380,7 @@
     }
   ],
   "redesLocais": {
-    "atualizadoEm": "2027-01-02T05:20:36.278Z",
+    "atualizadoEm": "2027-01-02T06:19:50.601Z",
     "novas": 0,
     "fontes": [
       {
@@ -410,8 +410,8 @@
       },
       {
         "fonte": "YouTube Bombeiros ES",
-        "ok": true,
-        "encontrados": 0
+        "ok": false,
+        "erro": "503 Service Unavailable"
       },
       {
         "fonte": "YouTube ALES (legado)",
@@ -441,7 +441,7 @@
     ]
   },
   "telegramEs": {
-    "atualizadoEm": "2027-01-02T05:20:53.497Z",
+    "atualizadoEm": "2027-01-02T06:20:07.048Z",
     "novas": 0,
     "fontes": [
       {
@@ -457,13 +457,13 @@
     ]
   },
   "ales": {
-    "atualizadoEm": "2027-01-02T05:20:54.665Z",
+    "atualizadoEm": "2027-01-02T06:20:07.894Z",
     "ok": false,
     "erro": "fetch failed",
     "novas": 0
   },
   "dioes": {
-    "atualizadoEm": "2027-01-02T05:21:05.219Z",
+    "atualizadoEm": "2027-01-02T06:20:18.468Z",
     "novas": 0,
     "fontes": [
       {
