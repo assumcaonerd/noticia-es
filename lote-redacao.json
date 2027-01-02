@@ -1,54 +1,69 @@
 {
-  "geradoEm": "2027-01-02T12:47:43.128Z",
+  "geradoEm": "2027-01-02T13:47:44.330Z",
   "objetivo": "Fornecer uma fila curta para a redação automática reapurar e publicar até 11 matérias.",
   "diagnostico": {
     "totalPendentes": 80,
-    "bloqueadas": 1,
-    "bloqueadasEditoriais": 3,
-    "semImagem": 1,
+    "bloqueadas": 3,
+    "bloqueadasEditoriais": 2,
+    "semImagem": 2,
     "duplicadasBasicas": 1,
-    "duplicadasSemanticas": 2,
-    "foraCategorias": 58
+    "duplicadasSemanticas": 0,
+    "foraCategorias": 55
   },
-  "quantidadeCandidatas": 14,
+  "quantidadeCandidatas": 17,
   "tentativasRecentes": {
-    "48c27fb33df60bff": 1798894063128,
-    "726ed0f6e93c0daa": 1798894063128,
-    "637a64d1bc8652c4": 1798894063128,
-    "a702281f2ad3ec89": 1798894063128,
-    "b6f61e59b3921ecd": 1798894063128,
-    "54ce7fd9f23399b4": 1798894063128,
-    "528e3a5312f56c8d": 1798894063128,
-    "0e0ce23dd151bbf6": 1798894063128,
-    "e1ba0287d2114cae": 1798894063128,
-    "ea97654a263e8672": 1798894063128,
-    "f85dd54af9569765": 1798894063128,
-    "eef7552f0b9b1873": 1798894063128,
-    "df346638b870a7d6": 1798894063128,
-    "dc051899a2cd55a7": 1798894063128
+    "b6f61e59b3921ecd": 1798897664330,
+    "54ce7fd9f23399b4": 1798897664330,
+    "528e3a5312f56c8d": 1798897664330,
+    "0e0ce23dd151bbf6": 1798897664330,
+    "f85dd54af9569765": 1798897664330,
+    "eef7552f0b9b1873": 1798897664330,
+    "df346638b870a7d6": 1798897664330,
+    "dc051899a2cd55a7": 1798897664330,
+    "bcb097b178c7a853": 1798897664330,
+    "c2a0308cb22d2654": 1798897664330,
+    "a4b4b9b8f32df561": 1798897664330,
+    "d6ce85243f557e6a": 1798897664330,
+    "65636bcdc00096c3": 1798897664330,
+    "1d5bf8941bda8ef6": 1798897664330,
+    "59da5b08015665f9": 1798897664330,
+    "524013b21953aeaf": 1798897664330,
+    "4ab3eb05c8e461f7": 1798897664330
   },
   "candidatas": [
     {
-      "id": "e1ba0287d2114cae",
-      "titulo": "A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar",
+      "id": "bcb097b178c7a853",
+      "titulo": "Morre advogado baleado na frente da garagem de casa em Vila Velha",
+      "categoria": "Segurança Pública",
+      "radar": null,
+      "fonteNome": "A Gazeta - Capa",
+      "urlFonte": "https://www.agazeta.com.br/es/policia/morre-advogado-baleado-na-frente-da-garagem-de-casa-em-vila-velha-0127",
+      "dataFonte": "2027-01-02T13:02:37.000Z",
+      "resumoFonte": "Gilbran Federici Almeida, de 47 anos, estava internado em estado gravíssimo no Hospital Estadual Antônio Bezerra de Faria após ser atingido por disparos na região do tórax",
+      "imagem": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1798892430039_design_sem_nome_1.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z"
+    },
+    {
+      "id": "c2a0308cb22d2654",
+      "titulo": "Análise: Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso",
       "categoria": "Política Nacional",
       "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/mundo/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar/",
-      "dataFonte": "2027-01-02T12:11:31.000Z",
-      "resumoFonte": "O sol começa a se pôr sobre o Capitólio dos EUA, no Capitólio Hill, em Washington, DC, EUA, em 17 de dezembro de 2026. REUTERS/Evelyn Hockstein \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-20T170740Z_1_LYNXMPEMBJ0C2_RTROPTP_4_USA-DEFENSE-CONGRESS.jpg?fit=1280%2C853&quality=70&strip=all\" />Os democratas assumem…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-20T170740Z_1_LYNXMPEMBJ0C2_RTROPTP_4_USA-DEFENSE-CONGRESS.jpg",
-      "descobertaEm": "2027-01-02T12:17:26.158Z",
+      "fonteNome": "BBC Brasil",
+      "urlFonte": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o?at_medium=RSS&at_campaign=rss",
+      "dataFonte": "2027-01-02T12:21:26.000Z",
+      "resumoFonte": "O presidente lançou grandes ações militares em Cuba e no Irã poucos dias antes de os democratas assumirem o controle do Congresso, escreve Anthony Zurcher.",
+      "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
       "reportagem": {
-        "titulo": "A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar",
-        "slug": "a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar",
+        "titulo": "Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso; leia análise",
+        "slug": "trump-reacende-a-guerra-com-o-ira-e-se-prepara-para-o-confronto-com-o-congresso-leia-anali",
         "categoria": "Política Nacional",
         "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar.jpg",
-        "resumo": "Os democratas assumem o controle da Câmara e do Senado dos Estados Unidos neste domingo, 3, após terem saído vitoriosos nas eleições de meio de mandato, em novembro",
-        "conteudo": "<p>Após os Estados Unidos e Israel lançarem um ataque conjunto contra o Irã nesta sexta-feira, 1º, o senador Chuck Schumer, futuro líder da maioria democrata no Senado americano, afirmou que a guerra precisa “terminar imediatamente”</p><h2>O contexto do cenário político</h2><p>“Trump passou dez meses afundando ainda mais os Estados Unidos nesta guerra desastrosa”, declarou Schumer nas redes sociais. “A nova maioria democrata no Senado usará todas as ferramentas constitucionais à nossa disposição para contê-lo.”</p><p>O senador afirmou ainda que conversou com o secretário de Estado Marco Rubio e disse a ele que a guerra no Irã precisa acabar.</p><p>“O presidente Trump mais uma vez escalou uma guerra que não tinha motivo para começar e que ainda não tem ideia de como terminar”, prosseguiu.</p><h2>Informações e repercussões do episódio</h2><p>“Ele mergulhou os Estados Unidos nesta guerra por arrogância – sem uma estratégia, sem um plano final e com total desprezo pelos militares e contribuintes americanos.</p><p>Dez meses depois, ele ainda acha que pode sair de um desastre criado por ele mesmo na base dos bombardeios.”</p><p>Segundo o líder da Casa Branca, estão presentes o Presidente do Estado-Maior Conjunto, General Caine, o Secretário de Guerra, Pete Hegseth, o Diretor da CIA, John Ratcliffe, e o Diretor de Inteligência Nacional, Jay Clayton</p><p>Os democratas assumem o controle da Câmara e do Senado dos Estados Unidos neste domingo, 3, após terem saído vitoriosos nas eleições de meio de mandato, em novembro.</p><p>Também democrata, o deputado Ro Khanna foi às redes dizer que o partido “não tem escolha” a não ser pedir o impeachment do presidente americano Donald Trump.</p><p>Nas redes sociais, ele classificou a guerra contra o Irã como ilegal e disse estar trabalhando com a futura deputada Angela Gonzales-Torres para protocolar o pedido de impeachment no domingo, quando o novo Congresso tomar posse.</p><p>“Também devemos zerar o financiamento para o início de quaisquer novas guerras”, acrescentou.</p><p>Bunker de Mojtaba Khamenei em Mashhad foi atingido, segundo fontes iranianas; Israel vê “fortes indícios” de que ele estava no local</p><p>Os Estados Unidos e Israel lançaram uma nova onda de ataques contra o Irã, e reiniciaram um conflito lançado em fevereiro de 2026 que ampliou a impopularidade de Trump, desestabilizou o preço do petróleo e provocou gargalos na logística do comércio marítimo mundial.</p><p>O Irã retaliou com ataques a Tel-Aviv e outras cidades. O regime também ameaçou expandir o conflito para o resto do Oriente Médio.</p><p>O ataque foi confirmado por Trump em sua conta na rede social Truth Social e pelo novo governo de Israel, chefiado pelo centrista Gadi Eisenkot. Um dos alvos da ofensiva foi a casa do novo líder supremo do Irã, o aiatolá Mojtaba Khamenei.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/mundo/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar/",
+        "imagem": "https://img.noticiaes.com.br/lapis/trump-reacende-a-guerra-com-o-ira-e-se-prepara-para-o-confronto-com-o-congresso-leia-anali.jpg",
+        "resumo": "O presidente lançou grandes ações militares em Cuba e no Irã poucos dias antes de os democratas assumirem o controle do Congresso, escreve Anthony Zurcher.",
+        "conteudo": "<p>Após as acirradas eleições de meio de mandato de novembro, parecia que o presidente Donald Trump havia recuado da possibilidade de lançar uma nova campanha militar contra o Irã.</p><h2>Os números do levantamento</h2><p>Os eleitores americanos haviam dado uma ampla rejeição ao Partido Republicano, e as pesquisas indicavam que os custos econômicos da Guerra do Irã - principalmente o aumento dos preços dos combustíveis - eram um dos principais motivos para a derrota de Trump e de seu partido nas urnas.</p><p>Quando questionado poucos dias após as eleições se planejava intensificar o conflito, Trump disse à CBS: &quot;Bem, não pretendo fazer isso. Não acho que haja qualquer motivo para tal.&quot;</p><p>Como sempre acontece durante a presidência de Trump, muita coisa pode mudar em pouco tempo.</p><h2>Informações e repercussões do episódio</h2><p>Em algum momento recente, Trump parece ter mudado de rumo, culminando em uma série de reuniões com os principais assessores militares e nesses grandes ataques com mísseis e drones no dia de Ano Novo.</p><p>Ao anunciar os mais recentes ataques em seu site Truth Social, Trump ofereceu uma lista já conhecida de justificativas.</p><p>Desta vez, porém, acrescentou que estava desclassificando novas evidências de irregularidades iranianas – incluindo o que ele descreveu como esforços contínuos para desenvolver armas nucleares e químicas, além de planos contra líderes políticos e civis dos EUA.</p><p>Trump também alertou o Irã de que, se Teerã respondesse aos ataques visando instalações de energia regionais, ele ordenaria a &quot;aniquilação&quot; de sua economia e infraestrutura.</p><p>No entanto, o Irã lançou ataques contra alvos dos EUA e de seus aliados na região, incluindo os Emirados Árabes Unidos e a Arábia Saudita.</p><p>Resta saber o quão substanciais podem ser as evidências desclassificadas por Trump, e é provável que ele defenda essa grande ação militar em uma coletiva de imprensa em Mar-a-Lago na manhã de sábado, onde estará acompanhado por seus principais assessores.</p><p>Também não está claro até que ponto o presidente americano está disposto a ir para usar as forças armadas dos EUA para resolver um conflito que se encontrava num impasse tenso há meses. Parece, no entanto, que seu interesse pela diplomacia diminuiu.</p><p>&quot;Eu negociei com eles&quot;, disse ele ao New York Times na sexta-feira à noite. &quot;Dei a eles todas as oportunidades. Não estou realmente buscando negociações. Não estamos buscando um acordo.&quot;</p><p>A decisão de Trump de retomar as hostilidades, no entanto, ocorre apenas dois dias antes de os democratas assumirem o controle do Congresso, após conquistarem a maioria tanto na Câmara quanto no Senado em novembro. Essa coincidência de datas pode não ser mera casualidade.</p><p>Há poucos dias, Trump também ordenou um ataque aéreo contra depósitos militares em Havana, Cuba . Essas medidas drásticas no exterior podem ser mais difíceis de serem tomadas pelo presidente nos próximos dias e meses.</p><p>Os democratas já prometem usar o poder do Congresso para investigar agressivamente as ações militares de Trump e afirmam que votarão para cortar o financiamento de operações militares ofensivas dos EUA contra ambas as nações.</p><p>&quot;Trump passou dez meses afundando ainda mais os Estados Unidos nesta guerra desastrosa&quot;, disse o futuro líder da maioria no Senado, Chuck Schumer, em um comunicado. &quot;A nova maioria democrata no Senado usará todas as ferramentas constitucionais à nossa disposição para contê-lo.&quot;</p><p>&quot;Os democratas da Câmara apresentarão legislação vinculativa para pôr fim à guerra de escolha imprudente e dispendiosa no Irã&quot;, disse Hakeem Jeffries, o futuro presidente da Câmara, após os ataques terem sido lançados na sexta-feira.</p>",
+        "fonteNome": "BBC Brasil",
+        "fonteUrl": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o?at_medium=RSS&at_campaign=rss",
         "fontesAdicionais": [
           {
             "nome": "Agência Brasil",
@@ -63,87 +78,555 @@
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Após os Estados Unidos e Israel lançarem um ataque conjunto contra o Irã nesta sexta-feira, 1º, o senador Chuck Schumer, futuro líder da maioria democrata no Senado americano, afirmou que a guerra precisa “terminar imediatamente”"
+            "resposta": "Após as acirradas eleições de meio de mandato de novembro, parecia que o presidente Donald Trump havia recuado da possibilidade de lançar uma nova campanha militar contra o Irã."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Trump passou dez meses afundando ainda mais os Estados Unidos nesta guerra desastrosa”, declarou Schumer nas redes sociais. “A nova maioria democrata no Senado usará todas as ferramentas constitucionais à nossa disposição para contê-lo.”"
+            "resposta": "Os eleitores americanos haviam dado uma ampla rejeição ao Partido Republicano, e as pesquisas indicavam que os custos econômicos da Guerra do Irã - principalmente o aumento dos preços dos combustíveis - eram um dos principais motivos para a derrota de Trump e de seu partido nas urnas."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "O senador afirmou ainda que conversou com o secretário de Estado Marco Rubio e disse a ele que a guerra no Irã precisa acabar."
+            "resposta": "Quando questionado poucos dias após as eleições se planejava intensificar o conflito, Trump disse à CBS: \"Bem, não pretendo fazer isso. Não acho que haja qualquer motivo para tal.\""
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "“O presidente Trump mais uma vez escalou uma guerra que não tinha motivo para começar e que ainda não tem ideia de como terminar”, prosseguiu. “Ele mergulhou os Estados Unidos nesta guerra por arrogância – sem uma estratégia, sem um plano final e com total desprezo pelos militares e contribuintes americanos."
+            "resposta": "Como sempre acontece durante a presidência de Trump, muita coisa pode mudar em pouco tempo."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Segundo o líder da Casa Branca, estão presentes o Presidente do Estado-Maior Conjunto, General Caine, o Secretário de Guerra, Pete Hegseth, o Diretor da CIA, John Ratcliffe, e o Diretor de Inteligência Nacional, Jay Clayton"
+            "resposta": "Em algum momento recente, Trump parece ter mudado de rumo, culminando em uma série de reuniões com os principais assessores militares e nesses grandes ataques com mísseis e drones no dia de Ano Novo."
           }
         ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-20T170740Z_1_LYNXMPEMBJ0C2_RTROPTP_4_USA-DEFENSE-CONGRESS.jpg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar.jpg",
+        "imagemOriginal": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/trump-reacende-a-guerra-com-o-ira-e-se-prepara-para-o-confronto-com-o-congresso-leia-anali.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
     },
     {
-      "id": "ea97654a263e8672",
-      "titulo": "Famílias reaproveitam material escolar para reduzir despesas",
-      "categoria": "Economia",
+      "id": "a4b4b9b8f32df561",
+      "titulo": "Arquiteta encontra novo uso para resíduos plásticos ao criar garrafas de argila com impressão 3D - TribunaOnline - Espirito Santo",
+      "categoria": "Cidades",
       "radar": null,
-      "fonteNome": "Agência Brasil - Economia",
-      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
-      "dataFonte": "2027-01-02T11:32:00.000Z",
-      "resumoFonte": "Lívia Santos se assustou quando começou a pesquisar o valor do material escolar da filha, Helena, de 11 anos. A menina vai para o 6º ano do ensino fundamental e o primeiro orçamento que a Lívia fez chegou a R$ 4 mil só de livros. “Pesquisando melhor consegui um orçamento de R$ 2,6 mil, que também é caro”, diz. Notícias relacionadas: Uso do termo…",
-      "imagem": "https://imagens.ebc.com.br/MVKlOCQvcBTpfS51Wi-cxxK4qqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_15011910459rj.jpg?itok=DCZjpbi4",
-      "descobertaEm": "2027-01-02T12:17:26.158Z",
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/variedades/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-criar-garrafas-de-argila-com-impressao-3d/",
+      "dataFonte": "2027-01-02T12:14:00.000Z",
+      "resumoFonte": "A iniciativa Bottery também gera impacto social, com capacitação em cerâmica para mulheres em situação de vulnerabilidade, além de premiações no cenário de inovação.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-og.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
       "reportagem": {
-        "titulo": "Famílias reaproveitam material escolar para reduzir despesas",
-        "slug": "familias-reaproveitam-material-escolar-para-reduzir-despesas",
-        "categoria": "Economia",
+        "titulo": "Arquiteta encontra novo uso para resíduos plásticos ao criar garrafas de argila com impressão 3D - TribunaOnline - Espirito Santo",
+        "slug": "arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-criar-garrafas-de-argila-com-impres",
+        "categoria": "Cidades",
         "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/familias-reaproveitam-material-escolar-para-reduzir-despesas.jpg",
-        "resumo": "Pesquisa mostra que 93% das famílias consideram esses gastos pesados e 52% dizem que o impacto financeiro da compra é grande.",
-        "conteudo": "<p>Lívia Santos se assustou quando começou a pesquisar o valor do material escolar da filha, Helena, de 11 anos. A menina vai para o 6º ano do ensino fundamental e o primeiro orçamento que a Lívia fez chegou a R$ 4 mil só de livros.</p><h2>Os números do levantamento</h2><p>“Pesquisando melhor consegui um orçamento de R$ 2,6 mil, que também é caro”, diz.</p><p>Foi então que uma vizinha indicou a ela um grupo de whatsapp de venda de livros usados. “Só com os livros, consegui economizar R$ 1,5 mil”, conta.</p><p>Além do material escolar, outra estratégia da Lívia para economizar é comprar os uniformes maiores para que durem ao menos dois anos.</p><h2>Impactos e informações adicionais</h2><p>No caso da servidora pública Lívia Almeida, os gastos com materiais escolares são mínimos. O filho dela, Vítor, estuda em uma escola pública no Distrito Federal e o governo fornece os livros e uniformes.</p><p>Mesmo assim, ela diz que tenta aproveitar tudo que for possível, tanto por causa da economia como pela sustentabilidade.</p><p>“Meu filho é cuidadoso. A mochila, por exemplo, já vai para o terceiro ano com ele. A caixa de lápis de cor também”, diz.</p><p>Uma pesquisa do Instituto Locomotiva mostra que elas não são exceções. De acordo com o estudo, oito em cada 10 famílias reaproveitam materiais escolares como mochila, estojo e caderno do ano anterior.</p><p>Entre as famílias das classes A e B, 73% reutilizam os materiais. Já entre as das classes D e E, esse percentual chega a 85%.</p><p>O objetivo, segundo os entrevistados, é economizar. Para 93% das famílias, as despesas com material escolar pesam nas contas da casa. E mais da metade dos entrevistados (52%) dizem que o impacto financeiro da compra é grande.</p><p>Além disso, em oito a cada 10 famílias essa despesa impacta em outras áreas do orçamento e pode mudar decisões de compras.</p><p>A planejadora financeira Gabriela Vale diz que a melhor forma de não ter problemas com esses gastos no início do ano é já separar parte do décimo terceiro salário para a compra dos itens. E pagar à vista.</p><p>“O principal passo de qualquer planejamento financeiro é você conseguir antever os gastos futuros e evitar os parcelamentos. Porque se a gente faz uma parcelinha do material escolar mensalmente isso vai pesar até o final do ano”, orienta.</p><p>Ainda de acordo com a pesquisa do Instituto Locomotiva, quase a totalidade dos pais e mães (95%) pesquisam preços antes de comprar os materiais escolares.</p><p>E quase sete em cada 10 buscam tanto lojas físicas como lojas na internet para comparar os preços. Outros 9% pesquisam apenas em lojas físicas e 18% somente em e-commerces.</p><p>As compras pela internet ganharam espaço em 2026. Este ano, 24% dos pais pretendem comprar a maior parte dos itens na internet. Em 2025 esse percentual era de 16%. Já 24% devem comprar apenas online.</p><p>E 34% pretendem dividir as compras igualmente entre o comércio físico e virtual.</p><p>Outra estratégia das famílias é trocar itens que consideram caros por marcas mais baratas. A medida é usada por 67% dos pais. Nas classes D e E, esse percentual chega a 73%.</p><p>A boa notícia é que a maior parte dos pais (64%) pretende pagar as compras à vista, enquanto 36% devem parcelar a despesa. Em 2025, o percentual dos que presencialmente parcelar era de 43%.</p><p>Os materiais que não são reaproveitados pelas famílias podem ser úteis para crianças em situação de vulnerabilidade ou virar reciclagem.</p>",
-        "fonteNome": "Agência Brasil - Economia",
-        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
+        "imagem": "https://img.noticiaes.com.br/lapis/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-criar-garrafas-de-argila-com-impres.jpg",
+        "resumo": "A iniciativa Bottery também gera impacto social, com capacitação em cerâmica para mulheres em situação de vulnerabilidade, além de premiações no cenário de inovação.",
+        "conteudo": "<p>A arquiteta Pilar Becerra começou, em 2021, a buscar uma saída para os detritos plásticos que se acumulavam nas areias de Mar del Plata, na Argentina.</p><h2>Dados e informações dos municípios</h2><p>Sua iniciativa, batizada de Bottery, converte PET reciclado em recipientes de argila que podem ser usados várias vezes, unindo técnicas artesanais a impressão 3D.</p><p>A ideia surgiu da preocupação com a poluição costeira: garrafas descartáveis fragmentam-se em partículas microscópicas que permanecem no ambiente por anos, prejudicando a vida marinha.</p><p>Para enfrentar o problema, ela recorreu à formação em arquitetura e design e reinseriu o plástico numa cadeia de produção inédita.</p><h2>Contexto e diferenças locais</h2><p>As garrafas da Bottery nascem de um processo onde o plástico reciclado ganha protagonismo. O tereftalato de polietileno (PET), material usado em garrafas de bebidas, é transformado em filamento compatível com impressoras 3D.</p><p>Segundo um estudo publicado na revista Polymers em 2025, pesquisas indicam que resíduos plásticos retirados do mar podem ser reaproveitados na construção civil, por exemplo em tijolos, painéis e materiais de isolamento, embora ainda existam dúvidas sobre resistência, durabilidade e a possível liberação de microplásticos.</p><p>Esses filamentos formam os moldes que definem o formato final das peças de argila. A combinação permite personalizar cada garrafa conforme a necessidade do cliente, sem abrir mão do compromisso ambiental.</p><p>Cada peça leva um dispositivo de identificação, seja um QR code, seja um chip embutido, que dá acesso ao seu histórico de fabricação.</p><p>Graças à economia circular, que busca reutilizar recursos e reincorporar resíduos às cadeias produtivas, o consumidor passa a ter acesso à origem dos materiais e aos envolvidos na fabricação.</p><p>Com essa tecnologia, cada peça ganha uma identidade própria, que comprova a origem do produto e as pessoas por trás dele. O diferencial conecta quem usa a garrafa ao ciclo de produção sustentável por trás dela.</p><p>O projeto conquistou reconhecimento significativo no cenário de Inovação. Em 2023, a Bottery ganhou o Prêmio Inovação Visa-La Nación, e dois anos depois recebeu prêmios do Diseño Argentino Exponencial, da Fundação Bunge e do British Council.</p><p>Além do foco ambiental, Bottery promove inclusão laboral, e por meio de parcerias com centros comunitários, oferece capacitação em fabricação cerâmica para mulheres em situação de vulnerabilidade. Nesses espaços, elas adquirem habilidades que abrem caminhos profissionais.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/variedades/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-criar-garrafas-de-argila-com-impressao-3d/",
         "fontesAdicionais": [
           {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
+            "nome": "A Gazeta",
+            "url": "https://www.agazeta.com.br/"
           },
           {
-            "nome": "Ministério da Fazenda",
-            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias"
+            "nome": "Folha Vitória",
+            "url": "https://www.folhavitoria.com.br/"
           }
         ],
         "entidades": [],
         "aeo": [
           {
             "pergunta": "O que aconteceu?",
-            "resposta": "Lívia Santos se assustou quando começou a pesquisar o valor do material escolar da filha, Helena, de 11 anos. A menina vai para o 6º ano do ensino fundamental e o primeiro orçamento que a Lívia fez chegou a R$ 4 mil só de livros."
+            "resposta": "A arquiteta Pilar Becerra começou, em 2021, a buscar uma saída para os detritos plásticos que se acumulavam nas areias de Mar del Plata, na Argentina. Sua iniciativa, batizada de Bottery, converte PET reciclado em recipientes de argila que podem ser usados várias vezes, unindo técnicas artesanais a impressão 3D."
           },
           {
             "pergunta": "Qual é o ponto principal?",
-            "resposta": "“Pesquisando melhor consegui um orçamento de R$ 2,6 mil, que também é caro”, diz."
+            "resposta": "A ideia surgiu da preocupação com a poluição costeira: garrafas descartáveis fragmentam-se em partículas microscópicas que permanecem no ambiente por anos, prejudicando a vida marinha. Para enfrentar o problema, ela recorreu à formação em arquitetura e design e reinseriu o plástico numa cadeia de produção inédita."
           },
           {
             "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Foi então que uma vizinha indicou a ela um grupo de whatsapp de venda de livros usados. “Só com os livros, consegui economizar R$ 1,5 mil”, conta."
+            "resposta": "As garrafas da Bottery nascem de um processo onde o plástico reciclado ganha protagonismo. O tereftalato de polietileno (PET), material usado em garrafas de bebidas, é transformado em filamento compatível com impressoras 3D."
           },
           {
             "pergunta": "Qual é o contexto?",
-            "resposta": "Além do material escolar, outra estratégia da Lívia para economizar é comprar os uniformes maiores para que durem ao menos dois anos."
+            "resposta": "Segundo um estudo publicado na revista Polymers em 2025, pesquisas indicam que resíduos plásticos retirados do mar podem ser reaproveitados na construção civil, por exemplo em tijolos, painéis e materiais de isolamento, embora ainda existam dúvidas sobre resistência, durabilidade e a possível liberação de microplásticos."
           },
           {
             "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No caso da servidora pública Lívia Almeida, os gastos com materiais escolares são mínimos. O filho dela, Vítor, estuda em uma escola pública no Distrito Federal e o governo fornece os livros e uniformes. Mesmo assim, ela diz que tenta aproveitar tudo que for possível, tanto por causa da economia como pela sustentabilidade."
+            "resposta": "Esses filamentos formam os moldes que definem o formato final das peças de argila. A combinação permite personalizar cada garrafa conforme a necessidade do cliente, sem abrir mão do compromisso ambiental."
           }
         ],
-        "imagemOriginal": "https://imagens.ebc.com.br/MVKlOCQvcBTpfS51Wi-cxxK4qqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_15011910459rj.jpg?itok=DCZjpbi4",
-        "imagemX": "https://img.noticiaes.com.br/lapis/familias-reaproveitam-material-escolar-para-reduzir-despesas.jpg",
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-og.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/arquiteta-encontra-novo-uso-para-residuos-plasticos-ao-criar-garrafas-de-argila-com-impres.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "d6ce85243f557e6a",
+      "titulo": "Novo ChatGPT consegue identificar senhas, fazer leitura labial e reconstruir texto picados - TribunaOnline - Espirito Santo",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Tribuna Online - Capa",
+      "urlFonte": "https://tribunaonline.com.br/variedades/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-labial-e-reconstruir-texto-picados/",
+      "dataFonte": "2027-01-02T11:06:00.000Z",
+      "resumoFonte": "O modelo acertou a senha de celular em 4 de 5 vídeos com a tela oculta, e especialistas alertam para riscos de privacidade e vigilância.",
+      "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-og.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
+      "reportagem": {
+        "titulo": "Novo ChatGPT consegue identificar senhas, fazer leitura labial e reconstruir texto picados - TribunaOnline - Espirito Santo",
+        "slug": "novo-chatgpt-consegue-identificar-senhas-fazer-leitura-labial-e-reconstruir-texto-picados-",
+        "categoria": "Tecnologia",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-labial-e-reconstruir-texto-picados-.jpg",
+        "resumo": "O modelo acertou a senha de celular em 4 de 5 vídeos com a tela oculta, e especialistas alertam para riscos de privacidade e vigilância.",
+        "conteudo": "<p>Testes e relatos de usuários sugerem que o ChatGPT 6.3 Astra, lançado há menos de uma semana pela OpenAI , consegue extrair informações sensíveis de gravações em que esses dados não aparecem para a câmera.</p><h2>Dados e contexto do setor</h2><p>Essa capacidade de analisar vídeo e áudio aproximaria o modelo de uma ferramenta de análise forense.</p><p>A plataforma de avaliação de IA DesignArena testou se o Astra conseguiria recuperar senhas de smartphone a partir de vídeos gravados pela webcam de um computador.</p><p>Em 4 de 5 vídeos nos quais a tela do telefone estava completamente oculta, o modelo adivinhou a senha correta nas 10 primeiras tentativas.</p><h2>Impactos e informações adicionais</h2><p>No mesmo teste, o Google Gemini 4 Neon acertou em apenas um dos cinco casos, enquanto o Claude Opus 5.5, da Anthropic, recusou inicialmente a tarefa.</p><p>Um usuário replicou um experimento focado em texto escrito à mão. O Astra identificou corretamente a frase “Hello World”, inclusive com as letras maiúsculas, a partir de uma gravação que mostrava apenas a mão e a metade superior de uma caneta — sem papel visível nem ponta da caneta.</p><p>Outro relato de usuário afirma que o modelo deduziu o que uma pessoa escrevia e desenhava apenas acompanhando os gestos da mão e da caneta na câmera, resultado que não foi verificado de forma independente.</p><p>Embora informais, esses experimentos sugerem um problema de segurança. O Astra analisa diferentes partes de um vídeo, revê momentos específicos e tira conclusões de movimentos e sons que passariam despercebidos em modelos anteriores.</p><p>Ao integrar vídeo, em vez de analisar principalmente capturas de tela ou transcrições de áudio isoladas, o modelo cria novas vulnerabilidades.</p><p>Um experimento cego de leitura labial revelou um abismo substancial entre as capacidades nativas do Astra e seu desempenho quando equipado com ferramentas externas especializadas.</p><p>Usuários relatam que o modelo consegue reconstruir conversas silenciosas, escrita oculta e até documentos destruídos em um triturador, levantando questões urgentes sobre privacidade e segurança de dados.</p><p>Embora cinco vídeos não constituam um estudo de segurança abrangente, os resultados apontam para um risco: informações sobre o que alguém digita, escreve ou desenha podem ser extraídas de gravações nas quais a ação real nunca é visível.</p><p>Há quem especule que o modelo poderia, no futuro, mapear ações registradas em câmera ao longo de décadas, hipótese que ainda não foi demonstrada e que levanta questões de vigilância e proteção de dados pessoais.</p>",
+        "fonteNome": "Tribuna Online - Capa",
+        "fonteUrl": "https://tribunaonline.com.br/variedades/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-labial-e-reconstruir-texto-picados/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "Testes e relatos de usuários sugerem que o ChatGPT 6.3 Astra, lançado há menos de uma semana pela OpenAI , consegue extrair informações sensíveis de gravações em que esses dados não aparecem para a câmera. Essa capacidade de analisar vídeo e áudio aproximaria o modelo de uma ferramenta de análise forense."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A plataforma de avaliação de IA DesignArena testou se o Astra conseguiria recuperar senhas de smartphone a partir de vídeos gravados pela webcam de um computador. Em 4 de 5 vídeos nos quais a tela do telefone estava completamente oculta, o modelo adivinhou a senha correta nas 10 primeiras tentativas."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "No mesmo teste, o Google Gemini 4 Neon acertou em apenas um dos cinco casos, enquanto o Claude Opus 5.5, da Anthropic, recusou inicialmente a tarefa."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Um usuário replicou um experimento focado em texto escrito à mão. O Astra identificou corretamente a frase “Hello World”, inclusive com as letras maiúsculas, a partir de uma gravação que mostrava apenas a mão e a metade superior de uma caneta — sem papel visível nem ponta da caneta."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Outro relato de usuário afirma que o modelo deduziu o que uma pessoa escrevia e desenhava apenas acompanhando os gestos da mão e da caneta na câmera, resultado que não foi verificado de forma independente."
+          }
+        ],
+        "imagemOriginal": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-og.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/novo-chatgpt-consegue-identificar-senhas-fazer-leitura-labial-e-reconstruir-texto-picados-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "65636bcdc00096c3",
+      "titulo": "'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "g1 - Política",
+      "urlFonte": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
+      "dataFonte": "2027-01-02T12:47:58.000Z",
+      "resumoFonte": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda não há uma data para o encontro. 🔎A Comissão de Regimento é formada pelos ministros Luiz…",
+      "imagem": "https://s2-g1.glbimg.com/rwSLQVmZ9Y4I8fbCQ9vjRKX1snU=/4567x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/A/FN2VNfTDSmxJIpjAxe7Q/55530340715-9bfe9b4a4b-o.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z"
+    },
+    {
+      "id": "54ce7fd9f23399b4",
+      "titulo": "Mais renda, mais juros e muito mais dívida: o que melhorou e piorou em Lula 3",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "Veja",
+      "urlFonte": "https://veja.abril.com.br/economia/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3/",
+      "dataFonte": "2027-01-02T11:01:42.000Z",
+      "resumoFonte": "Indicadores ligados a trabalho e à renda avançaram e bateram recordes, enquanto aqueles ligados às condições financeiras e fiscais saem bem piorados",
+      "imagem": "https://veja.abril.com.br/wp-content/uploads/2024/12/cerimonia_de_posse_luiz_inacio_lula_da_silva_tnrgo_abr_0101233241_0.webp?quality=70&strip=info&resize=1200,630&crop=1",
+      "descobertaEm": "2027-01-02T11:17:29.598Z",
+      "reportagem": {
+        "titulo": "Mais renda, mais juros e muito mais dívida: o que melhorou e piorou em Lula 3",
+        "slug": "mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3",
+        "categoria": "Economia",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3.jpg",
+        "resumo": "Indicadores ligados a trabalho e à renda avançaram e bateram recordes, enquanto aqueles ligados às condições financeiras e fiscais saem bem piorados",
+        "conteudo": "<p>O terceiro mandato do presidente Luiz Inácio Lula da Silva chega ao fim tanto com avanços quanto com retrocessos na economia (veja ao fim a tabela com o antes e o depois dos principais indicadores) .</p><h2>Dados e contexto do setor</h2><p>Entre os números que Lula entrega para o seu sucessor &amp;ndash; ele próprio &amp;ndash; melhores do que recebeu do governo anterior, encerrado em 2022 com Jair Bolsonaro, estão todos aqueles ligados ao à renda, ao mercado de trabalho e também à pobreza.</p><p>A taxa de desemprego de novembro, dado mais recente divulgado nesta semana pelo IBGE , chega ao fim de 2026 e do mandato de Lula tendo renovado sucessivamente as mínimas históricas, enquanto a renda média, também medida pelo IBGE, cresceu 14% na comparação com o último valor de 2022, e já considerados os ganhos acima da inflação.</p><p>Foi também de novo em um mandato de Lula que o Brasil saiu, mais uma vez, do Mapa da Fome, depois de ter voltado para ele durante a pandemia, em 2022.</p><h2>Impactos e informações adicionais</h2><p>O número de brasileiros vivendo em situação de insegurança alimentar severa, que tinha saltado para 17,9 milhões de pessoas naquele ano, despencou para apenas 1,2 milhão em 2025, dado mais recente atualizado em julho deste ano pelas Nações Unidas, que faz o mapa.</p><p>A situação de insegurança alimentar, na definição da FAO, o braço de alimentação e agricultura da ONU, é aquela em que a pessoa fica sem comida e chega a passar mais de um dia sem uma refeição.</p><p>Até a inflação, que chega ao fim de Lula nos 5% estourando mais uma vez o teto da meta, sai melhor do que entrou, em meio a uma já longa temporada de choques de preço que se sucedem na economia global desde o estouro da pandemia, em 2020, e de guerras como a da Ucrânia, em 2022, e do Irã, em 2026.</p><p>De outro lado, porém, a lista de retrocessos é igualmente vistosa. Todas as condições financeiras pioraram: o dólar e a taxa de juros saem mais caros deste governo do que entraram, enquanto o número de pessoas com o nome sujo já passou dos 80 milhões e não para também de bater recordes .</p><p>O PIB, que deve crescer neste ano pouco mais da metade do que crescia na chegada do governo , na virada de 2022 para 2023, também entra para a lista dos fiascos.</p><p>O mais agonizante deles e também um dos principais problemas que se acumularam ao longo desses últimos quatro anos na economia é, provavelmente, a dívida pública, que deu um salto sem precedentes de 71% do PIB, quando Lula chegou, para 83% agora, nível visto antes apenas durante o auge de gastos emergenciais da pandemia em 2020 e 2021.</p><p>Resultado da combinação explosiva entre dívida alta com juros caros, Lula também passa de seu terceiro para o quarto mandato podendo se gabar de outro recorde: nunca o Brasil tinha gastando tanto dinheiro só com juros da dívida quanto está gastando hoje.</p><p>A conta com eles passou do 1 trilhão de reais pela primeira vez neste ano , e, quando analisada em proporção ao tamanho da economia, saltou de 5% do PIB no fim de 2022 para 8,4% em novembro, conforme o dado mais recente divulgado.</p><p>Veja a seguir o “antes e depois” dos principais indicadores econômicos, considerados os resultados fechados em dezembro de 2022, último ano da gestão anterior, e os mais recentes já divulgados para 2026:</p>",
+        "fonteNome": "Veja",
+        "fonteUrl": "https://veja.abril.com.br/economia/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O terceiro mandato do presidente Luiz Inácio Lula da Silva chega ao fim tanto com avanços quanto com retrocessos na economia (veja ao fim a tabela com o antes e o depois dos principais indicadores) ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Entre os números que Lula entrega para o seu sucessor &ndash; ele próprio &ndash; melhores do que recebeu do governo anterior, encerrado em 2022 com Jair Bolsonaro, estão todos aqueles ligados ao à renda, ao mercado de trabalho e também à pobreza."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A taxa de desemprego de novembro, dado mais recente divulgado nesta semana pelo IBGE , chega ao fim de 2026 e do mandato de Lula tendo renovado sucessivamente as mínimas históricas, enquanto a renda média, também medida pelo IBGE, cresceu 14% na comparação com o último valor de 2022, e já considerados os ganhos acima da inflação."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Foi também de novo em um mandato de Lula que o Brasil saiu, mais uma vez, do Mapa da Fome, depois de ter voltado para ele durante a pandemia, em 2022."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O número de brasileiros vivendo em situação de insegurança alimentar severa, que tinha saltado para 17,9 milhões de pessoas naquele ano, despencou para apenas 1,2 milhão em 2025, dado mais recente atualizado em julho deste ano pelas Nações Unidas, que faz o mapa."
+          }
+        ],
+        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2024/12/cerimonia_de_posse_luiz_inacio_lula_da_silva_tnrgo_abr_0101233241_0.webp?quality=70&strip=info&resize=1200,630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "eef7552f0b9b1873",
+      "titulo": "Cleitinho rebate críticas após show em MG: \"Prefiro dançar do que roubar\"",
+      "categoria": "Cultura",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/minas-gerais/cleitinho-rebate-criticas-apos-show-em-mg-prefiro-dancar-do-que-roubar",
+      "dataFonte": "2027-01-02T12:08:12.000Z",
+      "resumoFonte": "Cleitinho defendeu apresentação no Réveillon e anunciou que pretende fazer shows de pagode com cachês destinados a causas sociais",
+      "imagem": "https://i.metroimg.com/FfSZpb5qPUIhAYskYibHX54fyGSjjdDSNZqK4TDMnds/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2027/01/imagem-2027-01-02-090721398-3x2-1.jpg",
+      "descobertaEm": "2027-01-02T12:17:26.158Z"
+    },
+    {
+      "id": "528e3a5312f56c8d",
+      "titulo": "Brighton x Manchester United: saiba onde assistir ao jogo da Premier League",
+      "categoria": "Esporte",
+      "radar": null,
+      "fonteNome": "Metrópoles - Feed",
+      "urlFonte": "https://www.metropoles.com/esportes/brighton-x-manchester-united-saiba-onde-assistir-ao-jogo-da-premier-league",
+      "dataFonte": "2027-01-02T10:22:12.000Z",
+      "resumoFonte": "Duelo entre Brighton e Manchester United acontece neste sábado (2/1), às 9h30. Partida reúne equipes com campanhas opostas na Premier League",
+      "imagem": "https://i.metroimg.com/RoCuDc34L5GD34z619ilGFfjq0nhysPxsM5f080leNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2307761416.jpg",
+      "descobertaEm": "2027-01-02T11:17:29.598Z"
+    },
+    {
+      "id": "1d5bf8941bda8ef6",
+      "titulo": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/mundo/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas/",
+      "dataFonte": "2027-01-02T12:20:49.000Z",
+      "resumoFonte": "Navios e barcos no Estreito de Ormuz, Musandam, Omã – 01/05/2026 (Foto: REUTERS/Stringer) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/06/2026-06-28T150652Z_1_LYNXMPEM5R0FH_RTROPTP_4_IRAN-CRISIS-FERTILIZERS.jpg?fit=1280%2C720&quality=70&strip=all\" />As Forças Armadas dos EUA suspenderam o apoio de segurança a embarcações…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/06/2026-06-28T150652Z_1_LYNXMPEM5R0FH_RTROPTP_4_IRAN-CRISIS-FERTILIZERS.jpg",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
+      "reportagem": {
+        "titulo": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
+        "slug": "ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas",
+        "categoria": "Política Nacional",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas.jpg",
+        "resumo": "As Forças Armadas dos EUA suspenderam o apoio de segurança a embarcações que buscam atravessar o estreito",
+        "conteudo": "<p>As Forças Armadas dos EUA suspenderam o apoio de segurança a embarcações que buscam atravessar o estreito.</p><h2>O contexto do cenário político</h2><p>Esse apoio vinha sendo um fator-chave para manter o fluxo de petróleo do Golfo nos últimos meses, segundo pessoas a par do assunto.</p><p>Vários armadores e autoridades do setor de energia disseram que as travessias para fora do Golfo Pérsico foram paralisadas.</p><p>EUA e Israel reacenderam no sábado o conflito com o Irã, que já dura meses, com uma nova rodada de ataques. Teerã prometeu atingir petroleiros e portos da região que carregarem cargas após as 17h, no horário de Teerã.</p><h2>Informações e repercussões do episódio</h2><p>Os fluxos de energia do Golfo Pérsico haviam se recuperado de forma acentuada nos últimos meses, à medida que armadores passaram a usar um sistema de petroleiros “vaivém”, muitos deles sob proteção dos EUA, que descarregavam em navios à espera fora do estreito.</p><p>As Forças Armadas dos EUA informaram aos proprietários de embarcações que não recomendavam travessias pelo ponto de estrangulamento e que não podiam garantir a segurança de tripulações ou navios, segundo pessoas envolvidas nas operações, que acrescentaram não haver detalhes sobre quando o apoio será retomado.</p><p>Elas pediram para não ser identificadas devido à sensibilidade do assunto.</p><p>Guarda Revolucionária diz que terminais que descumprirem o veto serão destruídos e que novas agressões terão como alvo energia e comunicações de Israel</p><p>“Diferentemente de fevereiro, o mercado de petróleo já não enfrenta a perspectiva de interrupção de um Estreito de Ormuz em funcionamento normal, mas sim a possível interrupção de uma rede alternativa de transporte que levou meses para ser desenvolvida”, disse Claire Jungman, chefe de risco e inteligência marítima da empresa de dados e análises Vortexa.</p><p>“Mesmo sem um fechamento formal do estreito, uma deterioração da segurança marítima pode rapidamente se traduzir em menos travessias de petroleiros, atrasos nos carregamentos e uma nova restrição da oferta global de petróleo.”</p><p>Há meses, empresas de petroleiros vêm tirando discretamente milhões de barris do Golfo Pérsico, prática que ajudou a conter os preços do petróleo diante dos ataques incessantes do Irã a embarcações.</p><p>Os fluxos se mantiveram no nível pré-guerra ou perto dele por várias semanas. A ameaça de Teerã abrange locais tanto no Golfo Pérsico quanto no Golfo de Omã.</p><p>O petróleo Brent era negociado a US$ 97,10 na plataforma Hyperliquid, cerca de 7,5% acima do fechamento dos contratos futuros no fim da semana.</p><p>Os contratos de petróleo da Hyperliquid têm sido usados por operadores como indicador de onde os mercados vão abrir quando os futuros tradicionais, negociados pela Intercontinental Exchange Inc. e pela CME Group Inc., estão fechados.</p><p>A Hyperliquid tem volume e posições em aberto bem menores que as bolsas tradicionais.</p><p>Os carregamentos em importantes portos de transbordo fora de Ormuz, como Sohar, em Omã, e Fujairah, nos Emirados Árabes Unidos, também parecem ter sido suspensos, segundo pessoas familiarizadas com as cargas na área.</p><p>A QatarEnergy, uma das maiores exportadoras de gás natural liquefeito do mundo, informou que as operações em seus portos foram paralisadas até novo aviso.</p><p>As forças dos EUA começaram a prestar assistência a embarcações em junho, de cobertura aérea durante a travessia de Ormuz a orientações e informações de inteligência sobre possíveis ataques de drones ou projéteis iranianos, em um esforço para manter o petróleo fluindo para os mercados globais mesmo após meses de conflito.</p><p>As travessias em Ormuz com apoio dos EUA, em qualquer direção, chegaram a 39 por dia no fim de dezembro, segundo o Joint Maritime Information Center, que faz a ligação entre os militares e a navegação comercial na região.</p><p>É o maior número em meses, o que ajudou as exportações de petróleo do Golfo Pérsico a voltar aos níveis pré-guerra.</p><p>A UK Maritime Trade Operations, da Marinha britânica, também alertou que os marinheiros devem estar atentos a mais interferências eletrônicas que podem afetar seus equipamentos de navegação.</p><p>Essa interferência, conhecida como jamming de sinal, piora em períodos de conflito, quando países da região ativam sistemas de defesa para neutralizar ataques de drones.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/mundo/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica"
+          },
+          {
+            "nome": "Senado Federal",
+            "url": "https://www12.senado.leg.br/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "As Forças Armadas dos EUA suspenderam o apoio de segurança a embarcações que buscam atravessar o estreito. Esse apoio vinha sendo um fator-chave para manter o fluxo de petróleo do Golfo nos últimos meses, segundo pessoas a par do assunto."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "EUA e Israel reacenderam no sábado o conflito com o Irã, que já dura meses, com uma nova rodada de ataques. Teerã prometeu atingir petroleiros e portos da região que carregarem cargas após as 17h, no horário de Teerã."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "As Forças Armadas dos EUA informaram aos proprietários de embarcações que não recomendavam travessias pelo ponto de estrangulamento e que não podiam garantir a segurança de tripulações ou navios, segundo pessoas envolvidas nas operações, que acrescentaram não haver detalhes sobre quando o apoio será retomado."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Guarda Revolucionária diz que terminais que descumprirem o veto serão destruídos e que novas agressões terão como alvo energia e comunicações de Israel"
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "“Diferentemente de fevereiro, o mercado de petróleo já não enfrenta a perspectiva de interrupção de um Estreito de Ormuz em funcionamento normal, mas sim a possível interrupção de uma rede alternativa de transporte que levou meses para ser desenvolvida”, disse Claire Jungman, chefe de risco e inteligência marítima da empresa de dados e análises Vortexa."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2026/06/2026-06-28T150652Z_1_LYNXMPEM5R0FH_RTROPTP_4_IRAN-CRISIS-FERTILIZERS.jpg",
+        "imagemX": "https://img.noticiaes.com.br/lapis/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "59da5b08015665f9",
+      "titulo": "Quando os criadores da IA passam a desprezar a inteligência humana",
+      "categoria": "Tecnologia",
+      "radar": null,
+      "fonteNome": "Jovem Pan - Feed",
+      "urlFonte": "https://jovempan.com.br/colunistas/jesualdo-junior/quando-os-criadores-da-ia-passam-a-desprezar-a-inteligencia-humana/",
+      "dataFonte": "2027-01-02T13:00:05.000Z",
+      "resumoFonte": "Polêmica envolvendo o chefe de inteligência artificial da Meta expõe uma questão fundamental: qual será o lugar do ser humano e da livre iniciativa em uma economia dominada por poucas empresas de tecnologia?",
+      "imagem": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/000_36ta62d.jpg?w=1024&h=630&crop=1",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
+      "reportagem": {
+        "titulo": "Quando os criadores da IA passam a desprezar a inteligência humana",
+        "slug": "quando-os-criadores-da-ia-passam-a-desprezar-a-inteligencia-humana",
+        "categoria": "Tecnologia",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/quando-os-criadores-da-ia-passam-a-desprezar-a-inteligencia-humana.jpg",
+        "resumo": "Polêmica envolvendo o chefe de inteligência artificial da Meta expõe uma questão fundamental: qual será o lugar do ser humano e da livre iniciativa em uma economia dominada por poucas empresas de tecnologia?",
+        "conteudo": "<p>O ano de 2026 terminou com uma revelação inquietante sobre os bastidores da indústria da inteligência artificial.</p><h2>Dados e contexto do setor</h2><p>Em reportagem publicada em 29 de dezembro, o jornal The New York Times revelou o conteúdo de uma gravação de 45 minutos de um encontro privado entre fundadores de startups do Vale do Silício e Alexandr Wang, chefe de inteligência artificial da Meta, conglomerado responsável pelo Facebook, Instagram e WhatsApp.</p><p>Durante o encontro, o executivo afirmou: “Somos uns retardados. Os humanos são tão estúpidos. A IA definitivamente será melhor do que os humanos na criação de empresas”.</p><p>O termo empregado por Wang — retards , em inglês — possui forte conotação pejorativa e capacitista.</p><h2>Impactos e informações adicionais</h2><p>Historicamente associado à deficiência intelectual, passou a ser utilizado de maneira ofensiva para depreciar a capacidade cognitiva das pessoas.</p><p>Após a repercussão negativa, o executivo pediu desculpas, afirmou que suas declarações foram retiradas de contexto e negou considerar os seres humanos estúpidos ou substituíveis.</p><p>A retratação, contudo, não encerra uma discussão muito mais profunda. Existe uma contradição inquietante na possibilidade de que aqueles encarregados de desenvolver tecnologias destinadas a beneficiar a humanidade passem a enxergar a própria humanidade como um obstáculo à eficiência econômica.</p><p>As revoluções industriais anteriores ampliaram ou substituíram a força física e a capacidade operacional humana.</p><p>A inteligência artificial avança sobre algo muito mais sensível: nossa capacidade de pensar, decidir, criar e empreender.</p><p>A declaração de Wang sobre a superioridade da inteligência artificial na criação de empresas revela uma perspectiva particularmente disruptiva: não estamos mais discutindo apenas a substituição de trabalhadores, mas a possibilidade de substituição dos próprios empreendedores.</p><p>Imagine um cenário no qual poucas corporações sejam proprietárias de sistemas capazes de identificar oportunidades de negócios, desenvolver produtos, formular estratégias comerciais, administrar empresas e conquistar mercados com eficiência superior à humana.</p><p>Quais seriam as condições reais de competição de um empresário convencional diante dessas organizações?</p><p>Surge, então, um paradoxo relevante: a inteligência artificial, desenvolvida em um ambiente de capitalismo competitivo, poderá produzir condições que comprometam os próprios pressupostos da competição capitalista.</p><p>A tecnologia que promete democratizar o acesso ao conhecimento poderá, simultaneamente, concentrar as oportunidades econômicas nas mãos de um número reduzido de corporações.</p><p>Há, ainda, uma contradição econômica nessa perspectiva. Se a inteligência artificial substituir trabalhadores e empreendedores em larga escala, quem terá renda para consumir os bens e serviços produzidos por essas empresas?</p><p>Uma sociedade extraordinariamente produtiva, mas incapaz de distribuir renda e oportunidades, poderá tornar-se economicamente disfuncional.</p><p>O próprio Wang cogitou um cenário de redistribuição governamental da riqueza produzida pela inteligência artificial.</p><p>Mas essa hipótese pressupõe que os Estados conservarão capacidade política, econômica e tributária suficiente para enfrentar conglomerados tecnológicos potencialmente detentores de recursos exponenciais.</p><p>Além disso, substituir a autonomia econômica dos indivíduos pela dependência permanente de mecanismos redistributivos representa uma transformação social cujas consequências não podem ser subestimadas.</p><p>A discussão sobre inteligência artificial é, portanto, também uma discussão sobre poder.</p><p>Se, historicamente, o poder econômico esteve associado à propriedade da terra, dos meios de produção e do capital financeiro, uma nova dimensão começa a emergir: a propriedade dos sistemas capazes de produzir conhecimento, formular estratégias e executar decisões em escala global.</p><p>Entretanto, a dimensão mais preocupante dessa transformação talvez seja filosófica. No século XVIII, Immanuel Kant distinguiu aquilo que possui preço daquilo que possui dignidade.</p><p>O ser humano não pode ser reduzido à condição de instrumento para a realização de objetivos econômicos. Deve ser considerado um fim em si mesmo.</p><p>A dignidade humana não decorre da produtividade, da inteligência ou da capacidade de gerar riqueza.</p><p>Se assim fosse, crianças, idosos e pessoas com deficiência poderiam ter seu valor relativizado conforme seu desempenho econômico ou cognitivo.</p><p>É precisamente nesse ponto que o caráter capacitista da expressão utilizada por Wang assume uma dimensão filosófica: quando a capacidade intelectual se converte em critério de valoração da existência humana, abre-se espaço para uma perigosa hierarquização da própria humanidade.</p><p>Estamos diante do risco de uma espécie de darwinismo tecnológico: uma concepção de sociedade na qual o valor dos indivíduos passa a ser medido pela capacidade de competir com sistemas artificiais.</p><p>Nessa lógica, a superioridade operacional das máquinas poderia servir de justificativa para a progressiva marginalização econômica e social dos seres humanos.</p><p>Não se trata de demonizar a inteligência artificial, cujos benefícios para a medicina, a educação, a ciência e a economia são extraordinários.</p><p>Tampouco seria correto atribuir indistintamente aos desenvolvedores dessa tecnologia uma visão depreciativa da humanidade.</p><p>Trata-se de reconhecer que o progresso tecnológico não pode ser confundido com a supremacia econômica de seus proprietários.</p><p>O maior risco da inteligência artificial não está em criar máquinas mais inteligentes do que os seres humanos, mas em construir uma sociedade na qual a inteligência das máquinas se transforme em justificativa para a irrelevância econômica, política e social das pessoas.</p><p>E, cabe a indagação: de que servirá construir uma superinteligência se, durante esse processo, perdermos a capacidade de compreender o valor da própria humanidade?</p>",
+        "fonteNome": "Jovem Pan - Feed",
+        "fonteUrl": "https://jovempan.com.br/colunistas/jesualdo-junior/quando-os-criadores-da-ia-passam-a-desprezar-a-inteligencia-humana/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/"
+          },
+          {
+            "nome": "MCTI",
+            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O ano de 2026 terminou com uma revelação inquietante sobre os bastidores da indústria da inteligência artificial."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Durante o encontro, o executivo afirmou: “Somos uns retardados. Os humanos são tão estúpidos. A IA definitivamente será melhor do que os humanos na criação de empresas”."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O termo empregado por Wang — retards , em inglês — possui forte conotação pejorativa e capacitista. Historicamente associado à deficiência intelectual, passou a ser utilizado de maneira ofensiva para depreciar a capacidade cognitiva das pessoas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "A retratação, contudo, não encerra uma discussão muito mais profunda. Existe uma contradição inquietante na possibilidade de que aqueles encarregados de desenvolver tecnologias destinadas a beneficiar a humanidade passem a enxergar a própria humanidade como um obstáculo à eficiência econômica."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "As revoluções industriais anteriores ampliaram ou substituíram a força física e a capacidade operacional humana. A inteligência artificial avança sobre algo muito mais sensível: nossa capacidade de pensar, decidir, criar e empreender."
+          }
+        ],
+        "imagemOriginal": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/000_36ta62d.jpg?w=1024&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/quando-os-criadores-da-ia-passam-a-desprezar-a-inteligencia-humana.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "524013b21953aeaf",
+      "titulo": "Fachin quer reunir ministros da Comissão de Regimento para buscar consenso sobre mudanças nas regras do STF",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "CNN Brasil",
+      "urlFonte": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/",
+      "dataFonte": "2027-01-02T12:46:47.000Z",
+      "resumoFonte": "Presidente da Corte propôs que seja feita reunião entre Fux, Moraes e Kassio, que integram o colegiado; nas últimas semanas, foram apresentadas ao menos três iniciativas para evitar \"guerra de liminares\" e alterar competências do plenário e das turmas",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/ministro-edson-fachin-stf_c4aa79.jpg?w=1200&h=630&crop=1",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
+      "reportagem": {
+        "titulo": "Fachin quer reunir ministros da Comissão de Regimento para buscar consenso sobre mudanças nas regras do STF",
+        "slug": "fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-",
+        "categoria": "Justiça",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-.jpg",
+        "resumo": "Presidente da Corte propôs que seja feita reunião entre Fux, Moraes e Kassio, que integram o colegiado; nas últimas semanas, foram apresentadas ao menos três iniciativas para evitar \"guerra de liminares\" e alterar competências do plenário e das turmas",
+        "conteudo": "<p>O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , propôs aos integrantes da Comissão de Regimento da Corte, os ministros Luiz Fux , Alexandre de Moraes e Kassio Nunes Marques , que se reúnam para discutir as propostas de alteração no regimento apresentadas recentemente por magistrados de diferentes alas do tribunal.</p><h2>O contexto da decisão judicial</h2><p>Em nota divulgada à imprensa, a Corte afirma que o encontro teria como objetivo sistematizar os pontos de convergência e construir uma formulação de consenso a ser posteriormente submetida ao Plenário.</p><p>O foco inicial seria identificar premissas comuNS presentes nas diferentes propostas, como as competências do plenário e das turmas e restrições a decisões monocráticas.</p><p>“A partir dessas bases, o objetivo é avançar na construção de soluções consensuais relativas às hipóteses de revisão, suspensão ou modificação de decisões judiciais, à definição do órgão competente, aos procedimentos aplicáveis e aos prazos de deliberação”, afirma Fachin na nota.</p><h2>Detalhes e consequências do caso</h2><p>Fachin defendeu que cabe à Presidência coordenar a busca por consenso e promover o diálogo sobre divergências nas sugestões apresentadas, no entanto, a reunião entre os integrantes da Comissão de Regimento aparece como uma &quot;proposta&quot; e não há uma data agendada.</p><p>Em meio à crise provocada pelos desdobramentos das investigações sobre o Banco Master, ministros de diferentes alas do STF (Supremo Tribunal Federal) têm apresentado propostas para alterar o regimento interno da Corte e tentar conter os conflitos entre seus integrantes.</p><p>As iniciativas de Gilmar Mendes , Edson Fachin e Luiz Fux convergem na defesa de limites às decisões individuais dos ministros, mas foram apresentadas separadamente, expondo a divisão cada vez maior dentro da Corte.</p><p>A proposta mais recente foi apresentada por Fux na quinta-feira (31) . O ministro defende uma reforma ampla do regimento, que inclui o fim das Turmas, restrições às decisões monocráticas e mudanças nas regras dos julgamentos em plenário.</p><p>Antes dele, Fachin encaminhou aos colegas, em 28 de dezembro, uma minuta de emenda regimental para impedir que ministros suspendam individualmente decisões de outros integrantes da Corte.</p><p>O texto também prevê a análise colegiada de liminares em até cinco dias e limita os pedidos de vista.</p><p>Já Gilmar apresentou, em 17 de dezembro, uma questão de ordem com objetivo semelhante . O decano defende que decisões de colegas só sejam revistas por meio de recursos nos próprios processos ou em julgamentos do plenário, e não por determinações individuais.</p><p>O presidente do STF, ministro Edson Fachin, em sessão plenária do STF</p>",
+        "fonteNome": "CNN Brasil",
+        "fonteUrl": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , propôs aos integrantes da Comissão de Regimento da Corte, os ministros Luiz Fux , Alexandre de Moraes e Kassio Nunes Marques , que se reúnam para discutir as propostas de alteração no regimento apresentadas recentemente por magistrados de diferentes alas do tribunal."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "Em nota divulgada à imprensa, a Corte afirma que o encontro teria como objetivo sistematizar os pontos de convergência e construir uma formulação de consenso a ser posteriormente submetida ao Plenário."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "O foco inicial seria identificar premissas comuNS presentes nas diferentes propostas, como as competências do plenário e das turmas e restrições a decisões monocráticas."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "“A partir dessas bases, o objetivo é avançar na construção de soluções consensuais relativas às hipóteses de revisão, suspensão ou modificação de decisões judiciais, à definição do órgão competente, aos procedimentos aplicáveis e aos prazos de deliberação”, afirma Fachin na nota."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "Fachin defendeu que cabe à Presidência coordenar a busca por consenso e promover o diálogo sobre divergências nas sugestões apresentadas, no entanto, a reunião entre os integrantes da Comissão de Regimento aparece como uma \"proposta\" e não há uma data agendada."
+          }
+        ],
+        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/ministro-edson-fachin-stf_c4aa79.jpg?w=1200&h=630&crop=1",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "4ab3eb05c8e461f7",
+      "titulo": "Nova regra muda destinação da poupança para imóveis",
+      "categoria": "Justiça",
+      "radar": null,
+      "fonteNome": "Agência Brasil - Economia",
+      "urlFonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+      "dataFonte": "2027-01-02T12:15:00.000Z",
+      "resumoFonte": "A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário . A mudança foi estabelecida por uma resolução do Conselho Monetário Nacional (CMN) de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro…",
+      "imagem": "https://imagens.ebc.com.br/pneWiKQLAAZu-l2OxOzdZ13ysps=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img_0938-5_0.jpg?itok=5aGychLu",
+      "descobertaEm": "2027-01-02T13:17:29.967Z",
+      "reportagem": {
+        "titulo": "Nova regra muda destinação da poupança para imóveis",
+        "slug": "nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+        "categoria": "Justiça",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/nova-regra-muda-destinacao-da-poupanca-para-imoveis.jpg",
+        "resumo": "Bancos terão novos critérios para contabilizar operações a partir de 2027",
+        "conteudo": "<p>A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário .</p><h2>O contexto da decisão judicial</h2><p>A mudança foi estabelecida por uma resolução do Conselho Monetário Nacional (CMN) de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro de Poupança e Empréstimo (SBPE).</p><p>A mudança faz parte de um pacote para destravar o crédito imobiliário no país, anunciado há dois anos. O novo modelo reestrutura o uso da poupança para ampliar a oferta de crédito, especialmente para a classe média .</p><p>A norma modifica os critérios usados pelas instituições financeiras para demonstrar a aplicação dos recursos no crédito imobiliário. O modelo também permite considerar outras fontes de captação e diferentes operações, conforme as condições previstas na regulamentação.</p><h2>Detalhes e consequências do caso</h2><p>Segundo estimativa do Banco Central, o novo sistema poderá injetar R$ 111 bilhões no crédito imobiliário no primeiro ano. O montante representa R$ 52,4 bilhões a mais do que seria ofertado pelas regras anteriores.</p><p>O novo modelo mantém os depósitos de poupança como referência para calcular a exigibilidade de aplicação dos bancos, mas altera a metodologia de contabilização das operações.</p><p>Parte das mudanças começou a valer em 1º de janeiro de 2026, como etapa de transição.</p><p>Os ajustes restringiram o uso de determinadas operações para comprovar o cumprimento da exigibilidade (comprovação do limite mínimo de destinação de recursos), priorizando operações de crédito de natureza efetivamente imobiliária.</p><p>Entre os itens afetados estão créditos contra o Fundo de Compensação de Variações Salariais (FCVS), créditos lançados contra prejuízo e imóveis recebidos em liquidação de financiamentos. A norma estabeleceu regras específicas para o tratamento do estoque dessas operações.</p><p>O Banco Central afirma que a reformulação busca ampliar a oferta de financiamento habitacional e facilitar o acesso ao crédito, inclusive para famílias de menor renda.</p><p>Dos R$ 52,4 bilhões adicionais estimados em relação ao modelo anterior, R$ 36,9 bilhões estariam disponíveis de forma imediata, segundo a instituição.</p><p>A mudança procura diversificar as fontes de recursos para o financiamento imobiliário e atualizar os critérios usados pelos bancos para cumprir as exigências do SBPE.</p><p>A resolução não se limita a alterar o volume de recursos destinado ao setor. A principal mudança está na metodologia usada pelas instituições financeiras para comprovar o cumprimento das exigências de aplicação da poupança no crédito imobiliário.</p><p>Economia Nova regra muda destinação da poupança para imóveis sab, 02/01/2027 - 09:15</p><p>Economia Famílias reaproveitam material escolar para reduzir despesas sab, 02/01/2027 - 08:32</p><p>Internacional EUA e Israel lançam novos ataques aéreos contra Irã após longa pausa sex, 01/01/2027 - 23:02</p><p>Geral Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza sex, 01/01/2027 - 17:37</p><p>Geral Mulher morre em festa de Ano Novo em Salvador após desabamento em bar sex, 01/01/2027 - 17:28</p>",
+        "fonteNome": "Agência Brasil - Economia",
+        "fonteUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+        "fontesAdicionais": [
+          {
+            "nome": "STF Notícias",
+            "url": "https://portal.stf.jus.br/noticias/"
+          },
+          {
+            "nome": "MPF",
+            "url": "https://www.mpf.mp.br/pgr/noticias-pgr"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário ."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A mudança faz parte de um pacote para destravar o crédito imobiliário no país, anunciado há dois anos. O novo modelo reestrutura o uso da poupança para ampliar a oferta de crédito, especialmente para a classe média ."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "A norma modifica os critérios usados pelas instituições financeiras para demonstrar a aplicação dos recursos no crédito imobiliário. O modelo também permite considerar outras fontes de captação e diferentes operações, conforme as condições previstas na regulamentação."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Segundo estimativa do Banco Central, o novo sistema poderá injetar R$ 111 bilhões no crédito imobiliário no primeiro ano. O montante representa R$ 52,4 bilhões a mais do que seria ofertado pelas regras anteriores."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "O novo modelo mantém os depósitos de poupança como referência para calcular a exigibilidade de aplicação dos bancos, mas altera a metodologia de contabilização das operações."
+          }
+        ],
+        "imagemOriginal": "https://imagens.ebc.com.br/pneWiKQLAAZu-l2OxOzdZ13ysps=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img_0938-5_0.jpg?itok=5aGychLu",
+        "imagemX": "https://img.noticiaes.com.br/lapis/nova-regra-muda-destinacao-da-poupanca-para-imoveis.jpg",
+        "redacaoPropria": true,
+        "origemTexto": "redacao-noticia-es"
+      }
+    },
+    {
+      "id": "b6f61e59b3921ecd",
+      "titulo": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas",
+      "categoria": "Política Nacional",
+      "radar": null,
+      "fonteNome": "g1 - Capa",
+      "urlFonte": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
+      "dataFonte": "2027-01-02T10:19:56.839Z",
+      "resumoFonte": "O ataque dos EUA ao Irã ocorre enquanto Trump perde força no Legislativo; especialistas veem tentativa de manter o monopólio da guerra ante a posse democrata.",
+      "imagem": "https://s2-g1.glbimg.com/Xixo0ucZnxYISOPjFaWyCZJPyjU=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/P/TPvsCUSray9myiS64LTg/imagem-cortada-84-.jpg",
+      "descobertaEm": "2027-01-02T11:19:28.120Z"
+    },
+    {
+      "id": "0e0ce23dd151bbf6",
+      "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
+      "categoria": "Economia",
+      "radar": null,
+      "fonteNome": "InfoMoney",
+      "urlFonte": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
+      "dataFonte": "2027-01-02T11:00:00.000Z",
+      "resumoFonte": "(Shutterstock) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=1280%2C793&quality=70&strip=all\" />A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno The post FIIs ou renda fixa…",
+      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=6090%2C3775&quality=70&strip=all",
+      "descobertaEm": "2027-01-02T11:17:29.598Z",
+      "reportagem": {
+        "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
+        "slug": "fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira",
+        "categoria": "Economia",
+        "data": "2027-01-02",
+        "imagem": "https://img.noticiaes.com.br/lapis/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira.jpg",
+        "resumo": "A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno",
+        "conteudo": "<p>A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno.</p><h2>Dados e contexto do setor</h2><p>Em um cenário de juros ainda elevados, mas com expectativa de redução gradual da Selic , as duas classes podem desempenhar funções diferentes na carteira: enquanto a renda fixa oferece previsibilidade e liquidez para objetivos de curto prazo, os FIIs permitem exposição ao mercado imobiliário e potencial de geração de renda recorrente.</p><p>A mediana das projeções do Boletim Focus aponta para u ma Selic de 12,75% ao ano no fim de 2027 .</p><p>Nesse ambiente, aplicações pós-fixadas continuam oferecendo retornos relevantes, enquanto os fundos imobiliários podem se beneficiar de uma eventual redução dos juros, que tende a favorecer a precificação das cotas.</p><h2>Impactos e informações adicionais</h2><p>O movimento, porém, não é automático e depende também do desempenho dos imóveis, da qualidade dos contratos e das condições do mercado de crédito.</p><p>Para Caroline Bonati, mestre em Economia e Finanças pela Fundação Getulio Vargas (FGV) e planejadora financeira CFP, não existe uma classe vencedora em qualquer circunstância.</p><p>A escolha deve partir da finalidade do dinheiro e do prazo em que o investidor pretende utilizá-lo. “Não existe um vencedor. Existe o investimento certo para cada objetivo”, afirma.</p><p>Na renda fixa pós-fixada, como um CDB que remunera 100% do CDI, o investidor conhece desde a aplicação a regra de remuneração, embora o retorno final dependa do comportamento do indicador.</p><p>Já nos fundos imobiliários, tanto os rendimentos distribuídos quanto o preço das cotas podem variar.</p><p>A renda fixa tende a ocupar o primeiro espaço na organização financeira de quem precisa preservar recursos para compromissos próximos.</p><p>É o caso da reserva de emergência ou de valores destinados à entrada de um imóvel, por exemplo. Nessas situações, a possibilidade de resgate e a menor exposição às oscilações diárias do mercado são características importantes.</p><p>Bonati recomenda começar a construção da carteira pela renda fixa, especialmente quando o objetivo é manter dinheiro disponível.</p><p>Um CDB com liquidez diária pode cumprir essa função, desde que o investidor observe as condições de resgate, a remuneração e os limites de cobertura do FGC.</p><p>Para aplicações cobertas, a garantia ordinária é de até R$ 250 mil por CPF ou CNPJ, por instituição ou conglomerado financeiro, respeitado o teto global de R$ 1 milhão a cada período de quatro anos.</p><p>Os fundos imobiliários, por outro lado, fazem mais sentido para recursos que possam permanecer investidos por períodos mais longos.</p><p>Isso porque o investidor não tem um prazo de vencimento ou resgate garantido: para sair da aplicação, precisa vender suas cotas no mercado secundário, e o preço pode estar abaixo do valor pago inicialmente.</p><p>“Só depois entram os investimentos que oscilam, como os fundos imobiliários, e com um dinheiro que possa ficar aplicado por mais tempo, de preferência cinco anos ou mais”, afirma Bonati.</p><p>Na avaliação da planejadora, um horizonte mais longo permite atravessar períodos de desvalorização sem precisar vender as cotas em um momento desfavorável.</p><p>Machado também ressalta que a renda fixa oferece maior previsibilidade no momento da aplicação. Em títulos prefixados, o investidor conhece a taxa contratada se mantiver o papel até o vencimento.</p><p>Nos títulos indexados à inflação, conhece a taxa real acrescida da variação do índice de preços, mas não o rendimento nominal final. Já nos FIIs, não há garantia de remuneração ou de valorização patrimonial.</p><p>A expectativa de redução dos juros costuma beneficiar os fundos imobiliários porque diminui a taxa de desconto utilizada pelo mercado para avaliar os ativos e pode tornar os rendimentos distribuídos mais atrativos em comparação com aplicações conservadoras.</p><p>Quando as taxas de mercado recuam, as cotas podem se valorizar, especialmente aquelas negociadas com desconto em relação ao valor patrimonial.</p><p>Machado destaca, porém, que o movimento dos juros futuros precisa ser acompanhado separadamente da decisão do Banco Central sobre a Selic.</p>",
+        "fonteNome": "InfoMoney",
+        "fonteUrl": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
+        "fontesAdicionais": [
+          {
+            "nome": "Agência Brasil Economia",
+            "url": "https://agenciabrasil.ebc.com.br/economia"
+          },
+          {
+            "nome": "Banco Central",
+            "url": "https://www.bcb.gov.br/detalhenoticia"
+          }
+        ],
+        "entidades": [],
+        "aeo": [
+          {
+            "pergunta": "O que aconteceu?",
+            "resposta": "A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno."
+          },
+          {
+            "pergunta": "Qual é o ponto principal?",
+            "resposta": "A mediana das projeções do Boletim Focus aponta para u ma Selic de 12,75% ao ano no fim de 2027 . Nesse ambiente, aplicações pós-fixadas continuam oferecendo retornos relevantes, enquanto os fundos imobiliários podem se beneficiar de uma eventual redução dos juros, que tende a favorecer a precificação das cotas."
+          },
+          {
+            "pergunta": "Quais são os dados mais importantes?",
+            "resposta": "Para Caroline Bonati, mestre em Economia e Finanças pela Fundação Getulio Vargas (FGV) e planejadora financeira CFP, não existe uma classe vencedora em qualquer circunstância. A escolha deve partir da finalidade do dinheiro e do prazo em que o investidor pretende utilizá-lo. “Não existe um vencedor. Existe o investimento certo para cada objetivo”, afirma."
+          },
+          {
+            "pergunta": "Qual é o contexto?",
+            "resposta": "Na renda fixa pós-fixada, como um CDB que remunera 100% do CDI, o investidor conhece desde a aplicação a regra de remuneração, embora o retorno final dependa do comportamento do indicador. Já nos fundos imobiliários, tanto os rendimentos distribuídos quanto o preço das cotas podem variar."
+          },
+          {
+            "pergunta": "Quais são os próximos desdobramentos?",
+            "resposta": "A renda fixa tende a ocupar o primeiro espaço na organização financeira de quem precisa preservar recursos para compromissos próximos."
+          }
+        ],
+        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=6090%2C3775&quality=70&strip=all",
+        "imagemX": "https://img.noticiaes.com.br/lapis/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira.jpg",
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
@@ -207,42 +690,6 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "eef7552f0b9b1873",
-      "titulo": "Cleitinho rebate críticas após show em MG: \"Prefiro dançar do que roubar\"",
-      "categoria": "Cultura",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/minas-gerais/cleitinho-rebate-criticas-apos-show-em-mg-prefiro-dancar-do-que-roubar",
-      "dataFonte": "2027-01-02T12:08:12.000Z",
-      "resumoFonte": "Cleitinho defendeu apresentação no Réveillon e anunciou que pretende fazer shows de pagode com cachês destinados a causas sociais",
-      "imagem": "https://i.metroimg.com/FfSZpb5qPUIhAYskYibHX54fyGSjjdDSNZqK4TDMnds/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2027/01/imagem-2027-01-02-090721398-3x2-1.jpg",
-      "descobertaEm": "2027-01-02T12:17:26.158Z"
-    },
-    {
-      "id": "528e3a5312f56c8d",
-      "titulo": "Brighton x Manchester United: saiba onde assistir ao jogo da Premier League",
-      "categoria": "Esporte",
-      "radar": null,
-      "fonteNome": "Metrópoles - Feed",
-      "urlFonte": "https://www.metropoles.com/esportes/brighton-x-manchester-united-saiba-onde-assistir-ao-jogo-da-premier-league",
-      "dataFonte": "2027-01-02T10:22:12.000Z",
-      "resumoFonte": "Duelo entre Brighton e Manchester United acontece neste sábado (2/1), às 9h30. Partida reúne equipes com campanhas opostas na Premier League",
-      "imagem": "https://i.metroimg.com/RoCuDc34L5GD34z619ilGFfjq0nhysPxsM5f080leNY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gettyimages-2307761416.jpg",
-      "descobertaEm": "2027-01-02T11:17:29.598Z"
-    },
-    {
-      "id": "637a64d1bc8652c4",
-      "titulo": "Depois de ataques, Irã pede reunião do Conselho de Segurança da ONU",
-      "categoria": "Justiça",
-      "radar": null,
-      "fonteNome": "Revista Oeste - Feed",
-      "urlFonte": "https://revistaoeste.com/mundo/depois-de-ataques-ira-pede-reuniao-do-conselho-de-seguranca-da-onu/",
-      "dataFonte": "2027-01-02T09:45:35.000Z",
-      "resumoFonte": "Depois de ser alvo de novos ataques militares lançados conjuntamente por Estados Unidos e Israel , o Irã pediu nesta sexta-feira, 1°, uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU) para tratar do conflito. \"O Irã convocou uma reunião de emergência para tratar dessa agressão e flagrante violação da paz,…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-14T115331Z_1_LYNXMPEM6D0NG_RTROPTP_4_IRAN-NUCLEAR-IAEA.jpg",
-      "descobertaEm": "2027-01-02T10:17:25.301Z"
     },
     {
       "id": "df346638b870a7d6",
@@ -315,287 +762,23 @@
         "redacaoPropria": true,
         "origemTexto": "redacao-noticia-es"
       }
-    },
-    {
-      "id": "b6f61e59b3921ecd",
-      "titulo": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "g1 - Capa",
-      "urlFonte": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
-      "dataFonte": "2027-01-02T10:19:56.839Z",
-      "resumoFonte": "O ataque dos EUA ao Irã ocorre enquanto Trump perde força no Legislativo; especialistas veem tentativa de manter o monopólio da guerra ante a posse democrata.",
-      "imagem": "https://s2-g1.glbimg.com/Xixo0ucZnxYISOPjFaWyCZJPyjU=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/P/TPvsCUSray9myiS64LTg/imagem-cortada-84-.jpg",
-      "descobertaEm": "2027-01-02T11:19:28.120Z"
-    },
-    {
-      "id": "726ed0f6e93c0daa",
-      "titulo": "Câmara realiza leilão de móveis e eletrônicos em 28 de janeiro",
-      "categoria": "Política Nacional",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-congresso/camara-realiza-leilao-de-moveis-e-eletronicos-em-28-de-janeiro/",
-      "dataFonte": "2027-01-02T09:20:06.000Z",
-      "resumoFonte": "Evento terá 23 lotes; pré-lances começam em 14 de janeiro pelo site da MRL4 Leilões",
-      "imagem": "https://static.poder360.com.br/uploads/2025/06/Fachada-Congresso-Nacional-Sergio-Lima-8-jan-2025.jpg",
-      "descobertaEm": "2027-01-02T10:17:25.301Z"
-    },
-    {
-      "id": "54ce7fd9f23399b4",
-      "titulo": "Mais renda, mais juros e muito mais dívida: o que melhorou e piorou em Lula 3",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Veja",
-      "urlFonte": "https://veja.abril.com.br/economia/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3/",
-      "dataFonte": "2027-01-02T11:01:42.000Z",
-      "resumoFonte": "Indicadores ligados a trabalho e à renda avançaram e bateram recordes, enquanto aqueles ligados às condições financeiras e fiscais saem bem piorados",
-      "imagem": "https://veja.abril.com.br/wp-content/uploads/2024/12/cerimonia_de_posse_luiz_inacio_lula_da_silva_tnrgo_abr_0101233241_0.webp?quality=70&strip=info&resize=1200,630&crop=1",
-      "descobertaEm": "2027-01-02T11:17:29.598Z",
-      "reportagem": {
-        "titulo": "Mais renda, mais juros e muito mais dívida: o que melhorou e piorou em Lula 3",
-        "slug": "mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3",
-        "categoria": "Economia",
-        "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3.jpg",
-        "resumo": "Indicadores ligados a trabalho e à renda avançaram e bateram recordes, enquanto aqueles ligados às condições financeiras e fiscais saem bem piorados",
-        "conteudo": "<p>O terceiro mandato do presidente Luiz Inácio Lula da Silva chega ao fim tanto com avanços quanto com retrocessos na economia (veja ao fim a tabela com o antes e o depois dos principais indicadores) .</p><h2>Dados e contexto do setor</h2><p>Entre os números que Lula entrega para o seu sucessor &amp;ndash; ele próprio &amp;ndash; melhores do que recebeu do governo anterior, encerrado em 2022 com Jair Bolsonaro, estão todos aqueles ligados ao à renda, ao mercado de trabalho e também à pobreza.</p><p>A taxa de desemprego de novembro, dado mais recente divulgado nesta semana pelo IBGE , chega ao fim de 2026 e do mandato de Lula tendo renovado sucessivamente as mínimas históricas, enquanto a renda média, também medida pelo IBGE, cresceu 14% na comparação com o último valor de 2022, e já considerados os ganhos acima da inflação.</p><p>Foi também de novo em um mandato de Lula que o Brasil saiu, mais uma vez, do Mapa da Fome, depois de ter voltado para ele durante a pandemia, em 2022.</p><h2>Impactos e informações adicionais</h2><p>O número de brasileiros vivendo em situação de insegurança alimentar severa, que tinha saltado para 17,9 milhões de pessoas naquele ano, despencou para apenas 1,2 milhão em 2025, dado mais recente atualizado em julho deste ano pelas Nações Unidas, que faz o mapa.</p><p>A situação de insegurança alimentar, na definição da FAO, o braço de alimentação e agricultura da ONU, é aquela em que a pessoa fica sem comida e chega a passar mais de um dia sem uma refeição.</p><p>Até a inflação, que chega ao fim de Lula nos 5% estourando mais uma vez o teto da meta, sai melhor do que entrou, em meio a uma já longa temporada de choques de preço que se sucedem na economia global desde o estouro da pandemia, em 2020, e de guerras como a da Ucrânia, em 2022, e do Irã, em 2026.</p><p>De outro lado, porém, a lista de retrocessos é igualmente vistosa. Todas as condições financeiras pioraram: o dólar e a taxa de juros saem mais caros deste governo do que entraram, enquanto o número de pessoas com o nome sujo já passou dos 80 milhões e não para também de bater recordes .</p><p>O PIB, que deve crescer neste ano pouco mais da metade do que crescia na chegada do governo , na virada de 2022 para 2023, também entra para a lista dos fiascos.</p><p>O mais agonizante deles e também um dos principais problemas que se acumularam ao longo desses últimos quatro anos na economia é, provavelmente, a dívida pública, que deu um salto sem precedentes de 71% do PIB, quando Lula chegou, para 83% agora, nível visto antes apenas durante o auge de gastos emergenciais da pandemia em 2020 e 2021.</p><p>Resultado da combinação explosiva entre dívida alta com juros caros, Lula também passa de seu terceiro para o quarto mandato podendo se gabar de outro recorde: nunca o Brasil tinha gastando tanto dinheiro só com juros da dívida quanto está gastando hoje.</p><p>A conta com eles passou do 1 trilhão de reais pela primeira vez neste ano , e, quando analisada em proporção ao tamanho da economia, saltou de 5% do PIB no fim de 2022 para 8,4% em novembro, conforme o dado mais recente divulgado.</p><p>Veja a seguir o “antes e depois” dos principais indicadores econômicos, considerados os resultados fechados em dezembro de 2022, último ano da gestão anterior, e os mais recentes já divulgados para 2026:</p>",
-        "fonteNome": "Veja",
-        "fonteUrl": "https://veja.abril.com.br/economia/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O terceiro mandato do presidente Luiz Inácio Lula da Silva chega ao fim tanto com avanços quanto com retrocessos na economia (veja ao fim a tabela com o antes e o depois dos principais indicadores) ."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Entre os números que Lula entrega para o seu sucessor &ndash; ele próprio &ndash; melhores do que recebeu do governo anterior, encerrado em 2022 com Jair Bolsonaro, estão todos aqueles ligados ao à renda, ao mercado de trabalho e também à pobreza."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "A taxa de desemprego de novembro, dado mais recente divulgado nesta semana pelo IBGE , chega ao fim de 2026 e do mandato de Lula tendo renovado sucessivamente as mínimas históricas, enquanto a renda média, também medida pelo IBGE, cresceu 14% na comparação com o último valor de 2022, e já considerados os ganhos acima da inflação."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Foi também de novo em um mandato de Lula que o Brasil saiu, mais uma vez, do Mapa da Fome, depois de ter voltado para ele durante a pandemia, em 2022."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "O número de brasileiros vivendo em situação de insegurança alimentar severa, que tinha saltado para 17,9 milhões de pessoas naquele ano, despencou para apenas 1,2 milhão em 2025, dado mais recente atualizado em julho deste ano pelas Nações Unidas, que faz o mapa."
-          }
-        ],
-        "imagemOriginal": "https://veja.abril.com.br/wp-content/uploads/2024/12/cerimonia_de_posse_luiz_inacio_lula_da_silva_tnrgo_abr_0101233241_0.webp?quality=70&strip=info&resize=1200,630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/mais-renda-mais-juros-e-muito-mais-divida-o-que-melhorou-e-piorou-em-lula-3.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "0e0ce23dd151bbf6",
-      "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "InfoMoney",
-      "urlFonte": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
-      "dataFonte": "2027-01-02T11:00:00.000Z",
-      "resumoFonte": "(Shutterstock) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=1280%2C793&quality=70&strip=all\" />A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno The post FIIs ou renda fixa…",
-      "imagem": "https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=6090%2C3775&quality=70&strip=all",
-      "descobertaEm": "2027-01-02T11:17:29.598Z",
-      "reportagem": {
-        "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
-        "slug": "fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira",
-        "categoria": "Economia",
-        "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira.jpg",
-        "resumo": "A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno",
-        "conteudo": "<p>A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno.</p><h2>Dados e contexto do setor</h2><p>Em um cenário de juros ainda elevados, mas com expectativa de redução gradual da Selic , as duas classes podem desempenhar funções diferentes na carteira: enquanto a renda fixa oferece previsibilidade e liquidez para objetivos de curto prazo, os FIIs permitem exposição ao mercado imobiliário e potencial de geração de renda recorrente.</p><p>A mediana das projeções do Boletim Focus aponta para u ma Selic de 12,75% ao ano no fim de 2027 .</p><p>Nesse ambiente, aplicações pós-fixadas continuam oferecendo retornos relevantes, enquanto os fundos imobiliários podem se beneficiar de uma eventual redução dos juros, que tende a favorecer a precificação das cotas.</p><h2>Impactos e informações adicionais</h2><p>O movimento, porém, não é automático e depende também do desempenho dos imóveis, da qualidade dos contratos e das condições do mercado de crédito.</p><p>Para Caroline Bonati, mestre em Economia e Finanças pela Fundação Getulio Vargas (FGV) e planejadora financeira CFP, não existe uma classe vencedora em qualquer circunstância.</p><p>A escolha deve partir da finalidade do dinheiro e do prazo em que o investidor pretende utilizá-lo. “Não existe um vencedor. Existe o investimento certo para cada objetivo”, afirma.</p><p>Na renda fixa pós-fixada, como um CDB que remunera 100% do CDI, o investidor conhece desde a aplicação a regra de remuneração, embora o retorno final dependa do comportamento do indicador.</p><p>Já nos fundos imobiliários, tanto os rendimentos distribuídos quanto o preço das cotas podem variar.</p><p>A renda fixa tende a ocupar o primeiro espaço na organização financeira de quem precisa preservar recursos para compromissos próximos.</p><p>É o caso da reserva de emergência ou de valores destinados à entrada de um imóvel, por exemplo. Nessas situações, a possibilidade de resgate e a menor exposição às oscilações diárias do mercado são características importantes.</p><p>Bonati recomenda começar a construção da carteira pela renda fixa, especialmente quando o objetivo é manter dinheiro disponível.</p><p>Um CDB com liquidez diária pode cumprir essa função, desde que o investidor observe as condições de resgate, a remuneração e os limites de cobertura do FGC.</p><p>Para aplicações cobertas, a garantia ordinária é de até R$ 250 mil por CPF ou CNPJ, por instituição ou conglomerado financeiro, respeitado o teto global de R$ 1 milhão a cada período de quatro anos.</p><p>Os fundos imobiliários, por outro lado, fazem mais sentido para recursos que possam permanecer investidos por períodos mais longos.</p><p>Isso porque o investidor não tem um prazo de vencimento ou resgate garantido: para sair da aplicação, precisa vender suas cotas no mercado secundário, e o preço pode estar abaixo do valor pago inicialmente.</p><p>“Só depois entram os investimentos que oscilam, como os fundos imobiliários, e com um dinheiro que possa ficar aplicado por mais tempo, de preferência cinco anos ou mais”, afirma Bonati.</p><p>Na avaliação da planejadora, um horizonte mais longo permite atravessar períodos de desvalorização sem precisar vender as cotas em um momento desfavorável.</p><p>Machado também ressalta que a renda fixa oferece maior previsibilidade no momento da aplicação. Em títulos prefixados, o investidor conhece a taxa contratada se mantiver o papel até o vencimento.</p><p>Nos títulos indexados à inflação, conhece a taxa real acrescida da variação do índice de preços, mas não o rendimento nominal final. Já nos FIIs, não há garantia de remuneração ou de valorização patrimonial.</p><p>A expectativa de redução dos juros costuma beneficiar os fundos imobiliários porque diminui a taxa de desconto utilizada pelo mercado para avaliar os ativos e pode tornar os rendimentos distribuídos mais atrativos em comparação com aplicações conservadoras.</p><p>Quando as taxas de mercado recuam, as cotas podem se valorizar, especialmente aquelas negociadas com desconto em relação ao valor patrimonial.</p><p>Machado destaca, porém, que o movimento dos juros futuros precisa ser acompanhado separadamente da decisão do Banco Central sobre a Selic.</p>",
-        "fonteNome": "InfoMoney",
-        "fonteUrl": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "A mediana das projeções do Boletim Focus aponta para u ma Selic de 12,75% ao ano no fim de 2027 . Nesse ambiente, aplicações pós-fixadas continuam oferecendo retornos relevantes, enquanto os fundos imobiliários podem se beneficiar de uma eventual redução dos juros, que tende a favorecer a precificação das cotas."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Para Caroline Bonati, mestre em Economia e Finanças pela Fundação Getulio Vargas (FGV) e planejadora financeira CFP, não existe uma classe vencedora em qualquer circunstância. A escolha deve partir da finalidade do dinheiro e do prazo em que o investidor pretende utilizá-lo. “Não existe um vencedor. Existe o investimento certo para cada objetivo”, afirma."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Na renda fixa pós-fixada, como um CDB que remunera 100% do CDI, o investidor conhece desde a aplicação a regra de remuneração, embora o retorno final dependa do comportamento do indicador. Já nos fundos imobiliários, tanto os rendimentos distribuídos quanto o preço das cotas podem variar."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "A renda fixa tende a ocupar o primeiro espaço na organização financeira de quem precisa preservar recursos para compromissos próximos."
-          }
-        ],
-        "imagemOriginal": "https://www.infomoney.com.br/wp-content/uploads/2019/11/shutterstock_1163027137-1-e1574365629287.jpg?fit=6090%2C3775&quality=70&strip=all",
-        "imagemX": "https://img.noticiaes.com.br/lapis/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "a702281f2ad3ec89",
-      "titulo": "Brasil amplia mercados para o agro na África e na América Central",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "Poder360 - Feed",
-      "urlFonte": "https://www.poder360.com.br/poder-economia/brasil-amplia-mercados-para-o-agro-na-africa-e-na-america-central/",
-      "dataFonte": "2027-01-02T09:45:42.000Z",
-      "resumoFonte": "Negociações liberam exportações de feno à Argélia, malte à Namíbia, ovos férteis e pintos ao Gabão e uvas à Costa Rica",
-      "imagem": "https://static.poder360.com.br/uploads/2027/01/Cargueiro-Ministerio-da-Agricultura-1200x675.jpeg",
-      "descobertaEm": "2027-01-02T10:17:25.301Z",
-      "reportagem": {
-        "titulo": "Brasil abre 4 novos mercados para o agro na África e América",
-        "slug": "brasil-abre-4-novos-mercados-para-o-agro-na-africa-e-america",
-        "categoria": "Economia",
-        "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/brasil-abre-4-novos-mercados-para-o-agro-na-africa-e-america.jpg",
-        "resumo": "Negociações liberam exportações de feno à Argélia, malte à Namíbia, ovos férteis e pintos ao Gabão e uvas à Costa Rica.",
-        "conteudo": "<p>Negociações liberam exportações de feno à Argélia, malte à Namíbia, ovos férteis e pintos ao Gabão e uvas à Costa Rica</p><h2>Dados e contexto do setor</h2><p>O governo brasileiro concluiu negociações sanitárias e fitossanitárias que permitirão a exportação de novos produtos agropecuários para a Argélia, a Namíbia, o Gabão e a Costa Rica.</p><p>Na Argélia, a autorização para a exportação de feno amplia as oportunidades para os produtores brasileiros de forragens.</p><p>A abertura se soma à recente autorização para a exportação de grãos secos de destilaria de milho, também utilizados na alimentação animal.</p><h2>Impactos e informações adicionais</h2><p>Com cerca de 48 milhões de habitantes, a Argélia importou US$ 2 bilhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, açúcar, milho e soja.</p><p>Na Namíbia, a autorização para a exportação de malte de cevada possibilita a inserção de fornecedores brasileiros na cadeia produtiva da indústria cervejeira local.</p><p>Com cerca de 3 milhões de habitantes, o país importou mais de US$ 17,9 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, produtos florestais e algodão.</p><p>Já no Gabão, as autorizações para a exportação de ovos férteis e pintos de 1 dia criam oportunidades para a cadeia brasileira de genética avícola.</p><p>O país, com cerca de 2,6 milhões de habitantes, importou mais de US$ 105 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, pescados e produtos florestais.</p><p>Na Costa Rica, a abertura de mercado para uvas frescas contribui para diversificar as exportações brasileiras de frutas para a América Central.</p><p>Com cerca de 5,2 milhões de habitantes, o país importou mais de US$ 137 milhões em produtos agropecuários brasileiros em 2025, com destaque para cereais, farinhas e preparações, produtos florestais e rações para animais.</p><p>Com esses anúncios, o agronegócio brasileiro alcançou 742 aberturas de mercado de janeiro de 2023 a dezembro de 2026, segundo o Ministério da Agricultura e Pecuária.</p><p>As negociações foram conduzidas em conjunto pelo Ministério das Relações Exteriores e pelo Ministério da Agricultura e Pecuária.</p>",
-        "fonteNome": "Poder360 - Feed",
-        "fonteUrl": "https://www.poder360.com.br/poder-economia/brasil-amplia-mercados-para-o-agro-na-africa-e-na-america-central/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "Negociações liberam exportações de feno à Argélia, malte à Namíbia, ovos férteis e pintos ao Gabão e uvas à Costa Rica"
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "O governo brasileiro concluiu negociações sanitárias e fitossanitárias que permitirão a exportação de novos produtos agropecuários para a Argélia, a Namíbia, o Gabão e a Costa Rica."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na Argélia, a autorização para a exportação de feno amplia as oportunidades para os produtores brasileiros de forragens. A abertura se soma à recente autorização para a exportação de grãos secos de destilaria de milho, também utilizados na alimentação animal."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Na Namíbia, a autorização para a exportação de malte de cevada possibilita a inserção de fornecedores brasileiros na cadeia produtiva da indústria cervejeira local. Com cerca de 3 milhões de habitantes, o país importou mais de US$ 17,9 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, produtos florestais e algodão."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "Já no Gabão, as autorizações para a exportação de ovos férteis e pintos de 1 dia criam oportunidades para a cadeia brasileira de genética avícola. O país, com cerca de 2,6 milhões de habitantes, importou mais de US$ 105 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, pescados e produtos florestais."
-          }
-        ],
-        "imagemOriginal": "https://static.poder360.com.br/uploads/2027/01/Cargueiro-Ministerio-da-Agricultura-1200x675.jpeg",
-        "imagemX": "https://img.noticiaes.com.br/lapis/brasil-abre-4-novos-mercados-para-o-agro-na-africa-e-america.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
-    },
-    {
-      "id": "48c27fb33df60bff",
-      "titulo": "Brasil abre mercados em quatro países com ovos, pintinhos, uvas e outros",
-      "categoria": "Economia",
-      "radar": null,
-      "fonteNome": "CNN Brasil",
-      "urlFonte": "https://www.cnnbrasil.com.br/agro/brasil-abre-mercados-em-quatro-paises-com-ovos-pintinhos-uvas-e-outros/",
-      "dataFonte": "2027-01-02T08:00:57.000Z",
-      "resumoFonte": "Novas autorizações envolvem feno, malte de cevada, genética avícola e uvas frescas; com os acordos, país chega a 742 aberturas de mercado desde 2023",
-      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Colheita-brasileira-rumo-ao-mundo.png?w=1200&h=630&crop=1",
-      "descobertaEm": "2027-01-02T09:17:28.223Z",
-      "reportagem": {
-        "titulo": "Brasil abre mercados em quatro países com ovos, pintinhos, uvas e outros",
-        "slug": "brasil-abre-mercados-em-quatro-paises-com-ovos-pintinhos-uvas-e-outros",
-        "categoria": "Economia",
-        "data": "2027-01-02",
-        "imagem": "https://img.noticiaes.com.br/lapis/brasil-abre-mercados-em-quatro-paises-com-ovos-pintinhos-uvas-e-outros.jpg",
-        "resumo": "Novas autorizações envolvem feno, malte de cevada, genética avícola e uvas frescas; com os acordos, país chega a 742 aberturas de mercado desde 2023",
-        "conteudo": "<p>O Brasil concluiu negociações sanitárias e fitossanitárias que permitirão a exportação de novos produtos agropecuários para quatro países: Argélia, Namíbia, Gabão e Costa Rica.</p><h2>Dados e contexto do setor</h2><p>As autorizações envolvem produtos destinados à alimentação animal, à indústria cervejeira, à avicultura e ao mercado de frutas frescas.</p><p>Com os novos acordos, o agronegócio brasileiro alcança 742 aberturas de mercado desde o início de 2023, segundo nota conjunta do Mapa (Ministério da Agricultura e Pecuária) e do MRE (Ministério das Relações Exteriores), divulgada na quinta-feira (31).</p><p>Na Argélia, o governo autorizou a entrada de feno brasileiro, ampliando as oportunidades para produtores nacionais de forragens.</p><h2>Impactos e informações adicionais</h2><p>A abertura se soma à recente liberação das exportações de grãos secos de destilaria (DDG) de milho, também utilizados na alimentação animal.</p><p>O país, com cerca de 48 milhões de habitantes, importou US$ 2 bilhões em produtos agropecuários brasileiros em 2025, principalmente proteínas animais , açúcar, milho e soja.</p><p>Já na Namíbia, a autorização contempla o malte de cevada, insumo utilizado na produção de cerveja.</p><p>O mercado namibiano tem aproximadamente 3 milhões de habitantes e importou mais de US$ 17,9 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, produtos florestais e algodão.</p><p>No Gabão, foram autorizadas as exportações de ovos férteis e pintos de um dia, abrindo oportunidades para a cadeia brasileira de genética avícola.</p><p>Com cerca de 2,6 milhões de habitantes, o país importou mais de US$ 105 milhões em produtos agropecuários do Brasil em 2025, sobretudo proteínas animais, pescados e produtos florestais.</p><p>Na Costa Rica, a abertura de mercado contempla uvas frescas e contribui para diversificar as exportações brasileiras de frutas para a América Central.</p><p>O país, que tem aproximadamente 5,2 milhões de habitantes, importou mais de US$ 137 milhões em produtos agropecuários brasileiros em 2025.</p><p>Entre os principais itens estão cereais, farinhas e preparações, produtos florestais e rações para animais.</p><p>Com os novos acordos, o agronegócio brasileiro alcança 742 aberturas de mercado desde o início de 2023</p>",
-        "fonteNome": "CNN Brasil",
-        "fonteUrl": "https://www.cnnbrasil.com.br/agro/brasil-abre-mercados-em-quatro-paises-com-ovos-pintinhos-uvas-e-outros/",
-        "fontesAdicionais": [
-          {
-            "nome": "Agência Brasil Economia",
-            "url": "https://agenciabrasil.ebc.com.br/economia"
-          },
-          {
-            "nome": "Banco Central",
-            "url": "https://www.bcb.gov.br/detalhenoticia"
-          }
-        ],
-        "entidades": [],
-        "aeo": [
-          {
-            "pergunta": "O que aconteceu?",
-            "resposta": "O Brasil concluiu negociações sanitárias e fitossanitárias que permitirão a exportação de novos produtos agropecuários para quatro países: Argélia, Namíbia, Gabão e Costa Rica. As autorizações envolvem produtos destinados à alimentação animal, à indústria cervejeira, à avicultura e ao mercado de frutas frescas."
-          },
-          {
-            "pergunta": "Qual é o ponto principal?",
-            "resposta": "Com os novos acordos, o agronegócio brasileiro alcança 742 aberturas de mercado desde o início de 2023, segundo nota conjunta do Mapa (Ministério da Agricultura e Pecuária) e do MRE (Ministério das Relações Exteriores), divulgada na quinta-feira (31)."
-          },
-          {
-            "pergunta": "Quais são os dados mais importantes?",
-            "resposta": "Na Argélia, o governo autorizou a entrada de feno brasileiro, ampliando as oportunidades para produtores nacionais de forragens. A abertura se soma à recente liberação das exportações de grãos secos de destilaria (DDG) de milho, também utilizados na alimentação animal."
-          },
-          {
-            "pergunta": "Qual é o contexto?",
-            "resposta": "Já na Namíbia, a autorização contempla o malte de cevada, insumo utilizado na produção de cerveja. O mercado namibiano tem aproximadamente 3 milhões de habitantes e importou mais de US$ 17,9 milhões em produtos agropecuários brasileiros em 2025, com destaque para proteínas animais, produtos florestais e algodão."
-          },
-          {
-            "pergunta": "Quais são os próximos desdobramentos?",
-            "resposta": "No Gabão, foram autorizadas as exportações de ovos férteis e pintos de um dia, abrindo oportunidades para a cadeia brasileira de genética avícola. Com cerca de 2,6 milhões de habitantes, o país importou mais de US$ 105 milhões em produtos agropecuários do Brasil em 2025, sobretudo proteínas animais, pescados e produtos florestais."
-          }
-        ],
-        "imagemOriginal": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Colheita-brasileira-rumo-ao-mundo.png?w=1200&h=630&crop=1",
-        "imagemX": "https://img.noticiaes.com.br/lapis/brasil-abre-mercados-em-quatro-paises-com-ovos-pintinhos-uvas-e-outros.jpg",
-        "redacaoPropria": true,
-        "origemTexto": "redacao-noticia-es"
-      }
     }
   ],
-  "reapuradoEm": "2027-01-02T12:47:47.559Z",
+  "reapuradoEm": "2027-01-02T13:47:49.523Z",
   "diagnosticoReapuracao": {
-    "produzidas": 8,
+    "produzidas": 11,
     "jaProntas": 0,
     "incompletas": 6,
     "falhas": 0
   },
   "diagnosticoLapis": {
-    "geradas": 8,
+    "geradas": 11,
     "reaproveitadas": 0,
     "puladas": 6,
     "semFoto": 0,
     "falhas": 0,
-    "r2": 8,
+    "r2": 11,
     "locais": 0
   },
-  "lapisEm": "2027-01-02T12:48:26.768Z"
+  "lapisEm": "2027-01-02T13:48:40.815Z"
 }
